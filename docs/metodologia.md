@@ -59,7 +59,7 @@ cotización; el resto se carga si está (`None` si no).
 |---|---|---|---|
 | Ventas | Total Revenue | income_stmt | Obligatorio |
 | Net Income | Net Income (atribuible a la dominante) | income_stmt | Obligatorio |
-| Fondos propios | Stockholders Equity (atribuibles a la dominante) | balance_sheet | Obligatorio en FCFE (cada año); opcional en FCFF |
+| Fondos propios | Stockholders Equity (atribuibles a la dominante) | balance_sheet | Obligatorio en fcfe_fin (cada año); opcional en el resto (ROIC / ROE del value driver, §12) |
 | Intereses | Interest Expense | income_stmt | Valor absoluto. Si falta: Kd por defecto × deuda total del año (ver abajo); sin Kd por defecto, error |
 | EBIT | EBIT | income_stmt | Obligatorio |
 | BAI | Pretax Income | income_stmt | Obligatorio |
@@ -110,13 +110,15 @@ cotización; el resto se carga si está (`None` si no).
 - **Tipo de empresa:** se guardan `info.sector` e `info.industry` y se clasifica la empresa como
   `industrial`, `banco`, `aseguradora` o `inmobiliaria` con la tabla `config/company_types.toml`,
   que usa las claves `industryKey` (primero) y `sectorKey`. Lo que no encaja es `industrial`;
-  sin sector ni industria queda sin clasificar, con aviso. La misma tabla fija el modelo de
-  cada tipo (`model`): `fcfe` para bancos y aseguradoras, `fcff_cfo` para el resto.
+  sin sector ni industria queda sin clasificar, con aviso. La misma tabla fija el modelo y el
+  VT de cada tipo (`model` y `vt`): `fcfe_fin` con `gordon` para bancos y aseguradoras; el
+  resto (inmobiliarias y empresas sin clasificar incluidas) usa `[default]`: `fcff` con
+  `gordon_value_driver`.
   Las financieras no bancarias con balance financiero (`capital-markets`,
   `asset-management`, `credit-services`: GS, BLK, AXP…) se clasifican como `banco`; las
   bolsas y proveedores de datos y los corredores de seguros siguen como industriales. Modelos
-  adecuados: industrial → fcff_cfo; banco y aseguradora → fcfe; inmobiliaria → ninguno de los dos
-  (el valor está en los activos: NAV, FFO). Si el modelo aplicado no es adecuado para el tipo
+  adecuados: industrial → fcff, fcff_cfo o fcfe; banco y aseguradora → fcfe_fin;
+  inmobiliaria → ninguno (el valor está en los activos: NAV, FFO). Si el modelo aplicado no es adecuado para el tipo
   (o el tipo no se ha clasificado), se valora igual, pero el informe y el resumen de la línea
   de comandos lo avisan.
 
@@ -253,10 +255,10 @@ Nunca se resta la deuda neta y se suma la caja a la vez.
 
 **Limitaciones conocidas:**
 
-- No se suman asociadas ni otros activos no operativos, ni se restan preferentes, pensiones o
-  arrendamientos (NIIF 16).
+- No se suman asociadas ni otros activos no operativos, ni se restan preferentes o
+  pensiones. Los arrendamientos (NIIF 16) sí se restan: están en la deuda total (§1).
 - Se suma toda la caja, no solo la excedente.
-- El FCFF sale del CFO, que puede incluir intereses cobrados por la caja y dividendos de
+- En fcff_cfo, el FCFF sale del CFO, que puede incluir intereses cobrados por la caja y dividendos de
   asociadas. Ese rendimiento ya está en el VE, así que sumar la caja lo cuenta en parte dos veces.
   Suele ser un efecto pequeño.
 
@@ -278,7 +280,7 @@ Se configuran en `config/settings.toml` (`[scenarios]`). Hay dos modos combinabl
 | `coste` | WACC + `wacc_shift`, g − `growth_shift` | WACC y g centrales | WACC − `wacc_shift`, g + `growth_shift` |
 
 - Con los dos modos, el bajista combina estimación baja con WACC↑ y g↓, y el alcista al revés.
-- En el modo `ventas`, los años +3..+5 crecen a la media de los crecimientos históricos y de los
+- En el modo `ventas`, los años +3..+5 crecen a la mediana de los crecimientos históricos y de los
   +1/+2 de **ese** escenario. Si falta la estimación baja o alta, se usa la media (con aviso).
   Sin estimaciones de analistas, los tres escenarios usan el crecimiento histórico.
 - Márgenes, conversión FCFF/Net Income y el puente a fondos propios son comunes a todos.
@@ -303,8 +305,10 @@ arriba) solo en la presentación.
 En una terminal el informe se muestra formateado con `rich`; si la salida se redirige o se usa
 `--raw`, se escribe el Markdown tal cual. El fichero `.md` guardado es siempre Markdown.
 
-Con el modelo FCFE el informe cambia la sección 2 (solo Ke, sin WACC ni Kd), la 3 (fondos
+Con `fcfe_fin` el informe cambia la sección 2 (solo Ke, sin WACC ni Kd), la 3 (fondos
 propios, ROE y reinversión) y la 4 (sin puente deuda/caja; añade valor contable y P/VC).
+Con `fcfe` cambia la 2 (Ke y supuestos de deuda: Kd, t, D/(D+E) y deuda neta inicial), la 3
+(paso del FCFF al FCFE) y la 4 (solo se restan los minoritarios, sin puente deuda/caja).
 
 En los modelos fcff, fcff_cfo y fcfe, la tabla de históricos (3.1) incluye EBIT_i y margen EBIT,
 NOPAT_i = EBIT_i · (1 − t), con t la mediana de los tipos efectivos; capital invertido_i = deuda total + fondos
@@ -342,7 +346,7 @@ La tabla de históricos muestra también el FCFE_i = Net Income_i − (FP_i − 
 beneficio que no se retiene en fondos propios (dividendos y recompras netos de emisiones).
 
 **Proyección:** ventas y Net Income exactamente como en §3 (analistas +1/+2, después el
-crecimiento medio; Net Income = ventas × margen medio). Los fondos propios crecen al ritmo de
+crecimiento mediano; Net Income = ventas × margen mediano). Los fondos propios crecen al ritmo de
 las ventas y ese crecimiento se financia reteniendo beneficio (capital regulatorio):
 
 - FP_0 = fondos propios del último ejercicio (debe ser > 0).
@@ -355,7 +359,7 @@ VT sigue el método elegido (§12); por defecto, Gordon clásico.
 
 - `gordon`: VT = FCFE_N · (1 + g) / (Ke − g).
 - `gordon_value_driver`: VT = Net Income_N · (1 + g) · (1 − g / ROE) / (Ke − g), con ROE el
-  histórico medio (Net Income_i / FP_{i−1}) o el forzado. Con ROE = Net Income_{N+1} / FP_N
+  histórico mediano (Net Income_i / FP_{i−1}) o el forzado. Con ROE = Net Income_{N+1} / FP_N
   coincide con la fórmula anterior de este modelo, Net Income_N · (1 + g) − g · FP_N.
 - `vt_mult`: VT = P/E × Net Income_N.
 - En todos, g < Ke y g < rf (error si no se cumple).
@@ -432,14 +436,14 @@ del último año proyectado (FCFF o FCFE).
 
 - **Value driver:** g / RONIC es la parte del beneficio que hay que reinvertir para crecer a
   g. Con RONIC = r el crecimiento no crea valor (VT = Beneficio_N · (1 + g) / r).
-  - NOPAT_N: en fcff, el de la proyección; en fcff_cfo, Ventas_N · margen EBIT medio · (1 − t).
+  - NOPAT_N: en fcff, el de la proyección; en fcff_cfo, Ventas_N · margen EBIT mediano · (1 − t).
   - RONIC por precedencia: `--set ronic=` > `[ronic."TICKER"]` de `market_inputs.toml` >
     ROIC histórico mediano, ROIC_i = NOPAT_i / capital invertido_{i−1}, con capital invertido
     = deuda total + fondos propios − caja. En los FCFE, el análogo es el ROE histórico
     mediano (Net Income_i / FP_{i−1}). Sin RONIC disponible, error.
 - **Múltiplo de salida:** precedencia `--set exit_multiple=` > `[exit_multiple."TICKER"]` de
   `market_inputs.toml` (con fuente y fecha); sin múltiplo, error. EBITDA_N = EBIT_N + D&A_N
-  (en fcff_cfo, ventas_N · (margen EBIT + D&A/ventas) medios; sin D&A, no disponible).
+  (en fcff_cfo, ventas_N · (margen EBIT + D&A/ventas) medianos; sin D&A, no disponible).
 - **g implícito:** el g que, con Gordon clásico sobre CF_N, da el mismo VT:
   g_impl = (r · VT − CF_N) / (VT + CF_N). Se informa siempre, junto con el múltiplo implícito
   VT / métrica_N.
