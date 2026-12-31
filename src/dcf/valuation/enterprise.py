@@ -42,8 +42,16 @@ FCFF = ValuationModel.FCFF
 TerminalFn = Callable[[float, float], float]
 """Función (tasa de descuento, g) → valor terminal al final del año N, en EUR."""
 
-FlowsForCase = Callable[[EstimateCase], tuple[list[float], tuple[str, ...], TerminalFn | None]]
-"""Función (estimación de ventas) → (flujos proyectados, avisos, VT; None = Gordon clásico)."""
+FlowsForCase = Callable[
+    [EstimateCase, float], tuple[list[float], tuple[str, ...], TerminalFn | None]
+]
+"""Función (estimación de ventas, g) → (flujos, avisos, VT; None = Gordon clásico).
+
+Los flujos dependen de g porque el crecimiento de ventas baja hasta g.
+"""
+
+FlowsForGrowth = Callable[[float], tuple[Sequence[float], TerminalFn | None]]
+"""Función g → (flujos proyectados, VT), para la sensibilidad."""
 
 
 @dataclass(frozen=True, slots=True)
@@ -164,11 +172,12 @@ def sensitivity_table(
     growth_step: float = SENSITIVITY_GROWTH_STEP,
     steps_each_side: int = SENSITIVITY_STEPS_EACH_SIDE,
     terminal: TerminalFn | None = None,
+    flows_for: FlowsForGrowth | None = None,
 ) -> pd.DataFrame:
     """Calcula la sensibilidad del valor por acción al WACC y al g terminal.
 
     Args:
-        fcffs: FCFF proyectados, en EUR (no dependen del WACC ni de g).
+        fcffs: FCFF proyectados con el g central, en EUR (no dependen del WACC).
         balance: Último balance para el puente a fondos propios.
         wacc: WACC central, en decimal.
         terminal_growth: g central, en decimal.
@@ -177,6 +186,8 @@ def sensitivity_table(
         growth_step: Paso entre columnas, en decimal.
         steps_each_side: Pasos a cada lado del valor central.
         terminal: VT en función de (tasa, g); ``None`` = Gordon clásico.
+        flows_for: Flujos y VT de cada g (la bajada del crecimiento converge a él);
+            ``None`` = ``fcffs`` y ``terminal`` en todas las columnas.
 
     Returns:
         DataFrame con índice ``discount_rate`` (WACC) y columnas ``terminal_growth``
@@ -184,7 +195,8 @@ def sensitivity_table(
     """
 
     def value_for(w: float, g: float) -> float:
-        ev = compute_enterprise_value(fcffs, w, g, risk_free_rate, terminal)
+        flows, fn = (fcffs, terminal) if flows_for is None else flows_for(g)
+        ev = compute_enterprise_value(flows, w, g, risk_free_rate, fn)
         return value_per_share(equity_value(ev.enterprise_value, balance), balance.diluted_shares)
 
     return sensitivity_grid(
@@ -206,7 +218,7 @@ def compute_fcff_scenarios(
 
     Args:
         company: Datos de la compañía en EUR (balance para el puente).
-        flows_for: Proyección de FCFF del modelo para una estimación de ventas.
+        flows_for: Proyección de FCFF del modelo para una estimación de ventas y un g.
         wacc: WACC central, en decimal.
         risk_free_rate: rf en decimal, para validar g < rf.
         assumptions: g terminal central.
@@ -222,7 +234,7 @@ def compute_fcff_scenarios(
     results: list[ScenarioResult] = []
     for name in ScenarioName:
         case, w, g = scenario_inputs(name, config, wacc, assumptions.terminal_growth)
-        flows, warnings, terminal = flows_for(case)
+        flows, warnings, terminal = flows_for(case, g)
         try:
             if w <= 0:
                 raise ValueError(f"WACC del escenario no positivo ({w})")

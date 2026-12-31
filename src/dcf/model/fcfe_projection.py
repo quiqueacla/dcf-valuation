@@ -122,6 +122,7 @@ def project_fcfe(
     leverage: FcfeLeverage,
     projection_years: int,
     estimate_case: EstimateCase = EstimateCase.AVERAGE,
+    terminal_growth: float | None = None,
 ) -> FcfeProjection:
     """Proyecta los FCFE del horizonte explícito desde la proyección FCFF.
 
@@ -131,11 +132,13 @@ def project_fcfe(
         leverage: Supuestos de deuda.
         projection_years: Número de años a proyectar (≥ 1).
         estimate_case: Estimación de analistas a usar (baja, media o alta).
+        terminal_growth: g al que baja el crecimiento desde el año ``GROWTH_YEARS`` + 1;
+            ``None`` = sin bajada.
 
     Returns:
         FCFE proyectados, crecimiento medio aplicado y avisos.
     """
-    operating = project_fcff(company, ratios, projection_years, estimate_case)
+    operating = project_fcff(company, ratios, projection_years, estimate_case, terminal_growth)
     t = leverage.tax_rate
     net_debt = leverage.net_debt_0
     flows: list[FcfeFlow] = []

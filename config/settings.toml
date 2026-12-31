@@ -4,8 +4,9 @@
 # Crecimiento terminal (g) del valor terminal de Gordon. Debe ser < WACC y < rf.
 # Es un supuesto del analista: fíjalo aquí o pásalo con --g en la línea de comandos.
 terminal_growth = 0.025
-# Años de proyección explícita (por defecto 5, mínimo 2). También con --set projection_years=7.
-# projection_years = 5
+# Años de proyección explícita (por defecto 10, mínimo 2). También con --set projection_years=7.
+# Desde el año 6 el crecimiento de ventas baja en línea recta hasta terminal_growth.
+# projection_years = 10
 
 [scenarios]
 # Modos de los escenarios bajista / alcista (se pueden combinar; [] = solo neutro):

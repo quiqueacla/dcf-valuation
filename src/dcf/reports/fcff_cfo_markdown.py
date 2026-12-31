@@ -19,6 +19,7 @@ from dcf.reports.format import (
     company_section,
     num,
     pct,
+    projection_growth_note,
     report_header,
     roic_rows,
     table,
@@ -105,8 +106,7 @@ def _history_section(
         + "\n"
         + warnings_block("Años excluidos de alguna media", r.warnings)
         + "\n### 3.2 Proyecciones\n\n"
-        + f"Crecimiento aplicado a los años sin estimación de analistas: "
-        f"**{pct(result.projection_growth)}**.\n\n"
+        + projection_growth_note(result.projection_growth, result.assumptions)
         + table(["Partida", *[f"{p.fiscal_year}e" for p in proj]], proj_rows)
         + "\n"
         + warnings_block("Avisos de la proyección", result.warnings)

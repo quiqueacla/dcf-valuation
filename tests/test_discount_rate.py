@@ -73,7 +73,7 @@ def test_override_no_positivo_es_error() -> None:
 
 
 def test_fcff_con_wacc_forzado(company: Company, market_inputs: MarketInputs) -> None:
-    r = fcff_cfo.value_company(company, market_inputs, Assumptions(0.02), NOW, rate_override=TEN)
+    r = fcff_cfo.value_company(company, market_inputs, Assumptions(0.02, 5), NOW, rate_override=TEN)
     assert r.discount_rate.value == 0.10
     assert r.wacc is not None and r.wacc.wacc == pytest.approx(0.08125, rel=REL)  # informativo
     assert [p.discount_factor for p in r.projections] == pytest.approx(
@@ -81,7 +81,7 @@ def test_fcff_con_wacc_forzado(company: Company, market_inputs: MarketInputs) ->
     )
     assert r.sensitivity.loc[0.10, 0.02] == pytest.approx(r.value_per_share, rel=REL)
     assert any("forzada al 10,00 %" in w for w in r.warnings)
-    base = fcff_cfo.value_company(company, market_inputs, Assumptions(0.02), NOW)
+    base = fcff_cfo.value_company(company, market_inputs, Assumptions(0.02, 5), NOW)
     assert r.value_per_share < base.value_per_share  # WACC mayor → menor valor
 
 
@@ -92,8 +92,10 @@ def test_fcff_beta_negativa_con_override_es_aviso(
         company, balance=dataclasses.replace(company.balance, beta=-0.181)
     )
     with pytest.raises(ValueError, match="negativa"):
-        fcff_cfo.value_company(negative, market_inputs, Assumptions(0.02), NOW)
-    r = fcff_cfo.value_company(negative, market_inputs, Assumptions(0.02), NOW, rate_override=TEN)
+        fcff_cfo.value_company(negative, market_inputs, Assumptions(0.02, 5), NOW)
+    r = fcff_cfo.value_company(
+        negative, market_inputs, Assumptions(0.02, 5), NOW, rate_override=TEN
+    )
     assert r.wacc is None and r.discount_rate.calculation_error is not None
     md = render_report(negative, r)
     assert "Tasa de descuento forzada: WACC = 10,00 %" in md
@@ -107,7 +109,7 @@ def test_rechaza_g_mayor_o_igual_que_la_tasa_forzada(
         fcff_cfo.value_company(
             company,
             market_inputs,
-            Assumptions(0.025),
+            Assumptions(0.025, 5),
             NOW,
             rate_override=MarketRate(0.02, "x", NOW),
         )
@@ -151,7 +153,7 @@ def test_precedencia_argumento_fichero_calculada(
 ) -> None:
     from_file = MarketRate(0.09, "fichero", NOW)
     m = dataclasses.replace(market_inputs, discount_rate_by_ticker={"TEST": from_file})
-    a = Assumptions(0.02)
+    a = Assumptions(0.02, 5)
     assert run_valuation(company, market_inputs, a, NOW).discount_rate.value == pytest.approx(
         0.08125, rel=REL
     )
@@ -208,7 +210,7 @@ def test_cli_set_rate(tmp_path: Path) -> None:
 
 
 def test_resumen_indica_tasa_forzada(company: Company, market_inputs: MarketInputs) -> None:
-    r = fcff_cfo.value_company(company, market_inputs, Assumptions(0.02), NOW, rate_override=TEN)
+    r = fcff_cfo.value_company(company, market_inputs, Assumptions(0.02, 5), NOW, rate_override=TEN)
     row = summary_row(company, r, "x")
     assert row.discount_rate == 0.10 and row.rate_sources is not None
     assert row.rate_sources.startswith("forzado (prueba, 2026-11-21); calculado 8,13 %: rf")

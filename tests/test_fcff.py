@@ -238,7 +238,7 @@ def test_vt_clasico_en_fcff_cfo_no_cambia(company: Company, market_inputs: Marke
     # fcff_cfo mantiene VT = FCFF_N · (1 + g) / (WACC − g): referencia de test_fcff_cfo.
     from dcf.valuation import fcff_cfo
 
-    r = fcff_cfo.value_company(company, market_inputs, Assumptions(G), NOW)
+    r = fcff_cfo.value_company(company, market_inputs, Assumptions(G, 5), NOW)
     assert r.terminal_value == pytest.approx(r.projections[-1].fcff * 1.02 / (0.08125 - G), rel=REL)
 
 
@@ -301,7 +301,7 @@ def test_informe_fcff_cfo_muestra_nopat_y_roic(
     from dcf.valuation import fcff_cfo
 
     md = render_report(
-        company, fcff_cfo.value_company(company, market_inputs, Assumptions(G), NOW), 1.0, "€"
+        company, fcff_cfo.value_company(company, market_inputs, Assumptions(G, 5), NOW), 1.0, "€"
     )
     assert "| EBIT (€) |" in md and "| Margen EBIT |" in md
     assert (
@@ -325,7 +325,7 @@ def test_historicos_en_cascada(
     labels = ["Ventas", "EBIT (", "t efectivo", "NOPAT", "+ D&A (", "D&A / ventas", "− Capex ("]
     labels += ["Capex / ventas", "FCFF =", "ROIC"]
     assert _order(md, labels) == sorted(_order(md, labels))
-    r = fcff_cfo.value_company(company, market_inputs, Assumptions(G), NOW)
+    r = fcff_cfo.value_company(company, market_inputs, Assumptions(G, 5), NOW)
     md = render_report(company, r, 1.0, "€")
     labels = ["Ventas", "EBIT (", "− Intereses", "t efectivo", "NOPAT", "Net Income (", "CFO"]
     labels += ["− Capex", "FCFF =", "FCFF / Net Income", "Capital invertido", "ROIC"]

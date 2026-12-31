@@ -55,6 +55,7 @@ def project_cash_flows(
     ratios: HistoricalRatios,
     projection_years: int,
     estimate_case: EstimateCase = EstimateCase.AVERAGE,
+    terminal_growth: float | None = None,
 ) -> Projection:
     """Proyecta los flujos FCFF del horizonte explícito.
 
@@ -66,6 +67,8 @@ def project_cash_flows(
         ratios: Ratios históricos FCFF (ver ``compute_historical_ratios``).
         projection_years: Número de años a proyectar (≥ 1).
         estimate_case: Estimación de analistas a usar (baja, media o alta).
+        terminal_growth: g al que baja el crecimiento desde el año ``GROWTH_YEARS`` + 1;
+            ``None`` = sin bajada.
 
     Returns:
         Flujos proyectados, crecimiento medio aplicado y avisos.
@@ -79,6 +82,7 @@ def project_cash_flows(
         ratios.average_net_margin,
         projection_years,
         estimate_case,
+        terminal_growth,
     )
     flows = tuple(
         ProjectedFlow(

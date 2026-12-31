@@ -251,7 +251,9 @@ def test_cache_ida_y_vuelta(tmp_path: Path) -> None:
 
 def test_valoracion_completa_desde_yahoo(market_inputs: MarketInputs) -> None:
     c = build_company(_raw())
-    r = value_company(c, market_inputs, Assumptions(terminal_growth=0.02), FETCHED)
+    r = value_company(
+        c, market_inputs, Assumptions(terminal_growth=0.02, projection_years=5), FETCHED
+    )
     assert r.ticker == "SYN"
     assert r.value_per_share > 0
     assert len(r.projections) == 5

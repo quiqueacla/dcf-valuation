@@ -49,7 +49,7 @@ def test_wacc_con_la_rf_de_la_moneda(company: Company, market_inputs: MarketInpu
     USD: Ke = 5 % + 6 % = 11 %; WACC = 5/6 · 11 % + 1/6 · 5 % · 0,75 = 9,79167 %.
     """
     market = dataclasses.replace(market_inputs, risk_free_rate_by_currency={"usd": USD_RATE})
-    assumptions = Assumptions(terminal_growth=0.02)
+    assumptions = Assumptions(terminal_growth=0.02, projection_years=5)
     eur = run_valuation(company, market, assumptions, DATE)
     usd = run_valuation(_in_currency(company, "USD"), market, assumptions, DATE)
     assert eur.discount_rate.value == pytest.approx(0.08125, abs=1e-9)
@@ -62,12 +62,12 @@ def test_g_se_valida_con_la_rf_de_la_moneda(company: Company, market_inputs: Mar
     low = MarketRate(0.01, "fixture rf CHF", DATE)
     market = dataclasses.replace(market_inputs, risk_free_rate_by_currency={"chf": low})
     with pytest.raises(ValueError, match="menor que rf"):
-        run_valuation(_in_currency(company, "CHF"), market, Assumptions(0.02), DATE)
+        run_valuation(_in_currency(company, "CHF"), market, Assumptions(0.02, 5), DATE)
 
 
 def test_error_si_falta_la_moneda(company: Company, market_inputs: MarketInputs) -> None:
     with pytest.raises(ValueError, match=r'risk_free_rate_by_currency\."USD"'):
-        run_valuation(_in_currency(company, "USD"), market_inputs, Assumptions(0.02), DATE)
+        run_valuation(_in_currency(company, "USD"), market_inputs, Assumptions(0.02, 5), DATE)
 
 
 def test_carga_rf_por_moneda(tmp_path: Path) -> None:

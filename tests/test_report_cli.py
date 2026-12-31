@@ -49,6 +49,7 @@ date = 2026-11-18
 SETTINGS = """
 [valuation]
 terminal_growth = 0.015
+projection_years = 5
 
 [scenarios]
 modes = ["ventas", "coste"]
@@ -63,7 +64,9 @@ def test_formato_numerico_espanol() -> None:
 
 
 def test_informe_tiene_las_cuatro_secciones(company: Company, market_inputs: MarketInputs) -> None:
-    r = value_company(company, market_inputs, Assumptions(terminal_growth=0.02), NOW, BOTH)
+    r = value_company(
+        company, market_inputs, Assumptions(terminal_growth=0.02, projection_years=5), NOW, BOTH
+    )
     md = render_report(company, r, scale=1.0, unit="€")
     for title in (
         "## 1. Información de la compañía",
@@ -83,7 +86,9 @@ def test_informe_tiene_las_cuatro_secciones(company: Company, market_inputs: Mar
 
 
 def test_informe_sin_escenarios(company: Company, market_inputs: MarketInputs) -> None:
-    r = value_company(company, market_inputs, Assumptions(terminal_growth=0.02), NOW)
+    r = value_company(
+        company, market_inputs, Assumptions(terminal_growth=0.02, projection_years=5), NOW
+    )
     assert "### 4.2 Escenarios" not in render_report(company, r, scale=1.0)
 
 

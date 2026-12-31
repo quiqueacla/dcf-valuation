@@ -171,7 +171,7 @@ def test_informe_muestra_suelo_y_beta(company: Company, market_inputs: MarketInp
     from dcf.valuation.fcff_cfo import value_company
 
     c = _company(company, beta=0.5)
-    md = render_report(c, value_company(c, market_inputs, Assumptions(0.02), NOW), scale=1.0)
+    md = render_report(c, value_company(c, market_inputs, Assumptions(0.02, 5), NOW), scale=1.0)
     assert "| Beta publicada por la fuente | 0,500 |" in md
     assert "| Ke por CAPM = rf + β · PRM + prima país | 5,50 % | CAPM con prima país |" in md
     assert "| Suelo de Ke = rf + PRM + prima país | 8,00 % |" in md

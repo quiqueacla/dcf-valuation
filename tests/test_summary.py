@@ -36,7 +36,7 @@ COST = ScenarioConfig(frozenset({ScenarioMode.COST}), 0.01, 0.005)
 
 
 def test_fila_fcff(company: Company, market_inputs: MarketInputs) -> None:
-    r = fcff_cfo.value_company(company, market_inputs, Assumptions(0.02), NOW, COST)
+    r = fcff_cfo.value_company(company, market_inputs, Assumptions(0.02, 5), NOW, COST)
     row = summary_row(company, r, "config/settings.toml")
     assert (row.ticker, row.model, row.rate_name) == ("TEST", "fcff_cfo", "WACC")
     assert row.neutral == pytest.approx(30.98564888595216, rel=REL)
@@ -65,7 +65,7 @@ def test_avisos_incluyen_modelo_y_escenarios_no_validos(
     company: Company, market_inputs: MarketInputs
 ) -> None:
     # g = 2,5 % y alcista g + 0,5 = 3 % = rf → escenario alcista no válido.
-    r = fcff_cfo.value_company(company, market_inputs, Assumptions(0.025), NOW, COST)
+    r = fcff_cfo.value_company(company, market_inputs, Assumptions(0.025, 5), NOW, COST)
     row = summary_row(company, r, "x")
     assert row.bullish is None
     assert any(w.startswith("Escenario alcista no válido") for w in row.warnings)
@@ -73,7 +73,7 @@ def test_avisos_incluyen_modelo_y_escenarios_no_validos(
 
 
 def test_markdown(company: Company, market_inputs: MarketInputs) -> None:
-    r = fcff_cfo.value_company(company, market_inputs, Assumptions(0.02), NOW, COST)
+    r = fcff_cfo.value_company(company, market_inputs, Assumptions(0.02, 5), NOW, COST)
     rows = [summary_row(company, r, "config/settings.toml"), error_row("MALO", "falta EBIT")]
     md = render_summary(rows, NOW, "0.1.0")
     assert "# Resumen de valoraciones DCF" in md and "no es una recomendación" in md
@@ -86,7 +86,7 @@ def test_markdown(company: Company, market_inputs: MarketInputs) -> None:
 
 
 def test_csv_formato_excel_espanol(company: Company, market_inputs: MarketInputs) -> None:
-    r = fcff_cfo.value_company(company, market_inputs, Assumptions(0.02), NOW, COST)
+    r = fcff_cfo.value_company(company, market_inputs, Assumptions(0.02, 5), NOW, COST)
     rows = [summary_row(company, r, "x"), error_row("MALO", "falta EBIT")]
     text = summary_csv(rows)
     header = text.splitlines()[0].split(CSV_SEPARATOR)

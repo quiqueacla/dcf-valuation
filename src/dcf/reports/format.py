@@ -16,6 +16,7 @@ from decimal import ROUND_HALF_UP, Decimal
 import pandas as pd
 
 from dcf.company import Company, model_suitability_warning
+from dcf.defaults import GROWTH_YEARS
 from dcf.model.assumptions import Assumptions
 from dcf.model.cost_of_equity import CostOfEquityResult
 from dcf.model.discount_rate import DiscountRateChoice
@@ -31,7 +32,11 @@ DISCLAIMER = "Herramienta educativa y analítica. Este informe no es una recomen
 CASE_LABEL = {"low": "Estimación baja", "avg": "Estimación media", "high": "Estimación alta"}
 """Etiqueta de la estimación de ventas de analistas usada en cada escenario."""
 
-SOURCE_LABEL = {"analyst_estimate": "Analistas", "average_growth": "Crec. medio"}
+SOURCE_LABEL = {
+    "analyst_estimate": "Analistas",
+    "average_growth": "Crec. medio",
+    "fade": "Bajada a g",
+}
 """Etiqueta del origen de las ventas proyectadas."""
 
 
@@ -129,6 +134,26 @@ def warnings_block(title: str, items: Sequence[str]) -> str:
     if not items:
         return ""
     return f"\n**{title}:**\n\n" + "\n".join(f"- {w}" for w in items) + "\n"
+
+
+# Crecimiento de los años sin analistas y, si el horizonte lo incluye, su bajada hasta g.
+def projection_growth_note(growth: float, assumptions: Assumptions) -> str:
+    """Explica el crecimiento de ventas aplicado en la proyección.
+
+    Args:
+        growth: Crecimiento mediano de los años sin estimación de analistas, en decimal.
+        assumptions: Horizonte y g terminal.
+
+    Returns:
+        Párrafo Markdown.
+    """
+    text = f"Crecimiento aplicado a los años sin estimación de analistas: **{pct(growth)}**"
+    if assumptions.projection_years > GROWTH_YEARS:
+        text += (
+            f" hasta el año +{GROWTH_YEARS}; después baja en línea recta hasta "
+            f"g = **{pct(assumptions.terminal_growth)}** en el año +{assumptions.projection_years}"
+        )
+    return text + ".\n\n"
 
 
 # Moneda con su tipo de cambio a EUR, p. ej. "USD (1 USD = 0,9000 EUR)".

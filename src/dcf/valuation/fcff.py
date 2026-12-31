@@ -102,7 +102,9 @@ def value_company(
     """
     options = terminal or TerminalOptions(company.info.terminal_method)
     ratios = compute_fcff_ratios(company)
-    projection = project_fcff(company, ratios, assumptions.projection_years)
+    projection = project_fcff(
+        company, ratios, assumptions.projection_years, terminal_growth=assumptions.terminal_growth
+    )
     wacc, rate = resolve_wacc(company, market_inputs, rate_override)
     rf, g = market_inputs.risk_free_rate.value, assumptions.terminal_growth
     fcffs = [f.fcff for f in projection.flows]
@@ -120,12 +122,18 @@ def value_company(
     )
     equity = equity_value(ev.enterprise_value, company.balance)
 
-    def flows_for(case: EstimateCase) -> tuple[list[float], tuple[str, ...], TerminalFn | None]:
-        p = project_fcff(company, ratios, assumptions.projection_years, case)
+    def flows_for(
+        case: EstimateCase, growth: float
+    ) -> tuple[list[float], tuple[str, ...], TerminalFn | None]:
+        p = project_fcff(company, ratios, assumptions.projection_years, case, growth)
         scenario_fn = terminal_function(
             options, terminal_basis(company, ratios, p, options, rate.value), rf, "WACC"
         )
         return [f.fcff for f in p.flows], p.warnings, scenario_fn
+
+    def flows_for_growth(growth: float) -> tuple[list[float], TerminalFn | None]:
+        flows, _, growth_fn = flows_for(EstimateCase.AVERAGE, growth)
+        return flows, growth_fn
 
     projections = tuple(
         FcffProjectedYear(flow=f, discount_factor=factor, present_value=pv)
@@ -152,7 +160,9 @@ def value_company(
         enterprise_value=ev.enterprise_value,
         equity_value=equity,
         value_per_share=value_per_share(equity, company.balance.diluted_shares),
-        sensitivity=sensitivity_table(fcffs, company.balance, rate.value, g, rf, terminal=fn),
+        sensitivity=sensitivity_table(
+            fcffs, company.balance, rate.value, g, rf, flows_for=flows_for_growth
+        ),
         scenarios=(
             compute_fcff_scenarios(
                 company,

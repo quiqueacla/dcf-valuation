@@ -33,7 +33,7 @@ Para cada ticker de Yahoo Finance (p. ej. `ITX.MC`, `SAN.MC`, `AAPL`):
    Convierte a EUR lo que venga en otra moneda (metodología §1).
 2. **Clasifica** la empresa (industrial, banco, aseguradora, inmobiliaria) y elige el modelo y
    el método de valor terminal adecuados (§1, «Tipo de empresa»).
-3. **Proyecta** ventas y flujos de caja 5 años (§3, §11, §13, §10).
+3. **Proyecta** ventas y flujos de caja 10 años (§3, §11, §13, §10).
 4. **Descuenta** los flujos al WACC o al coste de los fondos propios Ke (§4, §5), calcula el
    valor terminal (§12) y llega al **valor intrínseco por acción** (§6).
 5. Calcula **escenarios** bajista / neutro / alcista y una **tabla de sensibilidad** (§7, §8).
@@ -245,7 +245,7 @@ esa ejecución y prevalecen sobre los ficheros.
 | Clave (alias) | Qué cambia | Ejemplo | Metodología |
 |---|---|---|---|
 | `terminal_growth` (`g`) | Crecimiento perpetuo del valor terminal | `--set g=2%` | §5, §12 |
-| `projection_years` | Años de proyección explícita (entero) | `--set projection_years=7` | §3 |
+| `projection_years` | Años de proyección explícita (entero, 10 por defecto); desde el 6.º el crecimiento baja hasta g | `--set projection_years=7` | §3 |
 | `modes` | Modos de escenario, separados por comas; vacío = solo neutro | `--set modes=ventas,coste` | §8 |
 | `wacc_shift` | Desplazamiento de la tasa en el modo `coste` | `--set wacc_shift=1.5%` | §8 |
 | `growth_shift` | Desplazamiento de g en el modo `coste` | `--set growth_shift=0.25%` | §8 |
@@ -332,7 +332,7 @@ Todos son TOML (texto, `clave = valor`). Tasas siempre en decimal: `0.03` = 3 %.
 ```toml
 [valuation]
 terminal_growth = 0.025     # g del valor terminal (o --set g=)
-# projection_years = 5      # años de proyección (o --set projection_years=)
+# projection_years = 10     # años de proyección (o --set projection_years=)
 
 [scenarios]
 modes = ["coste"]           # [], ["ventas"], ["coste"] o ["ventas", "coste"]

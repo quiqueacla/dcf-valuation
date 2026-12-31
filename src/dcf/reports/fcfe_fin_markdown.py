@@ -19,6 +19,7 @@ from dcf.reports.format import (
     eur,
     num,
     pct,
+    projection_growth_note,
     report_header,
     scenarios_block,
     sensitivity_block,
@@ -120,8 +121,7 @@ def _history_section(
         + "\n\n### 3.2 Proyecciones\n\n"
         + "FCFE_t = Net Income_t − g_t · FP_t−1: se retiene el beneficio necesario para que "
         "los fondos propios crezcan al ritmo de las ventas.\n\n"
-        + f"Crecimiento aplicado a los años sin estimación de analistas: "
-        f"**{pct(result.projection_growth)}**.\n\n"
+        + projection_growth_note(result.projection_growth, result.assumptions)
         + table(["Partida", *[f"{f.fiscal_year}e" for f in flows]], proj_rows)
         + "\n"
         + warnings_block("Avisos de la proyección", result.warnings)

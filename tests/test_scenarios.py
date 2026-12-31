@@ -44,7 +44,7 @@ def _vps(c: Company, case: EstimateCase, wacc: float, g: float) -> float:
 
 
 def _by_name(c: Company, mi: MarketInputs, cfg: ScenarioConfig, g: float = 0.02) -> dict:
-    r = value_company(c, mi, Assumptions(terminal_growth=g), NOW, cfg)
+    r = value_company(c, mi, Assumptions(terminal_growth=g, projection_years=5), NOW, cfg)
     return {s.name: s for s in r.scenarios}
 
 
@@ -81,7 +81,9 @@ def test_modo_ventas(ranged: Company, market_inputs: MarketInputs) -> None:
 
 
 def test_neutro_coincide_con_la_valoracion(ranged: Company, market_inputs: MarketInputs) -> None:
-    r = value_company(ranged, market_inputs, Assumptions(terminal_growth=0.02), NOW, BOTH)
+    r = value_company(
+        ranged, market_inputs, Assumptions(terminal_growth=0.02, projection_years=5), NOW, BOTH
+    )
     neutral = next(s for s in r.scenarios if s.name is ScenarioName.NEUTRAL)
     assert neutral.value_per_share == pytest.approx(r.value_per_share, rel=REL)
 
@@ -119,7 +121,9 @@ def test_sin_modos_los_tres_iguales(ranged: Company, market_inputs: MarketInputs
 
 
 def test_sin_config_no_hay_escenarios(ranged: Company, market_inputs: MarketInputs) -> None:
-    r = value_company(ranged, market_inputs, Assumptions(terminal_growth=0.02), NOW)
+    r = value_company(
+        ranged, market_inputs, Assumptions(terminal_growth=0.02, projection_years=5), NOW
+    )
     assert r.scenarios == ()
 
 

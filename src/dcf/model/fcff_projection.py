@@ -239,6 +239,7 @@ def project_fcff(
     ratios: FcffRatios,
     projection_years: int,
     estimate_case: EstimateCase = EstimateCase.AVERAGE,
+    terminal_growth: float | None = None,
 ) -> FcffProjection:
     """Proyecta los FCFF del horizonte explícito desde el EBIT.
 
@@ -254,6 +255,8 @@ def project_fcff(
         ratios: Ratios FCFF (ver :func:`compute_fcff_ratios`).
         projection_years: Número de años a proyectar (≥ 1).
         estimate_case: Estimación de analistas a usar (baja, media o alta).
+        terminal_growth: g al que baja el crecimiento desde el año ``GROWTH_YEARS`` + 1;
+            ``None`` = sin bajada.
 
     Returns:
         FCFF proyectados, crecimiento medio aplicado y avisos.
@@ -267,6 +270,7 @@ def project_fcff(
         ratios.average_net_margin,
         projection_years,
         estimate_case,
+        terminal_growth,
     )
     t = ratios.tax_rate
     # Circulante real del último ejercicio (punto de partida del ΔNWC del año +1).

@@ -88,7 +88,9 @@ def test_valoracion_completa_caso_referencia(company: Company, market_inputs: Ma
     # Fixture: WACC 8,125 %, g 2 %, rf 3 %. Calculado de forma independiente con medianas:
     # FCFF_t = 10 % · ventas_t · (1 + 37,5 · (1/1100 + 1/1210)), ventas 1450, 1550 y
     # después +10 % (mediana de los crecimientos); VT = FCFF_5 · 1,02 / 0,06125.
-    r = value_company(company, market_inputs, Assumptions(terminal_growth=0.02), NOW)
+    r = value_company(
+        company, market_inputs, Assumptions(terminal_growth=0.02, projection_years=5), NOW
+    )
     assert r.wacc.wacc == pytest.approx(0.08125, rel=REL)
     assert sum(p.present_value for p in r.projections) == pytest.approx(722.5312647775631, rel=REL)
     assert r.terminal_value == pytest.approx(3659.2083673469406, rel=REL)
@@ -101,7 +103,9 @@ def test_valoracion_completa_caso_referencia(company: Company, market_inputs: Ma
 
 
 def test_valoracion_registra_trazabilidad(company: Company, market_inputs: MarketInputs) -> None:
-    r = value_company(company, market_inputs, Assumptions(terminal_growth=0.02), NOW)
+    r = value_company(
+        company, market_inputs, Assumptions(terminal_growth=0.02, projection_years=5), NOW
+    )
     assert r.ticker == "TEST"
     assert r.source == "fixture"
     assert r.data_date == company.info.data_date
@@ -113,4 +117,6 @@ def test_valoracion_registra_trazabilidad(company: Company, market_inputs: Marke
 
 def test_valoracion_rechaza_g_mayor_que_rf(company: Company, market_inputs: MarketInputs) -> None:
     with pytest.raises(ValueError, match="rf"):
-        value_company(company, market_inputs, Assumptions(terminal_growth=0.035), NOW)
+        value_company(
+            company, market_inputs, Assumptions(terminal_growth=0.035, projection_years=5), NOW
+        )

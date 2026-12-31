@@ -13,7 +13,7 @@ from enum import StrEnum
 import numpy as np
 
 from dcf.company import Company, HistoricalYear, RevenueEstimate
-from dcf.defaults import ANALYST_ESTIMATE_YEARS
+from dcf.defaults import ANALYST_ESTIMATE_YEARS, GROWTH_YEARS
 
 
 class RevenueSource(StrEnum):
@@ -23,6 +23,8 @@ class RevenueSource(StrEnum):
     """Ventas del consenso de analistas (+1, +2)."""
     AVERAGE_GROWTH = "average_growth"
     """Ventas del año anterior × (1 + crecimiento medio)."""
+    FADE = "fade"
+    """Ventas del año anterior × (1 + crecimiento que baja en línea recta hasta g)."""
 
 
 class EstimateCase(StrEnum):
@@ -122,11 +124,14 @@ def project_revenue(
     average_net_margin: float,
     projection_years: int,
     estimate_case: EstimateCase = EstimateCase.AVERAGE,
+    terminal_growth: float | None = None,
 ) -> RevenueProjection:
     """Proyecta ventas y Net Income del horizonte explícito.
 
     Los años +1 y +2 usan las estimaciones de analistas si existen. El resto crece a
-    la mediana de los crecimientos históricos y de los implícitos en las estimaciones.
+    la mediana de los crecimientos históricos y de los implícitos en las estimaciones
+    hasta el año ``GROWTH_YEARS``; después el crecimiento baja en línea recta hasta
+    ``terminal_growth``, que alcanza el último año.
 
     Args:
         company: Compañía con históricos y, opcionalmente, estimaciones de ventas.
@@ -135,6 +140,8 @@ def project_revenue(
         projection_years: Número de años a proyectar (≥ 1).
         estimate_case: Estimación de analistas a usar (baja, media o alta). Si la
             elegida no existe para un año, se usa la media.
+        terminal_growth: g al que converge el crecimiento, en decimal; ``None`` = sin
+            bajada (crecimiento mediano hasta el final).
 
     Returns:
         Ventas y Net Income proyectados, crecimiento medio aplicado y avisos.
@@ -166,8 +173,12 @@ def project_revenue(
                 RevenueSource.ANALYST_ESTIMATE,
             )
         else:
-            revenue = previous * (1.0 + projection_growth)
             growth, source = projection_growth, RevenueSource.AVERAGE_GROWTH
+            if terminal_growth is not None and i >= GROWTH_YEARS:
+                done = (i + 1 - GROWTH_YEARS) / (projection_years - GROWTH_YEARS)
+                growth += (terminal_growth - projection_growth) * done
+                source = RevenueSource.FADE
+            revenue = previous * (1.0 + growth)
         years.append(
             RevenueYear(
                 fiscal_year=company.last_fiscal_year + 1 + i,

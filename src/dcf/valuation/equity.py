@@ -31,8 +31,10 @@ from dcf.valuation.scenarios import (
     growth_gap_error,
 )
 
-EquityFlowsForCase = Callable[[EstimateCase], tuple[list[float], tuple[str, ...], TerminalFn]]
-"""Función (estimación de ventas) → (FCFE proyectados, avisos, VT en función de (Ke, g))."""
+EquityFlowsForCase = Callable[
+    [EstimateCase, float], tuple[list[float], tuple[str, ...], TerminalFn]
+]
+"""Función (estimación de ventas, g) → (FCFE proyectados, avisos, VT en función de (Ke, g))."""
 
 
 # Ke calculado (o None si falla y hay override) y tasa elegida por precedencia.
@@ -106,7 +108,7 @@ def compute_equity_scenarios(
 
     Args:
         company: Compañía (acciones diluidas).
-        flows_for: Proyección FCFE del modelo para una estimación de ventas.
+        flows_for: Proyección FCFE del modelo para una estimación de ventas y un g.
         cost_of_equity: Ke central, en decimal.
         assumptions: g terminal central.
         config: Modos activos y desplazamientos.
@@ -121,7 +123,7 @@ def compute_equity_scenarios(
     results: list[ScenarioResult] = []
     for name in ScenarioName:
         case, ke, g = scenario_inputs(name, config, cost_of_equity, assumptions.terminal_growth)
-        flows, warnings, terminal = flows_for(case)
+        flows, warnings, terminal = flows_for(case, g)
         try:
             if ke <= 0:
                 raise ValueError(f"Ke del escenario no positivo ({ke})")

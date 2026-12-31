@@ -113,7 +113,9 @@ def value_company(
     """
     options = terminal or TerminalOptions(company.info.terminal_method)
     ratios = compute_fcfe_fin_ratios(company)
-    projection = project_fcfe_fin(company, ratios, assumptions.projection_years)
+    projection = project_fcfe_fin(
+        company, ratios, assumptions.projection_years, terminal_growth=assumptions.terminal_growth
+    )
     equity_cost, rate = resolve_cost_of_equity(company, market_inputs, rate_override)
     ke, rf, g = rate.value, market_inputs.risk_free_rate.value, assumptions.terminal_growth
     basis = terminal_basis(company, projection, options, ke)
@@ -127,10 +129,14 @@ def value_company(
     shares = company.balance.diluted_shares
 
     def value_for(r: float, growth: float) -> float:
-        return value_per_share(discount_equity(flows, r, growth, fn).total, shares)
+        growth_flows, _, growth_fn = flows_for(EstimateCase.AVERAGE, growth)
+        total = discount_equity(growth_flows, r, growth, growth_fn).total
+        return value_per_share(total, shares)
 
-    def flows_for(case: EstimateCase) -> tuple[list[float], tuple[str, ...], TerminalFn]:
-        p = project_fcfe_fin(company, ratios, assumptions.projection_years, case)
+    def flows_for(
+        case: EstimateCase, growth: float
+    ) -> tuple[list[float], tuple[str, ...], TerminalFn]:
+        p = project_fcfe_fin(company, ratios, assumptions.projection_years, case, growth)
         scenario_fn = terminal_function(options, terminal_basis(company, p, options, ke), rf, "Ke")
         return [f.fcfe for f in p.flows], p.warnings, scenario_fn
 

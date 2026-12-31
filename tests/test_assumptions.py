@@ -8,7 +8,7 @@ from dcf.model.assumptions import Assumptions
 
 def test_assumptions_validas_con_horizonte_por_defecto() -> None:
     a = Assumptions(terminal_growth=0.02)
-    assert a.projection_years == DEFAULT_PROJECTION_YEARS == 5
+    assert a.projection_years == DEFAULT_PROJECTION_YEARS == 10
 
 
 @pytest.mark.parametrize("g", [math.nan, math.inf])

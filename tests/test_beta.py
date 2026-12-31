@@ -179,7 +179,11 @@ def test_informe_indica_origen_y_motivo(company: Company, market_inputs: MarketI
 
     c = _with_beta(company, -0.181)
     m = _inputs(market_inputs, BetaMode.YAHOO_FILE, MANUAL)
-    md = render_report(c, value_company(c, m, Assumptions(terminal_growth=0.02), NOW), scale=1.0)
+    md = render_report(
+        c,
+        value_company(c, m, Assumptions(terminal_growth=0.02, projection_years=5), NOW),
+        scale=1.0,
+    )
     assert "modo yahoo-fichero" in md
     assert "respaldo porque la beta de" in md and "negativa" in md
     assert "Damodaran, sector" in md

@@ -121,8 +121,10 @@ def compute_scenarios(
         g < WACC o g < rf, se devuelve con ``error`` y sin valores.
     """
 
-    def flows_for(case: EstimateCase) -> tuple[list[float], tuple[str, ...], TerminalFn | None]:
-        p = project_cash_flows(company, ratios, assumptions.projection_years, case)
+    def flows_for(
+        case: EstimateCase, growth: float
+    ) -> tuple[list[float], tuple[str, ...], TerminalFn | None]:
+        p = project_cash_flows(company, ratios, assumptions.projection_years, case, growth)
         fn = (
             None
             if options is None
@@ -171,7 +173,9 @@ def value_company(
     """
     options = terminal or TerminalOptions(company.info.terminal_method)
     ratios = compute_historical_ratios(company)
-    projection = project_cash_flows(company, ratios, assumptions.projection_years)
+    projection = project_cash_flows(
+        company, ratios, assumptions.projection_years, terminal_growth=assumptions.terminal_growth
+    )
     wacc, rate = resolve_wacc(company, market_inputs, rate_override)
     rf, g = market_inputs.risk_free_rate.value, assumptions.terminal_growth
     fcffs = [f.fcff for f in projection.flows]
@@ -188,6 +192,13 @@ def value_company(
         "prueba --model fcff",
     )
     equity = equity_value(ev.enterprise_value, company.balance)
+
+    def flows_for_growth(growth: float) -> tuple[list[float], TerminalFn | None]:
+        p = project_cash_flows(
+            company, ratios, assumptions.projection_years, terminal_growth=growth
+        )
+        growth_basis = terminal_basis(company, p, options, rate.value)
+        return [f.fcff for f in p.flows], terminal_function(options, growth_basis, rf, "WACC")
 
     projections = tuple(
         FcffCfoProjectedYear(
@@ -223,7 +234,9 @@ def value_company(
         enterprise_value=ev.enterprise_value,
         equity_value=equity,
         value_per_share=value_per_share(equity, company.balance.diluted_shares),
-        sensitivity=sensitivity_table(fcffs, company.balance, rate.value, g, rf, terminal=fn),
+        sensitivity=sensitivity_table(
+            fcffs, company.balance, rate.value, g, rf, flows_for=flows_for_growth
+        ),
         scenarios=(
             compute_scenarios(
                 company, ratios, rate.value, rf, assumptions, scenario_config, options

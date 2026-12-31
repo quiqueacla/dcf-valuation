@@ -146,14 +146,22 @@ mismo se aplica a los ratios de §10, §11 y §13 y al ROIC / ROE de §12.
 - Net Income_i ≤ 0: c_i no tiene sentido económico, el año no entra en c̄.
 - El margen neto sí incluye años con pérdidas (un margen negativo es información válida).
 
-## 3. Proyección (horizonte 5 años)
+## 3. Proyección (horizonte 10 años)
 
 **Ventas:**
 
 - Con estimaciones de analistas: Ventas_{+1} (ejercicio en curso) y Ventas_{+2} son las estimadas.
   Sus crecimientos g_{+1}, g_{+2} se calculan respecto al año anterior. Los años +3..+5 crecen a
-  la mediana de {g_{−3}, g_{−2}, g_{−1}, g_{+1}, g_{+2}}.
-- Sin estimaciones: todos los años crecen a ḡ_hist.
+  la mediana g_p de {g_{−3}, g_{−2}, g_{−1}, g_{+1}, g_{+2}}.
+- Sin estimaciones: los años +1..+5 crecen a g_p = ḡ_hist.
+- **Bajada hasta g (años +6..+N):** g_t = g_p + (g − g_p) · (t − 5) / (N − 5), con g el
+  crecimiento terminal; el año N crece ya a g. Evita el salto brusco del crecimiento de la
+  proyección al del valor terminal. Con `projection_years` ≤ 5 no hay bajada. Los 5 años de
+  crecimiento son `GROWTH_YEARS` y los 10 del horizonte `DEFAULT_PROJECTION_YEARS`
+  (`src/dcf/defaults.py`; el horizonte también con `projection_years`).
+- **Limitación:** los ratios sobre ventas (Capex, D&A, márgenes) son constantes. En una empresa
+  de crecimiento alto, el Capex de los años +6..+N sigue siendo el de la fase de crecimiento y
+  el flujo de esos años queda infravalorado; el VT con value driver no se ve afectado.
 
 **Flujos:**
 
@@ -273,9 +281,9 @@ Nunca se resta la deuda neta y se suma la caja a la vez.
 
 Tabla de valor por acción con WACC (filas) × g terminal (columnas), centrada en los valores
 de la valoración. Pasos en `src/dcf/defaults.py`. Las celdas con g ≥ WACC o g ≥ rf quedan vacías (NaN).
-Los FCFF proyectados no dependen del WACC, así que solo cambian el descuento y el VT, que se
-recalcula con el mismo método (§12). Con `vt_mult` el VT no depende de g ni de la tasa: solo
-cambia el descuento.
+Los flujos proyectados no dependen del WACC, pero sí de g (el crecimiento baja hasta él, §3):
+cada columna los recalcula, igual que el VT con el mismo método (§12). Con `vt_mult` el
+múltiplo no depende de g ni de la tasa: cambian el descuento y los flujos.
 
 ## 8. Escenarios
 
@@ -290,6 +298,7 @@ Se configuran en `config/settings.toml` (`[scenarios]`). Hay dos modos combinabl
 - En el modo `ventas`, los años +3..+5 crecen a la mediana de los crecimientos históricos y de los
   +1/+2 de **ese** escenario. Si falta la estimación baja o alta, se usa la media (con aviso).
   Sin estimaciones de analistas, los tres escenarios usan el crecimiento histórico.
+- En el modo `coste`, los años +6..+N bajan hasta el g de **ese** escenario (§3).
 - Márgenes, conversión FCFF/Net Income y el puente a fondos propios son comunes a todos.
 - Un escenario que incumple g < WACC o g < rf se marca como no válido en el informe; no detiene
   la valoración.
@@ -353,7 +362,7 @@ La tabla de históricos muestra también el FCFE_i = Net Income_i − (FP_i − 
 beneficio que no se retiene en fondos propios (dividendos y recompras netos de emisiones).
 
 **Proyección:** ventas y Net Income exactamente como en §3 (analistas +1/+2, después el
-crecimiento mediano; Net Income = ventas × margen mediano). Los fondos propios crecen al ritmo de
+crecimiento mediano y bajada hasta g; Net Income = ventas × margen mediano). Los fondos propios crecen al ritmo de
 las ventas y ese crecimiento se financia reteniendo beneficio (capital regulatorio):
 
 - FP_0 = fondos propios del último ejercicio (debe ser > 0).

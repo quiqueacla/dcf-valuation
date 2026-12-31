@@ -16,6 +16,7 @@ from dcf.reports.format import (
     company_section,
     num,
     pct,
+    projection_growth_note,
     report_header,
     roic_rows,
     table,
@@ -155,8 +156,7 @@ def _history_section(company: Company, result: FcffValuationResult, scale: float
         + "El circulante se proyecta como porcentaje mediano de las ventas. El ΔNWC del primer "
         "año parte del circulante real del último ejercicio: si estaba por encima de su nivel "
         "normal, ese año libera caja (y la consume si estaba por debajo).\n\n"
-        + f"Crecimiento aplicado a los años sin estimación de analistas: "
-        f"**{pct(result.projection_growth)}**.\n\n"
+        + projection_growth_note(result.projection_growth, result.assumptions)
         + table(["Partida", *[f"{f.fiscal_year}e" for f in flows]], proj_rows)
         + "\n"
         + warnings_block("Avisos de la proyección", result.warnings)

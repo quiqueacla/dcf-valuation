@@ -3,8 +3,19 @@
 Cada valor indica su fuente o el motivo de la elección.
 """
 
-DEFAULT_PROJECTION_YEARS = 5
-"""Horizonte de proyección en años. Motivo: decisión del usuario (2026-11-18)."""
+DEFAULT_PROJECTION_YEARS = 10
+"""Horizonte de proyección en años: ``GROWTH_YEARS`` de crecimiento y el resto de bajada a g.
+
+Motivo: evitar el salto brusco del crecimiento a g en el año 6; decisión del usuario
+(2026-12-31). Antes, 5 años (2026-11-18).
+"""
+
+GROWTH_YEARS = 5
+"""Años proyectados sin bajada: analistas (+1, +2) y crecimiento mediano hasta el +5.
+
+Desde el +6 el crecimiento baja en línea recta hasta g, que alcanza el último año. Con
+``projection_years`` ≤ 5 no hay bajada. Motivo: decisión del usuario (2026-12-31).
+"""
 
 ANALYST_ESTIMATE_YEARS = 2
 """Años proyectados (+1 ejercicio en curso, +2) que usan estimaciones de analistas.
