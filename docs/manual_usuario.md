@@ -564,7 +564,9 @@ flujo para dar el mismo VT. Si se aleja del g supuesto:
   poco o libera caja. Es frecuente en `fcff_cfo` cuando la conversión histórica FCFF / Net
   Income es mayor que 1. Revisa D&A, Capex y circulante proyectados.
 
-Con `gordon` no se comprueba ni el g implícito (coincide con g por definición) ni el RONIC.
+Con `gordon` no se comprueba ni el g implícito (coincide con g por definición) ni el RONIC. En
+`fcff` con `gordon_value_driver` y más de 5 años también coincide, porque la inversión converge a
+la que supone el VT: fíjate en los avisos del Capex (§9.3).
 
 **«Sin avisos»** significa solo que ninguna de estas señales ha saltado con los umbrales
 configurados, no que la valoración sea correcta.
@@ -583,6 +585,9 @@ configurados, no que la valoración sea correcta.
 | Estimación de analistas ausente | Se proyecta con el crecimiento histórico mediano (§3) |
 | Escenario no válido | En ese escenario g ≥ tasa o g ≥ rf; el resto de la valoración sigue (§8) |
 | Escenario excluido por g implícito | El VT del bajista o el alcista no encaja con su flujo del año N (g implícito a más de 1 punto de su g); se deja vacío (§8) |
+| El Capex / ventas pasa del X % al Y % | La inversión que exige el crecimiento final difiere más de un 50 % de la histórica: el valor depende de ese cambio (§11) |
+| El RONIC no supera el crecimiento terminal | Crecer costaría más que todo el beneficio: valoración no significativa; revisa el RONIC (`--set ronic=`) (§11) |
+| El Capex / ventas se mantiene constante | No hay RONIC o NOPAT positivos con los que calcular la inversión final (§11) |
 | Beta de respaldo | No hay beta sectorial para la industria: se usa la de Yahoo ajustada por Blume (§4) |
 | Ke por CAPM por debajo del suelo | Se descuenta al suelo rf + PRM + prima país (§4) |
 
@@ -590,6 +595,8 @@ configurados, no que la valoración sea correcta.
 
 ### 9.4 Cuándo fiarse menos del resultado
 
+- El informe avisa de que el Capex final se aleja mucho del histórico, o de que el RONIC no supera
+  el crecimiento terminal.
 - Los escenarios bajista y alcista salen los dos vacíos: el VT no encaja con el último flujo.
 - El valor por acción es negativo, o el peso del VT supera el 100 % o es negativo.
 - El valor está a más del doble o a menos de la mitad de la cotización sin una razón que conozcas.

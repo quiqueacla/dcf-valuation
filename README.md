@@ -10,7 +10,8 @@ escenarios bajista / neutro / alcista, sensibilidad e informe en Markdown.
 1. Descarga 4 ejercicios, cotización, beta y previsiones de ventas de Yahoo, y lo pasa a EUR.
 2. Elige el modelo según la empresa: **FCFF al WACC** en industriales; **flujo del accionista a
    Ke** en bancos y aseguradoras.
-3. Proyecta 10 años: 2 con analistas, 3 al crecimiento mediano y 5 bajando hasta el terminal.
+3. Proyecta 10 años: 2 con analistas, 3 al crecimiento mediano y 5 bajando hasta el terminal; en
+   esos 5 la inversión converge a la que exige ese crecimiento.
 4. Descuenta con CAPM + prima país y un coste de la deuda según la cobertura de intereses.
 5. Suma un valor terminal con la rentabilidad futura limitada y llega al valor por acción.
 6. Añade sensibilidad, escenarios y avisos de lo que no encaja.

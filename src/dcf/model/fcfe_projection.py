@@ -79,11 +79,13 @@ class FcfeProjection:
         flows: Años proyectados, en orden.
         projection_growth: Crecimiento de ventas aplicado sin estimación de analistas.
         warnings: Avisos de la proyección.
+        capex_warnings: Avisos de la convergencia del Capex.
     """
 
     flows: tuple[FcfeFlow, ...]
     projection_growth: float
     warnings: tuple[str, ...] = ()
+    capex_warnings: tuple[str, ...] = ()
 
 
 # Kd, D/(D+E) con E de mercado y deuda neta inicial.
@@ -124,6 +126,7 @@ def project_fcfe(
     projection_years: int,
     estimate_case: EstimateCase = EstimateCase.AVERAGE,
     terminal_growth: float | None = None,
+    ronic: float | None = None,
 ) -> FcfeProjection:
     """Proyecta los FCFE del horizonte explícito desde la proyección FCFF.
 
@@ -135,11 +138,15 @@ def project_fcfe(
         estimate_case: Estimación de analistas a usar (baja, media o alta).
         terminal_growth: g al que baja el crecimiento desde el año ``GROWTH_YEARS`` + 1;
             ``None`` = sin bajada.
+        ronic: Rentabilidad de las nuevas inversiones, a la que converge la reinversión
+            (ver :func:`project_fcff`); ``None`` = Capex / ventas constante.
 
     Returns:
         FCFE proyectados, crecimiento medio aplicado y avisos.
     """
-    operating = project_fcff(company, ratios, projection_years, estimate_case, terminal_growth)
+    operating = project_fcff(
+        company, ratios, projection_years, estimate_case, terminal_growth, ronic
+    )
     t = leverage.tax_rate
     net_debt = leverage.net_debt_0
     flows: list[FcfeFlow] = []
@@ -160,7 +167,9 @@ def project_fcfe(
             )
         )
         net_debt += change
-    return FcfeProjection(tuple(flows), operating.projection_growth, operating.warnings)
+    return FcfeProjection(
+        tuple(flows), operating.projection_growth, operating.warnings, operating.capex_warnings
+    )
 
 
 # Deuda neta de cada cierre: deuda total − caja.

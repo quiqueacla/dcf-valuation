@@ -21,8 +21,8 @@ from dcf.model.fcfe_projection import (
     leverage_inputs,
     project_fcfe,
 )
-from dcf.model.fcff_projection import compute_fcff_ratios
-from dcf.model.returns import historical_roe, sustainable_return
+from dcf.model.fcff_projection import compute_fcff_ratios, missing_ronic_warning
+from dcf.model.returns import historical_roe, historical_roic, sustainable_return
 from dcf.model.revenue_projection import EstimateCase
 from dcf.model.terminal_methods import (
     TerminalBasis,
@@ -98,15 +98,27 @@ def value_company(
     options = terminal or TerminalOptions(company.info.terminal_method)
     ratios = compute_fcff_ratios(company)
     leverage = leverage_inputs(company, ratios.tax_rate, market_inputs)
-    projection = project_fcfe(
-        company,
-        ratios,
-        leverage,
-        assumptions.projection_years,
-        terminal_growth=assumptions.terminal_growth,
-    )
     equity_cost, rate = resolve_cost_of_equity(company, market_inputs, rate_override)
     ke, rf, g = rate.value, market_inputs.risk_free_rate.value, assumptions.terminal_growth
+    # La reinversión es de toda la empresa: su RONIC se limita con el WACC, no con Ke.
+    debt_ratio = leverage.debt_ratio
+    wacc = (1.0 - debt_ratio) * ke + debt_ratio * leverage.cost_of_debt * (1.0 - leverage.tax_rate)
+    ronic = sustainable_return(
+        historical_roic(company, ratios.tax_rate), wacc, company.info.data_date
+    )
+
+    def project(case: EstimateCase, growth: float) -> FcfeProjection:
+        return project_fcfe(
+            company,
+            ratios,
+            leverage,
+            assumptions.projection_years,
+            case,
+            growth,
+            None if ronic is None else ronic.value,
+        )
+
+    projection = project(EstimateCase.AVERAGE, g)
     basis = terminal_basis(company, projection, options, ke)
     tv = terminal_value(options, basis, ke, g, rf, "Ke")
     fn = terminal_function(options, basis, rf, "Ke")
@@ -127,7 +139,7 @@ def value_company(
     def flows_for(
         case: EstimateCase, growth: float
     ) -> tuple[list[float], tuple[str, ...], TerminalFn]:
-        p = project_fcfe(company, ratios, leverage, assumptions.projection_years, case, growth)
+        p = project(case, growth)
         scenario_fn = terminal_function(options, terminal_basis(company, p, options, ke), rf, "Ke")
         return [f.fcfe for f in p.flows], p.warnings, scenario_fn
 
@@ -178,6 +190,8 @@ def value_company(
             rate_warnings(rate)
             + (() if equity_cost is None else equity_cost.warnings)
             + projection.warnings
+            + projection.capex_warnings
+            + missing_ronic_warning(None if ronic is None else ronic.value)
             + ratios.warnings
         ),
         terminal=tv,

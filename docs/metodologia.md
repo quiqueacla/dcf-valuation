@@ -42,7 +42,7 @@ Valor = Σ Flujo_k / (1 + r)^k + VT / (1 + r)^10, con k = 1..10
 | 1 | Descarga de Yahoo 4 ejercicios, cotización, beta y previsión de ventas; pasa todo a EUR | §1 |
 | 2 | Clasifica la empresa y elige el modelo de flujo y el método de valor terminal | §1 |
 | 3 | Calcula márgenes y ratios históricos (medianas) | §2 |
-| 4 | Proyecta las ventas 10 años y, con los ratios, los flujos | §3, §10, §11, §13 |
+| 4 | Proyecta las ventas 10 años y, con los ratios, los flujos; la inversión converge a la que exige el crecimiento final | §3, §10, §11, §13 |
 | 5 | Calcula la tasa de descuento: rf de la moneda, beta, prima país y rating de la deuda | §4 |
 | 6 | Calcula el valor terminal, limitando la rentabilidad a perpetuidad | §12 |
 | 7 | Descuenta, resta la deuda y divide entre las acciones | §5, §6 |
@@ -224,9 +224,9 @@ Horizonte de 10 años, común a los cuatro modelos.
   proyección al del valor terminal. Con `projection_years` ≤ 5 no hay bajada. Los 5 años de
   crecimiento son `GROWTH_YEARS` y los 10 del horizonte `DEFAULT_PROJECTION_YEARS`
   (`src/dcf/defaults.py`; el horizonte también con `projection_years`).
-- **Limitación:** los ratios sobre ventas (Capex, D&A, márgenes) son constantes. En una empresa
-  de crecimiento alto, el Capex de los años +6..+N sigue siendo el de la fase de crecimiento y
-  el flujo de esos años queda infravalorado; el VT con value driver no se ve afectado.
+- **Ratios:** los márgenes, D&A y circulante sobre ventas son constantes. El Capex / ventas también
+  lo es hasta el año +5 y después converge al del estado estable (§11). En `fcff_cfo` la conversión
+  a caja es constante todo el horizonte.
 
 **Flujos de `fcff_cfo`:** Net Income_t = Ventas_t · m̄ y FCFF_t = Net Income_t · c̄. Los de los
 demás modelos están en §10, §11 y §13.
@@ -506,7 +506,7 @@ FCFF = EBIT · (1 − t) + D&A − Capex − ΔNWC
 **Proyección:** ventas como en §3. Para cada año t:
 
 - NOPAT_t = Ventas_t · margen EBIT · (1 − t)
-- D&A_t = Ventas_t · D&A/ventas; Capex_t = Ventas_t · Capex/ventas
+- D&A_t = Ventas_t · D&A/ventas; Capex_t = Ventas_t · κ_t, con κ_t el Capex/ventas del año (abajo)
 - NWC_t = Ventas_t · NWC/ventas; ΔNWC_t = NWC_t − NWC_{t−1}, con NWC_0 el circulante real del
   último ejercicio. El primer año recoge, además del crecimiento, la vuelta del circulante a su
   nivel normal (NWC/ventas mediano): si el último año estaba alto, libera caja; si estaba bajo,
@@ -514,6 +514,23 @@ FCFF = EBIT · (1 − t) + D&A − Capex − ΔNWC
   muestra NWC_t y ΔNWC_t de cada año proyectado.
   Un NWC negativo (proveedores > clientes + existencias) genera caja al crecer.
 - FCFF_t = NOPAT_t + D&A_t − Capex_t − ΔNWC_t
+
+**Convergencia del Capex (años +6..+N).** κ_t es la mediana histórica κ̄ hasta el año +5 y después
+va en línea recta hasta κ_N: κ_t = κ̄ + (κ_N − κ̄) · (t − 5) / (N − 5). κ_N es el que hace que la
+empresa reinvierta en el año N justo lo que exige crecer a g (la misma reinversión del value
+driver, §12):
+
+Capex_N − D&A_N + ΔNWC_N = NOPAT_N · g / RONIC, es decir, FCFF_N = NOPAT_N · (1 − g / RONIC)
+
+- **Motivo:** el Capex histórico corresponde al crecimiento histórico, no a g. En una empresa en
+  expansión κ_t baja (Solaria: del 187 % al 43 %); en una que creció invirtiendo poco, sube
+  (Indra: del 1,9 % al 3,0 %).
+- El RONIC es el de §12 (forzado o ROIC histórico limitado). Se recalcula κ_N con el g de cada
+  escenario y de cada columna de la sensibilidad. Afecta también a `gordon` y a `vt_mult`.
+- Con `projection_years` ≤ 5 no hay convergencia.
+- **Avisos:** κ_N difiere de κ̄ más de un 50 % (`CAPEX_SHIFT_WARNING`); RONIC ≤ g, que exige
+  reinvertir más que el beneficio y hace la valoración no significativa; κ_N negativo, que se
+  limita a 0; y NOPAT o RONIC ≤ 0, o sin ROIC histórico: el Capex se mantiene constante.
 
 **Descuento, VT y puente:** como en §5-§6 (WACC, final de año, VE − deuda + caja −
 minoritarios), con el VT de §12.
@@ -546,7 +563,9 @@ del último año proyectado (FCFF o FCFE).
   (en fcff_cfo, ventas_N · (margen EBIT + D&A/ventas) medianos; sin D&A, no disponible).
 - **g implícito:** el g que, con Gordon clásico sobre CF_N, da el mismo VT:
   g_impl = (r · VT − CF_N) / (VT + CF_N). Se informa siempre, junto con el múltiplo implícito
-  VT / métrica_N.
+  VT / métrica_N. En `fcff` con value driver coincide con g por construcción (§11): ahí este
+  control no detecta nada y los que cuentan son los avisos del Capex. Sigue siendo útil en
+  `fcff_cfo`, `fcfe`, `vt_mult`, horizontes de 5 años o menos y cuando el Capex no converge.
 
 **Comprobaciones (avisos, no detienen la valoración).** Se muestran en el informe
 («Comprobaciones de consistencia») y en el resumen del lote:
@@ -572,7 +591,9 @@ encaja peor.
 
 **Supuestos de deuda:**
 
-- FCFF_t como en §11.
+- FCFF_t como en §11, con la misma convergencia del Capex. El RONIC es el ROIC histórico limitado
+  con el WACC de estos supuestos: (1 − D/(D+E)) · Ke + D/(D+E) · Kd · (1 − t). `--set ronic=` fija
+  en este modelo el ROE del VT, no este RONIC.
 - Kd = rf + diferencial del rating sintético (§4); t = mediana de los tipos efectivos.
 - D/(D+E) con D contable (deuda total) y E a mercado (cotización × acciones diluidas),
   constante: la deuda neta financia esa parte de la reinversión neta.
@@ -618,9 +639,12 @@ analistas, así que no hay ajuste.
 | EBIT = 15.506,3 × 8,62 % | 1.337,3 |
 | NOPAT = EBIT × (1 − 29,35 %) | 944,8 |
 | + D&A | 348,1 |
-| − Capex | 289,6 |
+| − Capex | 461,6 |
 | − ΔNWC | 71,2 |
-| **FCFF** | **932,0** |
+| **FCFF** | **760,1** |
+
+El Capex pasa del 1,87 % de las ventas en 2030 al 2,98 % en 2035: el que hace que la reinversión
+(461,6 − 348,1 + 71,2 = 184,7) sea el 19,55 % del NOPAT, g / RONIC (paso 5).
 
 **4. Tasa (§4).**
 
@@ -640,21 +664,20 @@ VT = 944,8 · 1,025 · (1 − 2,50 / 12,79) / (7,79 % − 2,50 %) = **14.729,9**
 
 | | M€ |
 |---|---:|
-| Valor actual de los FCFF de 2026-2035 | 3.999,7 |
+| Valor actual de los FCFF de 2026-2035 | 3.744,1 |
 | + Valor actual del VT = 14.729,9 × 0,4723 | 6.957,3 |
-| **Valor de empresa** (63,5 % es VT) | **10.957,0** |
+| **Valor de empresa** (65,0 % es VT) | **10.701,4** |
 | − Deuda total | 3.358,2 |
 | + Caja | 978,1 |
 | − Minoritarios | 258,6 |
-| **Fondos propios** | **8.318,3** |
-| ÷ 175,66 millones de acciones | **47,35 €** |
+| **Fondos propios** | **8.062,7** |
+| ÷ 175,66 millones de acciones | **45,90 €** |
 
-La cotización era 72,38 € (−34,6 %).
+La cotización era 72,38 € (−36,6 %).
 
-**7. Cómo leerlo (§8 y §12).** El escenario alcista da 67,76 €. El bajista se excluye: su g
-implícito (0,82 %) queda a 1,18 puntos de su g (2,00 %). El informe avisa además de que el FCFF
-de 2025 fue negativo (−336,5) porque el circulante subió 776,8 M€ ese año, y de que el VT no
-encaja del todo con el flujo de 2035. Es una valoración orientativa, no una cifra firme.
+**7. Cómo leerlo (§8 y §12).** El escenario bajista da 34,45 € y el alcista 65,96 €. El
+informe avisa de que el Capex final es un 60 % mayor que el histórico y de que el FCFF de 2025
+fue negativo (−336,5) porque el circulante subió 776,8 M€ ese año. Es una valoración orientativa, no una cifra firme.
 
 ## 15. Parámetros del modelo
 
@@ -671,6 +694,7 @@ encaja del todo con el flujo de 2035. Es una valoración orientativa, no una cif
 | `KE_FLOOR_BETA` | 1 | Beta del suelo de Ke | — |
 | `RONIC_EXCESS_SHARE` | 50 % | Exceso de rentabilidad que perdura | `--set ronic=` |
 | `RONIC_MAX_EXCESS` | 5 puntos | Máximo de ese exceso | `--set ronic=` |
+| `CAPEX_SHIFT_WARNING` | 50 % | Aviso si el Capex / ventas final se aleja del histórico | — |
 | `SENSITIVITY_*_STEP` | 0,5 puntos | Pasos de la tabla (± 2 pasos) | — |
 | `CACHE_MAX_AGE_HOURS` | 24 | Horas que se reutiliza una descarga | `--cache-hours` |
 | `DOWNLOAD_PAUSE_SECONDS` | 10 | Pausa entre descargas | `--pause` |
@@ -697,12 +721,12 @@ IBEX 35 con datos del 2026-12-31 y los parámetros de §15: se valoran 32 de 35 
 
 | | Empresas | Mediana valor / cotización − 1 | Mediana de la diferencia absoluta | A menos de ± 25 % |
 |---|---:|---:|---:|---:|
-| Industriales (`fcff`) | 25 | −34,6 % | 46,4 % | 7 |
+| Industriales (`fcff`) | 25 | −30,1 % | 46,3 % | 6 |
 | Bancos y aseguradoras (`fcfe_fin`) | 7 | −3,1 % | 15,5 % | 4 |
 
 - El peso mediano del valor terminal es del 60 %.
-- En 14 industriales se excluyen a la vez el escenario bajista y el alcista (§8): ahí el VT no
-  encaja con el flujo del último año y la valoración central es poco fiable.
+- En 13 industriales el Capex final se aleja más de un 50 % del histórico en alguna hipótesis: ahí
+  el valor depende mucho de que la inversión cambie así.
 - La cotización no es «la verdad»: la diferencia mide discrepancia, no error. Pero diferencias
   de más del 100 % (ACS, IAG, Sacyr) o valores negativos (Telefónica, ANE) señalan que el modelo no
   describe bien esa empresa.
@@ -715,9 +739,10 @@ inmobiliarias úsalo solo como punto de partida.
 
 | Limitación | Efecto | Dónde se ve |
 |---|---|---|
-| Capex, D&A y márgenes constantes sobre ventas los 10 años | Una empresa en expansión sigue invirtiendo como si creciera al ritmo inicial aunque su crecimiento baje a g: flujos demasiado bajos y VT que no encaja | Solaria: Capex del 187 % de las ventas hasta 2035 |
+| Capex / ventas y márgenes constantes hasta el año +5 | Una empresa en expansión quema caja cinco años y casi todo su valor queda en el VT | Solaria: Capex del 187 % de las ventas hasta 2030; el VT pesa el 140 % del VE |
+| La inversión final depende del RONIC | Con un ROIC contable bajo, crecer a g exige mucho Capex; si el ROIC no supera a g, el VT es negativo | Telefónica (ROIC 1,9 %), Merlin (3,9 %) |
 | El crecimiento de los años +3..+5 es una mediana histórica | Extrapola años excepcionales, como la subida de tipos en la banca | BBVA: 16,8 % anual |
-| Valores negativos | En los FCFF, si la deuda supera al VE, el valor por acción sale negativo y se muestra; no se limita a 0 | Telefónica: −2,09 € |
+| Valores negativos | En los FCFF, si la deuda supera al VE, el valor por acción sale negativo y se muestra; no se limita a 0 | Telefónica: −3,38 €; ANE: −6,06 € |
 | Sin impuestos normales | Si ningún año tiene BAI positivo y tipo efectivo válido, no se valora | Cellnex, Colonial |
 | Datos incompletos de Yahoo | Si falta un dato obligatorio en un año, no se valora | Logista: Net Income de 2025 |
 | Beta de regresión de Yahoo | Sin betas sectoriales en el fichero, la beta depende de una regresión ruidosa; el suelo de Ke lo amortigua | Repsol, con beta negativa |
@@ -729,15 +754,13 @@ inmobiliarias úsalo solo como punto de partida.
 
 Por orden de efecto esperado:
 
-1. **Normalizar la reinversión:** que el Capex baje hacia el de mantenimiento en los años
-   +6..+10, a la vez que el crecimiento. Es una causa frecuente de los VT que no encajan.
-2. **Betas sectoriales** con fuente en `[sector_beta]`, en lugar de la de regresión.
-3. **Probabilidad de quiebra** en empresas muy endeudadas o con pérdidas, y un tratamiento de los
+1. **Betas sectoriales** con fuente en `[sector_beta]`, en lugar de la de regresión.
+2. **Probabilidad de quiebra** en empresas muy endeudadas o con pérdidas, y un tratamiento de los
    valores negativos.
-4. **Tipo impositivo de respaldo** (el legal del país, con fuente) cuando ningún año es válido.
-5. **Datos de los últimos 12 meses** en lugar del último ejercicio anual.
-6. **Modelo para inmobiliarias** (valor de los activos o FFO).
-7. **Activos fuera de la explotación** en el puente: asociadas, preferentes y pensiones.
+3. **Tipo impositivo de respaldo** (el legal del país, con fuente) cuando ningún año es válido.
+4. **Datos de los últimos 12 meses** en lugar del último ejercicio anual.
+5. **Modelo para inmobiliarias** (valor de los activos o FFO).
+6. **Activos fuera de la explotación** en el puente: asociadas, preferentes y pensiones.
 
 ## 17. Mapa del código
 

@@ -131,9 +131,10 @@ def _history_section(company: Company, result: FcffValuationResult, scale: float
             *[amount(f.depreciation_amortization, scale) for f in flows],
         ],
         [
-            f"− Capex = Ventas × {pct(r.average_capex_to_revenue)} ({unit})",
+            f"− Capex = Ventas × Capex / ventas ({unit})",
             *[amount(f.capital_expenditure, scale) for f in flows],
         ],
+        ["Capex / ventas", *[pct(f.capital_expenditure / f.revenue) for f in flows]],
         [
             f"Circulante operativo (NWC) = Ventas × {pct(r.average_nwc_to_revenue)} ({unit})",
             *[amount(f.nwc, scale) for f in flows],
@@ -156,6 +157,8 @@ def _history_section(company: Company, result: FcffValuationResult, scale: float
         + "El circulante se proyecta como porcentaje mediano de las ventas. El ΔNWC del primer "
         "año parte del circulante real del último ejercicio: si estaba por encima de su nivel "
         "normal, ese año libera caja (y la consume si estaba por debajo).\n\n"
+        + "El Capex / ventas es el mediano histórico hasta el año +5; después va en línea recta "
+        "al que financia el crecimiento terminal: Capex − D&A + ΔNWC = NOPAT · g / RONIC.\n\n"
         + projection_growth_note(result.projection_growth, result.assumptions)
         + table(["Partida", *[f"{f.fiscal_year}e" for f in flows]], proj_rows)
         + "\n"

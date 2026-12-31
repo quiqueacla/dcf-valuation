@@ -15,7 +15,12 @@ from dcf.model.assumptions import Assumptions
 from dcf.model.checks import historical_flow_warnings
 from dcf.model.cost_of_equity import MarketInputs, MarketRate
 from dcf.model.discount_rate import rate_warnings
-from dcf.model.fcff_projection import FcffProjection, FcffRatios, compute_fcff_ratios, project_fcff
+from dcf.model.fcff_projection import (
+    FcffProjection,
+    compute_fcff_ratios,
+    missing_ronic_warning,
+    project_fcff,
+)
 from dcf.model.returns import historical_roic, sustainable_return
 from dcf.model.revenue_projection import EstimateCase
 from dcf.model.terminal_methods import (
@@ -39,28 +44,19 @@ from dcf.valuation.scenarios import ScenarioConfig
 
 # Base del VT de fcff: FCFF_N, NOPAT_N, EBITDA_N = EBIT_N + D&A_N y RONIC (ROIC histórico limitado).
 def terminal_basis(
-    company: Company,
-    ratios: FcffRatios,
     projection: FcffProjection,
-    options: TerminalOptions,
-    discount_rate: float,
+    ronic: MarketRate | None,
 ) -> TerminalBasis:
     """Construye los datos del año N para el valor terminal de fcff.
 
     Args:
-        company: Compañía (fondos propios y caja para el ROIC histórico).
-        ratios: Ratios FCFF (t mediano).
         projection: Proyección FCFF.
-        options: Opciones del VT (RONIC forzado).
-        discount_rate: WACC central, que limita el RONIC histórico.
+        ronic: RONIC forzado o ROIC histórico limitado.
 
     Returns:
         Base del VT.
     """
     last = projection.flows[-1]
-    ronic = options.ronic or sustainable_return(
-        historical_roic(company, ratios.tax_rate), discount_rate, company.info.data_date
-    )
     return TerminalBasis(
         last_flow=last.fcff,
         profit_last=last.nopat,
@@ -102,13 +98,25 @@ def value_company(
     """
     options = terminal or TerminalOptions(company.info.terminal_method)
     ratios = compute_fcff_ratios(company)
-    projection = project_fcff(
-        company, ratios, assumptions.projection_years, terminal_growth=assumptions.terminal_growth
-    )
     wacc, rate = resolve_wacc(company, market_inputs, rate_override)
+    ronic = options.ronic or sustainable_return(
+        historical_roic(company, ratios.tax_rate), rate.value, company.info.data_date
+    )
+
+    def project(case: EstimateCase, growth: float) -> FcffProjection:
+        return project_fcff(
+            company,
+            ratios,
+            assumptions.projection_years,
+            case,
+            growth,
+            None if ronic is None else ronic.value,
+        )
+
+    projection = project(EstimateCase.AVERAGE, assumptions.terminal_growth)
     rf, g = market_inputs.risk_free_rate.value, assumptions.terminal_growth
     fcffs = [f.fcff for f in projection.flows]
-    basis = terminal_basis(company, ratios, projection, options, rate.value)
+    basis = terminal_basis(projection, ronic)
     tv = terminal_value(options, basis, rate.value, g, rf, "WACC")
     fn = terminal_function(options, basis, rf, "WACC")
     ev = compute_enterprise_value(fcffs, rate.value, g, rf, fn)
@@ -125,10 +133,8 @@ def value_company(
     def flows_for(
         case: EstimateCase, growth: float
     ) -> tuple[list[float], tuple[str, ...], TerminalFn | None]:
-        p = project_fcff(company, ratios, assumptions.projection_years, case, growth)
-        scenario_fn = terminal_function(
-            options, terminal_basis(company, ratios, p, options, rate.value), rf, "WACC"
-        )
+        p = project(case, growth)
+        scenario_fn = terminal_function(options, terminal_basis(p, ronic), rf, "WACC")
         return [f.fcff for f in p.flows], p.warnings, scenario_fn
 
     def flows_for_growth(growth: float) -> tuple[list[float], TerminalFn | None]:
@@ -176,7 +182,10 @@ def value_company(
             if scenario_config is not None
             else ()
         ),
-        warnings=rate_warnings(rate) + projection.warnings,
+        warnings=rate_warnings(rate)
+        + projection.warnings
+        + projection.capex_warnings
+        + missing_ronic_warning(None if ronic is None else ronic.value),
         terminal=tv,
         checks=checks + tv.warnings,
     )

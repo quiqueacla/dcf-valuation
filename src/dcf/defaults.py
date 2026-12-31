@@ -120,6 +120,11 @@ modelo demodaran_dcf_value, aprobado por el usuario (2026-12-31). Es un juicio, 
 RONIC_MAX_EXCESS = 0.05
 """Exceso máximo del RONIC (o ROE) sobre la tasa a perpetuidad: 5 puntos. Mismo motivo."""
 
+CAPEX_SHIFT_WARNING = 0.5
+"""Cambio relativo del Capex / ventas (mediana histórica → año N) a partir del cual se avisa.
+Motivo: si la inversión final es menos de la mitad (o más de vez y media) de la histórica, el
+valor depende de ese cambio y no de lo que la empresa ha hecho hasta ahora."""
+
 SCENARIO_GROWTH_GAP = 0.01
 """Un escenario bajista o alcista se excluye si su g implícito difiere más de 1 punto del g.
 
