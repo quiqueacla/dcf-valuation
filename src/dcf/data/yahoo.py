@@ -37,6 +37,7 @@ from dcf.company import (
 )
 from dcf.data.company_types import CompanyTypeRules, classify_company
 from dcf.defaults import (
+    ANALYST_BASE_GAP,
     ANALYST_ESTIMATE_YEARS,
     DEFAULT_TERMINAL_METHOD,
     DEFAULT_VALUATION_MODEL,
@@ -60,6 +61,8 @@ CASHFLOW = "cashflow"
 BALANCE = "balance_sheet"
 ROW_REVENUE = "Total Revenue"
 ROW_OPERATING_REVENUE = "Operating Revenue"
+COL_YEAR_AGO_REVENUE = "yearAgoRevenue"
+"""Ventas del año anterior en ``revenue_estimate``, con la definición de los analistas."""
 ROW_NET_INCOME = "Net Income"
 ROW_INTEREST = "Interest Expense"
 ROW_EBIT = "EBIT"
@@ -340,17 +343,43 @@ def _revenue_row(income: pd.DataFrame, columns: list[pd.Timestamp], warnings: li
     warnings.append(
         f"'{ROW_REVENUE}' sin dato en {INCOME} ({', '.join(map(str, absent))}): se usa "
         f"'{ROW_OPERATING_REVENUE}' en todos los años (en un banco, margen de intereses más "
-        "resto de ingresos). Las ventas que estiman los analistas pueden tener otra definición"
+        "resto de ingresos)"
     )
     return ROW_OPERATING_REVENUE
 
 
-# Estimaciones de ventas +1 y +2 en EUR; se detiene en el primer periodo sin dato.
+# Ventas publicadas / ventas del mismo año según los analistas (1 si no se conoce la base).
+def _analyst_scale(
+    df: pd.DataFrame, rate: float, last_year: int, last_revenue: float, warnings: list[str]
+) -> float:
+    base = _cell(df, ESTIMATE_PERIODS[0], COL_YEAR_AGO_REVENUE)
+    if base is None or base <= 0:
+        warnings.append(
+            f"Yahoo no publica las ventas de {last_year} de las que parten los analistas: se "
+            "usan sus ventas estimadas sin ajustar, que pueden tener otra definición"
+        )
+        return 1.0
+    scale = last_revenue / (base * rate)
+    if abs(scale - 1.0) > ANALYST_BASE_GAP:
+        warnings.append(
+            f"Los analistas parten de unas ventas de {last_year} de {base * rate:,.0f} EUR y las "
+            f"publicadas son {last_revenue:,.0f} EUR: se aplica su crecimiento a las publicadas"
+        )
+    return scale
+
+
+# Estimaciones de ventas +1 y +2 en EUR, llevadas a la definición de las ventas publicadas:
+# ventas_{+1} = publicadas · (1 + g de los analistas). Se detiene en el primer periodo sin dato.
 def _estimates(
-    raw: YahooRawData, last_year: int, default_currency: str, warnings: list[str]
+    raw: YahooRawData,
+    last_year: int,
+    last_revenue: float,
+    default_currency: str,
+    warnings: list[str],
 ) -> tuple[RevenueEstimate, ...]:
     df = raw.revenue_estimate
     result: list[RevenueEstimate] = []
+    scale = 1.0
     for offset, period in enumerate(ESTIMATE_PERIODS[:ANALYST_ESTIMATE_YEARS], start=1):
         if df.empty or period not in df.index or "avg" not in df.columns:
             warnings.append(f"Sin estimación de ventas de analistas para '{period}'")
@@ -367,6 +396,9 @@ def _estimates(
             if isinstance(raw_currency, str) and raw_currency:
                 currency = raw_currency
         rate = _fx(raw, currency)
+        if offset == 1:
+            scale = _analyst_scale(df, rate, last_year, last_revenue, warnings)
+        rate *= scale
         low, high = _cell(df, period, "low"), _cell(df, period, "high")
         result.append(
             RevenueEstimate(
@@ -739,7 +771,7 @@ def _build_company(
             else None
         ),
     )
-    estimates = _estimates(raw, last.year, financial_currency, warnings)
+    estimates = _estimates(raw, last.year, historicals[-1].revenue, financial_currency, warnings)
 
     uses_fx = financial_currency != WORKING_CURRENCY or price_currency != WORKING_CURRENCY
     uses_fx = uses_fx or any(c != WORKING_CURRENCY for c in raw.fx_to_eur)

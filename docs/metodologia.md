@@ -80,7 +80,7 @@ cotización; el resto se carga si está (`None` si no).
 | Minoritarios | Minority Interest | balance_sheet | 0 con aviso si falta; negativo aceptado con aviso |
 | Cotización | info.currentPrice | info | Obligatorio |
 | Beta | info.beta | info | Opcional en la carga; el modo de `[beta]` decide (§4) |
-| Ventas estimadas +1, +2 | revenue_estimate "0y", "+1y" (avg) | revenue_estimate | Opcional, aviso si falta |
+| Ventas estimadas +1, +2 | revenue_estimate "0y", "+1y" (avg), ajustadas con yearAgoRevenue (§3) | revenue_estimate | Opcional, aviso si falta |
 
 - **Años:** los 4 últimos ejercicios comunes a los tres estados; el ejercicio se identifica por el
   año de la fecha de cierre. Si falta un dato obligatorio en esos años, error.
@@ -97,8 +97,8 @@ cotización; el resto se carga si está (`None` si no).
 - **Ventas ausentes:** Yahoo no publica «Total Revenue» en algunas financieras españolas (SAN.MC,
   BBVA.MC, CABK.MC) o solo en un año (MAP.MC). Se usa «Operating Revenue», que en un banco es
   margen de intereses + resto de ingresos. No se mezclan las dos filas: en algunas empresas
-  difieren mucho (BNP.PA) y falsearían el crecimiento. Los analistas pueden estimar otra
-  definición de ingresos, lo que distorsiona el crecimiento del año +1.
+  difieren mucho (BNP.PA) y falsearían el crecimiento. Los analistas pueden usar otra
+  definición de ingresos: ver el ajuste de §3.
 - **Deuda total ausente:** Yahoo deja vacío «Total Debt» en algunos años (XOM, ISRG, MNST).
   Se suman la deuda a corto («Current Debt And Capital Lease Obligation» o, si no está,
   «Current Debt») y a largo plazo («Long Term Debt And Capital Lease Obligation» o «Long Term
@@ -155,7 +155,13 @@ mismo se aplica a los ratios de §10, §11 y §13 y al ROIC / ROE de §12.
 
 **Ventas:**
 
-- Con estimaciones de analistas: Ventas_{+1} (ejercicio en curso) y Ventas_{+2} son las estimadas.
+- Con estimaciones de analistas: Ventas_{+1} (ejercicio en curso) y Ventas_{+2} salen de ellas,
+  aplicando su **crecimiento** a las ventas publicadas:
+  Ventas_{+k} = Estimadas_{+k} · Ventas_0 / Base_0, con Ventas_0 las publicadas del último año y
+  Base_0 las de ese año según los analistas (`yearAgoRevenue`). Los analistas pueden usar otra
+  definición de ingresos (SAN.MC 2025: 62.390 M€ frente a 60.023 M€) y su cifra absoluta
+  mezclaría ese cambio con el crecimiento. Lo mismo con la estimación baja y la alta. Se avisa
+  si difieren más de un 1 %; sin Base_0, se usan las estimadas sin ajustar, con aviso.
   Sus crecimientos g_{+1}, g_{+2} se calculan respecto al año anterior. Los años +3..+5 crecen a
   la mediana g_p de {g_{−3}, g_{−2}, g_{−1}, g_{+1}, g_{+2}}.
 - Sin estimaciones: los años +1..+5 crecen a g_p = ḡ_hist.

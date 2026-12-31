@@ -97,6 +97,12 @@ DOWNLOAD_PAUSE_SECONDS = 10.0
 Motivo: Yahoo no publica su límite; es una elección prudente, no un dato.
 """
 
+ANALYST_BASE_GAP = 0.01
+"""Diferencia entre las ventas publicadas y las de partida de los analistas que se avisa: 1 %.
+
+Por debajo se atribuye a redondeos. Solo decide el aviso; la corrección se aplica siempre.
+"""
+
 KE_FLOOR_BETA = 1.0
 """Beta del suelo de Ke: Ke ≥ rf + 1 · PRM + prima de riesgo país.
 

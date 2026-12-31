@@ -295,6 +295,36 @@ def test_sin_ventas_completas_en_ninguna_fila_da_error() -> None:
         build_company(_with_operating_revenue(None, years=2))
 
 
+def test_aplica_el_crecimiento_de_los_analistas_a_las_ventas_publicadas() -> None:
+    """Base de los analistas 1.250 USD y publicadas 1.331: 1.500 → 1.331 · 1.500 / 1.250."""
+    raw = _raw()
+    plain = build_company(raw)
+    est = raw.revenue_estimate.assign(yearAgoRevenue=1250.0)
+    c = build_company(dataclasses.replace(raw, revenue_estimate=est))
+    first = c.revenue_estimates[0]
+    assert first.revenue == pytest.approx(1331.0 * 1.2 * FX, rel=REL)
+    assert first.revenue / c.historicals[-1].revenue - 1 == pytest.approx(0.20, rel=REL)
+    for new, old in zip(c.revenue_estimates, plain.revenue_estimates, strict=True):
+        assert new.revenue == pytest.approx(old.revenue * 1331 / 1250, rel=REL)
+        if old.revenue_low is not None and old.revenue_high is not None:
+            assert new.revenue_low == pytest.approx(old.revenue_low * 1331 / 1250, rel=REL)
+            assert new.revenue_high == pytest.approx(old.revenue_high * 1331 / 1250, rel=REL)
+    assert any("se aplica su crecimiento a las publicadas" in w for w in c.info.data_warnings)
+
+
+@pytest.mark.parametrize(
+    ("base", "text"),
+    [(1331.0, None), (1330.0, None), (0.0, "sin ajustar"), (math.nan, "sin ajustar")],
+)
+def test_base_de_los_analistas_igual_o_ausente(base: float, text: str | None) -> None:
+    raw = _raw()
+    est = raw.revenue_estimate.assign(yearAgoRevenue=base)
+    c = build_company(dataclasses.replace(raw, revenue_estimate=est))
+    assert c.revenue_estimates[0].revenue == pytest.approx(1500.0 * FX, rel=1e-3)
+    found = [w for w in c.info.data_warnings if "analistas" in w]
+    assert (found == []) if text is None else (len(found) == 1 and text in found[0])
+
+
 def test_limite_de_yahoo_da_un_error_claro(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
     def limited(ticker: str) -> YahooRawData:
         raise YFRateLimitError()
