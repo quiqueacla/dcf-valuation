@@ -319,8 +319,8 @@ Con `fcfe` cambia la 2 (Ke y supuestos de deuda: Kd, t, D/(D+E) y deuda neta ini
 
 En los modelos fcff, fcff_cfo y fcfe, la tabla de históricos (3.1) incluye EBIT_i y margen EBIT,
 NOPAT_i = EBIT_i · (1 − t), con t la mediana de los tipos efectivos; capital invertido_i = deuda total + fondos
-propios − caja al cierre; y ROIC_i = NOPAT_i / capital invertido_{i−1}, con su mediana (el RONIC
-histórico del value driver, §12). El primer año no tiene ROIC (falta el capital inicial). En
+propios − caja al cierre; y ROIC_i = NOPAT_i / capital invertido_{i−1}, con su mediana (de la
+que sale el RONIC del value driver, §12). El primer año no tiene ROIC (falta el capital inicial). En
 fcfe_fin se muestra el ROE.
 En fcfe, entre el FCFF y el capital invertido, se muestra el paso al FCFE histórico:
 − intereses · (1 − t), deuda neta (deuda total − caja), + ΔDeuda neta y FCFE_i (§12).
@@ -366,7 +366,7 @@ VT sigue el método elegido (§12); por defecto, Gordon clásico.
 
 - `gordon`: VT = FCFE_N · (1 + g) / (Ke − g).
 - `gordon_value_driver`: VT = Net Income_N · (1 + g) · (1 − g / ROE) / (Ke − g), con ROE el
-  histórico mediano (Net Income_i / FP_{i−1}) o el forzado. Con ROE = Net Income_{N+1} / FP_N
+  histórico mediano (Net Income_i / FP_{i−1}), limitado (§12), o el forzado. Con ROE = Net Income_{N+1} / FP_N
   coincide con la fórmula anterior de este modelo, Net Income_N · (1 + g) − g · FP_N.
 - `vt_mult`: VT = P/E × Net Income_N.
 - En todos, g < Ke y g < rf (error si no se cumple).
@@ -445,9 +445,14 @@ del último año proyectado (FCFF o FCFE).
   g. Con RONIC = r el crecimiento no crea valor (VT = Beneficio_N · (1 + g) / r).
   - NOPAT_N: en fcff, el de la proyección; en fcff_cfo, Ventas_N · margen EBIT mediano · (1 − t).
   - RONIC por precedencia: `--set ronic=` > `[ronic."TICKER"]` de `market_inputs.toml` >
-    ROIC histórico mediano, ROIC_i = NOPAT_i / capital invertido_{i−1}, con capital invertido
-    = deuda total + fondos propios − caja. En los FCFE, el análogo es el ROE histórico
-    mediano (Net Income_i / FP_{i−1}). Sin RONIC disponible, error.
+    ROIC histórico mediano limitado, con ROIC_i = NOPAT_i / capital invertido_{i−1} y capital
+    invertido = deuda total + fondos propios − caja. En los FCFE, el análogo es el ROE
+    histórico mediano (Net Income_i / FP_{i−1}). Sin RONIC disponible, error.
+  - **Límite a perpetuidad:** si el ROIC (o ROE) histórico supera la tasa,
+    RONIC = r + mín(0,5 · (ROIC − r), 5 puntos): la competencia erosiona la ventaja. Si no la
+    supera, se usa el histórico (no se supone que el negocio mejore). r es la tasa central: el
+    RONIC no cambia en la sensibilidad ni en los escenarios. El forzado no se limita.
+    Constantes `RONIC_EXCESS_SHARE` y `RONIC_MAX_EXCESS` de `src/dcf/defaults.py`.
 - **Múltiplo de salida:** precedencia `--set exit_multiple=` > `[exit_multiple."TICKER"]` de
   `market_inputs.toml` (con fuente y fecha); sin múltiplo, error. EBITDA_N = EBIT_N + D&A_N
   (en fcff_cfo, ventas_N · (margen EBIT + D&A/ventas) medianos; sin D&A, no disponible).

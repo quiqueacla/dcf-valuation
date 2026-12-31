@@ -79,6 +79,16 @@ Motivo: ninguna acción debería exigir menos que el mercado de su país; elecci
 usuario (2026-11-24).
 """
 
+RONIC_EXCESS_SHARE = 0.5
+"""Parte del exceso del ROIC (o ROE) histórico sobre la tasa que se mantiene a perpetuidad.
+
+RONIC = tasa + 0,5 · (ROIC − tasa). Motivo: la competencia erosiona la ventaja; criterio del
+modelo demodaran_dcf_value, aprobado por el usuario (2026-12-31). Es un juicio, no un dato.
+"""
+
+RONIC_MAX_EXCESS = 0.05
+"""Exceso máximo del RONIC (o ROE) sobre la tasa a perpetuidad: 5 puntos. Mismo motivo."""
+
 SCENARIO_GROWTH_GAP = 0.01
 """Un escenario bajista o alcista se excluye si su g implícito difiere más de 1 punto del g.
 

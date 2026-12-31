@@ -300,8 +300,9 @@ El valor terminal suele pesar entre el 70 % y el 90 % del valor, así que su mé
 | `vt_mult` | Múltiplo de salida sobre el último año | El múltiplo: EV/EBITDA en FCFF, P/E en FCFE (**no hay valor por defecto**) | — |
 
 - **RONIC** (rentabilidad de las nuevas inversiones): `--set ronic=10%` para todos los tickers,
-  o `[ronic."TICKER"]` en `market_inputs.toml`. Sin ninguno se usa el ROIC histórico medio
-  (ROE en FCFE), que suele ser optimista; un RONIC cercano a la tasa de descuento es la opción
+  o `[ronic."TICKER"]` en `market_inputs.toml`. Sin ninguno se usa el ROIC histórico
+  mediano (ROE en FCFE), limitado a la tasa + la mitad del exceso (máximo 5 puntos, metodología
+  §12); un RONIC cercano a la tasa de descuento es la opción
   prudente a largo plazo (§12).
 - **Múltiplo:** `--set exit_multiple=9` o `[exit_multiple."TICKER"]`. Sin él, `vt_mult` da
   error: la aplicación no busca múltiplos de mercado.

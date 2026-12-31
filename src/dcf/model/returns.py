@@ -11,6 +11,7 @@ from datetime import datetime
 import numpy as np
 
 from dcf.company import Company
+from dcf.defaults import RONIC_EXCESS_SHARE, RONIC_MAX_EXCESS
 from dcf.model.cost_of_equity import MarketRate
 
 
@@ -53,6 +54,36 @@ class HistoricalReturn:
             return None
         years = ", ".join(map(str, sorted(self.by_year)))
         return MarketRate(self.median, f"{self.name} histórico mediano ({years})", data_date)
+
+
+# RONIC a perpetuidad = tasa + min(50 % del exceso, 5 puntos); sin exceso, el histórico.
+def sustainable_return(
+    historical: HistoricalReturn, discount_rate: float, data_date: datetime
+) -> MarketRate | None:
+    """Limita la rentabilidad histórica a la que se puede sostener a perpetuidad.
+
+    La competencia erosiona las rentabilidades muy superiores al coste del capital. Si la
+    mediana histórica supera la tasa, RONIC = tasa + min(``RONIC_EXCESS_SHARE`` · exceso,
+    ``RONIC_MAX_EXCESS``). Si no la supera, se mantiene la histórica: no se supone que el
+    negocio mejore.
+
+    Args:
+        historical: ROIC (modelos FCFF) o ROE (FCFE) histórico.
+        discount_rate: Tasa de descuento central (WACC o Ke), en decimal.
+        data_date: Fecha de los datos de la compañía, en UTC.
+
+    Returns:
+        RONIC (o ROE) con su origen, o ``None`` sin datos históricos.
+    """
+    rate = historical.as_rate(data_date)
+    if rate is None or rate.value <= discount_rate:
+        return rate
+    excess = min(RONIC_EXCESS_SHARE * (rate.value - discount_rate), RONIC_MAX_EXCESS)
+    source = (
+        f"{rate.source}: {rate.value:.2%}, limitado a la tasa ({discount_rate:.2%}) + "
+        f"{RONIC_EXCESS_SHARE:.0%} del exceso, máximo {RONIC_MAX_EXCESS * 100:g} puntos"
+    )
+    return MarketRate(discount_rate + excess, source, data_date)
 
 
 # ROIC_i = NOPAT_i / capital invertido_{i−1}; capital invertido = deuda + FP − caja.

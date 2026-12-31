@@ -125,7 +125,7 @@ dcf SAN.MC MAP.MC                               # financieras: fcfe_fin + gordon
 dcf SAN.MC --model fcff_cfo                     # forzar un modelo (avisa si no es adecuado)
 dcf IDR.MC --model fcfe --vt gordon             # combinar modelo y valor terminal
 dcf IDR.MC --vt vt_mult --set exit_multiple=10  # VT por múltiplo de salida (EV/EBITDA)
-dcf IDR.MC --set ronic=12%                      # RONIC del value driver (por defecto, ROIC histórico)
+dcf IDR.MC --set ronic=12%                      # RONIC del value driver (por defecto, ROIC histórico limitado)
 dcf ITX.MC --from-cache data/cache/ITX.MC/20261118T103000Z   # repetir sin red
 ```
 
@@ -138,7 +138,7 @@ Modelos (`--model`): `fcff` (EBIT·(1−t) + D&A − Capex − ΔNWC), `fcff_cfo
 (financieras). Valor terminal (`--vt`): `gordon`, `gordon_value_driver` (con RONIC) y
 `vt_mult` (EV/EBITDA en FCFF, P/E en FCFE). El múltiplo y el RONIC se pueden fijar por ticker
 en `market_inputs.toml` (`[exit_multiple."TICKER"]`, `[ronic."TICKER"]`); el argumento
-prevalece. Sin múltiplo, `vt_mult` da error; sin RONIC se usa el ROIC histórico (ROE en
+prevalece. Sin múltiplo, `vt_mult` da error; sin RONIC se usa el ROIC histórico limitado (ROE en
 FCFE).
 
 Cada informe incluye **comprobaciones de consistencia**: FCFF históricos negativos, último

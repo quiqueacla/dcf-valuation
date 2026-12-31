@@ -29,7 +29,12 @@ from dcf.data.market_inputs import load_market_inputs
 from dcf.model.assumptions import Assumptions
 from dcf.model.checks import WarningThresholds, historical_flow_warnings
 from dcf.model.cost_of_equity import MarketInputs, MarketRate
-from dcf.model.returns import historical_roe, historical_roic
+from dcf.model.returns import (
+    HistoricalReturn,
+    historical_roe,
+    historical_roic,
+    sustainable_return,
+)
 from dcf.model.terminal_methods import (
     TerminalBasis,
     TerminalOptions,
@@ -224,6 +229,26 @@ def test_roic_y_roe_historicos(industrial: Company) -> None:  # noqa: F811
     rate = roic.as_rate(NOW)
     assert rate is not None and "2025" in rate.source
     assert historical_roic(industrial, 0.25).as_rate(NOW) is None  # sin fondos propios
+
+
+@pytest.mark.parametrize(
+    ("historical", "expected"),
+    [
+        (0.14, 0.12),  # 10 % + 50 % de 4 puntos
+        (0.20, 0.15),  # 50 % de 10 puntos = 5, justo en el máximo
+        (0.45, 0.15),  # 50 % de 35 puntos, limitado a 5
+        (0.10, 0.10),  # sin exceso
+        (0.06, 0.06),  # por debajo de la tasa se mantiene el histórico
+    ],
+)
+def test_rentabilidad_sostenible(historical: float, expected: float) -> None:
+    rate = sustainable_return(HistoricalReturn("ROIC", {2025: historical}, historical), 0.10, NOW)
+    assert rate is not None and rate.value == pytest.approx(expected, rel=REL)
+    assert ("limitado" in rate.source) is (historical > 0.10)
+
+
+def test_rentabilidad_sostenible_sin_historico() -> None:
+    assert sustainable_return(HistoricalReturn("ROE", {}, None), 0.10, NOW) is None
 
 
 # --- FCFE 1.2 --------------------------------------------------------------------------

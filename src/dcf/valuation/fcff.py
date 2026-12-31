@@ -16,7 +16,7 @@ from dcf.model.checks import historical_flow_warnings
 from dcf.model.cost_of_equity import MarketInputs, MarketRate
 from dcf.model.discount_rate import rate_warnings
 from dcf.model.fcff_projection import FcffProjection, FcffRatios, compute_fcff_ratios, project_fcff
-from dcf.model.returns import historical_roic
+from dcf.model.returns import historical_roic, sustainable_return
 from dcf.model.revenue_projection import EstimateCase
 from dcf.model.terminal_methods import (
     TerminalBasis,
@@ -37,9 +37,13 @@ from dcf.valuation.fcff_result import FcffProjectedYear, FcffValuationResult
 from dcf.valuation.scenarios import ScenarioConfig
 
 
-# Base del VT de fcff: FCFF_N, NOPAT_N, EBITDA_N = EBIT_N + D&A_N y RONIC (ROIC histórico).
+# Base del VT de fcff: FCFF_N, NOPAT_N, EBITDA_N = EBIT_N + D&A_N y RONIC (ROIC histórico limitado).
 def terminal_basis(
-    company: Company, ratios: FcffRatios, projection: FcffProjection, options: TerminalOptions
+    company: Company,
+    ratios: FcffRatios,
+    projection: FcffProjection,
+    options: TerminalOptions,
+    discount_rate: float,
 ) -> TerminalBasis:
     """Construye los datos del año N para el valor terminal de fcff.
 
@@ -48,13 +52,14 @@ def terminal_basis(
         ratios: Ratios FCFF (t mediano).
         projection: Proyección FCFF.
         options: Opciones del VT (RONIC forzado).
+        discount_rate: WACC central, que limita el RONIC histórico.
 
     Returns:
         Base del VT.
     """
     last = projection.flows[-1]
-    ronic = options.ronic or historical_roic(company, ratios.tax_rate).as_rate(
-        company.info.data_date
+    ronic = options.ronic or sustainable_return(
+        historical_roic(company, ratios.tax_rate), discount_rate, company.info.data_date
     )
     return TerminalBasis(
         last_flow=last.fcff,
@@ -101,7 +106,7 @@ def value_company(
     wacc, rate = resolve_wacc(company, market_inputs, rate_override)
     rf, g = market_inputs.risk_free_rate.value, assumptions.terminal_growth
     fcffs = [f.fcff for f in projection.flows]
-    basis = terminal_basis(company, ratios, projection, options)
+    basis = terminal_basis(company, ratios, projection, options, rate.value)
     tv = terminal_value(options, basis, rate.value, g, rf, "WACC")
     fn = terminal_function(options, basis, rf, "WACC")
     ev = compute_enterprise_value(fcffs, rate.value, g, rf, fn)
@@ -118,7 +123,7 @@ def value_company(
     def flows_for(case: EstimateCase) -> tuple[list[float], tuple[str, ...], TerminalFn | None]:
         p = project_fcff(company, ratios, assumptions.projection_years, case)
         scenario_fn = terminal_function(
-            options, terminal_basis(company, ratios, p, options), rf, "WACC"
+            options, terminal_basis(company, ratios, p, options, rate.value), rf, "WACC"
         )
         return [f.fcff for f in p.flows], p.warnings, scenario_fn
 

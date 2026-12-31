@@ -20,7 +20,7 @@ from dcf.model.cost_of_equity import MarketInputs, MarketRate
 from dcf.model.discount_rate import rate_warnings
 from dcf.model.fcff_cfo_projection import Projection, project_cash_flows
 from dcf.model.fcff_cfo_ratios import HistoricalRatios, compute_historical_ratios
-from dcf.model.returns import historical_roic
+from dcf.model.returns import historical_roic, sustainable_return
 from dcf.model.revenue_projection import EstimateCase
 from dcf.model.tax import tax_rates
 from dcf.model.terminal_methods import (
@@ -47,17 +47,19 @@ def terminal_basis(
     company: Company,
     projection: Projection,
     options: TerminalOptions,
+    discount_rate: float,
 ) -> TerminalBasis:
     """Construye los datos del año N para el valor terminal de fcff_cfo.
 
-    NOPAT_N = Ventas_N · margen EBIT medio · (1 − t mediano); EBITDA_N = Ventas_N ·
-    (margen EBIT medio + D&A/ventas medio), si la fuente publica D&A. RONIC: el forzado
-    o el ROIC histórico medio.
+    NOPAT_N = Ventas_N · margen EBIT mediano · (1 − t mediano); EBITDA_N = Ventas_N ·
+    (margen EBIT mediano + D&A/ventas mediano), si la fuente publica D&A. RONIC: el
+    forzado o el ROIC histórico mediano, limitado.
 
     Args:
         company: Compañía con EBIT, impuestos y, si hay, D&A, fondos propios y caja.
         projection: Proyección FCFF_CFO.
         options: Opciones del VT (RONIC forzado).
+        discount_rate: WACC central, que limita el RONIC histórico.
 
     Returns:
         Base del VT.
@@ -79,7 +81,9 @@ def terminal_basis(
             )
         )
         ebitda = last.revenue * (margin + da_ratio)
-    ronic = options.ronic or historical_roic(company, t).as_rate(company.info.data_date)
+    ronic = options.ronic or sustainable_return(
+        historical_roic(company, t), discount_rate, company.info.data_date
+    )
     return TerminalBasis(
         last_flow=last.fcff,
         profit_last=last.revenue * margin * (1.0 - t),
@@ -123,7 +127,7 @@ def compute_scenarios(
             None
             if options is None
             else terminal_function(
-                options, terminal_basis(company, p, options), risk_free_rate, "WACC"
+                options, terminal_basis(company, p, options, wacc), risk_free_rate, "WACC"
             )
         )
         return [f.fcff for f in p.flows], p.warnings, fn
@@ -171,7 +175,7 @@ def value_company(
     wacc, rate = resolve_wacc(company, market_inputs, rate_override)
     rf, g = market_inputs.risk_free_rate.value, assumptions.terminal_growth
     fcffs = [f.fcff for f in projection.flows]
-    basis = terminal_basis(company, projection, options)
+    basis = terminal_basis(company, projection, options, rate.value)
     tv = terminal_value(options, basis, rate.value, g, rf, "WACC")
     fn = terminal_function(options, basis, rf, "WACC")
     ev = compute_enterprise_value(fcffs, rate.value, g, rf, fn)

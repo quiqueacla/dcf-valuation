@@ -263,7 +263,11 @@ def test_value_driver_con_roic_historico(industrial: Company, market_inputs: Mar
     )
     r = _value(dataclasses.replace(industrial, historicals=years), market_inputs, terminal=options)
     assert r.terminal is not None and r.terminal.basis.ronic is not None
-    assert r.terminal.basis.ronic.value == pytest.approx(165 / 750, rel=REL)
+    # ROIC 22 % con WACC 10 %: 50 % del exceso = 6 puntos, limitado a 5 → RONIC 15 %.
+    # VT = NOPAT_2 · 1,02 · (1 − 0,02 / 0,15) / (0,10 − 0,02).
+    assert r.terminal.basis.ronic.value == pytest.approx(0.15, rel=REL)
+    nopat = r.projections[-1].flow.nopat
+    assert r.terminal_value == pytest.approx(nopat * 1.02 * (1 - 0.02 / 0.15) / 0.08, rel=REL)
 
 
 def test_multiplo_de_salida_y_g_implicito(industrial: Company, market_inputs: MarketInputs) -> None:

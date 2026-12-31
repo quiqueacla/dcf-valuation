@@ -20,7 +20,7 @@ from dcf.model.fcfe_fin_projection import (
     compute_fcfe_fin_ratios,
     project_fcfe_fin,
 )
-from dcf.model.returns import historical_roe
+from dcf.model.returns import historical_roe, sustainable_return
 from dcf.model.revenue_projection import EstimateCase
 from dcf.model.terminal_methods import (
     TerminalBasis,
@@ -37,7 +37,7 @@ from dcf.valuation.scenarios import ScenarioConfig
 
 # Base del VT: FCFE_N, Net Income_N (P/E y value driver) y ROE (forzado o histórico).
 def terminal_basis(
-    company: Company, projection: FcfeFinProjection, options: TerminalOptions
+    company: Company, projection: FcfeFinProjection, options: TerminalOptions, discount_rate: float
 ) -> TerminalBasis:
     """Construye los datos del año N para el valor terminal de fcfe_fin.
 
@@ -45,12 +45,15 @@ def terminal_basis(
         company: Compañía con Net Income y fondos propios.
         projection: Proyección FCFE_FIN.
         options: Opciones del VT (ROE forzado).
+        discount_rate: Ke central, que limita el ROE histórico.
 
     Returns:
         Base del VT.
     """
     last = projection.flows[-1]
-    roe = options.ronic or historical_roe(company).as_rate(company.info.data_date)
+    roe = options.ronic or sustainable_return(
+        historical_roe(company), discount_rate, company.info.data_date
+    )
     return TerminalBasis(
         last_flow=last.fcfe,
         profit_last=last.net_income,
@@ -113,7 +116,7 @@ def value_company(
     projection = project_fcfe_fin(company, ratios, assumptions.projection_years)
     equity_cost, rate = resolve_cost_of_equity(company, market_inputs, rate_override)
     ke, rf, g = rate.value, market_inputs.risk_free_rate.value, assumptions.terminal_growth
-    basis = terminal_basis(company, projection, options)
+    basis = terminal_basis(company, projection, options, ke)
     tv = terminal_value(options, basis, ke, g, rf, "Ke")
     fn = terminal_function(options, basis, rf, "Ke")
     flows = [f.fcfe for f in projection.flows]
@@ -128,7 +131,7 @@ def value_company(
 
     def flows_for(case: EstimateCase) -> tuple[list[float], tuple[str, ...], TerminalFn]:
         p = project_fcfe_fin(company, ratios, assumptions.projection_years, case)
-        scenario_fn = terminal_function(options, terminal_basis(company, p, options), rf, "Ke")
+        scenario_fn = terminal_function(options, terminal_basis(company, p, options, ke), rf, "Ke")
         return [f.fcfe for f in p.flows], p.warnings, scenario_fn
 
     projections = tuple(
