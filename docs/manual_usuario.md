@@ -352,7 +352,8 @@ Cada dato lleva `value`, `source` y `date`, que se muestran en el informe. Secci
 
 | Sección | Obligatoria | Para qué | Metodología |
 |---|---|---|---|
-| `[risk_free_rate]` | Sí | Rentabilidad libre de riesgo (CAPM y límite de g) | §4 |
+| `[risk_free_rate]` | Sí | Rentabilidad libre de riesgo del euro (CAPM y límite de g) | §4 |
+| `[risk_free_rate_by_currency."USD"]` | Si la empresa presenta sus cuentas en esa moneda | Rentabilidad libre de riesgo de esa moneda | §4 |
 | `[market_risk_premium]` | Sí | Prima de riesgo de mercado (CAPM) | §4 |
 | `[default_cost_of_debt]` | No | Coste de la deuda para estimar los intereses cuando Yahoo no los publica | §1 |
 | `[country_risk_premium."PAÍS"]` | Sí, por país | Prima de riesgo país: se suma al CAPM y fija el suelo de Ke | §4 |

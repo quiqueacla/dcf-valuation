@@ -78,7 +78,8 @@ def run_valuation(
     """Valora la compañía con su modelo y su método de valor terminal.
 
     Tasa de descuento (WACC o Ke), por precedencia: ``argument_rate`` (``--set rate``) >
-    ``[discount_rate."TICKER"]`` de ``market_inputs.toml`` > calculada.
+    ``[discount_rate."TICKER"]`` de ``market_inputs.toml`` > calculada. rf es la de la
+    moneda de los estados financieros (``docs/metodologia.md`` §4).
 
     Args:
         company: Datos de la compañía en EUR.
@@ -93,8 +94,10 @@ def run_valuation(
         Resultado del modelo aplicado.
 
     Raises:
-        ValueError: Si algún dato o supuesto es inválido para el modelo.
+        ValueError: Si algún dato o supuesto es inválido para el modelo, o falta la rf de
+            la moneda de los estados financieros.
     """
+    market_inputs = market_inputs.for_currency(company.info.original_currency)
     rate = argument_rate or market_inputs.discount_rate_for(company.info.ticker)
     options = terminal_options(company, market_inputs, overrides or TerminalOverrides())
     model = company.info.valuation_model

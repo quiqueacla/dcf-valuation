@@ -7,13 +7,14 @@ Tasas en decimal (0.08 = 8 %).
 
 from __future__ import annotations
 
+import dataclasses
 import math
 from collections.abc import Mapping
 from dataclasses import dataclass, field
 from datetime import datetime
 from enum import StrEnum
 
-from dcf.company import Company, ValuationModel
+from dcf.company import WORKING_CURRENCY, Company, ValuationModel
 from dcf.defaults import BLUME_WEIGHT, DEFAULT_BETA_MODE, KE_FLOOR_BETA
 from dcf.model.tax import tax_rates
 
@@ -110,7 +111,8 @@ class MarketInputs:
 
     Attributes:
         risk_free_rate: Rentabilidad libre de riesgo (rf): lo que rinde una inversión
-            sin riesgo de impago, normalmente el bono soberano a 10 años.
+            sin riesgo de impago, normalmente el bono soberano a 10 años. En el fichero
+            es la del euro; :meth:`for_currency` la cambia por la de otra moneda.
         market_risk_premium: Prima de riesgo de mercado (PRM): rentabilidad extra que
             exige el inversor por invertir en renta variable frente a rf.
         default_cost_of_debt: Coste de la deuda antes de impuestos que se aplica a la
@@ -132,6 +134,9 @@ class MarketInputs:
         country_risk_premium_by_country: Prima de riesgo país por país de la fuente
             (``[country_risk_premium."Spain"]``): rentabilidad extra que exige invertir en
             ese país frente a uno sin riesgo de impago. Claves en minúsculas.
+        risk_free_rate_by_currency: rf de las monedas distintas del euro
+            (``[risk_free_rate_by_currency."USD"]``): recoge la inflación y los tipos de
+            la moneda en la que la empresa genera sus flujos. Claves en minúsculas.
     """
 
     risk_free_rate: MarketRate
@@ -144,6 +149,33 @@ class MarketInputs:
     ronic_by_ticker: Mapping[str, MarketRate] = field(default_factory=dict)
     sector_beta_by_key: Mapping[str, MarketRate] = field(default_factory=dict)
     country_risk_premium_by_country: Mapping[str, MarketRate] = field(default_factory=dict)
+    risk_free_rate_by_currency: Mapping[str, MarketRate] = field(default_factory=dict)
+
+    # Datos de mercado con la rf de la moneda de los flujos; error si falta esa moneda.
+    def for_currency(self, currency: str) -> MarketInputs:
+        """Devuelve los datos de mercado con la rf de una moneda.
+
+        Args:
+            currency: Moneda de los estados financieros (p. ej. "USD"); no distingue
+                mayúsculas.
+
+        Returns:
+            Los mismos datos si la moneda es el euro; si no, una copia cuya
+            ``risk_free_rate`` es la de esa moneda.
+
+        Raises:
+            ValueError: Si el fichero no tiene la rf de esa moneda.
+        """
+        if currency.upper() == WORKING_CURRENCY:
+            return self
+        rate = self.risk_free_rate_by_currency.get(currency.lower())
+        if rate is None:
+            raise ValueError(
+                f"Falta la rentabilidad libre de riesgo en {currency}, la moneda de los "
+                "estados financieros. Añade en config/data/market_inputs.toml "
+                f'[risk_free_rate_by_currency."{currency}"] con value, source y date'
+            )
+        return dataclasses.replace(self, risk_free_rate=rate)
 
     # Beta sectorial desapalancada: primero la de la industria, después la del sector.
     def sector_beta_for(

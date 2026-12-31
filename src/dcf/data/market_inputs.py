@@ -7,6 +7,7 @@ from datetime import UTC, date, datetime
 from pathlib import Path
 from typing import Any
 
+from dcf.company import WORKING_CURRENCY
 from dcf.model.cost_of_equity import BetaMode, BetaSettings, MarketInputs, MarketRate
 
 DEFAULT_MARKET_INPUTS_PATH = Path("config/data/market_inputs.toml")
@@ -112,6 +113,17 @@ def _parse_discount_rates(
     return rates
 
 
+# rf por moneda ([risk_free_rate_by_currency."USD"]); el euro va en [risk_free_rate].
+def _parse_currency_rates(data: dict[str, Any], path: Path) -> dict[str, MarketRate]:
+    rates = _parse_named_rates(data, path, "risk_free_rate_by_currency")
+    if WORKING_CURRENCY.lower() in rates:
+        raise ValueError(
+            f"{path}: la rf de {WORKING_CURRENCY} va en [risk_free_rate], no en "
+            "[risk_free_rate_by_currency]"
+        )
+    return rates
+
+
 # Lee el fichero TOML de datos de mercado y devuelve MarketInputs validado.
 def load_market_inputs(path: Path = DEFAULT_MARKET_INPUTS_PATH) -> MarketInputs:
     """Carga rf, PRM y, si están, Kd por defecto y configuración de beta.
@@ -119,7 +131,8 @@ def load_market_inputs(path: Path = DEFAULT_MARKET_INPUTS_PATH) -> MarketInputs:
     La sección ``[beta]`` es opcional (sin ella, modo ``bottom-up``). Admite ``mode``
     (``bottom-up``, ``yahoo``, ``fichero`` o ``yahoo-fichero``), una beta general con ``value``,
     ``source`` y ``date``, y subtablas por ticker ``[beta."REP.MC"]`` con las mismas
-    claves, que prevalecen sobre la general.
+    claves, que prevalecen sobre la general. ``[risk_free_rate]`` es la rf del euro; las
+    de otras monedas van en ``[risk_free_rate_by_currency."USD"]``.
 
     Args:
         path: Ruta al fichero (ver ``config/data/market_inputs.example.toml``).
@@ -153,4 +166,5 @@ def load_market_inputs(path: Path = DEFAULT_MARKET_INPUTS_PATH) -> MarketInputs:
         beta_by_ticker=beta_by_ticker,
         sector_beta_by_key=_parse_named_rates(data, path, "sector_beta"),
         country_risk_premium_by_country=_parse_named_rates(data, path, "country_risk_premium"),
+        risk_free_rate_by_currency=_parse_currency_rates(data, path),
     )

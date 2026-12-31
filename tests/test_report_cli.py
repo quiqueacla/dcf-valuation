@@ -38,6 +38,12 @@ mode = "yahoo"
 value = 0.0
 source = "fixture crp"
 date = 2026-11-01
+
+# La empresa sintética tiene las cuentas en USD: misma rf que el euro para no cambiar cifras.
+[risk_free_rate_by_currency."USD"]
+value = 0.03
+source = "fixture"
+date = 2026-11-18
 """
 
 SETTINGS = """

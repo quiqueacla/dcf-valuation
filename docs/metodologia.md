@@ -166,7 +166,7 @@ WACC = E/(D+E) · Ke + D/(D+E) · Kd · (1 − t)
 
 | Componente | Cálculo | Fuente |
 |---|---|---|
-| rf | Rentabilidad libre de riesgo | `config/data/market_inputs.toml` (valor, fuente y fecha que introduce el usuario) |
+| rf | Rentabilidad libre de riesgo en la moneda de los estados financieros (ver abajo) | `config/data/market_inputs.toml` (valor, fuente y fecha que introduce el usuario) |
 | PRM | Prima de riesgo de mercado | `config/data/market_inputs.toml` |
 | β | Beta de la acción | Según `[beta].mode` de `market_inputs.toml` (ver abajo). Por defecto bottom-up: beta sectorial reapalancada o, sin ella, la de Yahoo ajustada por Blume |
 | Ke | máx(CAPM, suelo): CAPM = rf + β · PRM + CRP; suelo = rf + PRM + CRP (manda si β < 1) | PRM de mercado maduro; prima de riesgo país CRP en `[country_risk_premium."PAÍS"]` de `market_inputs.toml` (Damodaran) |
@@ -176,6 +176,13 @@ WACC = E/(D+E) · Ke + D/(D+E) · Kd · (1 − t)
 | D | Deuda financiera total (valor contable) | Último balance |
 
 Los pesos E/(D+E) y D/(D+E) deben sumar 1. Si D = 0, WACC = Ke y no se necesita Kd.
+
+**rf por moneda.** La rf es la de la moneda de los estados financieros (`financialCurrency`):
+`[risk_free_rate]` para el euro y `[risk_free_rate_by_currency."USD"]` (value, source, date)
+para las demás; si falta la de esa moneda, error. Los flujos crecen con la inflación de su
+moneda, así que la tasa debe llevar la misma inflación. Convertirlos a EUR al cambio actual no
+la modifica: valor en EUR = valor en USD · cambio. La validación g < rf usa también esa rf: en
+monedas con tipos muy bajos (CHF, JPY) el g por defecto puede dar error y hay que bajarlo.
 
 **Selección de la beta** (`[beta]` en `config/data/market_inputs.toml`, opcional):
 

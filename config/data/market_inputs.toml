@@ -5,9 +5,15 @@
 
 [risk_free_rate]
 # Rentabilidad libre de riesgo, p. ej. bono alemán (Bund) a 10 años.
-value = 0.03424565
-source = "AAA - Bonos BCE"
-date = 2026-11-18
+value = 0.03338049
+source = "BCE, curva de tipos AAA de la zona euro, 10 años al contado (YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y)"
+date = 2026-12-29
+
+# rf de las monedas distintas del euro: la de la moneda de las cuentas de cada empresa.
+[risk_free_rate_by_currency."USD"]
+value = 0.0507
+source = "Tesoro de EE. UU. a 10 años (FRED, DGS10)"
+date = 2026-12-29
 
 [market_risk_premium]
 # Prima de MERCADO MADURO (países Aaa). La prima de cada país va en [country_risk_premium].
