@@ -1,39 +1,91 @@
-# Metodología DCF
+# Metodología del modelo DCF
 
-Documento de referencia de las fórmulas del modelo. Se actualiza con cada cambio de fórmula.
-Tasas en decimal (0.08 = 8 %). Importes en EUR, en unidades (no millones).
+Qué calcula la aplicación, con qué fórmulas y supuestos, y dónde falla. Es la referencia del
+modelo; cómo instalarlo y usarlo está en el [manual de usuario](manual_usuario.md) y la teoría
+de partida, en [dcf_metodos.md](dcf_metodos.md).
 
-Hay cuatro modelos de flujo y tres métodos de valor terminal (VT), combinables. El modelo
-y el VT se eligen por tipo de empresa en `config/company_types.toml` (claves `model` y `vt`,
-con `[default]` para industriales) y se fuerzan con `dcf --model` y `dcf --vt`. Las fórmulas
-de partida están en `docs/dcf_metodos.md`.
+> Herramienta educativa y analítica. Sus resultados no son recomendación de inversión.
 
-| Modelo | Para | Flujo | Tasa | Secciones |
-|---|---|---|---|---|
-| `fcff` | Industriales (por defecto) | FCFF = EBIT·(1−t) + D&A − Capex − ΔNWC | WACC | §11 (y §1-§9) |
-| `fcff_cfo` | Industriales | FCFF desde el CFO: Net Income × FCFF/Net Income | WACC | §1-§9 |
-| `fcfe` | Industriales, sobre todo con mucha deuda o deuda cambiante | FCFE = FCFF − Int·(1−t) + ΔDeuda neta | Ke | §13 |
-| `fcfe_fin` | Bancos y aseguradoras | FCFE = Net Income − g · fondos propios | Ke | §10 |
+Tasas en decimal en los ficheros (0.08 = 8 %). Importes en EUR.
 
-| VT (`vt`) | Fórmula | Por defecto en |
+**Contenido**
+
+- [Visión general](#visión-general)
+- [1. Datos históricos](#1-datos-históricos)
+- [2. Ratios históricos](#2-ratios-históricos)
+- [3. Proyección de ventas](#3-proyección-de-ventas)
+- [4. Tasa de descuento](#4-tasa-de-descuento)
+- [5. Descuento y valor de empresa](#5-descuento-y-valor-de-empresa)
+- [6. Valor por acción](#6-valor-por-acción)
+- [7. Sensibilidad](#7-sensibilidad)
+- [8. Escenarios](#8-escenarios)
+- [9. Informe](#9-informe)
+- [10. Modelo `fcfe_fin`: bancos y aseguradoras](#10-modelo-fcfe_fin-bancos-y-aseguradoras)
+- [11. Modelo `fcff`: industriales](#11-modelo-fcff-industriales)
+- [12. Valor terminal y comprobaciones de consistencia](#12-valor-terminal-y-comprobaciones-de-consistencia)
+- [13. Modelo `fcfe`: industriales con mucha deuda](#13-modelo-fcfe-industriales-con-mucha-deuda)
+- [14. Ejemplo completo: Indra](#14-ejemplo-completo-indra)
+- [15. Parámetros del modelo](#15-parámetros-del-modelo)
+- [16. Fiabilidad, limitaciones y pendiente](#16-fiabilidad-limitaciones-y-pendiente)
+- [17. Mapa del código](#17-mapa-del-código)
+
+## Visión general
+
+El modelo es un **descuento de flujos de caja (DCF) con un horizonte de 10 años en tres tramos**: dos años
+con previsión de analistas, un tramo de crecimiento histórico hasta el año 5 y una bajada
+gradual hasta el crecimiento perpetuo en el año 10. Después, un valor terminal.
+
+Valor = Σ Flujo_k / (1 + r)^k + VT / (1 + r)^10, con k = 1..10
+
+| Paso | Qué hace | Sección |
 |---|---|---|
-| `gordon` | CF_N · (1 + g) / (r − g) | Bancos y aseguradoras |
-| `gordon_value_driver` | Beneficio_N · (1 + g) · (1 − g / RONIC) / (r − g) | Industriales (`[default]`) |
-| `vt_mult` | M × EBITDA_N (FCFF) o M × Net Income_N (FCFE) | — |
+| 1 | Descarga de Yahoo 4 ejercicios, cotización, beta y previsión de ventas; pasa todo a EUR | §1 |
+| 2 | Clasifica la empresa y elige el modelo de flujo y el método de valor terminal | §1 |
+| 3 | Calcula márgenes y ratios históricos (medianas) | §2 |
+| 4 | Proyecta las ventas 10 años y, con los ratios, los flujos | §3, §10, §11, §13 |
+| 5 | Calcula la tasa de descuento: rf de la moneda, beta, prima país y rating de la deuda | §4 |
+| 6 | Calcula el valor terminal, limitando la rentabilidad a perpetuidad | §12 |
+| 7 | Descuenta, resta la deuda y divide entre las acciones | §5, §6 |
+| 8 | Repite con otras tasas y crecimientos: sensibilidad y escenarios | §7, §8 |
+| 9 | Comprueba la coherencia y avisa de lo que no encaja | §12 |
 
-Detalle de los métodos de VT y de las comprobaciones de consistencia en §12.
+**Modelo por defecto según la empresa** (`config/company_types.toml`; se fuerza con `--model` y
+`--vt`):
 
-Código: `model/fcff_projection.py`, `valuation/fcff*.py`, `reports/fcff_markdown.py` (fcff);
-`model/fcff_cfo_*`, `valuation/fcff_cfo*.py`, `reports/fcff_cfo_markdown.py` (fcff_cfo);
-`model/fcfe_projection.py`, `valuation/fcfe.py`, `valuation/fcfe_result.py`,
-`reports/fcfe_markdown.py` (fcfe); `model/fcfe_fin_projection.py`, `valuation/fcfe_fin*.py`,
-`reports/fcfe_fin_markdown.py` (fcfe_fin). Los dos FCFF comparten `model/wacc.py`,
-`valuation/enterprise.py` (VE, puente, sensibilidad, escenarios) y
-`reports/enterprise_markdown.py`; los dos FCFE, `valuation/equity.py`. Común a todos:
-`model/revenue_projection.py` (ventas y Net Income), `model/cost_of_equity.py` (Ke y beta),
-`model/tax.py` (t efectivo), `model/cost_of_debt.py` y `model/synthetic_rating.py` (Kd),
-`model/discount_rate.py`, `model/terminal_methods.py` (VT), `model/checks.py` (avisos), `model/returns.py` (ROIC y ROE), `valuation/discounting.py`,
-`valuation/run.py`, `reports/format.py`.
+| Empresa | Modelo | Valor terminal | Tasa |
+|---|---|---|---|
+| Industrial (y todo lo que no encaja en otro tipo) | `fcff` | `gordon_value_driver` | WACC |
+| Banco o aseguradora | `fcfe_fin` | `gordon` | Ke |
+| Inmobiliaria | `fcff`, con aviso de modelo no adecuado | `gordon_value_driver` | WACC |
+
+**Los cuatro modelos de flujo:**
+
+| Modelo | Para | Flujo | Tasa | Sección |
+|---|---|---|---|---|
+| `fcff` | Industriales | EBIT·(1−t) + D&A − Capex − ΔNWC | WACC | §11 |
+| `fcff_cfo` | Industriales, como contraste | Net Income × (FCFF / Net Income histórico) | WACC | §2, §3 |
+| `fcfe` | Industriales con mucha deuda o deuda cambiante | FCFF − Int·(1−t) + ΔDeuda neta | Ke | §13 |
+| `fcfe_fin` | Bancos y aseguradoras | Net Income − g · fondos propios | Ke | §10 |
+
+**Los tres métodos de valor terminal**, combinables con cualquier modelo (§12):
+
+| VT | Fórmula |
+|---|---|
+| `gordon` | CF_N · (1 + g) / (r − g) |
+| `gordon_value_driver` | Beneficio_N · (1 + g) · (1 − g / RONIC) / (r − g) |
+| `vt_mult` | Múltiplo × EBITDA_N (FCFF) o × Net Income_N (FCFE) |
+
+**Principios:**
+
+- **No se inventan datos.** Cada cifra sale de Yahoo o de un fichero con valor, fuente y fecha.
+  Si falta una imprescindible, error; si se sustituye o se excluye algo, aviso.
+- **Medianas, no medias,** en los ratios que se proyectan: un año atípico no arrastra la
+  proyección.
+- **Prudencia a perpetuidad:** ninguna ventaja competitiva se mantiene entera para siempre
+  (límite del RONIC) y ninguna acción se descuenta por debajo del mercado de su país (suelo de
+  Ke).
+- **El usuario manda:** g, tasa, RONIC, múltiplo, beta y modelo se pueden fijar a mano, y el
+  informe lo dice.
 
 ## 1. Datos históricos
 
@@ -151,7 +203,9 @@ mismo se aplica a los ratios de §10, §11 y §13 y al ROIC / ROE de §12.
 - Net Income_i ≤ 0: c_i no tiene sentido económico, el año no entra en c̄.
 - El margen neto sí incluye años con pérdidas (un margen negativo es información válida).
 
-## 3. Proyección (horizonte 10 años)
+## 3. Proyección de ventas
+
+Horizonte de 10 años, común a los cuatro modelos.
 
 **Ventas:**
 
@@ -174,12 +228,12 @@ mismo se aplica a los ratios de §10, §11 y §13 y al ROIC / ROE de §12.
   de crecimiento alto, el Capex de los años +6..+N sigue siendo el de la fase de crecimiento y
   el flujo de esos años queda infravalorado; el VT con value driver no se ve afectado.
 
-**Flujos:**
+**Flujos de `fcff_cfo`:** Net Income_t = Ventas_t · m̄ y FCFF_t = Net Income_t · c̄. Los de los
+demás modelos están en §10, §11 y §13.
 
-- Net Income_t = Ventas_t · m̄
-- FCFF_t = Net Income_t · c̄
+## 4. Tasa de descuento
 
-## 4. WACC
+Los FCFF se descuentan al WACC; los FCFE, solo al coste de los fondos propios Ke.
 
 WACC = E/(D+E) · Ke + D/(D+E) · Kd · (1 − t)
 
@@ -268,7 +322,7 @@ cuatro modelos (en los FCFF, dentro del WACC); con tasa de descuento forzada no 
 - La tasa forzada debe ser positiva. El informe y el resumen del lote indican que está
   forzada, su fuente y fecha, y la tasa calculada.
 
-## 5. Descuento y valor terminal
+## 5. Descuento y valor de empresa
 
 - Descuento a final de año: FD_k = 1 / (1 + WACC)^k, con k entero = 1, 2, …, N (el +1 es el ejercicio en curso).
 - VA de los flujos = Σ FCFF_k · FD_k
@@ -283,6 +337,8 @@ Si el VE (o, en los FCFE, los fondos propios) sale negativo o nulo, la valoraci�
 el desglose: valor actual de los flujos proyectados y del VT. Sale de flujos o un VT
 negativos (márgenes, Capex o circulante que consumen más caja de la que se genera): el DCF
 no da un valor significativo con ese modelo. En fcff se sugiere probar fcff_cfo, y al revés.
+En los FCFF, si el VE es positivo pero menor que la deuda, el valor por acción sale negativo y
+se muestra así: el modelo indica que la deuda no queda cubierta.
 
 ## 6. Valor por acción
 
@@ -371,9 +427,7 @@ Sin escenarios, bajista y alcista quedan vacíos y el neutro es la valoración c
 tickers que fallan se incluyen con su error. CSV con separador `;`, decimal `,` y UTF-8 con
 BOM (Excel en español); números sin redondear, tasas y márgenes en decimal.
 
-## 10. Modelo FCFE_FIN (bancos y aseguradoras)
-
-Antes se llamaba `fcfe`; ese nombre es ahora el FCFE 1.2 para industriales (§13).
+## 10. Modelo `fcfe_fin`: bancos y aseguradoras
 
 En una financiera la deuda (depósitos, reservas técnicas) es la materia prima del negocio, no
 su financiación, y el CFO incluye la variación de préstamos y depósitos (SAN.MC: CFO 2025 de
@@ -401,7 +455,7 @@ VT sigue el método elegido (§12); por defecto, Gordon clásico.
 - `gordon`: VT = FCFE_N · (1 + g) / (Ke − g).
 - `gordon_value_driver`: VT = Net Income_N · (1 + g) · (1 − g / ROE) / (Ke − g), con ROE el
   histórico mediano (Net Income_i / FP_{i−1}), limitado (§12), o el forzado. Con ROE = Net Income_{N+1} / FP_N
-  coincide con la fórmula anterior de este modelo, Net Income_N · (1 + g) − g · FP_N.
+  equivale a Net Income_N · (1 + g) − g · FP_N.
 - `vt_mult`: VT = P/E × Net Income_N.
 - En todos, g < Ke y g < rf (error si no se cumple).
 - Fondos propios = Σ FCFE_k / (1 + Ke)^k + VT / (1 + Ke)^N (debe ser > 0).
@@ -426,7 +480,7 @@ desplaza Ke con `wacc_shift`).
 - Las betas de Yahoo de algunas financieras son muy bajas (CABK.MC 0,12; MAP.MC 0,29 el
   2026-11-19): conviene revisarlas con `[beta]` en `market_inputs.toml`.
 
-## 11. Modelo FCFF (desde el EBIT; por defecto en industriales)
+## 11. Modelo `fcff`: industriales
 
 Fórmula 1.1 de `docs/dcf_metodos.md`:
 
@@ -510,7 +564,7 @@ del último año proyectado (FCFF o FCFE).
 - `config/thresholds.toml` es opcional (`dcf --thresholds` usa otro); sin él, los valores de
   `src/dcf/defaults.py`. Claves desconocidas o valores no positivos → error.
 
-## 13. Modelo FCFE para industriales (fórmula 1.2)
+## 13. Modelo `fcfe`: industriales con mucha deuda
 
 Fórmula 1.2 de `docs/dcf_metodos.md`: FCFE = FCFF − Int · (1 − t) + ΔDeuda neta. Útil en
 empresas con mucha deuda o con una deuda que cambia mucho, donde el WACC con pesos constantes
@@ -540,3 +594,170 @@ en el flujo (intereses y variación de deuda neta).
 **Limitaciones:** el apalancamiento D/(D+E) es constante y a valor de mercado del momento; el
 Kd es el mismo para la deuda y para la caja; la caja inicial reduce la deuda neta y, con ella,
 los intereses.
+
+## 14. Ejemplo completo: Indra
+
+IDR.MC con el modelo por defecto (`fcff` + `gordon_value_driver`) y datos de Yahoo del
+2026-12-31. Importes en M€. Se reproduce con `dcf IDR.MC`; las cifras cambiarán con la fecha.
+
+**1. Ratios históricos (medianas de 2022-2025, §2 y §11).** Margen EBIT 8,62 %, D&A 2,24 %,
+Capex 1,87 % y circulante 18,82 % de las ventas; t = 29,35 %; ROIC = 20,68 %.
+
+**2. Ventas (§3).** Las publicadas de 2025 son 5.456,7 y coinciden con las de partida de los
+analistas, así que no hay ajuste.
+
+- 2026 y 2027, analistas: 6.951,0 (+27,39 %) y 7.867,8 (+13,19 %).
+- 2028-2030: mediana de {12,77; 11,51; 12,67; 27,39; 13,19} = **12,77 %** al año.
+- 2031-2035: bajada en línea recta: 10,71; 8,66; 6,61; 4,55 y **2,50 %** (= g).
+- Ventas de 2035: 15.506,3.
+
+**3. Flujo de 2035 (§11).**
+
+| | M€ |
+|---|---:|
+| EBIT = 15.506,3 × 8,62 % | 1.337,3 |
+| NOPAT = EBIT × (1 − 29,35 %) | 944,8 |
+| + D&A | 348,1 |
+| − Capex | 289,6 |
+| − ΔNWC | 71,2 |
+| **FCFF** | **932,0** |
+
+**4. Tasa (§4).**
+
+- β = 0,67 · 1,011 + 0,33 = 1,007 (Yahoo ajustada por Blume: no hay beta sectorial en el fichero).
+- Ke = 3,34 % + 1,007 · 4,23 % + 1,55 % = **9,15 %**, por encima del suelo (9,12 %).
+- Kd: cobertura mediana 8,56 veces → rating AAA → 3,34 % + 0,40 % = **3,74 %**. El histórico
+  medio (3,94 %) solo informa.
+- Pesos: E = 12.714,5 (79,11 %), D = 3.358,2 (20,89 %).
+- WACC = 79,11 % · 9,15 % + 20,89 % · 3,74 % · (1 − 29,35 %) = **7,79 %**.
+
+**5. Valor terminal (§12).** El ROIC supera al WACC en 12,89 puntos; la mitad son 6,4, más que el
+máximo de 5: RONIC = 7,79 % + 5 % = **12,79 %**.
+
+VT = 944,8 · 1,025 · (1 − 2,50 / 12,79) / (7,79 % − 2,50 %) = **14.729,9**
+
+**6. Del flujo a la acción (§5 y §6).**
+
+| | M€ |
+|---|---:|
+| Valor actual de los FCFF de 2026-2035 | 3.999,7 |
+| + Valor actual del VT = 14.729,9 × 0,4723 | 6.957,3 |
+| **Valor de empresa** (63,5 % es VT) | **10.957,0** |
+| − Deuda total | 3.358,2 |
+| + Caja | 978,1 |
+| − Minoritarios | 258,6 |
+| **Fondos propios** | **8.318,3** |
+| ÷ 175,66 millones de acciones | **47,35 €** |
+
+La cotización era 72,38 € (−34,6 %).
+
+**7. Cómo leerlo (§8 y §12).** El escenario alcista da 67,76 €. El bajista se excluye: su g
+implícito (0,82 %) queda a 1,18 puntos de su g (2,00 %). El informe avisa además de que el FCFF
+de 2025 fue negativo (−336,5) porque el circulante subió 776,8 M€ ese año, y de que el VT no
+encaja del todo con el flujo de 2035. Es una valoración orientativa, no una cifra firme.
+
+## 15. Parámetros del modelo
+
+**En el código** (`src/dcf/defaults.py`), con su motivo. Son criterios, no datos:
+
+| Constante | Valor | Efecto | Se cambia con |
+|---|---|---|---|
+| `HISTORICAL_YEARS` | 4 | Ejercicios históricos | — |
+| `DEFAULT_PROJECTION_YEARS` | 10 | Horizonte | `--set projection_years=` |
+| `ANALYST_ESTIMATE_YEARS` | 2 | Años con previsión de analistas | — |
+| `GROWTH_YEARS` | 5 | Años antes de la bajada hasta g | — |
+| `ANALYST_BASE_GAP` | 1 % | Aviso si las ventas de partida difieren | — |
+| `BLUME_WEIGHT` | 0,67 | Peso de la beta de regresión | — |
+| `KE_FLOOR_BETA` | 1 | Beta del suelo de Ke | — |
+| `RONIC_EXCESS_SHARE` | 50 % | Exceso de rentabilidad que perdura | `--set ronic=` |
+| `RONIC_MAX_EXCESS` | 5 puntos | Máximo de ese exceso | `--set ronic=` |
+| `SENSITIVITY_*_STEP` | 0,5 puntos | Pasos de la tabla (± 2 pasos) | — |
+| `CACHE_MAX_AGE_HOURS` | 24 | Horas que se reutiliza una descarga | `--cache-hours` |
+| `DOWNLOAD_PAUSE_SECONDS` | 10 | Pausa entre descargas | `--pause` |
+
+**En `config/settings.toml` y `config/thresholds.toml`:** g = 2,5 %; escenarios en modo `coste`
+con ± 1 punto de tasa y ∓ 0,5 puntos de g; umbrales de los avisos (§12).
+
+**En `config/data/market_inputs.toml`**, con fuente y fecha. Hay que actualizarlos: caducan.
+
+| Dato | Valor del repositorio | Fuente y fecha |
+|---|---|---|
+| rf del euro | 3,34 % | BCE, curva AAA a 10 años, 2026-12-29 |
+| rf del dólar | 5,07 % | FRED, DGS10, 2026-12-29 |
+| PRM de mercado maduro | 4,23 % | Damodaran, 2026-01-05 |
+| Prima país (España) | 1,55 % | Damodaran, 2026-01-05 |
+| Diferenciales por rating | 0,40 % (AAA) a 19 % (D) | Damodaran, enero de 2026 |
+| Kd para intereses no publicados | 4,45 % | rf del euro + diferencial BBB |
+
+## 16. Fiabilidad, limitaciones y pendiente
+
+### Qué resultados da
+
+IBEX 35 con datos del 2026-12-31 y los parámetros de §15: se valoran 32 de 35 empresas.
+
+| | Empresas | Mediana valor / cotización − 1 | Mediana de la diferencia absoluta | A menos de ± 25 % |
+|---|---:|---:|---:|---:|
+| Industriales (`fcff`) | 25 | −34,6 % | 46,4 % | 7 |
+| Bancos y aseguradoras (`fcfe_fin`) | 7 | −3,1 % | 15,5 % | 4 |
+
+- El peso mediano del valor terminal es del 60 %.
+- En 14 industriales se excluyen a la vez el escenario bajista y el alcista (§8): ahí el VT no
+  encaja con el flujo del último año y la valoración central es poco fiable.
+- La cotización no es «la verdad»: la diferencia mide discrepancia, no error. Pero diferencias
+  de más del 100 % (ACS, IAG, Sacyr) o valores negativos (Telefónica, ANE) señalan que el modelo no
+  describe bien esa empresa.
+
+**Conclusión:** es más coherente con el mercado en bancos y aseguradoras y en algunas industriales
+(Acerinox, Amadeus, Puig, Aena); en constructoras, concesiones, eléctricas, renovables, telecos e
+inmobiliarias úsalo solo como punto de partida.
+
+### Limitaciones conocidas
+
+| Limitación | Efecto | Dónde se ve |
+|---|---|---|
+| Capex, D&A y márgenes constantes sobre ventas los 10 años | Una empresa en expansión sigue invirtiendo como si creciera al ritmo inicial aunque su crecimiento baje a g: flujos demasiado bajos y VT que no encaja | Solaria: Capex del 187 % de las ventas hasta 2035 |
+| El crecimiento de los años +3..+5 es una mediana histórica | Extrapola años excepcionales, como la subida de tipos en la banca | BBVA: 16,8 % anual |
+| Valores negativos | En los FCFF, si la deuda supera al VE, el valor por acción sale negativo y se muestra; no se limita a 0 | Telefónica: −2,09 € |
+| Sin impuestos normales | Si ningún año tiene BAI positivo y tipo efectivo válido, no se valora | Cellnex, Colonial |
+| Datos incompletos de Yahoo | Si falta un dato obligatorio en un año, no se valora | Logista: Net Income de 2025 |
+| Beta de regresión de Yahoo | Sin betas sectoriales en el fichero, la beta depende de una regresión ruidosa; el suelo de Ke lo amortigua | Repsol, con beta negativa |
+| Tabla de rating de empresas grandes de EE. UU. | Kd bajo en las pequeñas; tampoco se suma prima país al Kd | Empresas medianas |
+| Sin asociadas, preferentes ni pensiones en el puente | Infravalora a quien tiene participaciones importantes | Holdings |
+| Último balance anual | No recoge deuda, caja ni acciones posteriores al cierre | Todas, a final de año |
+
+### Pendiente
+
+Por orden de efecto esperado:
+
+1. **Normalizar la reinversión:** que el Capex baje hacia el de mantenimiento en los años
+   +6..+10, a la vez que el crecimiento. Es una causa frecuente de los VT que no encajan.
+2. **Betas sectoriales** con fuente en `[sector_beta]`, en lugar de la de regresión.
+3. **Probabilidad de quiebra** en empresas muy endeudadas o con pérdidas, y un tratamiento de los
+   valores negativos.
+4. **Tipo impositivo de respaldo** (el legal del país, con fuente) cuando ningún año es válido.
+5. **Datos de los últimos 12 meses** en lugar del último ejercicio anual.
+6. **Modelo para inmobiliarias** (valor de los activos o FFO).
+7. **Activos fuera de la explotación** en el puente: asociadas, preferentes y pensiones.
+
+## 17. Mapa del código
+
+Bajo `src/dcf/`. `model/` y `valuation/` son funciones puras; la red y los ficheros están en
+`data/`.
+
+| Parte | Módulos |
+|---|---|
+| Datos de la empresa | `company.py`, `data/yahoo.py`, `data/download.py` (caché y pausas), `data/company_types.py` |
+| Datos de mercado y supuestos | `data/market_inputs.py`, `settings.py`, `defaults.py`, `model/assumptions.py` |
+| Ventas y ratios | `model/revenue_projection.py`, `model/tax.py`, `model/returns.py` (ROIC, ROE y límite del RONIC) |
+| Tasa | `model/cost_of_equity.py`, `model/cost_of_debt.py`, `model/synthetic_rating.py`, `model/wacc.py`, `model/discount_rate.py` |
+| VT y avisos | `model/terminal_methods.py`, `model/terminal_value.py`, `model/checks.py` |
+| `fcff` | `model/fcff_projection.py`, `valuation/fcff*.py`, `reports/fcff_markdown.py` |
+| `fcff_cfo` | `model/fcff_cfo_*.py`, `valuation/fcff_cfo*.py`, `reports/fcff_cfo_markdown.py` |
+| `fcfe` | `model/fcfe_projection.py`, `valuation/fcfe.py`, `valuation/fcfe_result.py`, `reports/fcfe_markdown.py` |
+| `fcfe_fin` | `model/fcfe_fin_projection.py`, `valuation/fcfe_fin*.py`, `reports/fcfe_fin_markdown.py` |
+| Común a los FCFF | `valuation/enterprise.py` (VE, puente, sensibilidad, escenarios), `reports/enterprise_markdown.py` |
+| Común a los FCFE | `valuation/equity.py` |
+| Orquestación | `valuation/run.py` (elige modelo y VT), `valuation/discounting.py`, `valuation/scenarios.py`, `cli.py` |
+| Informes | `reports/format.py`, `reports/markdown.py`, `reports/console.py`, `reports/summary.py` |
+
+Las decisiones de diseño, con su motivo y sus alternativas, están en `CLAUDE.md` §10.

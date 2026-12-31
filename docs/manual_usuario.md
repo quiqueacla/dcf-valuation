@@ -117,24 +117,25 @@ Debe mostrar la ayuda con las opciones `--model`, `--vt`, `--set`, etc.
 
 ## 3. Configuración inicial
 
-Antes de la primera valoración hay que dar dos supuestos de mercado que la aplicación **no
-descarga** y un crecimiento terminal.
+La aplicación **no descarga** los supuestos de mercado (rf, primas de riesgo, diferenciales de
+crédito) ni el crecimiento terminal: los lee de ficheros. El repositorio los trae rellenos, con su
+fuente y su fecha; revísalos y actualízalos antes de valorar.
 
 ### 3.1 Datos de mercado (obligatorio)
 
-Copia la plantilla y rellénala:
-
-```powershell
-Copy-Item config\data\market_inputs.example.toml config\data\market_inputs.toml
-```
-
-En `config/data/market_inputs.toml`, como mínimo:
+Están en `config/data/market_inputs.toml`; `market_inputs.example.toml`, en la misma carpeta, es
+la plantilla comentada para empezar de cero. Como mínimo hacen falta:
 
 ```toml
 [risk_free_rate]          # rentabilidad libre de riesgo, p. ej. Bund alemán a 10 años
 value = 0.027             # en decimal: 0.027 = 2,7 %
 source = "BCE, curva de tipos AAA a 10 años"
 date = 2026-11-20
+
+[risk_free_rate_by_currency."USD"]   # solo para empresas con cuentas en esa moneda
+value = 0.0507
+source = "Tesoro de EE. UU. a 10 años (FRED, DGS10)"
+date = 2026-12-29
 
 [market_risk_premium]     # prima de un mercado MADURO (p. ej. Damodaran, país Aaa)
 value = 0.0423
@@ -158,8 +159,9 @@ prima total de un país («Total Equity Risk Premium»): contarías su prima pa�
 
 Las cifras de este ejemplo son ilustrativas: pon las tuyas con su fuente y su fecha, que
 aparecerán en el informe. Sin la prima del país de una empresa, su valoración da error.
-El resto de secciones del fichero son opcionales (ver §7.2).
-Este fichero es tuyo: no se sube al repositorio.
+El resto de secciones son opcionales (§7.2); se recomienda `[synthetic_rating]`, la tabla de la
+que sale el coste de la deuda. Git sigue este fichero: si subes tus cambios, tus valores se
+publican con el repositorio.
 
 ### 3.2 Crecimiento terminal
 
@@ -184,7 +186,8 @@ dcf ITX.MC
 
 La aplicación:
 
-1. descarga los datos de Yahoo y los guarda en `data/cache/ITX.MC/<fecha UTC>/`;
+1. descarga los datos de Yahoo y los guarda en `data/cache/ITX.MC/<fecha UTC>/`, o reutiliza la
+   última descarga si tiene menos de 24 horas (§8.3);
 2. muestra el informe completo en la consola;
 3. lo guarda en `output/ITX.MC_<fecha UTC>.md`.
 
@@ -294,12 +297,13 @@ ninguno es adecuado (su valor está en los activos) y siempre se avisa.
 
 ### 6.2 Valor terminal (`--vt`)
 
-El valor terminal suele pesar entre el 70 % y el 90 % del valor, así que su método importa.
+El valor terminal suele pesar más de la mitad del valor (mediana del 60 % en el IBEX 35, metodología
+§16), así que su método importa.
 
 | Método | Idea | Necesita | Por defecto en |
 |---|---|---|---|
 | `gordon` | El último flujo crece a g para siempre | g | Bancos y aseguradoras |
-| `gordon_value_driver` | El beneficio crece a g, pero hay que reinvertir g / RONIC para conseguirlo | g y RONIC (el ROIC histórico si no lo indicas; ROE en FCFE) | Industriales |
+| `gordon_value_driver` | El beneficio crece a g, pero hay que reinvertir g / RONIC para conseguirlo | g y RONIC (el ROIC histórico limitado si no lo indicas; ROE en FCFE) | Industriales |
 | `vt_mult` | Múltiplo de salida sobre el último año | El múltiplo: EV/EBITDA en FCFF, P/E en FCFE (**no hay valor por defecto**) | — |
 
 - **RONIC** (rentabilidad de las nuevas inversiones): `--set ronic=10%` para todos los tickers,
@@ -470,8 +474,8 @@ en millones de EUR. Secciones:
 | Cabecera | Modelo, fechas de datos y de valoración, fuente, versión del código y supuestos | §9 |
 | 1. Información de la compañía | Nombre, sector, industria, tipo, moneda y tipo de cambio, balance y cotización; aviso si el modelo no es adecuado | §1 |
 | 2. Tasa de descuento | WACC (Ke, Kd, t, pesos) en los FCFF o solo Ke en los FCFE, con la beta usada y su origen; tasa forzada si la hay | §4 |
-| 3.1 Históricos | Tabla en cascada: ventas → EBIT → impuestos → NOPAT → flujo de caja (FCFF o FCFE) → capital invertido y ROIC (ROE en fcfe_fin), con medias | §2, §9, §11, §13, §10 |
-| 3.2 Proyecciones | Ventas (analistas o crecimiento medio), flujos de cada año, factor de descuento y valor actual | §3 |
+| 3.1 Históricos | Tabla en cascada: ventas → EBIT → impuestos → NOPAT → flujo de caja (FCFF o FCFE) → capital invertido y ROIC (ROE en fcfe_fin), con medianas | §2, §9, §11, §13, §10 |
+| 3.2 Proyecciones | Ventas (analistas, crecimiento mediano y bajada hasta g), flujos de cada año, factor de descuento y valor actual | §3 |
 | 4.1 Valor intrínseco | Del valor de empresa (o de los fondos propios) al valor por acción, peso del VT y diferencia con la cotización | §5, §6 |
 | Valor terminal | Método, fórmula, datos del año N, VT, g implícito y múltiplo implícito | §12 |
 | Comprobaciones de consistencia | Avisos sobre los históricos y el VT | §12 |
@@ -572,12 +576,27 @@ configurados, no que la valoración sea correcta.
 | Aviso de modelo (sección 1 y línea del resumen) | El modelo aplicado no es adecuado para el tipo de empresa, o no se ha podido clasificar |
 | Datos ausentes puestos a 0 (minoritarios, emisión o reembolso de deuda, existencias) | Yahoo no publica la fila; se toma 0 (metodología §1) |
 | Intereses estimados | Yahoo no publica los intereses; se estiman con `[default_cost_of_debt]` |
-| Años excluidos de alguna media | Años con pérdidas o un tipo impositivo sin sentido no entran en la media (§2) |
-| Estimación de analistas ausente | Se proyecta con el crecimiento histórico medio (§3) |
+| Años excluidos de alguna mediana | Años con pérdidas o un tipo impositivo sin sentido no entran en la mediana (§2); tampoco, en la cobertura de intereses, los años sin deuda o sin intereses (§4) |
+| Ventas tomadas de «Operating Revenue» | Yahoo no publica «Total Revenue» en algún año; se usa la otra fila en todos (§1) |
+| Los analistas parten de otras ventas | Su definición de ingresos no es la publicada: se aplica solo su crecimiento a las ventas publicadas (§3) |
+| Uso la descarga del… (consola) | Se reutiliza una descarga reciente, con su cotización; `--cache-hours 0` descarga de nuevo (§8.3) |
+| Estimación de analistas ausente | Se proyecta con el crecimiento histórico mediano (§3) |
 | Escenario no válido | En ese escenario g ≥ tasa o g ≥ rf; el resto de la valoración sigue (§8) |
 | Escenario excluido por g implícito | El VT del bajista o el alcista no encaja con su flujo del año N (g implícito a más de 1 punto de su g); se deja vacío (§8) |
 | Beta de respaldo | No hay beta sectorial para la industria: se usa la de Yahoo ajustada por Blume (§4) |
 | Ke por CAPM por debajo del suelo | Se descuenta al suelo rf + PRM + prima país (§4) |
+
+---
+
+### 9.4 Cuándo fiarse menos del resultado
+
+- Los escenarios bajista y alcista salen los dos vacíos: el VT no encaja con el último flujo.
+- El valor por acción es negativo, o el peso del VT supera el 100 % o es negativo.
+- El valor está a más del doble o a menos de la mitad de la cotización sin una razón que conozcas.
+- Es una constructora, concesionaria, eléctrica, renovable, teleco o inmobiliaria.
+
+En esos casos compara otro modelo (`--model`), fija tú el RONIC y mira la sensibilidad. Qué
+resultados da en el IBEX 35 y qué limitaciones tiene: metodología §16.
 
 ---
 
@@ -685,16 +704,18 @@ dcf TICKER --set modes=ventas,coste --set projection_years=7
 dcf TICKER --from-cache data\cache\TICKER\<fecha>   # sin red
 dcf TICKER --raw > informe.md                # Markdown sin formato
 dcf TICKER --no-extras                       # sin escenarios
+dcf TICKER --cache-hours 0                   # descargar de nuevo
+dcf -f lista.txt --download --pause 30       # solo descargar, poco a poco
 dcf --help                                   # ayuda
 ```
 
 | Fichero | Para qué |
 |---|---|
 | `config/settings.toml` | g, años de proyección, escenarios |
-| `config/data/market_inputs.toml` | rf, prima de riesgo, beta, Kd por defecto, tasa / múltiplo / RONIC por ticker |
+| `config/data/market_inputs.toml` | rf por moneda, primas de riesgo, beta, tabla de rating (Kd), tasa / múltiplo / RONIC por ticker |
 | `config/company_types.toml` | Tipo de empresa → modelo y valor terminal |
 | `config/thresholds.toml` | Umbrales de los avisos |
 | `config/tickers/*.txt`, `tickers.example.txt` | Listas de tickers |
 | `output/` | Informes y resúmenes |
 | `data/cache/` | Descargas de Yahoo |
-| [docs/metodologia.md](metodologia.md) | Fórmulas, supuestos y limitaciones |
+| [docs/metodologia.md](metodologia.md) | Método, fórmulas, ejemplo completo y limitaciones |

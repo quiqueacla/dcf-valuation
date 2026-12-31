@@ -1,9 +1,22 @@
 # dcf-valuation
 
-Valoración de empresas por flujos de caja descontados (FCFF descontado al WACC) con datos de
-Yahoo Finance, escenarios bajista / neutro / alcista e informe en Markdown.
+Valoración de empresas por flujos de caja descontados (DCF) con datos de Yahoo Finance,
+escenarios bajista / neutro / alcista, sensibilidad e informe en Markdown.
 
 > Herramienta educativa y analítica. Sus resultados no son recomendación de inversión.
+
+## Cómo funciona
+
+1. Descarga 4 ejercicios, cotización, beta y previsiones de ventas de Yahoo, y lo pasa a EUR.
+2. Elige el modelo según la empresa: **FCFF al WACC** en industriales; **flujo del accionista a
+   Ke** en bancos y aseguradoras.
+3. Proyecta 10 años: 2 con analistas, 3 al crecimiento mediano y 5 bajando hasta el terminal.
+4. Descuenta con CAPM + prima país y un coste de la deuda según la cobertura de intereses.
+5. Suma un valor terminal con la rentabilidad futura limitada y llega al valor por acción.
+6. Añade sensibilidad, escenarios y avisos de lo que no encaja.
+
+Fórmulas, ejemplo completo y limitaciones: [docs/metodologia.md](docs/metodologia.md). Es menos
+fiable en constructoras, concesiones, eléctricas, telecos e inmobiliarias (§16).
 
 ## Instalación
 
@@ -96,8 +109,9 @@ pip install -e ".[dev]"
 ## Configuración (antes de la primera valoración)
 
 1. Revisa `config/data/market_inputs.toml`: rentabilidad libre de riesgo, prima de riesgo de
-   mercado, primas de riesgo país y coste de la deuda por defecto, cada uno con su fuente y su
-   fecha. El repositorio trae los de enero de 2026; actualízalos antes de valorar.
+   mercado, primas de riesgo país y diferenciales de crédito por rating, cada uno con su fuente y su
+   fecha. El repositorio trae valores de 2026 (rf de diciembre; primas y diferenciales de enero);
+   actualízalos antes de valorar.
    `config/data/market_inputs.example.toml` es la plantilla comentada.
 2. Fija el crecimiento terminal en `config/settings.toml` (`terminal_growth`) o pásalo con
    `--set g=2%`. En el mismo fichero se eligen los modos de escenario (`ventas`, `coste`).
@@ -143,8 +157,8 @@ en `market_inputs.toml` (`[exit_multiple."TICKER"]`, `[ronic."TICKER"]`); el arg
 prevalece. Sin múltiplo, `vt_mult` da error; sin RONIC se usa el ROIC histórico limitado (ROE en
 FCFE).
 
-Cada informe incluye **comprobaciones de consistencia**: FCFF históricos negativos, último
-FCFF muy distinto de la media de los anteriores (posible sobrevaloración por un año puntual),
+Cada informe incluye **comprobaciones de consistencia**: flujos históricos negativos, último
+flujo muy distinto de la media de los anteriores (posible sobrevaloración por un año puntual),
 g implícito en el VT alejado del g supuesto y RONIC muy por encima de la tasa. Los umbrales
 están en `config/thresholds.toml` (otro fichero con `--thresholds`).
 

@@ -1,6 +1,5 @@
-# Plantilla de datos de mercado.
-# Copia este fichero a config/data/market_inputs.toml y rellena cada campo con
-# el dato real, su fuente y su fecha. Tasas en decimal: 0.03 = 3 %.
+# Datos de mercado de la valoración, cada uno con su fuente y su fecha: actualízalos.
+# Tasas en decimal: 0.03 = 3 %.
 # Mientras falten claves, la valoración falla con un error claro (no hay valores por defecto).
 
 [risk_free_rate]
@@ -17,7 +16,6 @@ date = 2026-12-29
 
 [market_risk_premium]
 # Prima de MERCADO MADURO (países Aaa). La prima de cada país va en [country_risk_premium].
-# Antes 0.0578 = prima total de España (4,23 % madura + 1,55 % España).
 value = 0.0423
 source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Equity Risk Premium de un país Aaa"
 date = 2026-01-05
