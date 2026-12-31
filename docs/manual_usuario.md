@@ -398,7 +398,8 @@ source = "RONIC ≈ WACC a largo plazo (supuesto prudente)"
 date = 2026-11-21
 ```
 
-Beta sectorial desapalancada (modo `bottom-up`), por clave de industria o de sector de
+El repositorio trae las betas de 123 industrias (Damodaran, EE. UU., enero de 2026; metodología §4).
+Para cambiar o añadir una (desapalancada; apalancada en bancos y aseguradoras), por clave de industria o de sector de
 Yahoo (se ven en la sección 1 del informe o en `meta.json` de la caché):
 
 ```toml

@@ -985,3 +985,629 @@ date = 2026-01-05
 value = 0.1166
 source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Country Risk Premium, rating Moody's NR"
 date = 2026-01-05
+
+# ---------------------------------------------------------------------------------------
+# Betas sectoriales de Damodaran (EE. UU., enero de 2026) por industria de Yahoo (industryKey).
+# Industriales: beta desapalancada corregida por caja (la del negocio); se reapalanca con el
+# D/E de cada empresa. Financieras: beta apalancada, que se usa tal cual.
+# La asociación Damodaran → Yahoo es criterio propio. Faltan a propósito las industrias con
+# menos de 10 empresas en Damodaran (petroleras integradas, ferrocarriles, papel…), las que no
+# tienen una equivalente clara y engineering-construction: su muestra son contratistas con poca
+# deuda (D/E 14 %) y las europeas llevan concesiones con mucha deuda de proyecto; reapalancada
+# daba betas de 2,3 (ANA.MC) y 2,9 (SCYR.MC). Todas usan la de Yahoo ajustada por Blume.
+# ---------------------------------------------------------------------------------------
+
+[sector_beta."advertising-agencies"]
+value = 1.01
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Advertising, beta desapalancada corregida por caja, 52 empresas"
+date = 2026-01-05
+
+[sector_beta."aerospace-defense"]
+value = 0.87
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Aerospace/Defense, beta desapalancada corregida por caja, 79 empresas"
+date = 2026-01-05
+
+[sector_beta."airlines"]
+value = 0.76
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Air Transport, beta desapalancada corregida por caja, 23 empresas"
+date = 2026-01-05
+
+[sector_beta."apparel-manufacturing"]
+value = 0.79
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Apparel, beta desapalancada corregida por caja, 35 empresas"
+date = 2026-01-05
+
+[sector_beta."luxury-goods"]
+value = 0.79
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Apparel, beta desapalancada corregida por caja, 35 empresas"
+date = 2026-01-05
+
+[sector_beta."textile-manufacturing"]
+value = 0.79
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Apparel, beta desapalancada corregida por caja, 35 empresas"
+date = 2026-01-05
+
+[sector_beta."auto-manufacturers"]
+value = 1.31
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Auto & Truck, beta desapalancada corregida por caja, 33 empresas"
+date = 2026-01-05
+
+[sector_beta."auto-parts"]
+value = 1.13
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Auto Parts, beta desapalancada corregida por caja, 35 empresas"
+date = 2026-01-05
+
+[sector_beta."beverages-brewers"]
+value = 0.63
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Beverage (Alcoholic), beta desapalancada corregida por caja, 14 empresas"
+date = 2026-01-05
+
+[sector_beta."beverages-wineries-distilleries"]
+value = 0.63
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Beverage (Alcoholic), beta desapalancada corregida por caja, 14 empresas"
+date = 2026-01-05
+
+[sector_beta."beverages-non-alcoholic"]
+value = 0.58
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Beverage (Soft), beta desapalancada corregida por caja, 27 empresas"
+date = 2026-01-05
+
+[sector_beta."broadcasting"]
+value = 0.32
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Broadcasting, beta desapalancada corregida por caja, 24 empresas"
+date = 2026-01-05
+
+[sector_beta."building-products-equipment"]
+value = 0.96
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Building Materials, beta desapalancada corregida por caja, 41 empresas"
+date = 2026-01-05
+
+[sector_beta."consulting-services"]
+value = 0.81
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Business & Consumer Services, beta desapalancada corregida por caja, 155 empresas"
+date = 2026-01-05
+
+[sector_beta."personal-services"]
+value = 0.81
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Business & Consumer Services, beta desapalancada corregida por caja, 155 empresas"
+date = 2026-01-05
+
+[sector_beta."security-protection-services"]
+value = 0.81
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Business & Consumer Services, beta desapalancada corregida por caja, 155 empresas"
+date = 2026-01-05
+
+[sector_beta."specialty-business-services"]
+value = 0.81
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Business & Consumer Services, beta desapalancada corregida por caja, 155 empresas"
+date = 2026-01-05
+
+[sector_beta."staffing-employment-services"]
+value = 0.81
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Business & Consumer Services, beta desapalancada corregida por caja, 155 empresas"
+date = 2026-01-05
+
+[sector_beta."chemicals"]
+value = 0.64
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Chemical (Basic), beta desapalancada corregida por caja, 29 empresas"
+date = 2026-01-05
+
+[sector_beta."agricultural-inputs"]
+value = 0.64
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Chemical (Basic), beta desapalancada corregida por caja, 29 empresas"
+date = 2026-01-05
+
+[sector_beta."specialty-chemicals"]
+value = 0.82
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Chemical (Specialty), beta desapalancada corregida por caja, 59 empresas"
+date = 2026-01-05
+
+[sector_beta."coking-coal"]
+value = 1.18
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Coal & Related Energy, beta desapalancada corregida por caja, 16 empresas"
+date = 2026-01-05
+
+[sector_beta."thermal-coal"]
+value = 1.18
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Coal & Related Energy, beta desapalancada corregida por caja, 16 empresas"
+date = 2026-01-05
+
+[sector_beta."information-technology-services"]
+value = 0.96
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Computer Services, beta desapalancada corregida por caja, 64 empresas"
+date = 2026-01-05
+
+[sector_beta."computer-hardware"]
+value = 1.32
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Computers/Peripherals, beta desapalancada corregida por caja, 36 empresas"
+date = 2026-01-05
+
+[sector_beta."building-materials"]
+value = 1.05
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Construction Supplies, beta desapalancada corregida por caja, 40 empresas"
+date = 2026-01-05
+
+[sector_beta."conglomerates"]
+value = 0.84
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Diversified, beta desapalancada corregida por caja, 20 empresas"
+date = 2026-01-05
+
+[sector_beta."biotechnology"]
+value = 1.08
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Drugs (Biotechnology), beta desapalancada corregida por caja, 496 empresas"
+date = 2026-01-05
+
+[sector_beta."drug-manufacturers-general"]
+value = 0.92
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Drugs (Pharmaceutical), beta desapalancada corregida por caja, 228 empresas"
+date = 2026-01-05
+
+[sector_beta."drug-manufacturers-specialty-generic"]
+value = 0.92
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Drugs (Pharmaceutical), beta desapalancada corregida por caja, 228 empresas"
+date = 2026-01-05
+
+[sector_beta."education-training-services"]
+value = 0.72
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Education, beta desapalancada corregida por caja, 32 empresas"
+date = 2026-01-05
+
+[sector_beta."electrical-equipment-parts"]
+value = 1.19
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Electrical Equipment, beta desapalancada corregida por caja, 112 empresas"
+date = 2026-01-05
+
+[sector_beta."electronic-components"]
+value = 0.94
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Electronics (General), beta desapalancada corregida por caja, 114 empresas"
+date = 2026-01-05
+
+[sector_beta."scientific-technical-instruments"]
+value = 0.94
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Electronics (General), beta desapalancada corregida por caja, 114 empresas"
+date = 2026-01-05
+
+[sector_beta."entertainment"]
+value = 0.76
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Entertainment, beta desapalancada corregida por caja, 92 empresas"
+date = 2026-01-05
+
+[sector_beta."waste-management"]
+value = 0.82
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Environmental & Waste Services, beta desapalancada corregida por caja, 53 empresas"
+date = 2026-01-05
+
+[sector_beta."pollution-treatment-controls"]
+value = 0.82
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Environmental & Waste Services, beta desapalancada corregida por caja, 53 empresas"
+date = 2026-01-05
+
+[sector_beta."farm-products"]
+value = 0.85
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Farming/Agriculture, beta desapalancada corregida por caja, 35 empresas"
+date = 2026-01-05
+
+[sector_beta."packaged-foods"]
+value = 0.47
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Food Processing, beta desapalancada corregida por caja, 78 empresas"
+date = 2026-01-05
+
+[sector_beta."confectioners"]
+value = 0.47
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Food Processing, beta desapalancada corregida por caja, 78 empresas"
+date = 2026-01-05
+
+[sector_beta."food-distribution"]
+value = 0.65
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Food Wholesalers, beta desapalancada corregida por caja, 13 empresas"
+date = 2026-01-05
+
+[sector_beta."furnishings-fixtures-appliances"]
+value = 0.65
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Furn/Home Furnishings, beta desapalancada corregida por caja, 27 empresas"
+date = 2026-01-05
+
+[sector_beta."utilities-renewable"]
+value = 0.47
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Green & Renewable Energy, beta desapalancada corregida por caja, 15 empresas"
+date = 2026-01-05
+
+[sector_beta."medical-devices"]
+value = 0.86
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Healthcare Products, beta desapalancada corregida por caja, 204 empresas"
+date = 2026-01-05
+
+[sector_beta."medical-instruments-supplies"]
+value = 0.86
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Healthcare Products, beta desapalancada corregida por caja, 204 empresas"
+date = 2026-01-05
+
+[sector_beta."healthcare-plans"]
+value = 0.74
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Healthcare Support Services, beta desapalancada corregida por caja, 104 empresas"
+date = 2026-01-05
+
+[sector_beta."medical-distribution"]
+value = 0.74
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Healthcare Support Services, beta desapalancada corregida por caja, 104 empresas"
+date = 2026-01-05
+
+[sector_beta."health-information-services"]
+value = 1.02
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Heathcare Information and Technology, beta desapalancada corregida por caja, 115 empresas"
+date = 2026-01-05
+
+[sector_beta."residential-construction"]
+value = 0.85
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Homebuilding, beta desapalancada corregida por caja, 30 empresas"
+date = 2026-01-05
+
+[sector_beta."medical-care-facilities"]
+value = 0.56
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Hospitals/Healthcare Facilities, beta desapalancada corregida por caja, 31 empresas"
+date = 2026-01-05
+
+[sector_beta."lodging"]
+value = 0.88
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Hotel/Gaming, beta desapalancada corregida por caja, 63 empresas"
+date = 2026-01-05
+
+[sector_beta."resorts-casinos"]
+value = 0.88
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Hotel/Gaming, beta desapalancada corregida por caja, 63 empresas"
+date = 2026-01-05
+
+[sector_beta."gambling"]
+value = 0.88
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Hotel/Gaming, beta desapalancada corregida por caja, 63 empresas"
+date = 2026-01-05
+
+[sector_beta."household-personal-products"]
+value = 0.74
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Household Products, beta desapalancada corregida por caja, 110 empresas"
+date = 2026-01-05
+
+[sector_beta."financial-data-stock-exchanges"]
+value = 0.76
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Information Services, beta desapalancada corregida por caja, 15 empresas"
+date = 2026-01-05
+
+[sector_beta."specialty-industrial-machinery"]
+value = 0.89
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Machinery, beta desapalancada corregida por caja, 105 empresas"
+date = 2026-01-05
+
+[sector_beta."farm-heavy-construction-machinery"]
+value = 0.89
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Machinery, beta desapalancada corregida por caja, 105 empresas"
+date = 2026-01-05
+
+[sector_beta."tools-accessories"]
+value = 0.89
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Machinery, beta desapalancada corregida por caja, 105 empresas"
+date = 2026-01-05
+
+[sector_beta."metal-fabrication"]
+value = 0.89
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Machinery, beta desapalancada corregida por caja, 105 empresas"
+date = 2026-01-05
+
+[sector_beta."other-industrial-metals-mining"]
+value = 1.01
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Metals & Mining, beta desapalancada corregida por caja, 73 empresas"
+date = 2026-01-05
+
+[sector_beta."copper"]
+value = 1.01
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Metals & Mining, beta desapalancada corregida por caja, 73 empresas"
+date = 2026-01-05
+
+[sector_beta."aluminum"]
+value = 1.01
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Metals & Mining, beta desapalancada corregida por caja, 73 empresas"
+date = 2026-01-05
+
+[sector_beta."oil-gas-e-p"]
+value = 0.58
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Oil/Gas (Production and Exploration), beta desapalancada corregida por caja, 142 empresas"
+date = 2026-01-05
+
+[sector_beta."oil-gas-midstream"]
+value = 0.47
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Oil/Gas Distribution, beta desapalancada corregida por caja, 23 empresas"
+date = 2026-01-05
+
+[sector_beta."oil-gas-equipment-services"]
+value = 0.79
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Oilfield Svcs/Equip., beta desapalancada corregida por caja, 97 empresas"
+date = 2026-01-05
+
+[sector_beta."oil-gas-drilling"]
+value = 0.79
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Oilfield Svcs/Equip., beta desapalancada corregida por caja, 97 empresas"
+date = 2026-01-05
+
+[sector_beta."business-equipment-supplies"]
+value = 1.04
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Office Equipment & Services, beta desapalancada corregida por caja, 14 empresas"
+date = 2026-01-05
+
+[sector_beta."packaging-containers"]
+value = 0.75
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Packaging & Container, beta desapalancada corregida por caja, 19 empresas"
+date = 2026-01-05
+
+[sector_beta."utilities-regulated-electric"]
+value = 0.31
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Power, beta desapalancada corregida por caja, 46 empresas"
+date = 2026-01-05
+
+[sector_beta."utilities-independent-power-producers"]
+value = 0.31
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Power, beta desapalancada corregida por caja, 46 empresas"
+date = 2026-01-05
+
+[sector_beta."gold"]
+value = 0.83
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Precious Metals, beta desapalancada corregida por caja, 56 empresas"
+date = 2026-01-05
+
+[sector_beta."silver"]
+value = 0.83
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Precious Metals, beta desapalancada corregida por caja, 56 empresas"
+date = 2026-01-05
+
+[sector_beta."other-precious-metals-mining"]
+value = 0.83
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Precious Metals, beta desapalancada corregida por caja, 56 empresas"
+date = 2026-01-05
+
+[sector_beta."publishing"]
+value = 0.51
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Publishing & Newspapers, beta desapalancada corregida por caja, 19 empresas"
+date = 2026-01-05
+
+[sector_beta."reit-diversified"]
+value = 0.40
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): R.E.I.T., beta desapalancada corregida por caja, 190 empresas"
+date = 2026-01-05
+
+[sector_beta."reit-healthcare-facilities"]
+value = 0.40
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): R.E.I.T., beta desapalancada corregida por caja, 190 empresas"
+date = 2026-01-05
+
+[sector_beta."reit-hotel-motel"]
+value = 0.40
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): R.E.I.T., beta desapalancada corregida por caja, 190 empresas"
+date = 2026-01-05
+
+[sector_beta."reit-industrial"]
+value = 0.40
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): R.E.I.T., beta desapalancada corregida por caja, 190 empresas"
+date = 2026-01-05
+
+[sector_beta."reit-office"]
+value = 0.40
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): R.E.I.T., beta desapalancada corregida por caja, 190 empresas"
+date = 2026-01-05
+
+[sector_beta."reit-residential"]
+value = 0.40
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): R.E.I.T., beta desapalancada corregida por caja, 190 empresas"
+date = 2026-01-05
+
+[sector_beta."reit-specialty"]
+value = 0.40
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): R.E.I.T., beta desapalancada corregida por caja, 190 empresas"
+date = 2026-01-05
+
+[sector_beta."real-estate-development"]
+value = 0.56
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Real Estate (Development), beta desapalancada corregida por caja, 14 empresas"
+date = 2026-01-05
+
+[sector_beta."real-estate-diversified"]
+value = 0.63
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Real Estate (General/Diversified), beta desapalancada corregida por caja, 12 empresas"
+date = 2026-01-05
+
+[sector_beta."real-estate-services"]
+value = 0.86
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Real Estate (Operations & Services), beta desapalancada corregida por caja, 54 empresas"
+date = 2026-01-05
+
+[sector_beta."leisure"]
+value = 0.74
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Recreation, beta desapalancada corregida por caja, 49 empresas"
+date = 2026-01-05
+
+[sector_beta."recreational-vehicles"]
+value = 0.74
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Recreation, beta desapalancada corregida por caja, 49 empresas"
+date = 2026-01-05
+
+[sector_beta."restaurants"]
+value = 0.78
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Restaurant/Dining, beta desapalancada corregida por caja, 64 empresas"
+date = 2026-01-05
+
+[sector_beta."auto-truck-dealerships"]
+value = 0.71
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Retail (Automotive), beta desapalancada corregida por caja, 34 empresas"
+date = 2026-01-05
+
+[sector_beta."home-improvement-retail"]
+value = 1.32
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Retail (Building Supply), beta desapalancada corregida por caja, 14 empresas"
+date = 2026-01-05
+
+[sector_beta."industrial-distribution"]
+value = 0.80
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Retail (Distributors), beta desapalancada corregida por caja, 62 empresas"
+date = 2026-01-05
+
+[sector_beta."electronics-computer-distribution"]
+value = 0.80
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Retail (Distributors), beta desapalancada corregida por caja, 62 empresas"
+date = 2026-01-05
+
+[sector_beta."department-stores"]
+value = 0.78
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Retail (General), beta desapalancada corregida por caja, 23 empresas"
+date = 2026-01-05
+
+[sector_beta."discount-stores"]
+value = 0.78
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Retail (General), beta desapalancada corregida por caja, 23 empresas"
+date = 2026-01-05
+
+[sector_beta."internet-retail"]
+value = 0.78
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Retail (General), beta desapalancada corregida por caja, 23 empresas"
+date = 2026-01-05
+
+[sector_beta."grocery-stores"]
+value = 0.85
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Retail (Grocery and Food), beta desapalancada corregida por caja, 15 empresas"
+date = 2026-01-05
+
+[sector_beta."reit-retail"]
+value = 0.44
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Retail (REITs), beta desapalancada corregida por caja, 26 empresas"
+date = 2026-01-05
+
+[sector_beta."specialty-retail"]
+value = 1.00
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Retail (Special Lines), beta desapalancada corregida por caja, 94 empresas"
+date = 2026-01-05
+
+[sector_beta."apparel-retail"]
+value = 1.00
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Retail (Special Lines), beta desapalancada corregida por caja, 94 empresas"
+date = 2026-01-05
+
+[sector_beta."semiconductors"]
+value = 1.50
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Semiconductor, beta desapalancada corregida por caja, 66 empresas"
+date = 2026-01-05
+
+[sector_beta."semiconductor-equipment-materials"]
+value = 1.39
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Semiconductor Equip, beta desapalancada corregida por caja, 31 empresas"
+date = 2026-01-05
+
+[sector_beta."footwear-accessories"]
+value = 1.00
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Shoe, beta desapalancada corregida por caja, 11 empresas"
+date = 2026-01-05
+
+[sector_beta."electronic-gaming-multimedia"]
+value = 1.02
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Software (Entertainment), beta desapalancada corregida por caja, 77 empresas"
+date = 2026-01-05
+
+[sector_beta."internet-content-information"]
+value = 1.59
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Software (Internet), beta desapalancada corregida por caja, 29 empresas"
+date = 2026-01-05
+
+[sector_beta."software-application"]
+value = 1.25
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Software (System & Application), beta desapalancada corregida por caja, 309 empresas"
+date = 2026-01-05
+
+[sector_beta."software-infrastructure"]
+value = 1.25
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Software (System & Application), beta desapalancada corregida por caja, 309 empresas"
+date = 2026-01-05
+
+[sector_beta."steel"]
+value = 0.94
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Steel, beta desapalancada corregida por caja, 19 empresas"
+date = 2026-01-05
+
+[sector_beta."communication-equipment"]
+value = 0.89
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Telecom. Equipment, beta desapalancada corregida por caja, 57 empresas"
+date = 2026-01-05
+
+[sector_beta."telecom-services"]
+value = 0.38
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Telecom. Services, beta desapalancada corregida por caja, 39 empresas"
+date = 2026-01-05
+
+[sector_beta."tobacco"]
+value = 0.69
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Tobacco, beta desapalancada corregida por caja, 10 empresas"
+date = 2026-01-05
+
+[sector_beta."airports-air-services"]
+value = 0.71
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Transportation, beta desapalancada corregida por caja, 19 empresas"
+date = 2026-01-05
+
+[sector_beta."integrated-freight-logistics"]
+value = 0.71
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Transportation, beta desapalancada corregida por caja, 19 empresas"
+date = 2026-01-05
+
+[sector_beta."trucking"]
+value = 0.87
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Trucking, beta desapalancada corregida por caja, 26 empresas"
+date = 2026-01-05
+
+[sector_beta."utilities-regulated-gas"]
+value = 0.15
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Utility (General), beta desapalancada corregida por caja, 14 empresas"
+date = 2026-01-05
+
+[sector_beta."utilities-diversified"]
+value = 0.15
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Utility (General), beta desapalancada corregida por caja, 14 empresas"
+date = 2026-01-05
+
+[sector_beta."utilities-regulated-water"]
+value = 0.28
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Utility (Water), beta desapalancada corregida por caja, 14 empresas"
+date = 2026-01-05
+
+[sector_beta."banks-diversified"]
+value = 0.76
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Bank (Money Center), beta apalancada, 15 empresas"
+date = 2026-01-05
+
+[sector_beta."banks-regional"]
+value = 0.40
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Banks (Regional), beta apalancada, 568 empresas"
+date = 2026-01-05
+
+[sector_beta."capital-markets"]
+value = 1.17
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Brokerage & Investment Banking, beta apalancada, 32 empresas"
+date = 2026-01-05
+
+[sector_beta."asset-management"]
+value = 0.66
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Investments & Asset Management, beta apalancada, 283 empresas"
+date = 2026-01-05
+
+[sector_beta."credit-services"]
+value = 0.97
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Financial Svcs. (Non-bank & Insurance), beta apalancada, 176 empresas"
+date = 2026-01-05
+
+[sector_beta."insurance-diversified"]
+value = 0.67
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Insurance (General), beta apalancada, 21 empresas"
+date = 2026-01-05
+
+[sector_beta."insurance-life"]
+value = 0.64
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Insurance (Life), beta apalancada, 20 empresas"
+date = 2026-01-05
+
+[sector_beta."insurance-property-casualty"]
+value = 0.48
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Insurance (Prop/Cas.), beta apalancada, 57 empresas"
+date = 2026-01-05

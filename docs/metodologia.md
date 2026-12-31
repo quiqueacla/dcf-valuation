@@ -288,7 +288,18 @@ otros tipos. Se aplica en los dos FCFF y en `fcfe`.
   diluidas) y t la mediana de los tipos efectivos. La beta sectorial (p. ej. las
   desapalancadas de Damodaran por industria) la introduce el usuario con fuente y fecha.
   En `fcfe_fin` se usa sin reapalancar: la deuda de un banco o una aseguradora es su materia
-  prima, y sus betas sectoriales ya se publican apalancadas.
+  prima. Por eso su beta en la tabla debe ser la apalancada.
+- **Tabla del repositorio:** 123 industrias de Yahoo con las betas de Damodaran (EE. UU., enero de
+  2026). Industriales: la desapalancada corregida por caja, que es la del negocio; financieras: la
+  apalancada. La asociación entre las industrias de Damodaran y las de Yahoo es criterio propio.
+  Usan Blume, a propósito, las industrias con menos de 10 empresas en Damodaran (petroleras
+  integradas, ferrocarriles, papel…), las que no tienen equivalente clara y las constructoras: su
+  muestra son contratistas con poca deuda (D/E 14 %), mientras que las europeas llevan concesiones
+  con deuda de proyecto, y reapalancada daba betas de 2,3 (ANA.MC) y 2,9 (SCYR.MC).
+- **Limitación:** son betas de EE. UU. aplicadas a cualquier país, y la fórmula de reapalancar supone
+  que la deuda no tiene riesgo: con D/E alto la beta sale muy alta (GRF.MC: 1,88 con D/E 1,37).
+  Donde β < 1 manda el suelo de Ke y la beta no cambia el valor: pasa en eléctricas, gas, telecos,
+  bancos y aseguradoras.
 - **Blume** (1971): la beta de regresión tiende a 1 con el tiempo; 0,67 · β + 0,33 es la
   beta ajustada que publica Bloomberg. Peso en `src/dcf/defaults.py` (`BLUME_WEIGHT`).
 - El informe muestra la beta publicada por Yahoo y la utilizada, con fuente, fecha, modo y,
@@ -524,7 +535,7 @@ Capex_N − D&A_N + ΔNWC_N = NOPAT_N · g / RONIC, es decir, FCFF_N = NOPAT_N �
 
 - **Motivo:** el Capex histórico corresponde al crecimiento histórico, no a g. En una empresa en
   expansión κ_t baja (Solaria: del 187 % al 43 %); en una que creció invirtiendo poco, sube
-  (Indra: del 1,9 % al 3,0 %).
+  (Indra: del 1,9 % al 2,9 %).
 - El RONIC es el de §12 (forzado o ROIC histórico limitado). Se recalcula κ_N con el g de cada
   escenario y de cada columna de la sensibilidad. Afecta también a `gordon` y a `vt_mult`.
 - Con `projection_years` ≤ 5 no hay convergencia.
@@ -639,44 +650,45 @@ analistas, así que no hay ajuste.
 | EBIT = 15.506,3 × 8,62 % | 1.337,3 |
 | NOPAT = EBIT × (1 − 29,35 %) | 944,8 |
 | + D&A | 348,1 |
-| − Capex | 461,6 |
+| − Capex | 455,4 |
 | − ΔNWC | 71,2 |
-| **FCFF** | **760,1** |
+| **FCFF** | **766,3** |
 
-El Capex pasa del 1,87 % de las ventas en 2030 al 2,98 % en 2035: el que hace que la reinversión
-(461,6 − 348,1 + 71,2 = 184,7) sea el 19,55 % del NOPAT, g / RONIC (paso 5).
+El Capex pasa del 1,87 % de las ventas en 2030 al 2,94 % en 2035: el que hace que la reinversión
+(455,4 − 348,1 + 71,2 = 178,5) sea el 18,90 % del NOPAT, g / RONIC (paso 5).
 
 **4. Tasa (§4).**
 
-- β = 0,67 · 1,011 + 0,33 = 1,007 (Yahoo ajustada por Blume: no hay beta sectorial en el fichero).
-- Ke = 3,34 % + 1,007 · 4,23 % + 1,55 % = **9,15 %**, por encima del suelo (9,12 %).
+- β = 0,96 · (1 + (1 − 29,35 %) · 3.358,2 / 12.714,5) = 1,139 (Damodaran, Computer Services,
+  reapalancada; la de Yahoo, 1,011, solo informa).
+- Ke = 3,34 % + 1,139 · 4,23 % + 1,55 % = **9,71 %**, por encima del suelo (9,12 %).
 - Kd: cobertura mediana 8,56 veces → rating AAA → 3,34 % + 0,40 % = **3,74 %**. El histórico
   medio (3,94 %) solo informa.
 - Pesos: E = 12.714,5 (79,11 %), D = 3.358,2 (20,89 %).
-- WACC = 79,11 % · 9,15 % + 20,89 % · 3,74 % · (1 − 29,35 %) = **7,79 %**.
+- WACC = 79,11 % · 9,71 % + 20,89 % · 3,74 % · (1 − 29,35 %) = **8,23 %**.
 
-**5. Valor terminal (§12).** El ROIC supera al WACC en 12,89 puntos; la mitad son 6,4, más que el
-máximo de 5: RONIC = 7,79 % + 5 % = **12,79 %**.
+**5. Valor terminal (§12).** El ROIC supera al WACC en 12,45 puntos; la mitad son 6,2, más que el
+máximo de 5: RONIC = 8,23 % + 5 % = **13,23 %**.
 
-VT = 944,8 · 1,025 · (1 − 2,50 / 12,79) / (7,79 % − 2,50 %) = **14.729,9**
+VT = 944,8 · 1,025 · (1 − 2,50 / 13,23) / (8,23 % − 2,50 %) = **13.706,5**
 
 **6. Del flujo a la acción (§5 y §6).**
 
 | | M€ |
 |---|---:|
-| Valor actual de los FCFF de 2026-2035 | 3.744,1 |
-| + Valor actual del VT = 14.729,9 × 0,4723 | 6.957,3 |
-| **Valor de empresa** (65,0 % es VT) | **10.701,4** |
+| Valor actual de los FCFF de 2026-2035 | 3.673,9 |
+| + Valor actual del VT = 13.706,5 × 0,4534 | 6.214,9 |
+| **Valor de empresa** (62,8 % es VT) | **9.888,8** |
 | − Deuda total | 3.358,2 |
 | + Caja | 978,1 |
 | − Minoritarios | 258,6 |
-| **Fondos propios** | **8.062,7** |
-| ÷ 175,66 millones de acciones | **45,90 €** |
+| **Fondos propios** | **7.250,1** |
+| ÷ 175,66 millones de acciones | **41,27 €** |
 
-La cotización era 72,38 € (−36,6 %).
+La cotización era 72,38 € (−43,0 %).
 
-**7. Cómo leerlo (§8 y §12).** El escenario bajista da 34,45 € y el alcista 65,96 €. El
-informe avisa de que el Capex final es un 60 % mayor que el histórico y de que el FCFF de 2025
+**7. Cómo leerlo (§8 y §12).** El escenario bajista da 31,38 € y el alcista 57,80 €. El
+informe avisa de que el Capex final es un 57 % mayor que el histórico y de que el FCFF de 2025
 fue negativo (−336,5) porque el circulante subió 776,8 M€ ese año. Es una valoración orientativa, no una cifra firme.
 
 ## 15. Parámetros del modelo
@@ -709,6 +721,7 @@ con ± 1 punto de tasa y ∓ 0,5 puntos de g; umbrales de los avisos (§12).
 | rf del euro | 3,34 % | BCE, curva AAA a 10 años, 2026-12-29 |
 | rf del dólar | 5,07 % | FRED, DGS10, 2026-12-29 |
 | PRM de mercado maduro | 4,23 % | Damodaran, 2026-01-05 |
+| Betas sectoriales | 123 industrias, de 0,15 a 1,59 | Damodaran, enero de 2026 |
 | Prima país (España) | 1,55 % | Damodaran, 2026-01-05 |
 | Diferenciales por rating | 0,40 % (AAA) a 19 % (D) | Damodaran, enero de 2026 |
 | Kd para intereses no publicados | 4,45 % | rf del euro + diferencial BBB |
@@ -721,14 +734,14 @@ IBEX 35 con datos del 2026-12-31 y los parámetros de §15: se valoran 32 de 35 
 
 | | Empresas | Mediana valor / cotización − 1 | Mediana de la diferencia absoluta | A menos de ± 25 % |
 |---|---:|---:|---:|---:|
-| Industriales (`fcff`) | 25 | −30,1 % | 46,3 % | 6 |
+| Industriales (`fcff`) | 25 | −30,2 % | 46,3 % | 6 |
 | Bancos y aseguradoras (`fcfe_fin`) | 7 | −3,1 % | 15,5 % | 4 |
 
 - El peso mediano del valor terminal es del 60 %.
-- En 13 industriales el Capex final se aleja más de un 50 % del histórico en alguna hipótesis: ahí
+- En 10 industriales el informe avisa de que el Capex final se aleja más de un 50 % del histórico: ahí
   el valor depende mucho de que la inversión cambie así.
 - La cotización no es «la verdad»: la diferencia mide discrepancia, no error. Pero diferencias
-  de más del 100 % (ACS, IAG, Sacyr) o valores negativos (Telefónica, ANE) señalan que el modelo no
+  de más del 100 % (ACS, IAG, Sacyr) o valores negativos (Telefónica, ANE, Grifols) señalan que el modelo no
   describe bien esa empresa.
 
 **Conclusión:** es más coherente con el mercado en bancos y aseguradoras y en algunas industriales
@@ -742,10 +755,11 @@ inmobiliarias úsalo solo como punto de partida.
 | Capex / ventas y márgenes constantes hasta el año +5 | Una empresa en expansión quema caja cinco años y casi todo su valor queda en el VT | Solaria: Capex del 187 % de las ventas hasta 2030; el VT pesa el 140 % del VE |
 | La inversión final depende del RONIC | Con un ROIC contable bajo, crecer a g exige mucho Capex; si el ROIC no supera a g, el VT es negativo | Telefónica (ROIC 1,9 %), Merlin (3,9 %) |
 | El crecimiento de los años +3..+5 es una mediana histórica | Extrapola años excepcionales, como la subida de tipos en la banca | BBVA: 16,8 % anual |
-| Valores negativos | En los FCFF, si la deuda supera al VE, el valor por acción sale negativo y se muestra; no se limita a 0 | Telefónica: −3,38 €; ANE: −6,06 € |
+| Valores negativos | En los FCFF, si la deuda supera al VE, el valor por acción sale negativo y se muestra; no se limita a 0 | Telefónica: −3,38 €; ANE: −6,06 €; Grifols: −1,49 € |
 | Sin impuestos normales | Si ningún año tiene BAI positivo y tipo efectivo válido, no se valora | Cellnex, Colonial |
 | Datos incompletos de Yahoo | Si falta un dato obligatorio en un año, no se valora | Logista: Net Income de 2025 |
-| Beta de regresión de Yahoo | Sin betas sectoriales en el fichero, la beta depende de una regresión ruidosa; el suelo de Ke lo amortigua | Repsol, con beta negativa |
+| Betas sectoriales de EE. UU. | No recogen las diferencias con Europa y se disparan al reapalancar con mucha deuda | Grifols: β 1,88 |
+| Beta de regresión de Yahoo donde no hay sectorial | La beta depende de una regresión ruidosa; el suelo de Ke lo amortigua | Constructoras; Repsol, con beta negativa |
 | Tabla de rating de empresas grandes de EE. UU. | Kd bajo en las pequeñas; tampoco se suma prima país al Kd | Empresas medianas |
 | Sin asociadas, preferentes ni pensiones en el puente | Infravalora a quien tiene participaciones importantes | Holdings |
 | Último balance anual | No recoge deuda, caja ni acciones posteriores al cierre | Todas, a final de año |
@@ -754,7 +768,7 @@ inmobiliarias úsalo solo como punto de partida.
 
 Por orden de efecto esperado:
 
-1. **Betas sectoriales** con fuente en `[sector_beta]`, en lugar de la de regresión.
+1. **Betas sectoriales europeas** y una beta para constructoras con concesiones.
 2. **Probabilidad de quiebra** en empresas muy endeudadas o con pérdidas, y un tratamiento de los
    valores negativos.
 3. **Tipo impositivo de respaldo** (el legal del país, con fuente) cuando ningún año es válido.

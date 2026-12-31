@@ -61,7 +61,9 @@
 # (p. ej. "industrials"); se ven en el informe y en data/cache/<TICKER>/<fecha>/meta.json.
 # Se reapalancan con el D/E de cada empresa. Sin beta sectorial se usa la de Yahoo ajustada
 # por Blume (0,67 · beta + 0,33).
-# https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html (Unlevered beta)
+# https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html
+# Industriales: «Unlevered beta corrected for cash». Financieras (fcfe_fin): «Beta», que no se
+# reapalanca.
 # [sector_beta."engineering-construction"]
 # value =
 # source = ""
