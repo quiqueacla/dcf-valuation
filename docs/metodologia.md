@@ -31,8 +31,8 @@ Código: `model/fcff_projection.py`, `valuation/fcff*.py`, `reports/fcff_markdow
 `valuation/enterprise.py` (VE, puente, sensibilidad, escenarios) y
 `reports/enterprise_markdown.py`; los dos FCFE, `valuation/equity.py`. Común a todos:
 `model/revenue_projection.py` (ventas y Net Income), `model/cost_of_equity.py` (Ke y beta),
-`model/tax.py` (t efectivo), `model/discount_rate.py`, `model/terminal_methods.py` (VT),
-`model/checks.py` (avisos), `model/returns.py` (ROIC y ROE), `valuation/discounting.py`,
+`model/tax.py` (t efectivo), `model/cost_of_debt.py` y `model/synthetic_rating.py` (Kd),
+`model/discount_rate.py`, `model/terminal_methods.py` (VT), `model/checks.py` (avisos), `model/returns.py` (ROIC y ROE), `valuation/discounting.py`,
 `valuation/run.py`, `reports/format.py`.
 
 ## 1. Datos históricos
@@ -178,7 +178,7 @@ WACC = E/(D+E) · Ke + D/(D+E) · Kd · (1 − t)
 | PRM | Prima de riesgo de mercado | `config/data/market_inputs.toml` |
 | β | Beta de la acción | Según `[beta].mode` de `market_inputs.toml` (ver abajo). Por defecto bottom-up: beta sectorial reapalancada o, sin ella, la de Yahoo ajustada por Blume |
 | Ke | máx(CAPM, suelo): CAPM = rf + β · PRM + CRP; suelo = rf + PRM + CRP (manda si β < 1) | PRM de mercado maduro; prima de riesgo país CRP en `[country_risk_premium."PAÍS"]` de `market_inputs.toml` (Damodaran) |
-| Kd | Media de los Kd_i = Intereses_i / Deuda total_i | Históricos. Se excluyen años con deuda 0. Años sin intereses publicados: Kd_i = `[default_cost_of_debt]` |
+| Kd | rf + diferencial del rating sintético (ver abajo) | rf de la moneda y tabla `[synthetic_rating]` de `market_inputs.toml` (Damodaran). Sin tabla: media de los Kd_i = Intereses_i / Deuda total_i |
 | t | **Mediana** de los t_i = Provisión_i / BAI_i válidos | Históricos (mismos criterios de exclusión que §2). La mediana evita que un año anómalo (SCYR.MC 2023: 91,6 %) distorsione el ahorro fiscal |
 | E | Cotización × acciones diluidas (valor de mercado) | Último dato |
 | D | Deuda financiera total (valor contable) | Último balance |
@@ -191,6 +191,20 @@ para las demás; si falta la de esa moneda, error. Los flujos crecen con la infl
 moneda, así que la tasa debe llevar la misma inflación. Convertirlos a EUR al cambio actual no
 la modifica: valor en EUR = valor en USD · cambio. La validación g < rf usa también esa rf: en
 monedas con tipos muy bajos (CHF, JPY) el g por defecto puede dar error y hay que bajarlo.
+
+**Kd por rating sintético.** Kd = rf + diferencial, con el diferencial del tramo de la tabla
+`[synthetic_rating]` que corresponde a la cobertura de intereses = mediana de EBIT_i /
+Intereses_i. Es lo que costaría endeudarse hoy: el Kd histórico refleja deuda emitida con
+otros tipos. Se aplica en los dos FCFF y en `fcfe`.
+
+- Se excluyen, con aviso, los años con deuda 0 o intereses 0. Si la empresa tiene deuda y no
+  queda ningún año, error. Con EBIT negativo se aplica el peor tramo.
+- En los años sin intereses publicados la cobertura usa los estimados con
+  `[default_cost_of_debt]` (§1), una sola tasa para todas las monedas.
+- El informe muestra también el Kd histórico medio (Intereses_i / Deuda total_i), que solo
+  informa si hay tabla.
+- **Limitaciones:** la tabla es la de Damodaran para empresas no financieras grandes de
+  EE. UU.; en las pequeñas subestima el diferencial. No se añade prima país al Kd.
 
 **Selección de la beta** (`[beta]` en `config/data/market_inputs.toml`, opcional):
 
@@ -494,7 +508,7 @@ encaja peor.
 **Supuestos de deuda:**
 
 - FCFF_t como en §11.
-- Kd = media de los Kd_i (§4); t = mediana de los tipos efectivos.
+- Kd = rf + diferencial del rating sintético (§4); t = mediana de los tipos efectivos.
 - D/(D+E) con D contable (deuda total) y E a mercado (cotización × acciones diluidas),
   constante: la deuda neta financia esa parte de la reinversión neta.
 - DN_0 = deuda total − caja del último balance.
@@ -513,4 +527,5 @@ fondos propios = valor descontado − minoritarios. No se suma caja ni se resta 
 en el flujo (intereses y variación de deuda neta).
 
 **Limitaciones:** el apalancamiento D/(D+E) es constante y a valor de mercado del momento; el
-Kd es el histórico medio; la caja inicial reduce la deuda neta y, con ella, los intereses.
+Kd es el mismo para la deuda y para la caja; la caja inicial reduce la deuda neta y, con ella,
+los intereses.

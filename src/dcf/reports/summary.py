@@ -14,7 +14,7 @@ import pandas as pd
 
 from dcf.company import Company, model_suitability_warning
 from dcf.model.cost_of_equity import CostOfEquityResult, MarketRate
-from dcf.reports.format import DISCLAIMER, eur, num, pct, table
+from dcf.reports.format import DISCLAIMER, cost_of_debt_note, eur, num, pct, table
 from dcf.valuation.fcfe_fin_result import FcfeFinValuationResult
 from dcf.valuation.fcfe_result import FcfeValuationResult
 from dcf.valuation.run import AnyValuationResult
@@ -136,9 +136,13 @@ def summary_row(company: Company, result: AnyValuationResult, growth_source: str
             equity = w.equity or CostOfEquityResult(
                 w.market_inputs, w.beta_choice, w.cost_of_equity
             )
-            kd = "sin deuda" if w.cost_of_debt is None else pct(w.cost_of_debt)
+            kd = (
+                "sin deuda"
+                if w.cost_of_debt is None
+                else f"{pct(w.cost_of_debt)}: {cost_of_debt_note(w.debt_cost)},"
+            )
             sources = _rate_sources(
-                equity, f"Kd {kd} y t {pct(w.tax_rate)} (medias históricas, {result.source})"
+                equity, f"Kd {kd} y t mediano {pct(w.tax_rate)} ({result.source})"
             )
             warnings += list(w.warnings)
         warnings += list(result.ratios.warnings)

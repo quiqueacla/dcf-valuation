@@ -35,6 +35,17 @@
 # source = ""
 # date = AAAA-MM-DD
 
+# RECOMENDADO. Tabla de rating sintético: Kd = rf + spread según la cobertura de intereses
+# (EBIT / intereses, mediana). Tramos de mayor a menor cobertura. Sin la sección, Kd es la
+# media histórica de intereses / deuda.
+# https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ratings.html
+# [synthetic_rating]
+# source = ""
+# date = AAAA-MM-DD
+# bands = [
+#     { min_coverage = , rating = "", spread = },
+# ]
+
 # OBLIGATORIO por país. Prima de riesgo país (la «Country Risk Premium» de Damodaran):
 # Ke = máx(rf + β · PRM + prima país, rf + PRM + prima país).
 # La clave es el país de la sede según Yahoo (info["country"], en inglés: "Spain",

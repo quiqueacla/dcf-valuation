@@ -1,0 +1,74 @@
+"""Rating sintético: de la cobertura de intereses al diferencial de crédito. Puro, sin I/O.
+
+La tabla la introduce el usuario en ``market_inputs.toml`` (``[synthetic_rating]``) con su
+fuente y fecha. Fórmulas en ``docs/metodologia.md`` §4. Diferenciales en decimal (0.01 = 1 %).
+"""
+
+from __future__ import annotations
+
+import math
+from dataclasses import dataclass
+from datetime import datetime
+from itertools import pairwise
+
+
+@dataclass(frozen=True, slots=True)
+class RatingBand:
+    """Un tramo de la tabla de rating sintético.
+
+    Attributes:
+        min_coverage: Cobertura de intereses (EBIT / intereses, en veces) desde la que se
+            aplica el tramo.
+        rating: Calificación crediticia equivalente (p. ej. "A3/A-").
+        spread: Diferencial de crédito sobre rf que exige el mercado a ese rating, por el
+            riesgo de impago, en decimal.
+    """
+
+    min_coverage: float
+    rating: str
+    spread: float
+
+
+@dataclass(frozen=True, slots=True)
+class SyntheticRatingTable:
+    """Tabla cobertura de intereses → rating → diferencial, con su origen.
+
+    Attributes:
+        bands: Tramos de mayor a menor cobertura; el último recoge también las coberturas
+            inferiores a su mínimo (la empresa no puede tener peor rating).
+        source: Fuente de la tabla.
+        date: Fecha de los datos, en UTC.
+    """
+
+    bands: tuple[RatingBand, ...]
+    source: str
+    date: datetime
+
+    # Exige tramos ordenados, con diferenciales finitos que suben al bajar la cobertura.
+    def __post_init__(self) -> None:
+        if not self.bands:
+            raise ValueError("La tabla de rating sintético no tiene tramos")
+        for b in self.bands:
+            if not (math.isfinite(b.min_coverage) and math.isfinite(b.spread) and b.spread >= 0):
+                raise ValueError(f"Tramo de rating {b.rating!r} no válido: {b}")
+        for high, low in pairwise(self.bands):
+            if low.min_coverage >= high.min_coverage or low.spread < high.spread:
+                raise ValueError(
+                    "Los tramos de rating deben ir de mayor a menor cobertura y con "
+                    f"diferencial creciente: revisa {high.rating!r} y {low.rating!r}"
+                )
+
+    # Primer tramo (de mejor a peor) cuyo mínimo alcanza la cobertura.
+    def band_for(self, coverage: float) -> RatingBand:
+        """Busca el tramo de una cobertura de intereses.
+
+        Args:
+            coverage: EBIT / intereses, en veces (negativa si hay pérdidas operativas).
+
+        Returns:
+            Tramo con su rating y diferencial.
+        """
+        for band in self.bands:
+            if coverage >= band.min_coverage:
+                return band
+        return self.bands[-1]

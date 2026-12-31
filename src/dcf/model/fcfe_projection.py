@@ -10,9 +10,9 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-import numpy as np
-
 from dcf.company import Company, ValuationModel, required
+from dcf.model.cost_of_debt import CostOfDebtResult, compute_cost_of_debt
+from dcf.model.cost_of_equity import MarketInputs
 from dcf.model.fcff_projection import FcffFlow, FcffRatios, project_fcff
 from dcf.model.revenue_projection import EstimateCase
 
@@ -24,17 +24,20 @@ class FcfeLeverage:
     """Supuestos de deuda del modelo FCFE.
 
     Attributes:
-        cost_of_debt: Kd medio histórico (intereses / deuda total), antes de impuestos.
+        cost_of_debt: Kd antes de impuestos (rf + diferencial del rating sintético o, sin
+            tabla de ratings, media histórica).
         debt_ratio: D / (D + E) con D contable y E de mercado: parte de la reinversión
             neta que se financia con deuda (apalancamiento constante).
         net_debt_0: Deuda neta al cierre del último ejercicio (deuda total − caja).
         tax_rate: Tipo impositivo (mediana) para el ahorro fiscal de los intereses.
+        debt_cost: Origen del Kd (cobertura, rating, diferencial e histórico).
     """
 
     cost_of_debt: float
     debt_ratio: float
     net_debt_0: float
     tax_rate: float
+    debt_cost: CostOfDebtResult | None = None
 
 
 @dataclass(frozen=True, slots=True)
@@ -83,13 +86,14 @@ class FcfeProjection:
     warnings: tuple[str, ...] = ()
 
 
-# Kd medio, D/(D+E) con E de mercado y deuda neta inicial.
-def leverage_inputs(company: Company, tax_rate: float) -> FcfeLeverage:
+# Kd, D/(D+E) con E de mercado y deuda neta inicial.
+def leverage_inputs(company: Company, tax_rate: float, market_inputs: MarketInputs) -> FcfeLeverage:
     """Calcula los supuestos de deuda del modelo FCFE.
 
     Args:
         company: Compañía con deuda e intereses históricos, balance y cotización.
         tax_rate: Tipo impositivo (mediana) en decimal.
+        market_inputs: rf y tabla de rating sintético para el Kd.
 
     Returns:
         Kd, D/(D+E), deuda neta inicial y t.
@@ -101,17 +105,14 @@ def leverage_inputs(company: Company, tax_rate: float) -> FcfeLeverage:
     balance = company.balance
     debt = required(balance.total_debt, "la deuda total", FCFE)
     cash = required(balance.cash, "la caja", FCFE)
-    kd_years = [
-        d.interest_expense / d.total_debt for d in company.debt_cost_data if d.total_debt > 0
-    ]
-    if debt > 0 and not kd_years:
-        raise ValueError("La empresa tiene deuda pero ningún ejercicio permite calcular Kd")
+    debt_cost = compute_cost_of_debt(company, market_inputs, debt)
     equity = balance.share_price * balance.diluted_shares
     return FcfeLeverage(
-        cost_of_debt=float(np.mean(kd_years)) if kd_years else 0.0,
+        cost_of_debt=0.0 if debt_cost.value is None else debt_cost.value,
         debt_ratio=debt / (debt + equity),
         net_debt_0=debt - cash,
         tax_rate=tax_rate,
+        debt_cost=debt_cost,
     )
 
 

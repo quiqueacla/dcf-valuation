@@ -25,11 +25,35 @@ date = 2026-01-05
 # OPCIONAL. Coste de la deuda antes de impuestos para estimar los intereses de los
 # ejercicios en que Yahoo no los publica: intereses = value × deuda total del año.
 # Si se omite la sección y faltan intereses, la carga falla con un error claro.
-# Kd = rf (3,42 %, [risk_free_rate]) + diferencial de default Baa2/BBB de Damodaran (1,11 %).
+# Kd = rf del euro (3,34 %, [risk_free_rate]) + diferencial Baa2/BBB de Damodaran (1,11 %).
+# Solo estima intereses HISTÓRICOS; el Kd de la valoración sale de [synthetic_rating].
 [default_cost_of_debt]
-value = 0.0453
-source = "rf AAA - Bonos BCE (3,42 %) + diferencial Baa2/BBB 1,11 % (Damodaran, ratings.html, datos de enero de 2026)"
+value = 0.0445
+source = "rf AAA - Bonos BCE (3,34 %) + diferencial Baa2/BBB 1,11 % (Damodaran, ratings.html, datos de enero de 2026)"
+date = 2026-12-29
+
+# Diferencial de crédito según la cobertura de intereses (EBIT / intereses, en veces):
+# Kd = rf + spread. Cada tramo vale desde su min_coverage hasta el del tramo anterior.
+[synthetic_rating]
+source = "Damodaran, ratings.html: Ratings, Interest Coverage Ratios and Default Spread, large non-financial service firms (enero de 2026)"
 date = 2026-01-05
+bands = [
+    { min_coverage = 8.5, rating = "Aaa/AAA", spread = 0.0040 },
+    { min_coverage = 6.5, rating = "Aa2/AA", spread = 0.0055 },
+    { min_coverage = 5.5, rating = "A1/A+", spread = 0.0070 },
+    { min_coverage = 4.25, rating = "A2/A", spread = 0.0078 },
+    { min_coverage = 3, rating = "A3/A-", spread = 0.0089 },
+    { min_coverage = 2.5, rating = "Baa2/BBB", spread = 0.0111 },
+    { min_coverage = 2.25, rating = "Ba1/BB+", spread = 0.0138 },
+    { min_coverage = 2, rating = "Ba2/BB", spread = 0.0184 },
+    { min_coverage = 1.75, rating = "B1/B+", spread = 0.0275 },
+    { min_coverage = 1.5, rating = "B2/B", spread = 0.0321 },
+    { min_coverage = 1.25, rating = "B3/B-", spread = 0.0509 },
+    { min_coverage = 0.8, rating = "Caa/CCC", spread = 0.0885 },
+    { min_coverage = 0.65, rating = "Ca2/CC", spread = 0.1261 },
+    { min_coverage = 0.2, rating = "C2/C", spread = 0.1600 },
+    { min_coverage = -100000, rating = "D2/D", spread = 0.1900 },
+]
 
 [beta."REP.MC"]
 mode = "fichero"

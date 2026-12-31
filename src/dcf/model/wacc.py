@@ -8,9 +8,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-import numpy as np
-
 from dcf.company import Company, ValuationModel, required
+from dcf.model.cost_of_debt import CostOfDebtResult, compute_cost_of_debt
 from dcf.model.cost_of_equity import (
     BetaChoice,
     CostOfEquityResult,
@@ -33,7 +32,8 @@ class WaccResult:
         beta_choice: Origen de la beta utilizada (modo, fuente, fecha y motivo).
         cost_of_equity: Coste de los fondos propios (Ke, CAPM).
         cost_of_debt_by_year: Kd de cada ejercicio con deuda (intereses / deuda total).
-        cost_of_debt: Kd medio, antes de impuestos. ``None`` si la empresa no tiene deuda.
+        cost_of_debt: Kd utilizado, antes de impuestos: rf + diferencial del rating sintético
+            o, sin tabla de ratings, media histórica. ``None`` si no hay deuda.
         tax_rate_by_year: Tipo efectivo de cada ejercicio válido.
         tax_rate: Mediana de los tipos efectivos, para el ahorro fiscal de la deuda.
         equity_value: Valor de mercado de los fondos propios (E).
@@ -44,6 +44,7 @@ class WaccResult:
         warnings: Avisos sobre años excluidos de alguna media.
         equity: Ke con su CAPM, suelo por riesgo país y avisos; ``None`` en resultados
             construidos sin él.
+        debt_cost: Origen del Kd (cobertura, rating, diferencial e histórico).
     """
 
     market_inputs: MarketInputs
@@ -61,6 +62,7 @@ class WaccResult:
     wacc: float
     warnings: tuple[str, ...]
     equity: CostOfEquityResult | None = None
+    debt_cost: CostOfDebtResult | None = None
 
 
 # WACC = We · Ke + Wd · Kd · (1 − t), validando pesos y tasas.
@@ -102,14 +104,14 @@ def weighted_average_cost_of_capital(
     return wacc
 
 
-# Calcula el WACC de la compañía: Ke por CAPM, Kd medio y t mediano, pesos E mercado / D contable.
+# Calcula el WACC de la compañía: Ke por CAPM, Kd y t mediano, pesos E mercado / D contable.
 def compute_wacc(company: Company, market_inputs: MarketInputs) -> WaccResult:
     """Calcula el WACC de la compañía y sus componentes.
 
     Args:
         company: Compañía con último balance (precio, acciones, deuda, beta) y datos
             históricos de deuda e impuestos.
-        market_inputs: rf, PRM y configuración de la beta, con su fuente.
+        market_inputs: rf, PRM, beta y tabla de rating sintético, con su fuente.
 
     Returns:
         WACC con todos sus componentes y avisos.
@@ -125,19 +127,12 @@ def compute_wacc(company: Company, market_inputs: MarketInputs) -> WaccResult:
     warnings.extend(taxes.warnings)
     tax_rate = taxes.median
 
-    kd_by_year: dict[int, float] = {}
-    for d in company.debt_cost_data:
-        if d.total_debt > 0:
-            kd_by_year[d.fiscal_year] = d.interest_expense / d.total_debt
-        else:
-            warnings.append(f"{d.fiscal_year} excluido del Kd medio: deuda total 0")
-
     balance = company.balance
     equity_value = balance.share_price * balance.diluted_shares
     debt_value = required(balance.total_debt, "la deuda total", ValuationModel.FCFF_CFO)
-    if debt_value > 0 and not kd_by_year:
-        raise ValueError("La empresa tiene deuda pero ningún ejercicio permite calcular Kd")
-    kd = float(np.mean(list(kd_by_year.values()))) if kd_by_year else None
+    debt_cost = compute_cost_of_debt(company, market_inputs, debt_value)
+    warnings.extend(debt_cost.warnings)
+    kd = debt_cost.value
 
     equity_cost = compute_cost_of_equity(company, market_inputs)
     choice, ke = equity_cost.beta_choice, equity_cost.cost_of_equity
@@ -153,7 +148,7 @@ def compute_wacc(company: Company, market_inputs: MarketInputs) -> WaccResult:
         beta=choice.value,
         beta_choice=choice,
         cost_of_equity=ke,
-        cost_of_debt_by_year=kd_by_year,
+        cost_of_debt_by_year=debt_cost.historical_by_year,
         cost_of_debt=kd,
         tax_rate_by_year=taxes.by_year,
         tax_rate=tax_rate,
@@ -164,4 +159,5 @@ def compute_wacc(company: Company, market_inputs: MarketInputs) -> WaccResult:
         wacc=wacc,
         warnings=tuple(warnings),
         equity=equity_cost,
+        debt_cost=debt_cost,
     )

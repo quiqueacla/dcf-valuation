@@ -97,7 +97,7 @@ def value_company(
     """
     options = terminal or TerminalOptions(company.info.terminal_method)
     ratios = compute_fcff_ratios(company)
-    leverage = leverage_inputs(company, ratios.tax_rate)
+    leverage = leverage_inputs(company, ratios.tax_rate, market_inputs)
     projection = project_fcfe(
         company,
         ratios,

@@ -15,6 +15,7 @@ from dcf.reports.format import (
     amount,
     checks_block,
     company_section,
+    cost_of_debt_note,
     cost_of_equity_rows,
     discount_rate_note,
     eur,
@@ -36,7 +37,10 @@ from dcf.valuation.fcfe_result import FcfeValuationResult
 def _cost_section(result: FcfeValuationResult, scale: float, unit: str) -> str:
     lev = result.leverage
     debt_rows = [
-        ["Kd medio histórico (antes de impuestos)", pct(lev.cost_of_debt)],
+        [
+            f"Kd antes de impuestos: {cost_of_debt_note(lev.debt_cost)}",
+            pct(lev.cost_of_debt),
+        ],
         ["t (mediana de los tipos efectivos)", pct(lev.tax_rate)],
         ["D / (D + E): parte de la reinversión financiada con deuda", pct(lev.debt_ratio)],
         [f"Deuda neta inicial = deuda total − caja ({unit})", amount(lev.net_debt_0, scale)],

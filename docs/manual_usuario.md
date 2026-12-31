@@ -362,6 +362,7 @@ Cada dato lleva `value`, `source` y `date`, que se muestran en el informe. Secci
 | `[beta]` y `[beta."TICKER"]` | No | Cómo se elige la beta (`mode`) y beta propia general o por ticker | §4 |
 | `[discount_rate."TICKER"]` | No | Fuerza el WACC o Ke de un ticker | §4 |
 | `[exit_multiple."TICKER"]` | No | Múltiplo de salida de un ticker (`vt_mult`) | §12 |
+| `[synthetic_rating]` | Recomendada | Tabla cobertura de intereses → rating → diferencial: Kd = rf + diferencial. Sin ella, Kd histórico | §4 |
 | `[ronic."TICKER"]` | No | RONIC / ROE de un ticker (`gordon_value_driver`) | §12 |
 
 **Beta** (`[beta]`, campo `mode`):

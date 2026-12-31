@@ -16,6 +16,7 @@ from enum import StrEnum
 
 from dcf.company import WORKING_CURRENCY, Company, ValuationModel
 from dcf.defaults import BLUME_WEIGHT, DEFAULT_BETA_MODE, KE_FLOOR_BETA
+from dcf.model.synthetic_rating import SyntheticRatingTable
 from dcf.model.tax import tax_rates
 
 
@@ -137,6 +138,9 @@ class MarketInputs:
         risk_free_rate_by_currency: rf de las monedas distintas del euro
             (``[risk_free_rate_by_currency."USD"]``): recoge la inflación y los tipos de
             la moneda en la que la empresa genera sus flujos. Claves en minúsculas.
+        synthetic_rating: Tabla que da el diferencial de crédito según la cobertura de
+            intereses (``[synthetic_rating]``): riesgo de impago que paga la deuda sobre
+            rf. ``None`` = Kd histórico (intereses / deuda).
     """
 
     risk_free_rate: MarketRate
@@ -150,6 +154,7 @@ class MarketInputs:
     sector_beta_by_key: Mapping[str, MarketRate] = field(default_factory=dict)
     country_risk_premium_by_country: Mapping[str, MarketRate] = field(default_factory=dict)
     risk_free_rate_by_currency: Mapping[str, MarketRate] = field(default_factory=dict)
+    synthetic_rating: SyntheticRatingTable | None = None
 
     # Datos de mercado con la rf de la moneda de los flujos; error si falta esa moneda.
     def for_currency(self, currency: str) -> MarketInputs:

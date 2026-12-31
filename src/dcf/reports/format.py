@@ -18,6 +18,7 @@ import pandas as pd
 from dcf.company import Company, model_suitability_warning
 from dcf.defaults import GROWTH_YEARS
 from dcf.model.assumptions import Assumptions
+from dcf.model.cost_of_debt import CostOfDebtResult
 from dcf.model.cost_of_equity import CostOfEquityResult
 from dcf.model.discount_rate import DiscountRateChoice
 from dcf.model.returns import HistoricalReturn
@@ -298,6 +299,25 @@ def cost_of_equity_rows(equity: CostOfEquityResult) -> list[list[str]]:
         ],
     ]
     return rows
+
+
+# Origen del Kd: rating sintético con su cobertura y diferencial, o media histórica.
+def cost_of_debt_note(debt_cost: CostOfDebtResult | None) -> str:
+    """Describe en una línea de dónde sale el Kd utilizado.
+
+    Args:
+        debt_cost: Kd con su origen (``None`` en resultados construidos sin él).
+
+    Returns:
+        Texto breve, p. ej. "rf + 0,89 % (rating sintético A3/A-, cobertura 3,50x)".
+    """
+    if debt_cost is None or debt_cost.band is None or debt_cost.coverage is None:
+        return "media histórica de intereses / deuda"
+    band = debt_cost.band
+    return (
+        f"rf + {pct(band.spread)} (rating sintético {band.rating}, cobertura "
+        f"EBIT / intereses mediana {num(debt_cost.coverage, 2)}x)"
+    )
 
 
 # Nota de la tasa forzada: valor usado, fuente y tasa calculada (cadena vacía si no está forzada).

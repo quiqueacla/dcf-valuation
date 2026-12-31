@@ -9,6 +9,7 @@ from typing import Any
 
 from dcf.company import WORKING_CURRENCY
 from dcf.model.cost_of_equity import BetaMode, BetaSettings, MarketInputs, MarketRate
+from dcf.model.synthetic_rating import RatingBand, SyntheticRatingTable
 
 DEFAULT_MARKET_INPUTS_PATH = Path("config/data/market_inputs.toml")
 """Ubicación por defecto (relativa a la raíz del repo). Plantilla en ``*.example.toml``."""
@@ -124,6 +125,36 @@ def _parse_currency_rates(data: dict[str, Any], path: Path) -> dict[str, MarketR
     return rates
 
 
+# Sección [synthetic_rating]: source, date y bands = [{min_coverage, rating, spread}, ...].
+def _parse_synthetic_rating(data: dict[str, Any], path: Path) -> SyntheticRatingTable | None:
+    if "synthetic_rating" not in data:
+        return None
+    label = "synthetic_rating"
+    raw: dict[str, Any] = data[label]
+    unknown = sorted(set(raw) - {"source", "date", "bands"})
+    if unknown:
+        raise ValueError(f"{path}: claves desconocidas {unknown} en [{label}]")
+    rows = raw.get("bands")
+    if not isinstance(rows, list):
+        raise ValueError(f"{path}: falta la lista bands en [{label}]")
+    bands: list[RatingBand] = []
+    for row in rows:
+        if not isinstance(row, dict) or set(row) != {"min_coverage", "rating", "spread"}:
+            raise ValueError(
+                f"{path}: cada tramo de [{label}].bands lleva min_coverage, rating y spread: {row}"
+            )
+        origin = {"source": raw.get("source"), "date": raw.get("date")}
+        coverage = _parse_rate({label: {"value": row["min_coverage"], **origin}}, label, path)
+        spread = _parse_rate({label: {"value": row["spread"], **origin}}, label, path)
+        bands.append(RatingBand(coverage.value, str(row["rating"]), spread.value))
+    if not bands:
+        raise ValueError(f"{path}: [{label}].bands está vacía")
+    try:
+        return SyntheticRatingTable(tuple(bands), spread.source, spread.date)
+    except ValueError as error:
+        raise ValueError(f"{path}: [{label}]: {error}") from error
+
+
 # Lee el fichero TOML de datos de mercado y devuelve MarketInputs validado.
 def load_market_inputs(path: Path = DEFAULT_MARKET_INPUTS_PATH) -> MarketInputs:
     """Carga rf, PRM y, si están, Kd por defecto y configuración de beta.
@@ -167,4 +198,5 @@ def load_market_inputs(path: Path = DEFAULT_MARKET_INPUTS_PATH) -> MarketInputs:
         sector_beta_by_key=_parse_named_rates(data, path, "sector_beta"),
         country_risk_premium_by_country=_parse_named_rates(data, path, "country_risk_premium"),
         risk_free_rate_by_currency=_parse_currency_rates(data, path),
+        synthetic_rating=_parse_synthetic_rating(data, path),
     )

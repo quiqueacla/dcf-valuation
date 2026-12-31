@@ -11,6 +11,7 @@ from dcf.reports.format import (
     TERMINAL_LABEL,
     amount,
     checks_block,
+    cost_of_debt_note,
     cost_of_equity_rows,
     discount_rate_note,
     eur,
@@ -63,10 +64,10 @@ def wacc_section(company: Company, result: AnyFcffResult, scale: float, unit: st
     ]
     kd_rows.append(
         [
-            "**Kd medio · t mediano**",
+            "**Kd histórico medio · t mediano**",
             "",
             "",
-            f"**{pct(w.cost_of_debt)}**",
+            f"**{pct(w.cost_of_debt if w.debt_cost is None else w.debt_cost.historical)}**",
             "",
             "",
             f"**{pct(w.tax_rate)}**",
@@ -81,6 +82,7 @@ def wacc_section(company: Company, result: AnyFcffResult, scale: float, unit: st
         ],
         [f"Deuda D (contable, {unit})", amount(w.debt_value, scale), pct(w.debt_weight)],
         ["Coste del capital Ke", pct(w.cost_of_equity), ""],
+        ["Coste de la deuda Kd (antes de impuestos)", pct(w.cost_of_debt), ""],
         ["Coste de la deuda después de impuestos Kd · (1 − t)", pct(after_tax), ""],
         ["**WACC = We · Ke + Wd · Kd · (1 − t)**", f"**{pct(w.wacc)}**", ""],
     ]
@@ -100,6 +102,11 @@ def wacc_section(company: Company, result: AnyFcffResult, scale: float, unit: st
         + table(["Componente", "Valor", "Fuente"], cost_of_equity_rows(ke))
         + "\n\n### 2.2 Coste de la deuda (Kd) y tipo impositivo (t)\n\n"
         + table(kd_headers, kd_rows)
+        + (
+            ""
+            if w.cost_of_debt is None
+            else f"\nKd utilizado: **{pct(w.cost_of_debt)}** = {cost_of_debt_note(w.debt_cost)}.\n"
+        )
         + "\n\n### 2.3 WACC\n\n"
         + table(["Componente", "Importe / tasa", "Peso"], wacc_rows)
         + "\n"

@@ -201,7 +201,7 @@ def test_informe(industrial: Company, market_inputs: MarketInputs) -> None:
     assert "NOPAT = EBIT × (1 − 25,00 %)" in md
     assert "**134,2**" in md and "**147,6**" in md
     assert f"**Valor intrínseco por acción** | **{eur(r.value_per_share)}**" in md
-    assert "Kd medio · t mediano" in md
+    assert "Kd histórico medio · t mediano" in md
 
 
 def test_resumen(industrial: Company, market_inputs: MarketInputs) -> None:
