@@ -77,6 +77,8 @@ class FcffCfoValuationResult:
             múltiplo implícito, RONIC); ``None`` solo en resultados construidos a mano.
         checks: Comprobaciones de consistencia: flujos históricos negativos, último año
             atípico y avisos del valor terminal.
+        default_probability: Probabilidad de impago a 10 años (0-1) ya aplicada a
+            ``value_per_share``; ``None`` = sin ajuste. ``equity_value`` va sin ajustar.
     """
 
     ticker: str
@@ -101,6 +103,7 @@ class FcffCfoValuationResult:
     warnings: tuple[str, ...] = ()
     terminal: TerminalValueResult | None = None
     checks: tuple[str, ...] = ()
+    default_probability: float | None = None
 
     # Valida fechas con zona, g < tasa de descuento y g < rf, horizonte coherente y VE positivo.
     def __post_init__(self) -> None:

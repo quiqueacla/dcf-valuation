@@ -14,6 +14,7 @@ from dcf.company import Company
 from dcf.model.assumptions import Assumptions
 from dcf.model.checks import historical_flow_warnings
 from dcf.model.cost_of_equity import MarketInputs, MarketRate
+from dcf.model.default_risk import default_probability, expected_equity
 from dcf.model.discount_rate import rate_warnings
 from dcf.model.fcfe_projection import (
     FcfeProjection,
@@ -127,6 +128,7 @@ def value_company(
     minority = company.balance.minority_interest
     shares = company.balance.diluted_shares
     equity = d.total - minority
+    default = default_probability(leverage.debt_cost, company.balance.total_debt)
     require_positive_value(
         "Fondos propios", equity, sum(d.present_values), d.terminal_value_present, "FCFE"
     )
@@ -134,7 +136,7 @@ def value_company(
     def value_for(r: float, growth: float) -> float:
         growth_flows, _, growth_fn = flows_for(EstimateCase.AVERAGE, growth)
         total = discount_equity(growth_flows, r, growth, growth_fn).total
-        return value_per_share(total - minority, shares)
+        return value_per_share(expected_equity(total - minority, default), shares)
 
     def flows_for(
         case: EstimateCase, growth: float
@@ -171,7 +173,7 @@ def value_company(
         present_value_total=d.total,
         minority_interest=minority,
         equity_value=equity,
-        value_per_share=value_per_share(equity, shares),
+        value_per_share=value_per_share(expected_equity(equity, default), shares),
         sensitivity=sensitivity_grid(value_for, ke, g, rf),
         scenarios=(
             compute_equity_scenarios(
@@ -182,6 +184,7 @@ def value_company(
                 scenario_config,
                 minority,
                 options.thresholds.scenario_growth_gap,
+                default,
             )
             if scenario_config is not None
             else ()
@@ -196,4 +199,5 @@ def value_company(
         ),
         terminal=tv,
         checks=checks + tv.warnings,
+        default_probability=default,
     )

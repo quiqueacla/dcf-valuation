@@ -32,25 +32,28 @@ date = 2026-12-29
 
 # Diferencial de crédito según la cobertura de intereses (EBIT / intereses, en veces):
 # Kd = rf + spread. Cada tramo vale desde su min_coverage hasta el del tramo anterior.
+# default_probability: probabilidad acumulada de impago a 10 años, de Altman (1971-2007), tabla 5 de
+# Damodaran, "Valuing Distressed and Declining Companies" (2009). BB+ no está en ella: punto medio
+# entre BBB y BB, como hace Damodaran con BBB−. D tampoco: la de C−, la peor de la tabla.
 [synthetic_rating]
-source = "Damodaran, ratings.html: Ratings, Interest Coverage Ratios and Default Spread, large non-financial service firms (enero de 2026)"
+source = "Damodaran, ratings.html: Ratings, Interest Coverage Ratios and Default Spread, large non-financial service firms (enero de 2026); impagos: Altman (2007), en Damodaran, NewDistress.pdf, tabla 5"
 date = 2026-01-05
 bands = [
-    { min_coverage = 8.5, rating = "Aaa/AAA", spread = 0.0040 },
-    { min_coverage = 6.5, rating = "Aa2/AA", spread = 0.0055 },
-    { min_coverage = 5.5, rating = "A1/A+", spread = 0.0070 },
-    { min_coverage = 4.25, rating = "A2/A", spread = 0.0078 },
-    { min_coverage = 3, rating = "A3/A-", spread = 0.0089 },
-    { min_coverage = 2.5, rating = "Baa2/BBB", spread = 0.0111 },
-    { min_coverage = 2.25, rating = "Ba1/BB+", spread = 0.0138 },
-    { min_coverage = 2, rating = "Ba2/BB", spread = 0.0184 },
-    { min_coverage = 1.75, rating = "B1/B+", spread = 0.0275 },
-    { min_coverage = 1.5, rating = "B2/B", spread = 0.0321 },
-    { min_coverage = 1.25, rating = "B3/B-", spread = 0.0509 },
-    { min_coverage = 0.8, rating = "Caa/CCC", spread = 0.0885 },
-    { min_coverage = 0.65, rating = "Ca2/CC", spread = 0.1261 },
-    { min_coverage = 0.2, rating = "C2/C", spread = 0.1600 },
-    { min_coverage = -100000, rating = "D2/D", spread = 0.1900 },
+    { min_coverage = 8.5, rating = "Aaa/AAA", spread = 0.0040, default_probability = 0.0007 },
+    { min_coverage = 6.5, rating = "Aa2/AA", spread = 0.0055, default_probability = 0.0051 },
+    { min_coverage = 5.5, rating = "A1/A+", spread = 0.0070, default_probability = 0.0057 },
+    { min_coverage = 4.25, rating = "A2/A", spread = 0.0078, default_probability = 0.0066 },
+    { min_coverage = 3, rating = "A3/A-", spread = 0.0089, default_probability = 0.0500 },
+    { min_coverage = 2.5, rating = "Baa2/BBB", spread = 0.0111, default_probability = 0.0754 },
+    { min_coverage = 2.25, rating = "Ba1/BB+", spread = 0.0138, default_probability = 0.1358 },
+    { min_coverage = 2, rating = "Ba2/BB", spread = 0.0184, default_probability = 0.1963 },
+    { min_coverage = 1.75, rating = "B1/B+", spread = 0.0275, default_probability = 0.2825 },
+    { min_coverage = 1.5, rating = "B2/B", spread = 0.0321, default_probability = 0.3680 },
+    { min_coverage = 1.25, rating = "B3/B-", spread = 0.0509, default_probability = 0.4212 },
+    { min_coverage = 0.8, rating = "Caa/CCC", spread = 0.0885, default_probability = 0.5902 },
+    { min_coverage = 0.65, rating = "Ca2/CC", spread = 0.1261, default_probability = 0.6660 },
+    { min_coverage = 0.2, rating = "C2/C", spread = 0.1600, default_probability = 0.8103 },
+    { min_coverage = -100000, rating = "D2/D", spread = 0.1900, default_probability = 0.8716 },
 ]
 
 # Respaldo: solo se usa si no hay beta sectorial y la de Yahoo falta o es negativa (−0,181 en noviembre de 2026).

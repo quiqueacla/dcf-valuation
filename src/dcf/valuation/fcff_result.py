@@ -65,6 +65,8 @@ class FcffValuationResult:
         terminal: Valor terminal con su método, entradas y chequeos.
         checks: Comprobaciones de consistencia (FCFF históricos negativos, último año
             atípico y avisos del valor terminal).
+        default_probability: Probabilidad de impago a 10 años (0-1) ya aplicada a
+            ``value_per_share``; ``None`` = sin ajuste. ``equity_value`` va sin ajustar.
     """
 
     ticker: str
@@ -89,6 +91,7 @@ class FcffValuationResult:
     warnings: tuple[str, ...] = ()
     terminal: TerminalValueResult | None = None
     checks: tuple[str, ...] = ()
+    default_probability: float | None = None
 
     # Valida fechas con zona, g < WACC y g < rf, horizonte coherente y VE positivo.
     def __post_init__(self) -> None:

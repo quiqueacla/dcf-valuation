@@ -45,7 +45,7 @@ Valor = Σ Flujo_k / (1 + r)^k + VT / (1 + r)^10, con k = 1..10
 | 4 | Proyecta las ventas 10 años y, con los ratios, los flujos; la inversión converge a la que exige el crecimiento final | §3, §10, §11, §13 |
 | 5 | Calcula la tasa de descuento: rf de la moneda, beta, prima país y rating de la deuda | §4 |
 | 6 | Calcula el valor terminal, limitando la rentabilidad a perpetuidad | §12 |
-| 7 | Descuenta, resta la deuda y divide entre las acciones | §5, §6 |
+| 7 | Descuenta, resta la deuda, ajusta por la probabilidad de impago y divide entre las acciones | §5, §6 |
 | 8 | Repite con otras tasas y crecimientos: sensibilidad y escenarios | §7, §8 |
 | 9 | Comprueba la coherencia y avisa de lo que no encaja | §12 |
 
@@ -351,17 +351,46 @@ Si el VE (o, en los FCFE, los fondos propios) sale negativo o nulo, la valoraci�
 el desglose: valor actual de los flujos proyectados y del VT. Sale de flujos o un VT
 negativos (márgenes, Capex o circulante que consumen más caja de la que se genera): el DCF
 no da un valor significativo con ese modelo. En fcff se sugiere probar fcff_cfo, y al revés.
-En los FCFF, si el VE es positivo pero menor que la deuda, el valor por acción sale negativo y
-se muestra así: el modelo indica que la deuda no queda cubierta.
+En los FCFF, si el VE es positivo pero no cubre la deuda, el valor por acción es 0, con aviso (§6).
 
 ## 6. Valor por acción
 
 Fondos propios = VE − deuda total + caja − minoritarios
 
-Valor por acción = Fondos propios / acciones diluidas
+Valor por acción = máx(Fondos propios, 0) · (1 − p) / acciones diluidas
 
-Es equivalente a (VE − deuda neta − minoritarios) / acciones diluidas, con deuda neta = deuda − caja.
+con p la probabilidad de impago a 10 años (0 en `fcfe_fin`). La primera fórmula es equivalente a VE − deuda neta − minoritarios, con deuda neta = deuda − caja.
 Nunca se resta la deuda neta y se suma la caja a la vez.
+
+**Probabilidad de impago.** Los flujos proyectados suponen que la empresa sobrevive. Siguiendo a
+Damodaran, ese valor se pondera por la probabilidad de que lo haga:
+
+Valor esperado = Valor si sobrevive · (1 − p) + Valor en el impago · p, con valor en el impago = 0
+
+- p es la probabilidad acumulada de impago a 10 años del rating sintético de la empresa (§4), en
+  `default_probability` de cada tramo de `[synthetic_rating]`:
+
+| Rating | AAA | AA | A+ | A | A− | BBB | BB+ | BB | B+ | B | B− | CCC | CC | C | D |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| p (%) | 0,07 | 0,51 | 0,57 | 0,66 | 5,00 | 7,54 | 13,58 | 19,63 | 28,25 | 36,80 | 42,12 | 59,02 | 66,60 | 81,03 | 87,16 |
+
+- **Fuente:** Altman, bonos de 1971 a 2007, en Damodaran, *Valuing Distressed and Declining
+  Companies*, tabla 5. BB+ y D no están en ella: BB+ es el punto medio de BBB y BB (como hace
+  Damodaran con BBB−) y D usa la de C−, la peor publicada.
+- **En el impago el accionista recibe 0** (criterio propio): cobra después de todos los acreedores.
+- Se aplica en `fcff`, `fcff_cfo` y `fcfe`, también a los escenarios y a la sensibilidad, con la
+  misma p. No se aplica sin deuda, sin tabla de ratings, si no se pudo calcular el Kd ni en
+  `fcfe_fin` (el rating sintético no sirve para financieras).
+- **Limitaciones:** p mide el impago de un bono, y muchas empresas siguen funcionando después; la
+  tabla es antigua y no recoge apoyos públicos ni venta de activos. Con otro horizonte
+  (`projection_years`), p sigue siendo a 10 años. Una deuda dudosa sube además el Kd y la beta:
+  Damodaran recomienda valorar la empresa como en marcha y ajustar aparte, pero una parte del
+  riesgo puede quedar contada dos veces.
+
+**Valores negativos.** Si el VE no cubre la deuda, los fondos propios salen negativos. El accionista
+no responde de la deuda, así que el valor por acción se limita a 0; el informe muestra los fondos
+propios sin limitar y avisa de cuánto falta. Un 0 no dice que la acción no valga nada (conserva el
+valor de una posible recuperación), sino que con estos supuestos el modelo no encuentra valor.
 
 **Limitaciones conocidas:**
 
@@ -623,7 +652,8 @@ encaja peor.
 
 **Descuento y valor:** a Ke (CAPM, §4), a final de año, con el VT de §12.
 Valor descontado = Σ FCFE_k / (1 + Ke)^k + VT / (1 + Ke)^N. El FCFF es consolidado, así que
-fondos propios = valor descontado − minoritarios. No se suma caja ni se resta deuda: ya están
+fondos propios = valor descontado − minoritarios, que se ajustan por la probabilidad de impago como
+en §6. No se suma caja ni se resta deuda: ya están
 en el flujo (intereses y variación de deuda neta).
 
 **Limitaciones:** el apalancamiento D/(D+E) es constante y a valor de mercado del momento; el
@@ -686,11 +716,12 @@ VT = 944,8 · 1,025 · (1 − 2,50 / 13,01) / (8,01 % − 2,50 %) = **14.199,4**
 | + Caja | 978,1 |
 | − Minoritarios | 258,6 |
 | **Fondos propios** | **7.641,4** |
-| ÷ 175,66 millones de acciones | **43,50 €** |
+| × (1 − 0,07 %), impago a 10 años de una AAA (§6) | 7.636,1 |
+| ÷ 175,66 millones de acciones | **43,47 €** |
 
 La cotización era 72,38 € (−39,9 %).
 
-**7. Cómo leerlo (§8 y §12).** El escenario bajista da 32,87 € y el alcista 61,67 €. El
+**7. Cómo leerlo (§8 y §12).** El escenario bajista da 32,85 € y el alcista 61,63 €. El
 informe avisa de que el Capex final es un 58 % mayor que el histórico y de que el FCFF de 2025
 fue negativo (−336,5) porque el circulante subió 776,8 M€ ese año. Es una valoración orientativa, no una cifra firme.
 
@@ -728,6 +759,7 @@ con ± 1 punto de tasa y ∓ 0,5 puntos de g; umbrales de los avisos (§12).
 | Betas sectoriales, EE. UU. (resto de países) | 124 industrias, de 0,15 a 1,59 | Damodaran, enero de 2026 |
 | Prima país (España) | 1,55 % | Damodaran, 2026-01-05 |
 | Diferenciales por rating | 0,40 % (AAA) a 19 % (D) | Damodaran, enero de 2026 |
+| Impago a 10 años por rating | 0,07 % (AAA) a 87,16 % (D) | Altman (1971-2007), en Damodaran |
 | Kd para intereses no publicados | 4,45 % | rf del euro + diferencial BBB |
 
 ## 16. Fiabilidad, limitaciones y pendiente
@@ -738,18 +770,18 @@ IBEX 35 con datos del 2026-12-31 y los parámetros de §15: se valoran 32 de 35 
 
 | | Empresas | Mediana valor / cotización − 1 | Mediana de la diferencia absoluta | A menos de ± 25 % |
 |---|---:|---:|---:|---:|
-| Industriales (`fcff`) | 25 | −35,8 % | 39,9 % | 8 |
+| Industriales (`fcff`) | 25 | −36,6 % | 39,9 % | 7 |
 | Bancos y aseguradoras (`fcfe_fin`) | 7 | −7,9 % | 18,2 % | 4 |
 
 - El peso mediano del valor terminal es del 60 %.
 - En 10 industriales el informe avisa de que el Capex final se aleja más de un 50 % del histórico: ahí
   el valor depende mucho de que la inversión cambie así.
 - La cotización no es «la verdad»: la diferencia mide discrepancia, no error. Pero diferencias
-  de más del 100 % (ACS, IAG) o valores negativos (Telefónica, ANE, Grifols) señalan que el modelo no
+  de más del 100 % (ACS, IAG) o un valor de 0 (Telefónica, ANE, Grifols) señalan que el modelo no
   describe bien esa empresa.
 
 **Conclusión:** es más coherente con el mercado en bancos y aseguradoras y en algunas industriales
-(Acerinox, Amadeus, Puig, Aena); la cercanía de Acciona y Sacyr es frágil: con ± 1 punto de tasa su
+(Acerinox, Amadeus, Puig, Aena); la cercanía de Acciona es frágil, y el valor de Sacyr también: con ± 1 punto de tasa su
 valor se reduce a la mitad o se duplica. En constructoras, concesiones, eléctricas, renovables, telecos e
 inmobiliarias úsalo solo como punto de partida.
 
@@ -760,7 +792,8 @@ inmobiliarias úsalo solo como punto de partida.
 | Capex / ventas y márgenes constantes hasta el año +5 | Una empresa en expansión quema caja cinco años y casi todo su valor queda en el VT | Solaria: Capex del 187 % de las ventas hasta 2030; el VT pesa el 140 % del VE |
 | La inversión final depende del RONIC | Con un ROIC contable bajo, crecer a g exige mucho Capex; si el ROIC no supera a g, el VT es negativo | Telefónica (ROIC 1,9 %), Merlin (3,9 %) |
 | El crecimiento de los años +3..+5 es una mediana histórica | Extrapola años excepcionales, como la subida de tipos en la banca | BBVA: 16,8 % anual |
-| Valores negativos | En los FCFF, si la deuda supera al VE, el valor por acción sale negativo y se muestra; no se limita a 0 | Telefónica: −3,37 €; ANE: −6,06 €; Grifols: −2,75 € |
+| Valor 0 cuando el VE no cubre la deuda | El modelo no estima el valor de una posible recuperación | Telefónica, ANE y Grifols |
+| Impago según la cobertura de intereses | Penaliza a quien tiene poca cobertura aunque su deuda sea sólida o esté ligada a concesiones | Sacyr (B): −37 %; Merlin (BB+): −14 % |
 | Sin impuestos normales | Si ningún año tiene BAI positivo y tipo efectivo válido, no se valora | Cellnex, Colonial |
 | Datos incompletos de Yahoo | Si falta un dato obligatorio en un año, no se valora | Logista: Net Income de 2025 |
 | Betas reapalancadas con mucha deuda | Se disparan, porque la fórmula supone deuda sin riesgo | Grifols: β 2,22; Sacyr: β 2,01 |
@@ -774,12 +807,10 @@ inmobiliarias úsalo solo como punto de partida.
 
 Por orden de efecto esperado:
 
-1. **Probabilidad de quiebra** en empresas muy endeudadas o con pérdidas, y un tratamiento de los
-   valores negativos.
-2. **Tipo impositivo de respaldo** (el legal del país, con fuente) cuando ningún año es válido.
-3. **Datos de los últimos 12 meses** en lugar del último ejercicio anual.
-4. **Modelo para inmobiliarias** (valor de los activos o FFO).
-5. **Activos fuera de la explotación** en el puente: asociadas, preferentes y pensiones.
+1. **Tipo impositivo de respaldo** (el legal del país, con fuente) cuando ningún año es válido.
+2. **Datos de los últimos 12 meses** en lugar del último ejercicio anual.
+3. **Modelo para inmobiliarias** (valor de los activos o FFO).
+4. **Activos fuera de la explotación** en el puente: asociadas, preferentes y pensiones.
 
 ## 17. Mapa del código
 
@@ -792,6 +823,7 @@ Bajo `src/dcf/`. `model/` y `valuation/` son funciones puras; la red y los fiche
 | Datos de mercado y supuestos | `data/market_inputs.py`, `settings.py`, `defaults.py`, `model/assumptions.py` |
 | Ventas y ratios | `model/revenue_projection.py`, `model/tax.py`, `model/returns.py` (ROIC, ROE y límite del RONIC) |
 | Tasa | `model/cost_of_equity.py`, `model/cost_of_debt.py`, `model/synthetic_rating.py`, `model/wacc.py`, `model/discount_rate.py` |
+| Impago y valor mínimo 0 | `model/default_risk.py` |
 | VT y avisos | `model/terminal_methods.py`, `model/terminal_value.py`, `model/checks.py` |
 | `fcff` | `model/fcff_projection.py`, `valuation/fcff*.py`, `reports/fcff_markdown.py` |
 | `fcff_cfo` | `model/fcff_cfo_*.py`, `valuation/fcff_cfo*.py`, `reports/fcff_cfo_markdown.py` |

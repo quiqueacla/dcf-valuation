@@ -370,7 +370,7 @@ Cada dato lleva `value`, `source` y `date`, que se muestran en el informe. Secci
 | `[beta]` y `[beta."TICKER"]` | No | Cómo se elige la beta (`mode`) y beta propia general o por ticker | §4 |
 | `[discount_rate."TICKER"]` | No | Fuerza el WACC o Ke de un ticker | §4 |
 | `[exit_multiple."TICKER"]` | No | Múltiplo de salida de un ticker (`vt_mult`) | §12 |
-| `[synthetic_rating]` | Recomendada | Tabla cobertura de intereses → rating → diferencial: Kd = rf + diferencial. Sin ella, Kd histórico | §4 |
+| `[synthetic_rating]` | Recomendada | Tabla cobertura de intereses → rating → diferencial: Kd = rf + diferencial. Sin ella, Kd histórico. Con `default_probability` en cada tramo, ajusta el valor por la probabilidad de impago | §4, §6 |
 | `[ronic."TICKER"]` | No | RONIC / ROE de un ticker (`gordon_value_driver`) | §12 |
 
 **Beta** (`[beta]`, campo `mode`):
@@ -592,6 +592,7 @@ configurados, no que la valoración sea correcta.
 | El Capex / ventas pasa del X % al Y % | La inversión que exige el crecimiento final difiere más de un 50 % de la histórica: el valor depende de ese cambio (§11) |
 | El RONIC no supera el crecimiento terminal | Crecer costaría más que todo el beneficio: valoración no significativa; revisa el RONIC (`--set ronic=`) (§11) |
 | El Capex / ventas se mantiene constante | No hay RONIC o NOPAT positivos con los que calcular la inversión final (§11) |
+| El valor de empresa no cubre la deuda | Los fondos propios salen negativos y el valor por acción se limita a 0: el modelo no encuentra valor para el accionista con esos supuestos (§6) |
 | Beta de respaldo | No hay beta sectorial para la industria: se usa la de Yahoo ajustada por Blume (§4) |
 | Ke por CAPM por debajo del suelo | Se descuenta al suelo rf + PRM + prima país (§4) |
 
@@ -602,7 +603,7 @@ configurados, no que la valoración sea correcta.
 - El informe avisa de que el Capex final se aleja mucho del histórico, o de que el RONIC no supera
   el crecimiento terminal.
 - Los escenarios bajista y alcista salen los dos vacíos: el VT no encaja con el último flujo.
-- El valor por acción es negativo, o el peso del VT supera el 100 % o es negativo.
+- El valor por acción es 0 (el valor de empresa no cubre la deuda), o el peso del VT supera el 100 % o es negativo.
 - El valor está a más del doble o a menos de la mitad de la cotización sin una razón que conozcas.
 - Es una constructora, concesionaria, eléctrica, renovable, teleco o inmobiliaria.
 

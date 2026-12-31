@@ -64,6 +64,8 @@ class FcfeValuationResult:
         warnings: Avisos de la valoración.
         terminal: Valor terminal con su método, entradas y chequeos.
         checks: Comprobaciones de consistencia (FCFE históricos y VT).
+        default_probability: Probabilidad de impago a 10 años (0-1) ya aplicada a
+            ``value_per_share``; ``None`` = sin ajuste. ``equity_value`` va sin ajustar.
     """
 
     ticker: str
@@ -90,6 +92,7 @@ class FcfeValuationResult:
     warnings: tuple[str, ...] = ()
     terminal: TerminalValueResult | None = None
     checks: tuple[str, ...] = ()
+    default_probability: float | None = None
 
     # Valida fechas con zona, g < Ke y g < rf, horizonte coherente y fondos propios positivos.
     def __post_init__(self) -> None:

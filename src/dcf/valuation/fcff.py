@@ -14,6 +14,7 @@ from dcf.company import Company
 from dcf.model.assumptions import Assumptions
 from dcf.model.checks import historical_flow_warnings
 from dcf.model.cost_of_equity import MarketInputs, MarketRate
+from dcf.model.default_risk import default_probability, expected_equity, uncovered_debt_warning
 from dcf.model.discount_rate import rate_warnings
 from dcf.model.fcff_projection import (
     FcffProjection,
@@ -129,6 +130,9 @@ def value_company(
         "prueba --model fcff_cfo",
     )
     equity = equity_value(ev.enterprise_value, company.balance)
+    default = default_probability(
+        None if wacc is None else wacc.debt_cost, company.balance.total_debt
+    )
 
     def flows_for(
         case: EstimateCase, growth: float
@@ -165,9 +169,17 @@ def value_company(
         terminal_value_present=ev.terminal_value_present,
         enterprise_value=ev.enterprise_value,
         equity_value=equity,
-        value_per_share=value_per_share(equity, company.balance.diluted_shares),
+        value_per_share=value_per_share(
+            expected_equity(equity, default), company.balance.diluted_shares
+        ),
         sensitivity=sensitivity_table(
-            fcffs, company.balance, rate.value, g, rf, flows_for=flows_for_growth
+            fcffs,
+            company.balance,
+            rate.value,
+            g,
+            rf,
+            flows_for=flows_for_growth,
+            default_probability=default,
         ),
         scenarios=(
             compute_fcff_scenarios(
@@ -178,6 +190,7 @@ def value_company(
                 assumptions,
                 scenario_config,
                 options.thresholds.scenario_growth_gap,
+                default,
             )
             if scenario_config is not None
             else ()
@@ -187,5 +200,6 @@ def value_company(
         + projection.capex_warnings
         + missing_ronic_warning(None if ronic is None else ronic.value),
         terminal=tv,
-        checks=checks + tv.warnings,
+        checks=checks + tv.warnings + uncovered_debt_warning(equity),
+        default_probability=default,
     )

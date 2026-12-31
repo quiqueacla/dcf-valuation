@@ -22,11 +22,14 @@ class RatingBand:
         rating: Calificación crediticia equivalente (p. ej. "A3/A-").
         spread: Diferencial de crédito sobre rf que exige el mercado a ese rating, por el
             riesgo de impago, en decimal.
+        default_probability: Probabilidad acumulada de impago a 10 años (0-1); ``None`` si
+            la tabla no la incluye.
     """
 
     min_coverage: float
     rating: str
     spread: float
+    default_probability: float | None = None
 
 
 @dataclass(frozen=True, slots=True)
@@ -51,6 +54,17 @@ class SyntheticRatingTable:
         for b in self.bands:
             if not (math.isfinite(b.min_coverage) and math.isfinite(b.spread) and b.spread >= 0):
                 raise ValueError(f"Tramo de rating {b.rating!r} no válido: {b}")
+        probabilities = [b.default_probability for b in self.bands]
+        known = [p for p in probabilities if p is not None]
+        if known and (
+            len(known) != len(probabilities)
+            or not all(0 <= p <= 1 for p in known)
+            or known != sorted(known)
+        ):
+            raise ValueError(
+                "default_probability debe estar en todos los tramos o en ninguno, entre 0 y 1 "
+                "y sin bajar al empeorar el rating"
+            )
         for high, low in pairwise(self.bands):
             if low.min_coverage >= high.min_coverage or low.spread < high.spread:
                 raise ValueError(

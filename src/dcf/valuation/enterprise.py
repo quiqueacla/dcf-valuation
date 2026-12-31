@@ -20,6 +20,7 @@ from dcf.defaults import (
 )
 from dcf.model.assumptions import Assumptions
 from dcf.model.cost_of_equity import MarketInputs, MarketRate
+from dcf.model.default_risk import expected_equity
 from dcf.model.discount_rate import DiscountRateChoice, choose_discount_rate
 from dcf.model.revenue_projection import EstimateCase
 from dcf.model.terminal_value import gordon_terminal_value
@@ -173,6 +174,7 @@ def sensitivity_table(
     steps_each_side: int = SENSITIVITY_STEPS_EACH_SIDE,
     terminal: TerminalFn | None = None,
     flows_for: FlowsForGrowth | None = None,
+    default_probability: float | None = None,
 ) -> pd.DataFrame:
     """Calcula la sensibilidad del valor por acción al WACC y al g terminal.
 
@@ -188,6 +190,7 @@ def sensitivity_table(
         terminal: VT en función de (tasa, g); ``None`` = Gordon clásico.
         flows_for: Flujos y VT de cada g (la bajada del crecimiento converge a él);
             ``None`` = ``fcffs`` y ``terminal`` en todas las columnas.
+        default_probability: Probabilidad de impago (0-1); ``None`` = sin ajuste.
 
     Returns:
         DataFrame con índice ``discount_rate`` (WACC) y columnas ``terminal_growth``
@@ -197,7 +200,8 @@ def sensitivity_table(
     def value_for(w: float, g: float) -> float:
         flows, fn = (fcffs, terminal) if flows_for is None else flows_for(g)
         ev = compute_enterprise_value(flows, w, g, risk_free_rate, fn)
-        return value_per_share(equity_value(ev.enterprise_value, balance), balance.diluted_shares)
+        equity = equity_value(ev.enterprise_value, balance)
+        return value_per_share(expected_equity(equity, default_probability), balance.diluted_shares)
 
     return sensitivity_grid(
         value_for, wacc, terminal_growth, risk_free_rate, wacc_step, growth_step, steps_each_side
@@ -213,6 +217,7 @@ def compute_fcff_scenarios(
     assumptions: Assumptions,
     config: ScenarioConfig,
     max_growth_gap: float | None = None,
+    default_probability: float | None = None,
 ) -> tuple[ScenarioResult, ...]:
     """Calcula el valor por acción de los tres escenarios de un modelo FCFF.
 
@@ -225,6 +230,8 @@ def compute_fcff_scenarios(
         config: Modos activos y desplazamientos.
         max_growth_gap: Diferencia máxima entre el g implícito del VT y el g de un
             escenario bajista o alcista, en puntos (0.01 = 1); ``None`` = sin límite.
+        default_probability: Probabilidad de impago (0-1), común a los tres; ``None`` = sin
+            ajuste.
 
     Returns:
         Escenarios en orden bajista, neutro, alcista. Si un escenario incumple
@@ -246,7 +253,9 @@ def compute_fcff_scenarios(
         if gap is not None:
             results.append(ScenarioResult(name, case, w, g, None, None, None, gap, warnings))
             continue
-        equity = equity_value(ev.enterprise_value, company.balance)
+        equity = expected_equity(
+            equity_value(ev.enterprise_value, company.balance), default_probability
+        )
         results.append(
             ScenarioResult(
                 name=name,

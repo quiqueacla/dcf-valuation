@@ -17,6 +17,7 @@ from dcf.company import Company
 from dcf.model.assumptions import Assumptions
 from dcf.model.checks import historical_flow_warnings
 from dcf.model.cost_of_equity import MarketInputs, MarketRate
+from dcf.model.default_risk import default_probability, expected_equity, uncovered_debt_warning
 from dcf.model.discount_rate import rate_warnings
 from dcf.model.fcff_cfo_projection import Projection, project_cash_flows
 from dcf.model.fcff_cfo_ratios import HistoricalRatios, compute_historical_ratios
@@ -104,6 +105,7 @@ def compute_scenarios(
     assumptions: Assumptions,
     config: ScenarioConfig,
     options: TerminalOptions | None = None,
+    default: float | None = None,
 ) -> tuple[ScenarioResult, ...]:
     """Calcula el valor por acción de los tres escenarios.
 
@@ -115,6 +117,7 @@ def compute_scenarios(
         assumptions: g terminal central y horizonte.
         config: Modos activos y desplazamientos.
         options: Método de VT; ``None`` = Gordon clásico.
+        default: Probabilidad de impago (0-1); ``None`` = sin ajuste.
 
     Returns:
         Escenarios en orden bajista, neutro, alcista. Si un escenario incumple
@@ -136,7 +139,7 @@ def compute_scenarios(
 
     gap = None if options is None else options.thresholds.scenario_growth_gap
     return compute_fcff_scenarios(
-        company, flows_for, wacc, risk_free_rate, assumptions, config, gap
+        company, flows_for, wacc, risk_free_rate, assumptions, config, gap, default
     )
 
 
@@ -192,6 +195,9 @@ def value_company(
         "prueba --model fcff",
     )
     equity = equity_value(ev.enterprise_value, company.balance)
+    default = default_probability(
+        None if wacc is None else wacc.debt_cost, company.balance.total_debt
+    )
 
     def flows_for_growth(growth: float) -> tuple[list[float], TerminalFn | None]:
         p = project_cash_flows(
@@ -233,18 +239,27 @@ def value_company(
         terminal_value_present=ev.terminal_value_present,
         enterprise_value=ev.enterprise_value,
         equity_value=equity,
-        value_per_share=value_per_share(equity, company.balance.diluted_shares),
+        value_per_share=value_per_share(
+            expected_equity(equity, default), company.balance.diluted_shares
+        ),
         sensitivity=sensitivity_table(
-            fcffs, company.balance, rate.value, g, rf, flows_for=flows_for_growth
+            fcffs,
+            company.balance,
+            rate.value,
+            g,
+            rf,
+            flows_for=flows_for_growth,
+            default_probability=default,
         ),
         scenarios=(
             compute_scenarios(
-                company, ratios, rate.value, rf, assumptions, scenario_config, options
+                company, ratios, rate.value, rf, assumptions, scenario_config, options, default
             )
             if scenario_config is not None
             else ()
         ),
         warnings=rate_warnings(rate) + projection.warnings,
         terminal=tv,
-        checks=checks + tv.warnings,
+        checks=checks + tv.warnings + uncovered_debt_warning(equity),
+        default_probability=default,
     )

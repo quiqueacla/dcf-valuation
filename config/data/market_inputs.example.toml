@@ -39,11 +39,14 @@
 # (EBIT / intereses, mediana). Tramos de mayor a menor cobertura. Sin la sección, Kd es la
 # media histórica de intereses / deuda.
 # https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ratings.html
+# default_probability (opcional, en todos los tramos o en ninguno): probabilidad acumulada de
+# impago a 10 años; reduce el valor por acción. Tabla 5 de:
+# https://pages.stern.nyu.edu/~adamodar/pdfiles/papers/NewDistress.pdf
 # [synthetic_rating]
 # source = ""
 # date = AAAA-MM-DD
 # bands = [
-#     { min_coverage = , rating = "", spread = },
+#     { min_coverage = , rating = "", spread = , default_probability = },
 # ]
 
 # OBLIGATORIO por país. Prima de riesgo país (la «Country Risk Premium» de Damodaran):

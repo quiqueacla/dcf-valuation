@@ -135,7 +135,8 @@ def _parse_currency_rates(data: dict[str, Any], path: Path) -> dict[str, MarketR
     return rates
 
 
-# Sección [synthetic_rating]: source, date y bands = [{min_coverage, rating, spread}, ...].
+# Sección [synthetic_rating]: source, date y bands = [{min_coverage, rating, spread}, ...], con
+# default_probability opcional en cada tramo.
 def _parse_synthetic_rating(data: dict[str, Any], path: Path) -> SyntheticRatingTable | None:
     if "synthetic_rating" not in data:
         return None
@@ -149,14 +150,20 @@ def _parse_synthetic_rating(data: dict[str, Any], path: Path) -> SyntheticRating
         raise ValueError(f"{path}: falta la lista bands en [{label}]")
     bands: list[RatingBand] = []
     for row in rows:
-        if not isinstance(row, dict) or set(row) != {"min_coverage", "rating", "spread"}:
+        required = {"min_coverage", "rating", "spread"}
+        if not isinstance(row, dict) or set(row) - {"default_probability"} != required:
             raise ValueError(
-                f"{path}: cada tramo de [{label}].bands lleva min_coverage, rating y spread: {row}"
+                f"{path}: cada tramo de [{label}].bands lleva min_coverage, rating, "
+                f"spread y, opcional, default_probability: {row}"
             )
         origin = {"source": raw.get("source"), "date": raw.get("date")}
         coverage = _parse_rate({label: {"value": row["min_coverage"], **origin}}, label, path)
         spread = _parse_rate({label: {"value": row["spread"], **origin}}, label, path)
-        bands.append(RatingBand(coverage.value, str(row["rating"]), spread.value))
+        probability: float | None = None
+        if "default_probability" in row:
+            cell = {label: {"value": row["default_probability"], **origin}}
+            probability = _parse_rate(cell, label, path).value
+        bands.append(RatingBand(coverage.value, str(row["rating"]), spread.value, probability))
     if not bands:
         raise ValueError(f"{path}: [{label}].bands está vacía")
     try:

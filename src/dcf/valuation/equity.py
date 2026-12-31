@@ -15,6 +15,7 @@ from dcf.model.cost_of_equity import (
     MarketRate,
     compute_cost_of_equity,
 )
+from dcf.model.default_risk import expected_equity
 from dcf.model.discount_rate import DiscountRateChoice, choose_discount_rate
 from dcf.model.revenue_projection import EstimateCase
 from dcf.valuation.discounting import (
@@ -101,6 +102,7 @@ def compute_equity_scenarios(
     config: ScenarioConfig,
     minority_interest: float = 0.0,
     max_growth_gap: float | None = None,
+    default_probability: float | None = None,
 ) -> tuple[ScenarioResult, ...]:
     """Calcula el valor por acción de los tres escenarios de un modelo FCFE.
 
@@ -116,6 +118,7 @@ def compute_equity_scenarios(
             FCFF consolidado); 0 en fcfe_fin, cuyo Net Income ya es el atribuible.
         max_growth_gap: Diferencia máxima entre el g implícito y el g de un escenario
             bajista o alcista, en puntos; ``None`` = sin límite.
+        default_probability: Probabilidad de impago (0-1); ``None`` = sin ajuste.
 
     Returns:
         Escenarios en orden bajista, neutro, alcista; los no válidos con ``error``.
@@ -146,7 +149,9 @@ def compute_equity_scenarios(
                 terminal_growth=g,
                 total_value=equity,
                 terminal_value_weight=d.terminal_value_present / d.total,
-                value_per_share=value_per_share(equity, company.balance.diluted_shares),
+                value_per_share=value_per_share(
+                    expected_equity(equity, default_probability), company.balance.diluted_shares
+                ),
                 warnings=warnings,
             )
         )

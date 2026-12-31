@@ -20,6 +20,7 @@ from dcf.defaults import GROWTH_YEARS
 from dcf.model.assumptions import Assumptions
 from dcf.model.cost_of_debt import CostOfDebtResult
 from dcf.model.cost_of_equity import CostOfEquityResult
+from dcf.model.default_risk import expected_equity
 from dcf.model.discount_rate import DiscountRateChoice
 from dcf.model.returns import HistoricalReturn
 from dcf.model.terminal_methods import TerminalValueResult
@@ -318,6 +319,30 @@ def cost_of_debt_note(debt_cost: CostOfDebtResult | None) -> str:
         f"rf + {pct(band.spread)} (rating sintético {band.rating}, cobertura "
         f"EBIT / intereses mediana {num(debt_cost.coverage, 2)}x)"
     )
+
+
+# Filas del puente: probabilidad de impago y fondos propios esperados (vacío si no cambia nada).
+def default_risk_rows(
+    equity: float, probability: float | None, scale: float, unit: str
+) -> list[list[str]]:
+    """Construye las filas del ajuste por impago y responsabilidad limitada.
+
+    Args:
+        equity: Fondos propios como empresa en marcha, en EUR.
+        probability: Probabilidad de impago a 10 años (0-1); ``None`` = sin ajuste.
+        scale: Divisor de los importes.
+        unit: Etiqueta de la unidad.
+
+    Returns:
+        Filas para la tabla del valor por acción.
+    """
+    if probability is None and equity >= 0:
+        return []
+    rows = []
+    if probability is not None:
+        rows.append(["× (1 − probabilidad de impago a 10 años)", f"1 − {pct(probability)}"])
+    expected = amount(expected_equity(equity, probability), scale)
+    return [*rows, [f"**Fondos propios esperados** (mínimo 0) ({unit})", f"**{expected}**"]]
 
 
 # Nota de la tasa forzada: valor usado, fuente y tasa calculada (cadena vacía si no está forzada).
