@@ -13,8 +13,10 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import pytest
+from yfinance.exceptions import YFRateLimitError
 
 from dcf.company import ValuationModel
+from dcf.data import yahoo
 from dcf.data.yahoo import YahooRawData, build_company, load_raw, normalize_price_currency, save_raw
 from dcf.model.assumptions import Assumptions
 from dcf.model.cost_of_equity import MarketInputs, MarketRate
@@ -257,6 +259,50 @@ def test_valoracion_completa_desde_yahoo(market_inputs: MarketInputs) -> None:
     assert r.ticker == "SYN"
     assert r.value_per_share > 0
     assert len(r.projections) == 5
+
+
+# Ingresos operativos = 90 % de las ventas, para distinguir qué fila se usa.
+def _with_operating_revenue(total: list[float] | None, years: int = 5) -> YahooRawData:
+    raw = _raw()
+    income = raw.income_stmt.drop("Total Revenue")
+    if total is not None:
+        income.loc["Total Revenue"] = total
+    operating = [r * 0.9 for r in REVENUE] + [math.nan]
+    income.loc["Operating Revenue"] = operating[:years] + [math.nan] * (5 - years)
+    return dataclasses.replace(raw, income_stmt=income)
+
+
+@pytest.mark.parametrize("total", [None, [math.nan, math.nan, math.nan, 1000.0, math.nan]])
+def test_sin_total_revenue_usa_operating_revenue_en_todos_los_anos(
+    total: list[float] | None,
+) -> None:
+    raw = _with_operating_revenue(total)
+    c = build_company(raw)
+    expected = [r * 0.9 * FX for r in reversed(REVENUE)]  # tampoco se mezcla el año con dato
+    assert [h.revenue for h in c.historicals] == pytest.approx(expected, rel=REL)
+    assert sum("Operating Revenue" in w for w in c.info.data_warnings) == 1
+    assert yahoo.is_complete(raw)
+
+
+def test_total_revenue_completo_prevalece() -> None:
+    c = build_company(_with_operating_revenue([*REVENUE, math.nan]))
+    assert c.historicals[-1].revenue == pytest.approx(REVENUE[0] * FX, rel=REL)
+    assert not any("Operating Revenue" in w for w in c.info.data_warnings)
+
+
+def test_sin_ventas_completas_en_ninguna_fila_da_error() -> None:
+    with pytest.raises(ValueError, match="Total Revenue"):
+        build_company(_with_operating_revenue(None, years=2))
+
+
+def test_limite_de_yahoo_da_un_error_claro(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    def limited(ticker: str) -> YahooRawData:
+        raise YFRateLimitError()
+
+    monkeypatch.setattr(yahoo, "fetch_yahoo", limited)
+    with pytest.raises(ValueError, match=r"HTTP 429.*--from-cache"):
+        yahoo.fetch_company("IDR.MC", cache_dir=tmp_path)
+    assert not list(tmp_path.iterdir())  # no se guarda nada en la caché
 
 
 KD_DEFAULT = MarketRate(0.04, "fixture Kd", FETCHED)

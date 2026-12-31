@@ -83,6 +83,20 @@ Fuente: Blume (1971), «On the assessment of risk»; es la beta ajustada que pub
 Bloomberg. Se usa cuando no hay beta sectorial para la industria de la empresa.
 """
 
+CACHE_MAX_AGE_HOURS = 24.0
+"""Horas durante las que se reutiliza una descarga de Yahoo en vez de repetirla.
+
+Motivo: elección del usuario (2026-12-31), para reducir los bloqueos por exceso de
+peticiones. Las cuentas cambian una vez al trimestre; la cotización puede tener hasta un día.
+Se cambia con ``--cache-hours``.
+"""
+
+DOWNLOAD_PAUSE_SECONDS = 10.0
+"""Espera entre dos descargas seguidas de Yahoo, en segundos. Se cambia con ``--pause``.
+
+Motivo: Yahoo no publica su límite; es una elección prudente, no un dato.
+"""
+
 KE_FLOOR_BETA = 1.0
 """Beta del suelo de Ke: Ke ≥ rf + 1 · PRM + prima de riesgo país.
 

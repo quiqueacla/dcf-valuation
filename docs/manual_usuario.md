@@ -233,6 +233,9 @@ También funciona como `python -m dcf ...`.
 | `--raw` | Muestra el informe en Markdown sin formato | Formateado en terminal |
 | `--from-cache CARPETA` | Valora desde una descarga guardada, sin red (un solo ticker) | Descarga de Yahoo |
 | `--cache-dir CARPETA` | Dónde se guardan las descargas | `data/cache` |
+| `--cache-hours HORAS` | Reutiliza la descarga de un ticker si tiene menos de esas horas (`0` = descargar siempre, §8.3) | `24` |
+| `--pause SEGUNDOS` | Espera entre dos descargas de Yahoo | `10` |
+| `--download` | Solo descarga los datos a la caché, sin valorar; se puede reanudar (§8.4) | Descarga y valora |
 
 Las rutas por defecto son relativas a la carpeta del proyecto: ejecuta `dcf` desde ella o
 indica los ficheros con `-c`, `-m`, `-t` y `--thresholds`.
@@ -490,7 +493,11 @@ falló, el error (metodología §9).
 ### 8.3 Caché y repetición sin red
 
 Cada descarga se guarda en `data/cache/<TICKER>/<fecha UTC>/` (no la edites a mano). Para
-repetir la valoración con otros supuestos sin volver a descargar:
+repetir la valoración con otros supuestos sin volver a descargar, basta con repetir la orden:
+si hay una descarga completa de menos de 24 horas, `dcf` la usa y lo indica en la consola.
+**La cotización también es la de esa descarga**; con `--cache-hours 0` se descarga de nuevo.
+
+Para usar una descarga concreta, de cualquier fecha:
 
 ```powershell
 dcf IDR.MC --from-cache data\cache\IDR.MC\20261122T171254Z --set g=2% --vt gordon
@@ -498,6 +505,22 @@ dcf IDR.MC --from-cache data\cache\IDR.MC\20261122T171254Z --set g=2% --vt gordo
 
 `--from-cache` admite un solo ticker y comprueba que la caché es de ese ticker. Así puedes
 comparar modelos y supuestos sobre exactamente los mismos datos.
+
+### 8.4 Listas largas: descargar poco a poco
+
+Yahoo limita las peticiones por conexión (HTTP 429) y no publica el límite. Para una lista
+larga, descarga primero los datos despacio y valora después sin red:
+
+```powershell
+dcf -f config\tickers\ibex35.txt --download --pause 30
+dcf -f config\tickers\ibex35.txt
+```
+
+- `--download` se salta los tickers con una descarga reciente. Si Yahoo bloquea o lo paras con
+  Ctrl+C, repite la misma orden más tarde y continúa donde se quedó.
+- En cuanto Yahoo bloquea, `dcf` deja de pedir datos: insistir puede alargar el bloqueo. Al
+  valorar un lote, los tickers que ya están en la caché se valoran igualmente.
+- Si la lista tarda más de un día, sube el margen en las dos órdenes: `--cache-hours 72`.
 
 ---
 
@@ -640,6 +663,8 @@ dcf ITX.MC SAN.MC --no-extras
 | `falta la prima de riesgo país de "…"` | No hay `[country_risk_premium]` para el país de la empresa | Añádela en `market_inputs.toml` (0 si no tiene prima) |
 | `Falta el múltiplo de salida para vt_mult` | `vt_mult` sin múltiplo | `--set exit_multiple=` o `[exit_multiple."TICKER"]` |
 | `Falta el RONIC para gordon_value_driver` | No se puede calcular el ROIC histórico (faltan fondos propios o caja) | `--set ronic=` o `[ronic."TICKER"]` |
+| `Yahoo rechaza las descargas` (HTTP 429) | Una versión de `curl_cffi` que Yahoo no acepta (0.17.1 y 0.18.0 en diciembre de 2026) o demasiadas peticiones desde tu conexión | `uv sync`, que instala la versión fijada en `pyproject.toml` (no uses `--upgrade` con ella). Si sigue, espera antes de reintentar o usa una descarga anterior (§8.3). Para listas, `--download` con una pausa larga (§8.4) |
+| `Yahoo: falta la fila 'Total Revenue'` | Yahoo no publica las ventas de esa empresa en ninguna de sus dos filas, o usas `yfinance` 1.8, que no las lee | `uv sync` (la versión 1.9 lo corrige) y descarga de nuevo; una caché de antes sigue incompleta |
 | `Yahoo: falta la fila '…'` | Yahoo no publica un dato obligatorio para ese modelo | Prueba otro modelo (p. ej. `fcff_cfo` no necesita D&A ni circulante) o revisa el ticker |
 | `--from-cache solo admite un ticker` | `--from-cache` con varios tickers | Una ejecución por ticker |
 | `Valor de empresa negativo o nulo` (o `Fondos propios`) | Los flujos proyectados o el VT son negativos (márgenes, Capex o circulante) | El DCF no es significativo con ese modelo; prueba el que sugiere el mensaje (`--model fcff_cfo` o `fcff`) |

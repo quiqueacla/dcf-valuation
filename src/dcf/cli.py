@@ -3,15 +3,18 @@
 Para cada ticker descarga (o lee de la caché) los datos, valora y guarda el informe en
 Markdown. Con un solo ticker muestra el informe completo en consola; con varios, un
 resumen por ticker y guarda el resumen del lote en ``resumen_<fecha>.md`` y ``.csv``.
-Un ticker con error no detiene al resto.
+Un ticker con error no detiene al resto. Reutiliza las descargas recientes y espera entre
+descargas para no saturar Yahoo; con ``--download`` solo descarga.
 """
 
 from __future__ import annotations
 
 import argparse
+import math
 import sys
 from collections.abc import Sequence
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
+from functools import partial
 from pathlib import Path
 
 import dcf
@@ -21,8 +24,18 @@ from dcf.data.company_types import (
     CompanyTypeRules,
     load_company_type_rules,
 )
+from dcf.data.download import Downloader
 from dcf.data.market_inputs import DEFAULT_MARKET_INPUTS_PATH, load_market_inputs
-from dcf.data.yahoo import DEFAULT_CACHE_DIR, build_company, fetch_company, load_raw
+from dcf.data.yahoo import (
+    DEFAULT_CACHE_DIR,
+    YahooRateLimitError,
+    build_company,
+    download_raw,
+    fetch_company,
+    is_complete,
+    load_raw,
+)
+from dcf.defaults import CACHE_MAX_AGE_HOURS, DOWNLOAD_PAUSE_SECONDS
 from dcf.model.assumptions import Assumptions
 from dcf.model.checks import WarningThresholds
 from dcf.model.cost_of_equity import MarketInputs, MarketRate
@@ -60,6 +73,7 @@ def _parser() -> argparse.ArgumentParser:
             "  dcf -f tickers.example.txt -o informes\n"
             "  dcf -c config/settings.toml ITX.MC --set g=2%% --set modes=ventas,coste\n"
             "  dcf ITX.MC --no-extras\n"
+            "  dcf -f config/tickers/ibex35.txt --download --pause 30\n"
             "  dcf ITX.MC --from-cache data/cache/ITX.MC/20261118T103000Z"
         ),
         formatter_class=argparse.RawDescriptionHelpFormatter,
@@ -142,6 +156,27 @@ def _parser() -> argparse.ArgumentParser:
         "--from-cache", type=Path, help="Carpeta de data/cache con una descarga previa (sin red)"
     )
     p.add_argument("--cache-dir", type=Path, default=DEFAULT_CACHE_DIR)
+    p.add_argument(
+        "--cache-hours",
+        type=float,
+        default=CACHE_MAX_AGE_HOURS,
+        metavar="HORAS",
+        help="Reutiliza la descarga de un ticker si tiene menos de estas horas "
+        "(por defecto %(default)g; 0 = descargar siempre)",
+    )
+    p.add_argument(
+        "--pause",
+        type=float,
+        default=DOWNLOAD_PAUSE_SECONDS,
+        metavar="SEGUNDOS",
+        help="Espera entre dos descargas de Yahoo (por defecto %(default)g)",
+    )
+    p.add_argument(
+        "--download",
+        action="store_true",
+        help="Solo descarga los datos a la caché, sin valorar. Se salta los tickers con una "
+        "descarga reciente, así que repetir la orden continúa donde se quedó",
+    )
     return p
 
 
@@ -173,22 +208,67 @@ def _all_tickers(args: argparse.Namespace) -> list[str]:
     return list(dict.fromkeys(tickers))
 
 
-# Carga la compañía desde la caché indicada o descargándola de Yahoo.
+# Carga la compañía: caché indicada, descarga reciente o, si no la hay, Yahoo.
 def _load_company(
     ticker: str,
     from_cache: Path | None,
-    cache_dir: Path,
+    downloader: Downloader,
     kd: MarketRate | None,
     type_rules: CompanyTypeRules,
     model: ValuationModel | None,
     terminal: TerminalMethod | None = None,
 ) -> Company:
     if from_cache is None:
-        return fetch_company(ticker, kd, cache_dir, type_rules, model, terminal)
+        recent = downloader.cached(ticker)
+        if recent is None:
+            return downloader.download(
+                lambda: fetch_company(ticker, kd, downloader.cache_dir, type_rules, model, terminal)
+            )
+        print(
+            f"{ticker}: uso la descarga del {recent.fetched_at:%Y-%m-%d %H:%M} UTC, cotización "
+            "incluida (--cache-hours 0 para descargar de nuevo)",
+            file=sys.stderr,
+        )
+        return build_company(recent, kd, type_rules=type_rules, model=model, terminal=terminal)
     raw = load_raw(from_cache)
     if raw.ticker != ticker:
         raise ValueError(f"La caché {from_cache} es de {raw.ticker}, no de {ticker}")
     return build_company(raw, kd, type_rules=type_rules, model=model, terminal=terminal)
+
+
+# Descarga los tickers a la caché, sin valorar; devuelve el código de salida.
+def _download_all(tickers: list[str], downloader: Downloader) -> int:
+    ready, failed = 0, 0
+    total = len(tickers)
+    try:
+        for i, ticker in enumerate(tickers, start=1):
+            label = f"[{i}/{total}] {ticker}"
+            if downloader.cached(ticker) is not None:
+                ready += 1
+                print(f"{label}: ya descargado")
+                continue
+            try:
+                raw = downloader.download(partial(download_raw, ticker, downloader.cache_dir))
+            except YahooRateLimitError as exc:
+                print(f"{label}: {exc}", file=sys.stderr)
+                break
+            except Exception as exc:  # un ticker con error no detiene al resto
+                failed += 1
+                print(f"{label}: {type(exc).__name__}: {exc}", file=sys.stderr)
+                continue
+            if is_complete(raw):
+                ready += 1
+                print(f"{label}: descargado", flush=True)
+            else:
+                failed += 1
+                print(f"{label}: descarga incompleta, no se reutilizará", file=sys.stderr)
+    except KeyboardInterrupt:
+        print("\nInterrumpido.", file=sys.stderr)
+    pending = total - ready - failed
+    print(f"\n{ready} de {total} tickers listos, {failed} con error, {pending} pendientes.")
+    if ready < total:
+        print("Repite la misma orden más tarde para continuar: los ya descargados se saltan.")
+    return 0 if ready == total else 1
 
 
 # Valora un ticker y guarda su informe; devuelve compañía, resultado y ruta del informe.
@@ -201,13 +281,14 @@ def _value_one(
     moment: datetime,
     type_rules: CompanyTypeRules,
     thresholds: WarningThresholds,
+    downloader: Downloader,
 ) -> tuple[Company, AnyValuationResult, Path]:
     model = None if args.model is None else ValuationModel(args.model)
     terminal = None if args.vt is None else TerminalMethod(args.vt)
     company = _load_company(
         ticker,
         args.from_cache,
-        args.cache_dir,
+        downloader,
         market.default_cost_of_debt,
         type_rules,
         model,
@@ -272,8 +353,8 @@ def main(argv: Sequence[str] | None = None, now: datetime | None = None) -> int:
         now: Momento de la valoración en UTC; ``None`` = ahora (inyectable en tests).
 
     Returns:
-        0 si todos los tickers se valoran, 1 si alguno falla o hay un error de
-        configuración, 2 si no se indica ningún ticker.
+        0 si todos los tickers se valoran (o descargan, con ``--download``), 1 si
+        alguno falla o hay un error de configuración, 2 si no se indica ningún ticker.
     """
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -287,6 +368,16 @@ def main(argv: Sequence[str] | None = None, now: datetime | None = None) -> int:
             return 2
         if args.from_cache is not None and len(tickers) > 1:
             raise ValueError("--from-cache solo admite un ticker")
+        if args.download and args.from_cache is not None:
+            raise ValueError("--download y --from-cache no se pueden usar juntos")
+        moment = now or datetime.now(UTC)
+        if not math.isfinite(args.cache_hours):
+            raise ValueError(f"--cache-hours no válido: {args.cache_hours}")
+        downloader = Downloader(
+            args.cache_dir, moment, timedelta(hours=args.cache_hours), args.pause
+        )
+        if args.download:
+            return _download_all(tickers, downloader)
         settings = apply_overrides(load_settings(args.settings), args.overrides)
         growth = args.g if args.g is not None else settings.terminal_growth
         if growth is None:
@@ -301,7 +392,6 @@ def main(argv: Sequence[str] | None = None, now: datetime | None = None) -> int:
         print(f"Error: {exc}", file=sys.stderr)
         return 1
 
-    moment = now or datetime.now(UTC)
     failures = 0
     rows: list[SummaryRow] = []
     growth_source = _growth_source(args)
@@ -313,7 +403,15 @@ def main(argv: Sequence[str] | None = None, now: datetime | None = None) -> int:
         for ticker in tickers:
             try:
                 company, result, path = _value_one(
-                    ticker, args, settings, growth, market, moment, type_rules, thresholds
+                    ticker,
+                    args,
+                    settings,
+                    growth,
+                    market,
+                    moment,
+                    type_rules,
+                    thresholds,
+                    downloader,
                 )
             except (ValueError, FileNotFoundError) as exc:
                 failures += 1

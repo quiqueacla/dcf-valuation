@@ -127,6 +127,8 @@ dcf IDR.MC --model fcfe --vt gordon             # combinar modelo y valor termin
 dcf IDR.MC --vt vt_mult --set exit_multiple=10  # VT por múltiplo de salida (EV/EBITDA)
 dcf IDR.MC --set ronic=12%                      # RONIC del value driver (por defecto, ROIC histórico limitado)
 dcf ITX.MC --from-cache data/cache/ITX.MC/20261118T103000Z   # repetir sin red
+dcf -f config/tickers/ibex35.txt --download --pause 30       # solo descargar, poco a poco (reanudable)
+dcf ITX.MC --cache-hours 0                     # descargar de nuevo (por defecto reutiliza 24 h)
 ```
 
 Claves de `--set`: `terminal_growth` (o `g`), `projection_years`, `modes`, `wacc_shift`,

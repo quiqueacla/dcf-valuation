@@ -8,7 +8,10 @@ dependencies = [
     "numpy>=2.0",
     "pandas>=2.2",
     "rich>=13.7",
-    "yfinance>=0.2.50",
+    # 1.9 lee los códigos nuevos de Yahoo; la 1.8 pierde "Total Revenue".
+    "yfinance>=1.9.0",
+    # Fijada: con 0.17.1 y 0.18.0 Yahoo rechaza todas las peticiones (HTTP 429); 2026-12-31.
+    "curl_cffi==0.17.0",
 ]
 
 [project.scripts]

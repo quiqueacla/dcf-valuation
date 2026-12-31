@@ -57,7 +57,7 @@ cotización; el resto se carga si está (`None` si no).
 
 | Dato del modelo | Fila de Yahoo | Estado | Tratamiento |
 |---|---|---|---|
-| Ventas | Total Revenue | income_stmt | Obligatorio |
+| Ventas | Total Revenue; si le falta algún año, Operating Revenue en **todos** (con aviso) | income_stmt | Obligatorio |
 | Net Income | Net Income (atribuible a la dominante) | income_stmt | Obligatorio |
 | Fondos propios | Stockholders Equity (atribuibles a la dominante) | balance_sheet | Obligatorio en fcfe_fin (cada año); opcional en el resto (ROIC / ROE del value driver, §12) |
 | Intereses | Interest Expense | income_stmt | Valor absoluto. Si falta: Kd por defecto × deuda total del año (ver abajo); sin Kd por defecto, error |
@@ -94,6 +94,11 @@ cotización; el resto se carga si está (`None` si no).
   intereses. Si `config/data/market_inputs.toml` incluye `[default_cost_of_debt]`, se estiman
   como Intereses_i = Kd_defecto · Deuda total_i, con aviso. Así el FCFF_i y el Kd_i de ese año
   son coherentes (Kd_i = Kd_defecto).
+- **Ventas ausentes:** Yahoo no publica «Total Revenue» en algunas financieras españolas (SAN.MC,
+  BBVA.MC, CABK.MC) o solo en un año (MAP.MC). Se usa «Operating Revenue», que en un banco es
+  margen de intereses + resto de ingresos. No se mezclan las dos filas: en algunas empresas
+  difieren mucho (BNP.PA) y falsearían el crecimiento. Los analistas pueden estimar otra
+  definición de ingresos, lo que distorsiona el crecimiento del año +1.
 - **Deuda total ausente:** Yahoo deja vacío «Total Debt» en algunos años (XOM, ISRG, MNST).
   Se suman la deuda a corto («Current Debt And Capital Lease Obligation» o, si no está,
   «Current Debt») y a largo plazo («Long Term Debt And Capital Lease Obligation» o «Long Term

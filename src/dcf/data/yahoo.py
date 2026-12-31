@@ -46,12 +46,20 @@ from dcf.model.cost_of_equity import MarketRate
 
 SOURCE = "yahoo_finance"
 DEFAULT_CACHE_DIR = Path("data/cache")
+CACHE_FOLDER_FORMAT = "%Y%m%dT%H%M%SZ"
+"""Nombre de la carpeta de cada descarga: fecha y hora UTC."""
+
+
+class YahooRateLimitError(ValueError):
+    """Yahoo rechaza las descargas por exceso de peticiones (HTTP 429)."""
+
 
 # Filas de Yahoo por estado financiero (nombres tal como los devuelve yfinance).
 INCOME = "income_stmt"
 CASHFLOW = "cashflow"
 BALANCE = "balance_sheet"
 ROW_REVENUE = "Total Revenue"
+ROW_OPERATING_REVENUE = "Operating Revenue"
 ROW_NET_INCOME = "Net Income"
 ROW_INTEREST = "Interest Expense"
 ROW_EBIT = "EBIT"
@@ -204,7 +212,7 @@ def save_raw(raw: YahooRawData, cache_dir: Path = DEFAULT_CACHE_DIR) -> Path:
     Returns:
         Carpeta donde se guardaron los ficheros.
     """
-    folder = cache_dir / raw.ticker / raw.fetched_at.strftime("%Y%m%dT%H%M%SZ")
+    folder = cache_dir / raw.ticker / raw.fetched_at.strftime(CACHE_FOLDER_FORMAT)
     folder.mkdir(parents=True, exist_ok=True)
     for name in _STATEMENTS:
         getattr(raw, name).to_csv(folder / f"{name}.csv")
@@ -317,6 +325,24 @@ def _select_columns(raw: YahooRawData, years: int, warnings: list[str]) -> list[
     if len(columns) < years:
         warnings.append(f"Solo hay {len(columns)} ejercicios comunes, se esperaban {years}")
     return columns[-years:]
+
+
+# Fila de ventas de TODOS los años: Total Revenue o, si le falta alguno, Operating Revenue.
+def _revenue_row(income: pd.DataFrame, columns: list[pd.Timestamp], warnings: list[str]) -> str:
+    def missing(row: str) -> list[int]:
+        return [c.year for c in columns if _cell(income, row, c) is None]
+
+    # No se mezclan las dos filas entre años: su definición puede diferir y falsearía el
+    # crecimiento de ventas. Si tampoco sirve la segunda, falla después con un error claro.
+    absent = missing(ROW_REVENUE)
+    if not absent or missing(ROW_OPERATING_REVENUE):
+        return ROW_REVENUE
+    warnings.append(
+        f"'{ROW_REVENUE}' sin dato en {INCOME} ({', '.join(map(str, absent))}): se usa "
+        f"'{ROW_OPERATING_REVENUE}' en todos los años (en un banco, margen de intereses más "
+        "resto de ingresos). Las ventas que estiman los analistas pueden tener otra definición"
+    )
+    return ROW_OPERATING_REVENUE
 
 
 # Estimaciones de ventas +1 y +2 en EUR; se detiene en el primer periodo sin dato.
@@ -641,8 +667,9 @@ def _build_company(
 
     historicals: list[HistoricalYear] = []
     debt_cost: list[DebtCostYear] = []
+    revenue_row = _revenue_row(inc, columns, warnings)
     for col in columns:
-        revenue = _required(inc, INCOME, ROW_REVENUE, col) * fx
+        revenue = _required(inc, INCOME, revenue_row, col) * fx
         net_income = _required(inc, INCOME, ROW_NET_INCOME, col) * fx
         if fcff:
             total_debt = _total_debt(bs, col, fx, warnings)
@@ -747,6 +774,56 @@ def _build_company(
     )
 
 
+# Si la descarga trae los tres estados y las filas que exigen todos los modelos.
+def is_complete(raw: YahooRawData) -> bool:
+    """Indica si una descarga sirve para valorar, y por tanto para reutilizarla.
+
+    Cuando limita las peticiones, Yahoo puede devolver estados vacíos o sin algunas filas.
+
+    Args:
+        raw: Datos crudos.
+
+    Returns:
+        ``True`` si no hay estados vacíos y están las ventas (Total u
+        Operating Revenue), Net Income y acciones diluidas.
+    """
+    if raw.income_stmt.empty or raw.cashflow.empty or raw.balance_sheet.empty:
+        return False
+    rows = set(raw.income_stmt.index)
+    return bool(rows & {ROW_REVENUE, ROW_OPERATING_REVENUE}) and (
+        {ROW_NET_INCOME, ROW_DILUTED_SHARES} <= rows
+    )
+
+
+# Descarga un ticker y lo guarda en caché, con un error claro si Yahoo bloquea.
+def download_raw(ticker: str, cache_dir: Path = DEFAULT_CACHE_DIR) -> YahooRawData:
+    """Descarga los datos crudos de un ticker y los guarda, sin valorar.
+
+    Args:
+        ticker: Símbolo de Yahoo.
+        cache_dir: Carpeta raíz de la caché.
+
+    Returns:
+        Datos descargados, que pueden estar incompletos (ver :func:`is_complete`).
+
+    Raises:
+        YahooRateLimitError: Si Yahoo rechaza la descarga (HTTP 429).
+    """
+    from yfinance.exceptions import YFRateLimitError
+
+    try:
+        raw = fetch_yahoo(ticker)
+    except YFRateLimitError as exc:
+        raise YahooRateLimitError(
+            "Yahoo rechaza las descargas (HTTP 429), por exceso de peticiones o por una versión "
+            "de curl_cffi que no acepta: ejecuta 'uv sync' y, si sigue, espera antes de "
+            "reintentar. Con una descarga anterior puedes valorar sin red: --from-cache "
+            f"{cache_dir / ticker / '<fecha>'}"
+        ) from exc
+    save_raw(raw, cache_dir)
+    return raw
+
+
 # Descarga, guarda en caché y construye la compañía.
 def fetch_company(
     ticker: str,
@@ -755,7 +832,7 @@ def fetch_company(
     type_rules: CompanyTypeRules | None = None,
     model: ValuationModel | None = None,
     terminal: TerminalMethod | None = None,
-) -> Company:  # pragma: no cover - requiere red
+) -> Company:
     """Descarga un ticker de Yahoo, guarda la respuesta en caché y construye ``Company``.
 
     Args:
@@ -768,9 +845,11 @@ def fetch_company(
 
     Returns:
         Compañía con importes en EUR.
+
+    Raises:
+        YahooRateLimitError: Si Yahoo rechaza la descarga (HTTP 429).
     """
-    raw = fetch_yahoo(ticker)
-    save_raw(raw, cache_dir)
+    raw = download_raw(ticker, cache_dir)
     return build_company(
         raw, default_cost_of_debt, type_rules=type_rules, model=model, terminal=terminal
     )

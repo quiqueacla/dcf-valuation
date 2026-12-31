@@ -19,6 +19,12 @@ from dcf.model.cost_of_equity import BetaMode, BetaSettings, MarketInputs, Marke
 DATA_DATE = datetime(2026, 11, 18, tzinfo=UTC)
 
 
+@pytest.fixture(autouse=True)
+def _sin_pausas(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Los tests no esperan la pausa entre descargas (no hay red)."""
+    monkeypatch.setattr("dcf.data.download.time.sleep", lambda seconds: None)
+
+
 @pytest.fixture
 def market_inputs() -> MarketInputs:
     # Tasas sintéticas redondas para tests: no son datos de mercado reales.
