@@ -68,6 +68,16 @@
 # value =
 # source = ""
 # date = AAAA-MM-DD
+#
+# Para las empresas con sede en los países de [europe] (nombre de Yahoo, en inglés):
+# https://pages.stern.nyu.edu/~adamodar/pc/datasets/betaEurope.xls
+# [europe]
+# countries = ["Spain", "France"]
+#
+# [sector_beta_europe."engineering-construction"]
+# value =
+# source = ""
+# date = AAAA-MM-DD
 
 # OPCIONAL. Beta de la acción. Sin esta sección se usa el modo "bottom-up".
 # mode:

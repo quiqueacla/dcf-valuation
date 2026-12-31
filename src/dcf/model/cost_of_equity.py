@@ -132,6 +132,9 @@ class MarketInputs:
         sector_beta_by_key: Beta desapalancada por clave de industria o de sector de la
             fuente (``[sector_beta."engineering-construction"]``): riesgo sistemático
             del negocio sin deuda, p. ej. las de Damodaran. Claves en minúsculas.
+        european_sector_beta_by_key: Las mismas betas para empresas con sede en Europa
+            (``[sector_beta_europe."..."]``); vacía = se usa la general para todas.
+        european_countries: Países a los que se aplica (``[europe].countries``), en minúsculas.
         country_risk_premium_by_country: Prima de riesgo país por país de la fuente
             (``[country_risk_premium."Spain"]``): rentabilidad extra que exige invertir en
             ese país frente a uno sin riesgo de impago. Claves en minúsculas.
@@ -152,6 +155,8 @@ class MarketInputs:
     exit_multiple_by_ticker: Mapping[str, MarketRate] = field(default_factory=dict)
     ronic_by_ticker: Mapping[str, MarketRate] = field(default_factory=dict)
     sector_beta_by_key: Mapping[str, MarketRate] = field(default_factory=dict)
+    european_sector_beta_by_key: Mapping[str, MarketRate] = field(default_factory=dict)
+    european_countries: frozenset[str] = frozenset()
     country_risk_premium_by_country: Mapping[str, MarketRate] = field(default_factory=dict)
     risk_free_rate_by_currency: Mapping[str, MarketRate] = field(default_factory=dict)
     synthetic_rating: SyntheticRatingTable | None = None
@@ -182,22 +187,32 @@ class MarketInputs:
             )
         return dataclasses.replace(self, risk_free_rate=rate)
 
-    # Beta sectorial desapalancada: primero la de la industria, después la del sector.
+    # Beta sectorial: tabla europea o general según el país; primero industria, después sector.
     def sector_beta_for(
-        self, industry_key: str | None, sector_key: str | None
+        self, industry_key: str | None, sector_key: str | None, country: str | None = None
     ) -> tuple[str, MarketRate] | None:
         """Busca la beta sectorial desapalancada de una empresa.
+
+        Una empresa europea usa solo la tabla europea, si está: no se recurre a la general,
+        que es de otro mercado.
 
         Args:
             industry_key: Clave de industria de la fuente (``None`` si no la hay).
             sector_key: Clave de sector de la fuente (``None`` si no la hay).
+            country: País de la sede según la fuente; no distingue mayúsculas.
 
         Returns:
             Clave encontrada y beta con fuente y fecha, o ``None``.
         """
+        european = country is not None and country.lower() in self.european_countries
+        table = (
+            self.european_sector_beta_by_key
+            if european and self.european_sector_beta_by_key
+            else self.sector_beta_by_key
+        )
         for key in (industry_key, sector_key):
-            if key is not None and key.lower() in self.sector_beta_by_key:
-                return key.lower(), self.sector_beta_by_key[key.lower()]
+            if key is not None and key.lower() in table:
+                return key.lower(), table[key.lower()]
         return None
 
     # Prima de riesgo país del fichero; None si no está.
@@ -429,7 +444,7 @@ def bottom_up_beta(
     """
     info, balance = company.info, company.balance
     mode = BetaMode.BOTTOM_UP
-    sector = market_inputs.sector_beta_for(info.industry_key, info.sector_key)
+    sector = market_inputs.sector_beta_for(info.industry_key, info.sector_key, info.country)
     if sector is not None:
         key, unlevered = sector
         if info.valuation_model is ValuationModel.FCFE_FIN:

@@ -53,7 +53,7 @@ bands = [
     { min_coverage = -100000, rating = "D2/D", spread = 0.1900 },
 ]
 
-# Respaldo: solo se usa si la beta de Yahoo falta o es negativa (−0,181 en noviembre de 2026).
+# Respaldo: solo se usa si no hay beta sectorial y la de Yahoo falta o es negativa (−0,181 en noviembre de 2026).
 # Con β < 1 manda el suelo de Ke (rf + PRM + prima país).
 [beta."REP.MC"]
 value = 0.30
@@ -991,10 +991,9 @@ date = 2026-01-05
 # Industriales: beta desapalancada corregida por caja (la del negocio); se reapalanca con el
 # D/E de cada empresa. Financieras: beta apalancada, que se usa tal cual.
 # La asociación Damodaran → Yahoo es criterio propio. Faltan a propósito las industrias con
-# menos de 10 empresas en Damodaran (petroleras integradas, ferrocarriles, papel…), las que no
-# tienen una equivalente clara y engineering-construction: su muestra son contratistas con poca
-# deuda (D/E 14 %) y las europeas llevan concesiones con mucha deuda de proyecto; reapalancada
-# daba betas de 2,3 (ANA.MC) y 2,9 (SCYR.MC). Todas usan la de Yahoo ajustada por Blume.
+# menos de 10 empresas en Damodaran (petroleras integradas, ferrocarriles, papel…) y las que no
+# tienen una equivalente clara: usan la beta de Yahoo ajustada por Blume.
+# Las empresas europeas usan [sector_beta_europe].
 # ---------------------------------------------------------------------------------------
 
 [sector_beta."advertising-agencies"]
@@ -1610,4 +1609,645 @@ date = 2026-01-05
 [sector_beta."insurance-property-casualty"]
 value = 0.48
 source = "Damodaran, Betas.html (EE. UU., enero de 2026): Insurance (Prop/Cas.), beta apalancada, 57 empresas"
+date = 2026-01-05
+
+[sector_beta."engineering-construction"]
+value = 1.14
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): Engineering/Construction, beta desapalancada corregida por caja, 48 empresas"
+date = 2026-01-05
+
+# ---------------------------------------------------------------------------------------
+# Betas sectoriales EUROPEAS de Damodaran (betaEurope.xls, enero de 2026), para las empresas con
+# sede en los países de [europe]. Mismo criterio que [sector_beta]. Una industria sin beta
+# europea (menos de 10 empresas) usa la de Yahoo ajustada por Blume, no la de EE. UU.
+# ---------------------------------------------------------------------------------------
+
+# Unión Europea, Reino Unido, Suiza, Noruega, Islandia y microestados, con el nombre de Yahoo.
+[europe]
+countries = [
+    "Andorra", "Austria", "Belgium", "Bulgaria", "Croatia", "Cyprus", "Czech Republic", "Czechia",
+    "Denmark", "Estonia", "Finland", "France", "Germany", "Gibraltar", "Greece", "Guernsey",
+    "Hungary", "Iceland", "Ireland", "Isle of Man", "Italy", "Jersey", "Latvia", "Liechtenstein",
+    "Lithuania", "Luxembourg", "Malta", "Monaco", "Netherlands", "Norway", "Poland", "Portugal",
+    "Romania", "Slovakia", "Slovenia", "Spain", "Sweden", "Switzerland", "United Kingdom",
+]
+
+[sector_beta_europe."advertising-agencies"]
+value = 0.7240
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Advertising, beta desapalancada corregida por caja, 83 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."aerospace-defense"]
+value = 1.2427
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Aerospace/Defense, beta desapalancada corregida por caja, 67 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."airlines"]
+value = 0.8247
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Air Transport, beta desapalancada corregida por caja, 33 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."apparel-manufacturing"]
+value = 0.7751
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Apparel, beta desapalancada corregida por caja, 109 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."luxury-goods"]
+value = 0.7751
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Apparel, beta desapalancada corregida por caja, 109 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."textile-manufacturing"]
+value = 0.7751
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Apparel, beta desapalancada corregida por caja, 109 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."auto-manufacturers"]
+value = 0.8544
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Auto & Truck, beta desapalancada corregida por caja, 31 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."auto-parts"]
+value = 0.8043
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Auto Parts, beta desapalancada corregida por caja, 58 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."beverages-brewers"]
+value = 0.4320
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Beverage (Alcoholic), beta desapalancada corregida por caja, 52 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."beverages-wineries-distilleries"]
+value = 0.4320
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Beverage (Alcoholic), beta desapalancada corregida por caja, 52 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."beverages-non-alcoholic"]
+value = 0.3599
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Beverage (Soft), beta desapalancada corregida por caja, 14 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."broadcasting"]
+value = 0.8604
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Broadcasting, beta desapalancada corregida por caja, 18 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."building-products-equipment"]
+value = 0.9374
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Building Materials, beta desapalancada corregida por caja, 84 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."consulting-services"]
+value = 0.7147
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Business & Consumer Services, beta desapalancada corregida por caja, 176 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."personal-services"]
+value = 0.7147
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Business & Consumer Services, beta desapalancada corregida por caja, 176 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."security-protection-services"]
+value = 0.7147
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Business & Consumer Services, beta desapalancada corregida por caja, 176 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."specialty-business-services"]
+value = 0.7147
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Business & Consumer Services, beta desapalancada corregida por caja, 176 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."staffing-employment-services"]
+value = 0.7147
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Business & Consumer Services, beta desapalancada corregida por caja, 176 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."chemicals"]
+value = 0.5020
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Chemical (Basic), beta desapalancada corregida por caja, 58 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."agricultural-inputs"]
+value = 0.5020
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Chemical (Basic), beta desapalancada corregida por caja, 58 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."specialty-chemicals"]
+value = 1.0127
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Chemical (Specialty), beta desapalancada corregida por caja, 92 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."coking-coal"]
+value = 0.6997
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Coal & Related Energy, beta desapalancada corregida por caja, 15 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."thermal-coal"]
+value = 0.6997
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Coal & Related Energy, beta desapalancada corregida por caja, 15 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."information-technology-services"]
+value = 0.9044
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Computer Services, beta desapalancada corregida por caja, 210 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."computer-hardware"]
+value = 1.1788
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Computers/Peripherals, beta desapalancada corregida por caja, 38 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."building-materials"]
+value = 0.8586
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Construction Supplies, beta desapalancada corregida por caja, 119 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."conglomerates"]
+value = 0.8501
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Diversified, beta desapalancada corregida por caja, 72 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."biotechnology"]
+value = 1.1420
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Drugs (Biotechnology), beta desapalancada corregida por caja, 199 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."drug-manufacturers-general"]
+value = 1.0863
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Drugs (Pharmaceutical), beta desapalancada corregida por caja, 115 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."drug-manufacturers-specialty-generic"]
+value = 1.0863
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Drugs (Pharmaceutical), beta desapalancada corregida por caja, 115 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."education-training-services"]
+value = 0.4839
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Education, beta desapalancada corregida por caja, 18 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."electrical-equipment-parts"]
+value = 1.0548
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Electrical Equipment, beta desapalancada corregida por caja, 146 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."electronic-components"]
+value = 1.0414
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Electronics (General), beta desapalancada corregida por caja, 142 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."scientific-technical-instruments"]
+value = 1.0414
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Electronics (General), beta desapalancada corregida por caja, 142 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."engineering-construction"]
+value = 0.7981
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Engineering/Construction, beta desapalancada corregida por caja, 160 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."entertainment"]
+value = 0.7251
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Entertainment, beta desapalancada corregida por caja, 199 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."waste-management"]
+value = 0.8025
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Environmental & Waste Services, beta desapalancada corregida por caja, 48 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."pollution-treatment-controls"]
+value = 0.8025
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Environmental & Waste Services, beta desapalancada corregida por caja, 48 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."farm-products"]
+value = 0.3020
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Farming/Agriculture, beta desapalancada corregida por caja, 46 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."packaged-foods"]
+value = 0.3817
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Food Processing, beta desapalancada corregida por caja, 173 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."confectioners"]
+value = 0.3817
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Food Processing, beta desapalancada corregida por caja, 173 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."food-distribution"]
+value = 0.3748
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Food Wholesalers, beta desapalancada corregida por caja, 11 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."furnishings-fixtures-appliances"]
+value = 0.3970
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Furn/Home Furnishings, beta desapalancada corregida por caja, 53 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."utilities-renewable"]
+value = 0.4603
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Green & Renewable Energy, beta desapalancada corregida por caja, 60 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."medical-devices"]
+value = 1.1287
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Healthcare Products, beta desapalancada corregida por caja, 163 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."medical-instruments-supplies"]
+value = 1.1287
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Healthcare Products, beta desapalancada corregida por caja, 163 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."healthcare-plans"]
+value = 0.6397
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Healthcare Support Services, beta desapalancada corregida por caja, 47 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."medical-distribution"]
+value = 0.6397
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Healthcare Support Services, beta desapalancada corregida por caja, 47 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."health-information-services"]
+value = 1.0818
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Heathcare Information and Technology, beta desapalancada corregida por caja, 89 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."residential-construction"]
+value = 1.4154
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Homebuilding, beta desapalancada corregida por caja, 36 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."medical-care-facilities"]
+value = 0.3031
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Hospitals/Healthcare Facilities, beta desapalancada corregida por caja, 29 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."lodging"]
+value = 0.7730
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Hotel/Gaming, beta desapalancada corregida por caja, 103 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."resorts-casinos"]
+value = 0.7730
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Hotel/Gaming, beta desapalancada corregida por caja, 103 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."gambling"]
+value = 0.7730
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Hotel/Gaming, beta desapalancada corregida por caja, 103 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."household-personal-products"]
+value = 0.7113
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Household Products, beta desapalancada corregida por caja, 65 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."specialty-industrial-machinery"]
+value = 1.0844
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Machinery, beta desapalancada corregida por caja, 210 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."farm-heavy-construction-machinery"]
+value = 1.0844
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Machinery, beta desapalancada corregida por caja, 210 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."tools-accessories"]
+value = 1.0844
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Machinery, beta desapalancada corregida por caja, 210 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."metal-fabrication"]
+value = 1.0844
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Machinery, beta desapalancada corregida por caja, 210 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."other-industrial-metals-mining"]
+value = 0.9589
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Metals & Mining, beta desapalancada corregida por caja, 118 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."copper"]
+value = 0.9589
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Metals & Mining, beta desapalancada corregida por caja, 118 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."aluminum"]
+value = 0.9589
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Metals & Mining, beta desapalancada corregida por caja, 118 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."business-equipment-supplies"]
+value = 0.5471
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Office Equipment & Services, beta desapalancada corregida por caja, 20 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."oil-gas-integrated"]
+value = 0.4060
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Oil/Gas (Integrated), beta desapalancada corregida por caja, 12 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."oil-gas-e-p"]
+value = 0.6523
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Oil/Gas (Production and Exploration), beta desapalancada corregida por caja, 83 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."oil-gas-midstream"]
+value = 0.4760
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Oil/Gas Distribution, beta desapalancada corregida por caja, 30 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."oil-gas-equipment-services"]
+value = 0.8103
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Oilfield Svcs/Equip., beta desapalancada corregida por caja, 58 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."oil-gas-drilling"]
+value = 0.8103
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Oilfield Svcs/Equip., beta desapalancada corregida por caja, 58 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."packaging-containers"]
+value = 0.5433
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Packaging & Container, beta desapalancada corregida por caja, 42 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."paper-paper-products"]
+value = 0.5509
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Paper/Forest Products, beta desapalancada corregida por caja, 36 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."lumber-wood-production"]
+value = 0.5509
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Paper/Forest Products, beta desapalancada corregida por caja, 36 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."utilities-regulated-electric"]
+value = 0.4529
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Power, beta desapalancada corregida por caja, 69 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."utilities-independent-power-producers"]
+value = 0.4529
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Power, beta desapalancada corregida por caja, 69 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."gold"]
+value = 0.9530
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Precious Metals, beta desapalancada corregida por caja, 39 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."silver"]
+value = 0.9530
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Precious Metals, beta desapalancada corregida por caja, 39 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."other-precious-metals-mining"]
+value = 0.9530
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Precious Metals, beta desapalancada corregida por caja, 39 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."publishing"]
+value = 0.5115
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Publishing & Newspapers, beta desapalancada corregida por caja, 59 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."reit-diversified"]
+value = 0.3985
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): R.E.I.T., beta desapalancada corregida por caja, 138 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."reit-healthcare-facilities"]
+value = 0.3985
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): R.E.I.T., beta desapalancada corregida por caja, 138 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."reit-hotel-motel"]
+value = 0.3985
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): R.E.I.T., beta desapalancada corregida por caja, 138 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."reit-industrial"]
+value = 0.3985
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): R.E.I.T., beta desapalancada corregida por caja, 138 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."reit-office"]
+value = 0.3985
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): R.E.I.T., beta desapalancada corregida por caja, 138 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."reit-residential"]
+value = 0.3985
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): R.E.I.T., beta desapalancada corregida por caja, 138 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."reit-specialty"]
+value = 0.3985
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): R.E.I.T., beta desapalancada corregida por caja, 138 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."real-estate-development"]
+value = 0.3976
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Real Estate (Development), beta desapalancada corregida por caja, 61 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."real-estate-diversified"]
+value = 0.3523
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Real Estate (General/Diversified), beta desapalancada corregida por caja, 45 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."real-estate-services"]
+value = 0.3354
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Real Estate (Operations & Services), beta desapalancada corregida por caja, 219 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."leisure"]
+value = 0.8928
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Recreation, beta desapalancada corregida por caja, 59 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."recreational-vehicles"]
+value = 0.8928
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Recreation, beta desapalancada corregida por caja, 59 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."restaurants"]
+value = 0.5891
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Restaurant/Dining, beta desapalancada corregida por caja, 38 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."auto-truck-dealerships"]
+value = 0.8741
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Retail (Automotive), beta desapalancada corregida por caja, 22 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."home-improvement-retail"]
+value = 0.8785
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Retail (Building Supply), beta desapalancada corregida por caja, 26 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."industrial-distribution"]
+value = 0.6446
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Retail (Distributors), beta desapalancada corregida por caja, 117 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."electronics-computer-distribution"]
+value = 0.6446
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Retail (Distributors), beta desapalancada corregida por caja, 117 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."department-stores"]
+value = 0.8859
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Retail (General), beta desapalancada corregida por caja, 31 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."discount-stores"]
+value = 0.8859
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Retail (General), beta desapalancada corregida por caja, 31 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."internet-retail"]
+value = 0.8859
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Retail (General), beta desapalancada corregida por caja, 31 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."grocery-stores"]
+value = 0.7497
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Retail (Grocery and Food), beta desapalancada corregida por caja, 34 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."reit-retail"]
+value = 0.3556
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Retail (REITs), beta desapalancada corregida por caja, 28 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."specialty-retail"]
+value = 1.0600
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Retail (Special Lines), beta desapalancada corregida por caja, 105 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."apparel-retail"]
+value = 1.0600
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Retail (Special Lines), beta desapalancada corregida por caja, 105 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."semiconductors"]
+value = 1.2165
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Semiconductor, beta desapalancada corregida por caja, 36 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."semiconductor-equipment-materials"]
+value = 1.6929
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Semiconductor Equip, beta desapalancada corregida por caja, 21 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."marine-shipping"]
+value = 0.7402
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Shipbuilding & Marine, beta desapalancada corregida por caja, 65 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."electronic-gaming-multimedia"]
+value = 1.0244
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Software (Entertainment), beta desapalancada corregida por caja, 51 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."internet-content-information"]
+value = 0.6311
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Software (Internet), beta desapalancada corregida por caja, 23 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."software-application"]
+value = 0.9636
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Software (System & Application), beta desapalancada corregida por caja, 290 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."software-infrastructure"]
+value = 0.9636
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Software (System & Application), beta desapalancada corregida por caja, 290 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."steel"]
+value = 0.8549
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Steel, beta desapalancada corregida por caja, 57 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."communication-equipment"]
+value = 0.7601
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Telecom. Equipment, beta desapalancada corregida por caja, 50 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."telecom-services"]
+value = 0.4469
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Telecom. Services, beta desapalancada corregida por caja, 62 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."airports-air-services"]
+value = 0.5352
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Transportation, beta desapalancada corregida por caja, 56 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."integrated-freight-logistics"]
+value = 0.5352
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Transportation, beta desapalancada corregida por caja, 56 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."utilities-regulated-gas"]
+value = 0.4115
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Utility (General), beta desapalancada corregida por caja, 18 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."utilities-diversified"]
+value = 0.4115
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Utility (General), beta desapalancada corregida por caja, 18 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."utilities-regulated-water"]
+value = 0.4643
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Utility (Water), beta desapalancada corregida por caja, 12 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."banks-diversified"]
+value = 1.0761
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Bank (Money Center), beta apalancada, 113 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."banks-regional"]
+value = 0.3865
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Banks (Regional), beta apalancada, 69 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."capital-markets"]
+value = 0.7302
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Brokerage & Investment Banking, beta apalancada, 69 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."asset-management"]
+value = 0.7830
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Investments & Asset Management, beta apalancada, 338 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."credit-services"]
+value = 1.0187
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Financial Svcs. (Non-bank & Insurance), beta apalancada, 146 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."insurance-diversified"]
+value = 0.7730
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Insurance (General), beta apalancada, 34 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."insurance-life"]
+value = 0.8019
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Insurance (Life), beta apalancada, 15 empresas"
+date = 2026-01-05
+
+[sector_beta_europe."insurance-property-casualty"]
+value = 0.5644
+source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Insurance (Prop/Cas.), beta apalancada, 19 empresas"
 date = 2026-01-05

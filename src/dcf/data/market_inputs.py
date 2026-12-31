@@ -41,6 +41,16 @@ def _parse_named_rates(data: dict[str, Any], path: Path, section: str) -> dict[s
     return rates
 
 
+# Países con betas europeas ([europe].countries), en minúsculas; obligatorios si hay tabla.
+def _parse_european_countries(data: dict[str, Any], path: Path) -> frozenset[str]:
+    countries = data.get("europe", {}).get("countries", [])
+    if not isinstance(countries, list) or not all(isinstance(c, str) for c in countries):
+        raise ValueError(f"{path}: [europe].countries debe ser una lista de países")
+    if "sector_beta_europe" in data and not countries:
+        raise ValueError(f"{path}: [sector_beta_europe] necesita los países en [europe].countries")
+    return frozenset(c.strip().lower() for c in countries)
+
+
 # Convierte una sección TOML {value, source, date} en MarketRate, con errores claros.
 def _parse_rate(data: dict[str, Any], section: str, path: Path) -> MarketRate:
     if section not in data:
@@ -196,6 +206,8 @@ def load_market_inputs(path: Path = DEFAULT_MARKET_INPUTS_PATH) -> MarketInputs:
         beta=beta,
         beta_by_ticker=beta_by_ticker,
         sector_beta_by_key=_parse_named_rates(data, path, "sector_beta"),
+        european_sector_beta_by_key=_parse_named_rates(data, path, "sector_beta_europe"),
+        european_countries=_parse_european_countries(data, path),
         country_risk_premium_by_country=_parse_named_rates(data, path, "country_risk_premium"),
         risk_free_rate_by_currency=_parse_currency_rates(data, path),
         synthetic_rating=_parse_synthetic_rating(data, path),

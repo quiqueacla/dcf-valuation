@@ -365,7 +365,8 @@ Cada dato lleva `value`, `source` y `date`, que se muestran en el informe. Secci
 | `[market_risk_premium]` | Sí | Prima de riesgo de mercado (CAPM) | §4 |
 | `[default_cost_of_debt]` | No | Coste de la deuda para estimar los intereses cuando Yahoo no los publica | §1 |
 | `[country_risk_premium."PAÍS"]` | Sí, por país | Prima de riesgo país: se suma al CAPM y fija el suelo de Ke | §4 |
-| `[sector_beta."CLAVE"]` | No | Beta desapalancada por industria o sector (modo `bottom-up`) | §4 |
+| `[sector_beta_europe."CLAVE"]` y `[europe]` | No | Beta desapalancada por industria o sector para las empresas con sede en los países de `[europe].countries` | §4 |
+| `[sector_beta."CLAVE"]` | No | Lo mismo para el resto de países | §4 |
 | `[beta]` y `[beta."TICKER"]` | No | Cómo se elige la beta (`mode`) y beta propia general o por ticker | §4 |
 | `[discount_rate."TICKER"]` | No | Fuerza el WACC o Ke de un ticker | §4 |
 | `[exit_multiple."TICKER"]` | No | Múltiplo de salida de un ticker (`vt_mult`) | §12 |
@@ -376,7 +377,7 @@ Cada dato lleva `value`, `source` y `date`, que se muestran en el informe. Secci
 
 | `mode` | Beta que se usa |
 |---|---|
-| `bottom-up` (defecto) | La beta sectorial desapalancada de `[sector_beta]`, reapalancada con la deuda de la empresa; si no hay para su industria ni su sector, la de Yahoo ajustada por Blume (0,67 · β + 0,33); si Yahoo no la publica o es negativa, la de `[beta]` |
+| `bottom-up` (defecto) | La beta sectorial desapalancada de `[sector_beta_europe]` (empresas europeas) o `[sector_beta]` (resto), reapalancada con la deuda de la empresa; si no hay para su industria ni su sector, la de Yahoo ajustada por Blume (0,67 · β + 0,33); si Yahoo no la publica o es negativa, la de `[beta]` |
 | `yahoo` | La de Yahoo sin ajustar; error si no la publica o es negativa |
 | `fichero` | Siempre la del fichero |
 | `yahoo-fichero` | La de Yahoo; si falta o es negativa, la del fichero (el informe dice por qué) |
@@ -398,12 +399,14 @@ source = "RONIC ≈ WACC a largo plazo (supuesto prudente)"
 date = 2026-11-21
 ```
 
-El repositorio trae las betas de 123 industrias (Damodaran, EE. UU., enero de 2026; metodología §4).
+El repositorio trae las betas de 124 industrias para Europa y para EE. UU. (Damodaran, enero de
+2026; metodología §4). Las europeas van en `[sector_beta_europe."CLAVE"]` y las demás en
+`[sector_beta."CLAVE"]`.
 Para cambiar o añadir una (desapalancada; apalancada en bancos y aseguradoras), por clave de industria o de sector de
 Yahoo (se ven en la sección 1 del informe o en `meta.json` de la caché):
 
 ```toml
-[sector_beta."engineering-construction"]
+[sector_beta_europe."engineering-construction"]
 value = 0.85
 source = "Damodaran, Unlevered beta, Engineering/Construction (Europa)"
 date = 2026-01-05
@@ -686,7 +689,7 @@ dcf ITX.MC SAN.MC --no-extras
 | `No existe … market_inputs.toml` o faltan claves | No has creado o completado el fichero de datos de mercado | §3.1 |
 | `Falta el crecimiento terminal` | No hay `terminal_growth` en `settings.toml` ni `--set g=` | §3.2 |
 | `terminal_growth (…) debe ser menor que el WACC` (o Ke, o rf) | g ≥ tasa de descuento o g ≥ rf | Baja g o revisa rf y la tasa |
-| Beta negativa o ausente | Yahoo publica una beta negativa o ninguna | Una beta sectorial en `[sector_beta]` o una propia en `[beta."TICKER"]` (§7.2) |
+| Beta negativa o ausente | Yahoo publica una beta negativa o ninguna | Una beta sectorial en `[sector_beta_europe]` o `[sector_beta]`, según el país, o una propia en `[beta."TICKER"]` (§7.2) |
 | `falta la prima de riesgo país de "…"` | No hay `[country_risk_premium]` para el país de la empresa | Añádela en `market_inputs.toml` (0 si no tiene prima) |
 | `Falta el múltiplo de salida para vt_mult` | `vt_mult` sin múltiplo | `--set exit_multiple=` o `[exit_multiple."TICKER"]` |
 | `Falta el RONIC para gordon_value_driver` | No se puede calcular el ROIC histórico (faltan fondos propios o caja) | `--set ronic=` o `[ronic."TICKER"]` |
