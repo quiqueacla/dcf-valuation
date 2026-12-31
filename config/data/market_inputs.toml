@@ -55,11 +55,12 @@ bands = [
     { min_coverage = -100000, rating = "D2/D", spread = 0.1900 },
 ]
 
+# Respaldo: solo se usa si la beta de Yahoo falta o es negativa (−0,181 en noviembre de 2026).
+# Con β < 1 manda el suelo de Ke (rf + PRM + prima país).
 [beta."REP.MC"]
-mode = "fichero"
-value = 1.1
-source = "Inventado"
-date = 2026-11-18
+value = 0.30
+source = "Damodaran, Betas.html (EE. UU., enero de 2026): beta apalancada media de Oil/Gas (Integrated), 4 empresas"
+date = 2026-01-05
 
 # ---------------------------------------------------------------------------------------
 # Primas de riesgo país (CRP) de Damodaran, enero de 2026, por país de la sede de Yahoo
