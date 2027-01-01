@@ -1,4 +1,4 @@
-"""Elige el modelo (fcff, fcff_cfo, fcfe, fcfe_fin) y el valor terminal. Puro, sin I/O."""
+"""Elige el modelo (fcff, fcff_cfo, fcfe, fcfe_fin, ffo) y el valor terminal. Puro, sin I/O."""
 
 from __future__ import annotations
 
@@ -10,15 +10,20 @@ from dcf.model.assumptions import Assumptions
 from dcf.model.checks import WarningThresholds
 from dcf.model.cost_of_equity import MarketInputs, MarketRate
 from dcf.model.terminal_methods import TerminalOptions, pick_override
-from dcf.valuation import fcfe, fcfe_fin, fcff, fcff_cfo
+from dcf.valuation import fcfe, fcfe_fin, fcff, fcff_cfo, ffo
 from dcf.valuation.fcfe_fin_result import FcfeFinValuationResult
 from dcf.valuation.fcfe_result import FcfeValuationResult
 from dcf.valuation.fcff_cfo_result import FcffCfoValuationResult
 from dcf.valuation.fcff_result import FcffValuationResult
+from dcf.valuation.ffo_result import FfoValuationResult
 from dcf.valuation.scenarios import ScenarioConfig
 
 AnyValuationResult = (
-    FcffValuationResult | FcffCfoValuationResult | FcfeValuationResult | FcfeFinValuationResult
+    FcffValuationResult
+    | FcffCfoValuationResult
+    | FcfeValuationResult
+    | FcfeFinValuationResult
+    | FfoValuationResult
 )
 """Resultado de cualquiera de los modelos."""
 
@@ -103,6 +108,10 @@ def run_valuation(
     model = company.info.valuation_model
     if model is ValuationModel.FCFE_FIN:
         return fcfe_fin.value_company(
+            company, market_inputs, assumptions, valuation_date, scenario_config, rate, options
+        )
+    if model is ValuationModel.FFO:
+        return ffo.value_company(
             company, market_inputs, assumptions, valuation_date, scenario_config, rate, options
         )
     if model is ValuationModel.FCFE:

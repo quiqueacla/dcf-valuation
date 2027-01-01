@@ -4,11 +4,12 @@
 #
 # Orden de búsqueda: primero la industria en todas las secciones, después el sector.
 # Lo que no encaje con ninguna regla es "industrial".
-# Tipos con sección: banco, aseguradora, inmobiliaria. [default] fija el modelo y el VT de
-# los industriales y de los tipos que no indican los suyos.
+# Tipos con sección: banco, aseguradora, inmobiliaria, inmobiliaria_otras. [default] fija el
+# modelo y el VT de los industriales y de los tipos que no indican los suyos.
 #
 # model (opcional): "fcff" (FCFF desde el EBIT), "fcff_cfo" (FCFF desde el CFO),
-#   "fcfe" (FCFE 1.2 para industriales) o "fcfe_fin" (FCFE de financieras).
+#   "fcfe" (FCFE 1.2 para industriales), "fcfe_fin" (FCFE de financieras) o
+#   "ffo" (FFO de inmobiliarias que viven de alquilar, con el NAV como referencia).
 # vt (opcional): "gordon", "gordon_value_driver" o "vt_mult".
 # Se pueden forzar con dcf --model y dcf --vt. Ver docs/dcf_metodos.md y
 # docs/metodologia.md §12.
@@ -49,6 +50,30 @@ industries = [
 ]
 
 [inmobiliaria]
-# Sin modelo adecuado todavía: se valora con el de [default] y el informe lo avisa.
-# Todo el sector: SOCIMI/REIT (reit-*), promotoras y servicios inmobiliarios.
+model = "ffo"
+vt = "gordon"
+# SOCIMI/REIT que viven de alquilar inmuebles propios. reit-mortgage no está: invierte en
+# hipotecas, no en inmuebles.
+industries = [
+    "reit-diversified",
+    "reit-healthcare-facilities",
+    "reit-hotel-motel",
+    "reit-industrial",
+    "reit-office",
+    "reit-residential",
+    "reit-retail",
+    "reit-specialty",
+]
+
+[inmobiliaria_otras]
+# El resto del sector: promotoras y servicios inmobiliarios.
+# Sin modelo adecuado: se valora con el de [default] y el
+# informe lo avisa. Si la empresa vive de alquilar inmuebles propios, usa dcf --model ffo.
 sectors = ["real-estate"]
+
+# Empresas que Yahoo clasifica en una industria que no es la suya. La corregida decide el tipo,
+# el modelo y la beta sectorial, y el informe lo avisa. Claves: las de Yahoo.
+[industry_override."CLNX.MC"]
+sector_key = "communication-services"
+industry_key = "telecom-services"
+reason = "alquila torres y redes a operadores de telefonía, no inmuebles"

@@ -12,6 +12,7 @@ oficial: cada dato obligatorio se valida y, si falta, se lanza un error claro.
 
 from __future__ import annotations
 
+import dataclasses
 import json
 import math
 from collections.abc import Sequence
@@ -30,6 +31,7 @@ from dcf.company import (
     CompanyType,
     DebtCostYear,
     HistoricalYear,
+    PropertyYear,
     RevenueEstimate,
     TerminalMethod,
     ValuationModel,
@@ -99,6 +101,19 @@ ROWS_LONG_TERM_DEBT = ("Long Term Debt And Capital Lease Obligation", "Long Term
 # Capex si falta «Capital Expenditure»: el importe publicado por la empresa y, si no, la
 # compra de inmovilizado material (puede no incluir el inmaterial ni la exploración).
 ROWS_CAPEX_FALLBACK = ("Capital Expenditure Reported", "Purchase Of PPE")
+# Inmobiliarias (modelo ffo).
+ROW_OPERATING_INCOME = "Operating Income"
+"""Resultado operativo sin revalorizaciones; «EBIT» sí las incluye."""
+ROW_NET_INTEREST_INCOME = "Net Interest Income"
+ROW_TAX_PAID = "Taxes Refund Paid"
+"""Impuestos en el estado de flujos: negativo = pago, positivo = devolución."""
+ROW_TAX_PAID_SUPPLEMENTAL = "Income Tax Paid Supplemental Data"
+"""Impuestos pagados en las cuentas de EE. UU.: positivo = pago."""
+ROW_INVESTMENT_PROPERTIES = "Investment Properties"
+ROW_DEFERRED_TAX_LIABILITIES = "Non Current Deferred Taxes Liabilities"
+ROW_DEFERRED_TAX_ASSETS = "Non Current Deferred Taxes Assets"
+ROW_INTANGIBLES = "Goodwill And Other Intangible Assets"
+ROW_SHARES_OUTSTANDING = "Ordinary Shares Number"
 
 # Periodos de revenue_estimate: ejercicio en curso (+1) y siguiente (+2).
 ESTIMATE_PERIODS = ("0y", "+1y")
@@ -449,6 +464,28 @@ def _lower(value: str | None) -> str | None:
     return None if value is None else value.lower()
 
 
+# Sustituye sector e industria de Yahoo por los de [industry_override], con aviso.
+def _correct_industry(
+    raw: YahooRawData, rules: CompanyTypeRules | None, warnings: list[str]
+) -> YahooRawData:
+    override = None if rules is None else rules.overrides.get(raw.ticker.upper())
+    if override is None:
+        return raw
+    published = _info_text(raw.info, "industry") or "sin industria"
+    warnings.append(
+        f"Yahoo clasifica la empresa como «{published}»: se usa la industria "
+        f"«{override.industry_key}» ({override.reason})"
+    )
+    info = {
+        **raw.info,
+        "sector": override.sector_key,
+        "sectorKey": override.sector_key,
+        "industry": f"{override.industry_key} (en Yahoo: {published})",
+        "industryKey": override.industry_key,
+    }
+    return dataclasses.replace(raw, info=info)
+
+
 # Sector, industria y tipo de empresa; aviso si Yahoo no publica sector ni industria.
 def _classification(
     info: dict[str, Any], rules: CompanyTypeRules | None, warnings: list[str]
@@ -575,14 +612,16 @@ def build_company(
     Los datos obligatorios dependen del modelo: fcff, fcff_cfo y fcfe exigen deuda,
     caja, EBIT, BAI, impuestos, intereses y Capex; además fcff y fcfe exigen D&A,
     clientes y proveedores (existencias 0 con aviso) y fcff_cfo el CFO. fcfe_fin exige
-    los fondos propios (Stockholders Equity). El resto se carga si está (``None`` si no).
+    los fondos propios (Stockholders Equity), y ffo además el resultado operativo sin
+    revalorizaciones (Operating Income), deuda, BAI, impuestos e intereses. El resto se
+    carga si está (``None`` si no).
 
     Args:
         raw: Datos crudos (descargados o leídos de la caché).
         default_cost_of_debt: Kd antes de impuestos (de ``market_inputs.toml``) para
             estimar los intereses de los ejercicios en que Yahoo no los publica:
             intereses = Kd por defecto × deuda total del ejercicio. ``None`` = error.
-            Solo se usa en FCFF.
+            No se usa en fcfe_fin.
         historical_years: Ejercicios históricos a tomar (los más recientes).
         type_rules: Tabla de tipos de empresa (``config/company_types.toml``) para
             clasificar por ``sectorKey`` e ``industryKey`` y elegir el modelo. ``None``
@@ -597,10 +636,11 @@ def build_company(
 
     Raises:
         ValueError: Si falta algún dato obligatorio para el modelo, un tipo de cambio,
-            o los intereses de un ejercicio sin ``default_cost_of_debt`` (FCFF). Si el
+            o los intereses de un ejercicio sin ``default_cost_of_debt`` (salvo fcfe_fin). Si el
             modelo no es adecuado para el tipo de empresa, el mensaje lo indica.
     """
     warnings: list[str] = []
+    raw = _correct_industry(raw, type_rules, warnings)
     classification = _classification(raw.info, type_rules, warnings)
     chosen = _choose_model(classification[2], type_rules, model)
     method = _choose_terminal(classification[2], type_rules, terminal)
@@ -675,6 +715,54 @@ def _minority(bs: pd.DataFrame, column: pd.Timestamp, fx: float, warnings: list[
     return value
 
 
+# Datos de un ejercicio de una inmobiliaria para el FFO y el NAV, en EUR.
+def _property_year(
+    raw: YahooRawData, column: pd.Timestamp, interest: float, fx: float, warnings: list[str]
+) -> PropertyYear:
+    inc, cf, bs = raw.income_stmt, raw.cashflow, raw.balance_sheet
+    net_interest = _cell(inc, ROW_NET_INTEREST_INCOME, column)
+    if net_interest is None:
+        warnings.append(
+            f"'{ROW_NET_INTEREST_INCOME}' ausente en {INCOME} ({column.date()}): se restan los "
+            "intereses pagados, sin descontar los cobrados"
+        )
+    paid = _cell(cf, ROW_TAX_PAID, column)
+    tax = _cell(cf, ROW_TAX_PAID_SUPPLEMENTAL, column) if paid is None else -paid
+    if tax is None:
+        tax = _required(inc, INCOME, ROW_TAX, column)
+        warnings.append(
+            f"Impuestos pagados ausentes en {CASHFLOW} ({column.date()}): se usa '{ROW_TAX}', "
+            "que incluye impuestos diferidos"
+        )
+    depreciation = _first_cell(cf, ROWS_DA_CASHFLOW, column)
+    if depreciation is None:
+        depreciation = _first_cell(inc, ROWS_DA_INCOME, column)
+
+    # Partidas del NAV que Yahoo omite cuando valen 0, con un solo aviso por año.
+    nav_rows = (ROW_MINORITY, ROW_DEFERRED_TAX_LIABILITIES, ROW_DEFERRED_TAX_ASSETS)
+    nav_items = {row: _cell(bs, row, column) for row in (*nav_rows, ROW_INTANGIBLES)}
+    missing = [row for row, value in nav_items.items() if value is None]
+    if missing:
+        warnings.append(
+            f"Inmobiliaria ({column.date()}): Yahoo no publica {', '.join(missing)}; se usan 0"
+        )
+    item = {row: (value or 0.0) * fx for row, value in nav_items.items()}
+
+    return PropertyYear(
+        fiscal_year=column.year,
+        operating_income=_required(inc, INCOME, ROW_OPERATING_INCOME, column) * fx,
+        net_interest_expense=interest if net_interest is None else -net_interest * fx,
+        income_tax=tax * fx,
+        depreciation_amortization=None if depreciation is None else abs(depreciation) * fx,
+        investment_properties=_optional(bs, ROW_INVESTMENT_PROPERTIES, column, fx),
+        stockholders_equity=_required(bs, BALANCE, ROW_EQUITY, column) * fx,
+        minority_interest=item[ROW_MINORITY],
+        net_deferred_tax=item[ROW_DEFERRED_TAX_LIABILITIES] - item[ROW_DEFERRED_TAX_ASSETS],
+        intangible_assets=item[ROW_INTANGIBLES],
+        shares_outstanding=_cell(bs, ROW_SHARES_OUTSTANDING, column),
+    )
+
+
 # Cuerpo de build_company: estados, balance, estimaciones e información de la compañía.
 def _build_company(
     raw: YahooRawData,
@@ -694,18 +782,35 @@ def _build_company(
 
     columns = _select_columns(raw, historical_years, warnings)
     inc, cf, bs = raw.income_stmt, raw.cashflow, raw.balance_sheet
-    fcff = model is not ValuationModel.FCFE_FIN
+    real_estate = model is ValuationModel.FFO
+    fcff = model not in (ValuationModel.FCFE_FIN, ValuationModel.FFO)
     operating = model in (ValuationModel.FCFF, ValuationModel.FCFE)
 
     historicals: list[HistoricalYear] = []
     debt_cost: list[DebtCostYear] = []
+    properties: list[PropertyYear] = []
     revenue_row = _revenue_row(inc, columns, warnings)
     for col in columns:
         revenue = _required(inc, INCOME, revenue_row, col) * fx
         net_income = _required(inc, INCOME, ROW_NET_INCOME, col) * fx
-        if fcff:
+        if fcff or real_estate:
             total_debt = _total_debt(bs, col, fx, warnings)
             interest = _interest(inc, col, total_debt, fx, default_cost_of_debt, warnings)
+            # El EBIT de Yahoo suma las revalorizaciones, que no pagan intereses.
+            ebit_row = ROW_OPERATING_INCOME if real_estate else ROW_EBIT
+            debt_cost.append(
+                DebtCostYear(
+                    fiscal_year=col.year,
+                    total_debt=total_debt,
+                    interest_expense=interest,
+                    ebit=_required(inc, INCOME, ebit_row, col) * fx,
+                    pretax_income=_required(inc, INCOME, ROW_PRETAX, col) * fx,
+                    tax_provision=_required(inc, INCOME, ROW_TAX, col) * fx,
+                )
+            )
+            if real_estate:
+                properties.append(_property_year(raw, col, interest, fx, warnings))
+        if fcff:
             year = HistoricalYear(
                 fiscal_year=col.year,
                 revenue=revenue,
@@ -725,16 +830,6 @@ def _build_company(
                 * fx,
                 stockholders_equity=_optional(bs, ROW_EQUITY, col, fx),
                 **_operating_items(raw, col, fx, operating, warnings),
-            )
-            debt_cost.append(
-                DebtCostYear(
-                    fiscal_year=col.year,
-                    total_debt=total_debt,
-                    interest_expense=interest,
-                    ebit=_required(inc, INCOME, ROW_EBIT, col) * fx,
-                    pretax_income=_required(inc, INCOME, ROW_PRETAX, col) * fx,
-                    tax_provision=_required(inc, INCOME, ROW_TAX, col) * fx,
-                )
             )
         else:
             year = HistoricalYear(
@@ -760,7 +855,9 @@ def _build_company(
             if fcff
             else _optional(bs, ROW_CASH, last, fx)
         ),
-        total_debt=(debt_cost[-1].total_debt if fcff else _optional(bs, ROW_TOTAL_DEBT, last, fx)),
+        total_debt=(
+            debt_cost[-1].total_debt if debt_cost else _optional(bs, ROW_TOTAL_DEBT, last, fx)
+        ),
         minority_interest=_minority(bs, last, fx, warnings),
         diluted_shares=_required(inc, INCOME, ROW_DILUTED_SHARES, last),
         share_price=price,
@@ -771,7 +868,12 @@ def _build_company(
             else None
         ),
     )
-    estimates = _estimates(raw, last.year, historicals[-1].revenue, financial_currency, warnings)
+    # El FFO crece a g: no usa las ventas de los analistas.
+    estimates = (
+        ()
+        if real_estate
+        else _estimates(raw, last.year, historicals[-1].revenue, financial_currency, warnings)
+    )
 
     uses_fx = financial_currency != WORKING_CURRENCY or price_currency != WORKING_CURRENCY
     uses_fx = uses_fx or any(c != WORKING_CURRENCY for c in raw.fx_to_eur)
@@ -803,6 +905,7 @@ def _build_company(
         debt_cost_data=tuple(debt_cost),
         balance=balance,
         revenue_estimates=estimates,
+        property_data=tuple(properties),
     )
 
 

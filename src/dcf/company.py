@@ -28,7 +28,9 @@ class CompanyType(StrEnum):
     INSURANCE = "aseguradora"
     """Aseguradora: invierte las primas; reservas técnicas en lugar de deuda financiera."""
     REAL_ESTATE = "inmobiliaria"
-    """Inmobiliaria o SOCIMI/REIT: el valor está sobre todo en los activos inmobiliarios."""
+    """Inmobiliaria patrimonialista (SOCIMI/REIT): vive de alquilar inmuebles propios."""
+    REAL_ESTATE_OTHER = "inmobiliaria_otras"
+    """Resto del sector inmobiliario: promotoras y servicios inmobiliarios."""
 
 
 class ValuationModel(StrEnum):
@@ -42,6 +44,8 @@ class ValuationModel(StrEnum):
     """FCFE = FCFF − Int·(1−t) + ΔDeuda neta, descontado a Ke (método 1.2, industriales)."""
     FCFE_FIN = "fcfe_fin"
     """FCFE de financieras: Net Income − reinversión en fondos propios, descontado a Ke."""
+    FFO = "ffo"
+    """FFO de inmobiliarias: resultado de alquilar sin revalorizaciones − intereses, a Ke."""
 
 
 class TerminalMethod(StrEnum):
@@ -52,7 +56,7 @@ class TerminalMethod(StrEnum):
     VALUE_DRIVER = "gordon_value_driver"
     """Gordon con value driver: VT = Beneficio_{N+1} · (1 − g / RONIC) / (r − g)."""
     MULTIPLE = "vt_mult"
-    """Múltiplo de salida: VT = M × EBITDA_N (FCFF) o M × Net Income_N (FCFE)."""
+    """Múltiplo de salida: VT = M × EBITDA_N (FCFF), M × Net Income_N (FCFE) o M × FFO_N."""
 
 
 # Modelos adecuados para cada tipo de empresa (conocimiento del modelo, no configuración).
@@ -62,7 +66,8 @@ SUITABLE_MODELS: dict[CompanyType, frozenset[ValuationModel]] = {
     ),
     CompanyType.BANK: frozenset({ValuationModel.FCFE_FIN}),
     CompanyType.INSURANCE: frozenset({ValuationModel.FCFE_FIN}),
-    CompanyType.REAL_ESTATE: frozenset(),
+    CompanyType.REAL_ESTATE: frozenset({ValuationModel.FFO}),
+    CompanyType.REAL_ESTATE_OTHER: frozenset(),
 }
 
 _BANK_NOTE = (
@@ -72,6 +77,19 @@ _BANK_NOTE = (
 _INSURANCE_NOTE = (
     "en una aseguradora las primas invertidas y las reservas técnicas hacen que el FCFF "
     "y la deuda no sean comparables; usa el modelo fcfe_fin"
+)
+_REAL_ESTATE_NOTE = (
+    "en una inmobiliaria o SOCIMI las revalorizaciones y las compras de inmuebles distorsionan "
+    "los flujos; usa el modelo ffo, que muestra al lado el valor neto de los activos (NAV)"
+)
+_REAL_ESTATE_OTHER_NOTE = (
+    "esta parte del sector inmobiliario mezcla negocios muy distintos: si vive de alquilar "
+    "inmuebles propios, usa --model ffo --vt gordon; en una promotora, construir y vender "
+    "inmuebles mueve mucho el circulante de un año a otro y el FCFF histórico dice poco"
+)
+_FFO_NOTE = (
+    "el FFO supone que el negocio es alquilar inmuebles propios que no hay que reponer; fuera "
+    "de una inmobiliaria ignora la inversión necesaria"
 )
 _NON_FINANCIAL = (ValuationModel.FCFF, ValuationModel.FCFF_CFO, ValuationModel.FCFE)
 
@@ -83,12 +101,16 @@ UNSUITABLE_NOTES: dict[tuple[CompanyType, ValuationModel], str] = {
         "el fcfe_fin supone que el crecimiento se financia reteniendo beneficio en fondos "
         "propios, como en una financiera; en una industrial usa fcff o fcfe"
     ),
+    **{
+        (kind, ValuationModel.FFO): _FFO_NOTE
+        for kind in (CompanyType.INDUSTRIAL, CompanyType.BANK, CompanyType.INSURANCE)
+    },
+    **{
+        (CompanyType.REAL_ESTATE, m): _REAL_ESTATE_NOTE
+        for m in (*_NON_FINANCIAL, ValuationModel.FCFE_FIN)
+    },
+    **{(CompanyType.REAL_ESTATE_OTHER, m): _REAL_ESTATE_OTHER_NOTE for m in ValuationModel},
 }
-
-REAL_ESTATE_NOTE = (
-    "en una inmobiliaria o SOCIMI el valor está en los activos y las compras de inmuebles "
-    "distorsionan los flujos; se suele usar el valor neto de los activos (NAV) o FFO/AFFO"
-)
 
 
 # Aviso si el modelo aplicado no es adecuado para el tipo de empresa; None si lo es.
@@ -108,11 +130,7 @@ def model_suitability_warning(
         return f"Tipo de empresa sin clasificar: comprueba que el modelo {model.value} es adecuado"
     if model in SUITABLE_MODELS[company_type]:
         return None
-    note = (
-        REAL_ESTATE_NOTE
-        if company_type is CompanyType.REAL_ESTATE
-        else UNSUITABLE_NOTES[(company_type, model)]
-    )
+    note = UNSUITABLE_NOTES[(company_type, model)]
     return (
         f"Empresa de tipo {company_type.value}: el modelo {model.value} puede no ser "
         f"adecuado y el resultado puede no ser significativo ({note})"
@@ -203,8 +221,8 @@ class CompanyInfo:
         industry: Industria dentro del sector según la fuente (p. ej. "Banks -
             Diversified"); ``None`` si no la publica.
         company_type: Tipo de empresa a efectos del modelo (industrial, banco,
-            aseguradora, inmobiliaria), derivado de sector e industria; ``None`` si no
-            se ha clasificado.
+            aseguradora, inmobiliaria, inmobiliaria_otras), derivado de sector e
+            industria; ``None`` si no se ha clasificado.
         valuation_model: Modelo de valoración para el que se cargaron los datos: el de la
             tabla de tipos o el forzado por el usuario.
         terminal_method: Método de valor terminal (gordon, gordon_value_driver o
@@ -342,7 +360,8 @@ class DebtCostYear:
         fiscal_year: Ejercicio fiscal (año de cierre).
         total_debt: Deuda financiera total (corto + largo plazo) al cierre.
         interest_expense: Gasto financiero por intereses, como importe positivo.
-        ebit: Resultado operativo (beneficio antes de intereses e impuestos).
+        ebit: Resultado operativo (beneficio antes de intereses e impuestos). En el modelo
+            ffo, sin revalorizaciones de inmuebles: no son dinero para pagar intereses.
         pretax_income: Beneficio antes de impuestos (BAI).
         tax_provision: Gasto por impuesto sobre beneficios del ejercicio.
     """
@@ -361,6 +380,59 @@ class DebtCostYear:
         _require_finite("ebit", self.ebit)
         _require_finite("pretax_income", self.pretax_income)
         _require_finite("tax_provision", self.tax_provision)
+
+
+@dataclass(frozen=True, slots=True)
+class PropertyYear:
+    """Datos de un ejercicio de una inmobiliaria para el FFO y el NAV (EUR).
+
+    Attributes:
+        fiscal_year: Ejercicio fiscal (año de cierre).
+        operating_income: Resultado operativo antes de revalorizaciones y ventas de
+            inmuebles: rentas menos gastos del negocio.
+        net_interest_expense: Intereses pagados menos cobrados; negativo si cobra más.
+        income_tax: Impuesto sobre beneficios pagado en el año; negativo si es devolución.
+        depreciation_amortization: Amortizaciones, importe positivo; ``None`` si la fuente
+            no las publica. Con los inmuebles a coste incluyen su depreciación contable.
+        investment_properties: Inmuebles para alquilar en el balance; ``None`` si no se
+            publica.
+        stockholders_equity: Fondos propios atribuibles a la dominante al cierre.
+        minority_interest: Parte del patrimonio de los socios externos de las filiales.
+        net_deferred_tax: Impuestos diferidos de pasivo menos de activo, a largo plazo: lo
+            que se pagaría al vender los inmuebles revalorizados.
+        intangible_assets: Fondo de comercio y otros intangibles.
+        shares_outstanding: Acciones en circulación al cierre; ``None`` si no se publican.
+    """
+
+    fiscal_year: int
+    operating_income: float
+    net_interest_expense: float
+    income_tax: float
+    depreciation_amortization: float | None
+    investment_properties: float | None
+    stockholders_equity: float
+    minority_interest: float
+    net_deferred_tax: float
+    intangible_assets: float
+    shares_outstanding: float | None
+
+    # Valida que los importes sean finitos y los que no pueden ser negativos no lo sean.
+    def __post_init__(self) -> None:
+        for name in (
+            "operating_income",
+            "net_interest_expense",
+            "income_tax",
+            "stockholders_equity",
+            "minority_interest",
+            "net_deferred_tax",
+        ):
+            _require_finite(name, getattr(self, name))
+        _require_non_negative("intangible_assets", self.intangible_assets)
+        _if_present(
+            _require_non_negative, "depreciation_amortization", self.depreciation_amortization
+        )
+        _if_present(_require_non_negative, "investment_properties", self.investment_properties)
+        _if_present(_require_positive, "shares_outstanding", self.shares_outstanding)
 
 
 @dataclass(frozen=True, slots=True)
@@ -443,6 +515,8 @@ class Company:
         balance: Último balance y cotización, para el puente VE → valor por acción.
         revenue_estimates: Estimaciones de ventas de analistas para +1 y +2. Vacío si
             no hay cobertura de analistas.
+        property_data: Ejercicios de una inmobiliaria para el FFO y el NAV, ascendentes y
+            consecutivos. Vacío salvo en el modelo ffo.
     """
 
     info: CompanyInfo
@@ -450,6 +524,7 @@ class Company:
     debt_cost_data: tuple[DebtCostYear, ...]
     balance: BalanceSnapshot
     revenue_estimates: tuple[RevenueEstimate, ...] = ()
+    property_data: tuple[PropertyYear, ...] = ()
 
     MIN_HISTORICAL_YEARS = 2
     """Mínimo para calcular al menos un crecimiento de ventas."""
@@ -464,6 +539,7 @@ class Company:
         hist_years = [h.fiscal_year for h in self.historicals]
         _require_consecutive_years("historicals", hist_years)
         _require_consecutive_years("debt_cost_data", [d.fiscal_year for d in self.debt_cost_data])
+        _require_consecutive_years("property_data", [p.fiscal_year for p in self.property_data])
 
         estimate_years = [e.fiscal_year for e in self.revenue_estimates]
         _require_consecutive_years("revenue_estimates", estimate_years)

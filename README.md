@@ -17,7 +17,7 @@ escenarios bajista / neutro / alcista, sensibilidad e informe en Markdown.
 6. Añade sensibilidad, escenarios y avisos de lo que no encaja.
 
 Fórmulas, ejemplo completo y limitaciones: [docs/metodologia.md](docs/metodologia.md). Es menos
-fiable en constructoras, concesiones, eléctricas, telecos e inmobiliarias (§16).
+fiable en constructoras, concesiones, eléctricas y telecos (§17).
 
 ## Instalación
 
@@ -120,8 +120,10 @@ pip install -e ".[dev]"
    industrial, banco, aseguradora o inmobiliaria según su sector e industria de Yahoo y fija su
    modelo y su método de valor terminal (VT). Por defecto (`[default]`): **fcff** (FCFF desde
    el EBIT, al WACC) con **gordon_value_driver**; bancos y aseguradoras: **fcfe_fin** (flujo
-   para el accionista, a Ke) con **gordon**. Las inmobiliarias usan `[default]` y el informe
-   avisa de que el modelo puede no ser adecuado.
+   para el accionista, a Ke) con **gordon**; inmobiliarias que viven de alquilar: **ffo** (a Ke)
+   con **gordon** y el valor de sus activos (NAV) como referencia. El resto del sector
+   inmobiliario usa `[default]` y el informe avisa de que el modelo puede no ser adecuado. Si Yahoo clasifica mal una empresa, corrige su
+   industria en `[industry_override."TICKER"]`.
 4. Opcional: ajusta los umbrales de los avisos de consistencia en `config/thresholds.toml`.
 
 Las rutas por defecto son relativas a la carpeta del proyecto: ejecuta `dcf` desde ella o
@@ -151,9 +153,9 @@ Claves de `--set`: `terminal_growth` (o `g`), `projection_years`, `modes`, `wacc
 tasas admiten `2%` o `0.02`.
 
 Modelos (`--model`): `fcff` (EBIT·(1−t) + D&A − Capex − ΔNWC), `fcff_cfo` (desde el CFO),
-`fcfe` (FCFF − Int·(1−t) + ΔDeuda neta, para industriales con mucha deuda) y `fcfe_fin`
-(financieras). Valor terminal (`--vt`): `gordon`, `gordon_value_driver` (con RONIC) y
-`vt_mult` (EV/EBITDA en FCFF, P/E en FCFE). El múltiplo y el RONIC se pueden fijar por ticker
+`fcfe` (FCFF − Int·(1−t) + ΔDeuda neta, para industriales con mucha deuda), `fcfe_fin`
+(financieras) y `ffo` (inmobiliarias). Valor terminal (`--vt`): `gordon`, `gordon_value_driver` (con RONIC) y
+`vt_mult` (EV/EBITDA en FCFF, P/E en FCFE, P/FFO en `ffo`). El múltiplo y el RONIC se pueden fijar por ticker
 en `market_inputs.toml` (`[exit_multiple."TICKER"]`, `[ronic."TICKER"]`); el argumento
 prevalece. Sin múltiplo, `vt_mult` da error; sin RONIC se usa el ROIC histórico limitado (ROE en
 FCFE).

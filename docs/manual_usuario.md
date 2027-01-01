@@ -31,9 +31,9 @@ Para cada ticker de Yahoo Finance (p. ej. `ITX.MC`, `SAN.MC`, `AAPL`):
 1. **Descarga** los 4 últimos ejercicios anuales (cuenta de resultados, balance y flujos), la
    cotización, la beta y las estimaciones de ventas de los analistas, y los guarda en caché.
    Convierte a EUR lo que venga en otra moneda (metodología §1).
-2. **Clasifica** la empresa (industrial, banco, aseguradora, inmobiliaria) y elige el modelo y
+2. **Clasifica** la empresa (industrial, banco, aseguradora, inmobiliaria u otra del sector inmobiliario) y elige el modelo y
    el método de valor terminal adecuados (§1, «Tipo de empresa»).
-3. **Proyecta** ventas y flujos de caja 10 años (§3, §11, §13, §10).
+3. **Proyecta** ventas y flujos de caja 10 años (§3, §11, §13, §10, §14).
 4. **Descuenta** los flujos al WACC o al coste de los fondos propios Ke (§4, §5), calcula el
    valor terminal (§12) y llega al **valor intrínseco por acción** (§6).
 5. Calcula **escenarios** bajista / neutro / alcista y una **tabla de sensibilidad** (§7, §8).
@@ -226,7 +226,7 @@ También funciona como `python -m dcf ...`.
 | `-c`, `--config`, `--settings FICHERO` | Configuración de la aplicación (g, horizonte, escenarios) | `config/settings.toml` |
 | `-m`, `--market-inputs FICHERO` | Datos de mercado (rf, prima de riesgo, beta, tasas, múltiplos…) | `config/data/market_inputs.toml` |
 | `-t`, `--company-types FICHERO` | Tabla de tipos de empresa con su modelo y valor terminal | `config/company_types.toml` |
-| `--model MODELO` | Fuerza el modelo: `fcff`, `fcff_cfo`, `fcfe`, `fcfe_fin` (§6) | El de la tabla de tipos |
+| `--model MODELO` | Fuerza el modelo: `fcff`, `fcff_cfo`, `fcfe`, `fcfe_fin`, `ffo` (§6) | El de la tabla de tipos |
 | `--vt MÉTODO` | Fuerza el valor terminal: `gordon`, `gordon_value_driver`, `vt_mult` (§6) | El de la tabla de tipos |
 | `--thresholds FICHERO` | Umbrales de los avisos de consistencia | `config/thresholds.toml` |
 | `-o`, `--output-dir CARPETA` | Carpeta de los informes y del resumen | `output` |
@@ -256,7 +256,7 @@ esa ejecución y prevalecen sobre los ficheros.
 | `wacc_shift` | Desplazamiento de la tasa en el modo `coste` | `--set wacc_shift=1.5%` | §8 |
 | `growth_shift` | Desplazamiento de g en el modo `coste` | `--set growth_shift=0.25%` | §8 |
 | `rate` (`discount_rate`) | Fuerza la tasa de descuento (WACC o Ke) de todos los tickers | `--set rate=8%` | §4 |
-| `exit_multiple` (`multiple`) | Múltiplo de salida del VT (EV/EBITDA o P/E), número sin % | `--set exit_multiple=10` | §12 |
+| `exit_multiple` (`multiple`) | Múltiplo de salida del VT (EV/EBITDA, P/E o P/FFO), número sin % | `--set exit_multiple=10` | §12 |
 | `ronic` | RONIC (ROE en FCFE) del value driver | `--set ronic=10%` | §12 |
 
 ### 5.3 Códigos de salida
@@ -290,21 +290,27 @@ defecto los elige la tabla `config/company_types.toml` según el tipo de empresa
 | `fcff_cfo` | Industriales con circulante muy volátil que distorsiona el EBIT → FCFF; alternativa para comparar | FCFF desde el flujo de operaciones (Net Income × conversión histórica FCFF/Net Income), al WACC | §1-§9 |
 | `fcfe` | Industriales con mucha deuda o con una deuda que cambia mucho | FCFE = FCFF − intereses·(1−t) + ΔDeuda neta, a Ke | §13 |
 | `fcfe_fin` | **Por defecto en bancos y aseguradoras** | FCFE = Net Income − crecimiento de los fondos propios, a Ke | §10 |
+| `ffo` | **Por defecto en inmobiliarias que viven de alquilar** (SOCIMI, REIT) | FFO = resultado de alquilar sin revalorizaciones − intereses − impuestos − minoritarios, a Ke | §14 |
 
 Si fuerzas un modelo que no es adecuado para el tipo de empresa (p. ej. `fcff_cfo` en un
-banco), se valora igual pero el informe y la línea del resumen lo avisan. Para inmobiliarias
-ninguno es adecuado (su valor está en los activos) y siempre se avisa.
+banco), se valora igual pero el informe y la línea del resumen lo avisan. En el resto del
+sector inmobiliario (promotoras y servicios) ninguno es adecuado y siempre
+se avisa; si la empresa vive de alquilar inmuebles propios, usa `--model ffo --vt gordon`.
+
+Con `ffo`, el informe y el resumen muestran al lado el **NAV por acción**: lo que quedaría al vender
+los inmuebles a su valor de tasación y pagar la deuda. Es una referencia y no cambia el valor. No
+aparece si la empresa lleva los inmuebles a coste, como en EE. UU.
 
 ### 6.2 Valor terminal (`--vt`)
 
 El valor terminal suele pesar más de la mitad del valor (mediana del 58 % en el IBEX 35, metodología
-§16), así que su método importa.
+§17), así que su método importa.
 
 | Método | Idea | Necesita | Por defecto en |
 |---|---|---|---|
-| `gordon` | El último flujo crece a g para siempre | g | Bancos y aseguradoras |
+| `gordon` | El último flujo crece a g para siempre | g | Bancos, aseguradoras e inmobiliarias |
 | `gordon_value_driver` | El beneficio crece a g, pero hay que reinvertir g / RONIC para conseguirlo | g y RONIC (el ROIC histórico limitado si no lo indicas; ROE en FCFE) | Industriales |
-| `vt_mult` | Múltiplo de salida sobre el último año | El múltiplo: EV/EBITDA en FCFF, P/E en FCFE (**no hay valor por defecto**) | — |
+| `vt_mult` | Múltiplo de salida sobre el último año | El múltiplo: EV/EBITDA en FCFF, P/E en FCFE, P/FFO en `ffo` (**no hay valor por defecto**) | — |
 
 - **RONIC** (rentabilidad de las nuevas inversiones): `--set ronic=10%` para todos los tickers,
   o `[ronic."TICKER"]` en `market_inputs.toml`. Sin ninguno se usa el ROIC histórico
@@ -316,7 +322,7 @@ El valor terminal suele pesar más de la mitad del valor (mediana del 58 % en el
 
 ### 6.3 Combinaciones
 
-Cualquier modelo admite cualquier método:
+Cualquier modelo admite cualquier método (`ffo` con `gordon_value_driver` exige `--set ronic=`):
 
 ```powershell
 dcf IDR.MC --model fcff --vt gordon_value_driver --set ronic=10%
@@ -436,9 +442,19 @@ vt = "gordon"
 industries = ["banks-diversified", "banks-regional"]
 ```
 
-Para que una industria se trate como banco, aseguradora o inmobiliaria, añade su clave a la
+Para que una industria se trate como banco, aseguradora, inmobiliaria (`ffo`) o `inmobiliaria_otras`, añade su clave a la
 lista del tipo. Las claves se ven en el informe (sección 1) o en la caché (`meta.json`).
 Lo que no encaja con ninguna regla es industrial (metodología §1, «Tipo de empresa»).
+
+Si Yahoo clasifica mal una empresa, corrige su industria. Cambia el tipo, el modelo y la beta
+sectorial, y el informe lo avisa:
+
+```toml
+[industry_override."CLNX.MC"]
+sector_key = "communication-services"
+industry_key = "telecom-services"
+reason = "alquila torres y redes a operadores de telefonía, no inmuebles"
+```
 
 ### 7.4 `config/thresholds.toml`: umbrales de los avisos
 
@@ -478,10 +494,11 @@ en millones de EUR. Secciones:
 |---|---|---|
 | Cabecera | Modelo, fechas de datos y de valoración, fuente, versión del código y supuestos | §9 |
 | 1. Información de la compañía | Nombre, sector, industria, tipo, moneda y tipo de cambio, balance y cotización; aviso si el modelo no es adecuado | §1 |
-| 2. Tasa de descuento | WACC (Ke, Kd, t, pesos) en los FCFF o solo Ke en los FCFE, con la beta usada y su origen; tasa forzada si la hay | §4 |
-| 3.1 Históricos | Tabla en cascada: ventas → EBIT → impuestos → NOPAT → flujo de caja (FCFF o FCFE) → capital invertido y ROIC (ROE en fcfe_fin), con medianas | §2, §9, §11, §13, §10 |
+| 2. Tasa de descuento | WACC (Ke, Kd, t, pesos) en los FCFF o solo Ke en los FCFE y en `ffo`, con la beta usada y su origen; tasa forzada si la hay | §4 |
+| 3.1 Históricos | Tabla en cascada: ventas → EBIT → impuestos → NOPAT → flujo de caja (FCFF o FCFE) → capital invertido y ROIC (ROE en fcfe_fin), con medianas. En `ffo`: resultado operativo → FFO, y NAV de cada año | §2, §9, §11, §13, §10, §14 |
 | 3.2 Proyecciones | Ventas (analistas, crecimiento mediano y bajada hasta g), flujos de cada año, factor de descuento y valor actual | §3 |
 | 4.1 Valor intrínseco | Del valor de empresa (o de los fondos propios) al valor por acción, peso del VT y diferencia con la cotización | §5, §6 |
+| NAV de referencia (solo `ffo`) | Cálculo del NAV por acción y comparación con la cotización y con el valor | §14 |
 | Valor terminal | Método, fórmula, datos del año N, VT, g implícito y múltiplo implícito | §12 |
 | Comprobaciones de consistencia | Avisos sobre los históricos y el VT | §12 |
 | 4.2 Escenarios | Bajista / neutro / alcista | §8 |
@@ -497,7 +514,7 @@ Con dos o más tickers, además de un informe por empresa se guardan:
 
 Columnas: ticker, empresa, modelo, método de VT, cotización, valor bajista / neutro / alcista
 y su margen frente a la cotización, tasa de descuento y g con sus fuentes, avisos y, si
-falló, el error (metodología §9).
+falló, el error (metodología §9). Las inmobiliarias añaden su NAV por acción (`nav_eur` en el CSV).
 
 ### 8.3 Caché y repetición sin red
 
@@ -585,6 +602,7 @@ configurados, no que la valoración sea correcta.
 | Intereses estimados | Yahoo no publica los intereses; se estiman con `[default_cost_of_debt]` |
 | Años excluidos de alguna mediana | Años con pérdidas o un tipo impositivo sin sentido no entran en la mediana (§2); tampoco, en la cobertura de intereses, los años sin deuda o sin intereses (§4) |
 | Ningún ejercicio tiene un tipo efectivo válido | Se usa el tipo legal del país, que puede ser mayor que el que paga la empresa (SOCIMI, pérdidas pendientes de compensar) (§2) |
+| Yahoo clasifica la empresa como «…» | Se usa la industria corregida en `[industry_override]` (§1) |
 | Ventas tomadas de «Operating Revenue» | Yahoo no publica «Total Revenue» en algún año; se usa la otra fila en todos (§1) |
 | Los analistas parten de otras ventas | Su definición de ingresos no es la publicada: se aplica solo su crecimiento a las ventas publicadas (§3) |
 | Uso la descarga del… (consola) | Se reutiliza una descarga reciente, con su cotización; `--cache-hours 0` descarga de nuevo (§8.3) |
@@ -595,6 +613,9 @@ configurados, no que la valoración sea correcta.
 | El RONIC no supera el crecimiento terminal | Crecer costaría más que todo el beneficio: valoración no significativa; revisa el RONIC (`--set ronic=`) (§11) |
 | El Capex / ventas se mantiene constante | No hay RONIC o NOPAT positivos con los que calcular la inversión final (§11) |
 | El valor de empresa no cubre la deuda | Los fondos propios salen negativos y el valor por acción se limita a 0: el modelo no encuentra valor para el accionista con esos supuestos (§6) |
+| Los inmuebles están en el balance a coste | Se suma su amortización al FFO y no se calcula el NAV (§14) |
+| Yahoo no publica la amortización o los inmuebles | No se sabe si están a valor de mercado: sin NAV y sin sumar la amortización (§14) |
+| Impuestos pagados o intereses cobrados ausentes (`ffo`) | Se usa el gasto contable por impuestos, o los intereses pagados sin descontar los cobrados (§14) |
 | Beta de respaldo | No hay beta sectorial para la industria: se usa la de Yahoo ajustada por Blume (§4) |
 | Ke por CAPM por debajo del suelo | Se descuenta al suelo rf + PRM + prima país (§4) |
 
@@ -607,10 +628,11 @@ configurados, no que la valoración sea correcta.
 - Los escenarios bajista y alcista salen los dos vacíos: el VT no encaja con el último flujo.
 - El valor por acción es 0 (el valor de empresa no cubre la deuda), o el peso del VT supera el 100 % o es negativo.
 - El valor está a más del doble o a menos de la mitad de la cotización sin una razón que conozcas.
-- Es una constructora, concesionaria, eléctrica, renovable, teleco o inmobiliaria.
+- Es una constructora, concesionaria, eléctrica, renovable o teleco (Cellnex incluida).
+- Es una inmobiliaria con muchos proyectos en marcha: el FFO no los valora. Mira también el NAV.
 
 En esos casos compara otro modelo (`--model`), fija tú el RONIC y mira la sensibilidad. Qué
-resultados da en el IBEX 35 y qué limitaciones tiene: metodología §16.
+resultados da en el IBEX 35 y qué limitaciones tiene: metodología §17.
 
 ---
 
@@ -646,6 +668,12 @@ dcf IDR.MC --vt vt_mult --set exit_multiple=9
 
 ```powershell
 dcf SAN.MC --vt gordon_value_driver --set ronic=11%
+```
+
+**Inmobiliaria que Yahoo no clasifica como REIT**
+
+```powershell
+dcf TICKER --model ffo --vt gordon
 ```
 
 **Tasa de descuento propia para un ticker**: en `market_inputs.toml`
@@ -712,7 +740,7 @@ dcf ITX.MC SAN.MC --no-extras
 dcf TICKER                                   # valorar una empresa
 dcf T1 T2 T3                                 # varias, con resumen md + csv
 dcf -f lista.txt -o carpeta                  # desde fichero, a otra carpeta
-dcf TICKER --model fcff|fcff_cfo|fcfe|fcfe_fin
+dcf TICKER --model fcff|fcff_cfo|fcfe|fcfe_fin|ffo
 dcf TICKER --vt gordon|gordon_value_driver|vt_mult
 dcf TICKER --set g=2% --set rate=8% --set ronic=10% --set exit_multiple=9
 dcf TICKER --set modes=ventas,coste --set projection_years=7

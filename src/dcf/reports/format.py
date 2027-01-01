@@ -478,6 +478,7 @@ def terminal_block(
     terminal_growth: float,
     scale: float,
     unit: str,
+    flow_name: str | None = None,
 ) -> str:
     """Construye la subsección del valor terminal.
 
@@ -487,6 +488,7 @@ def terminal_block(
         terminal_growth: g supuesto, en decimal.
         scale: Divisor de los importes.
         unit: Etiqueta de la unidad.
+        flow_name: Nombre del flujo; ``None`` = FCFF con WACC y FCFE con Ke.
 
     Returns:
         Bloque Markdown (vacío si no hay detalle).
@@ -494,8 +496,8 @@ def terminal_block(
     if terminal is None:
         return ""
     b = terminal.basis
-    flow = "FCFF" if rate_name == "WACC" else "FCFE"
-    multiple_name = "EV/EBITDA" if b.metric_name == "EBITDA" else "P/E"
+    flow = flow_name or ("FCFF" if rate_name == "WACC" else "FCFE")
+    multiple_name = {"EBITDA": "EV/EBITDA", "FFO": "P/FFO"}.get(b.metric_name, "P/E")
     method = terminal.method.value
     rows: list[list[str]] = [["Método", TERMINAL_LABEL[method]]]
     if method == "gordon":

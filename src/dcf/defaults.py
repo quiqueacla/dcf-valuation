@@ -125,6 +125,14 @@ CAPEX_SHIFT_WARNING = 0.5
 Motivo: si la inversión final es menos de la mitad (o más de vez y media) de la histórica, el
 valor depende de ese cambio y no de lo que la empresa ha hecho hasta ahora."""
 
+FAIR_VALUE_MAX_DEPRECIATION = 0.01
+"""Amortización / inmuebles a partir de la cual se considera que están a coste (1 % al año).
+
+Con los inmuebles a valor de mercado (NIC 40) no se amortizan y queda solo la de oficinas y
+equipos (Colonial, Merlin y Gecina: 0,04-0,06 %); a coste, un edificio se amortiza en 25-50
+años (Realty Income: 4,7 %). Decide si se suma la amortización al FFO y si se muestra el NAV.
+"""
+
 SCENARIO_GROWTH_GAP = 0.01
 """Un escenario bajista o alcista se excluye si su g implícito difiere más de 1 punto del g.
 

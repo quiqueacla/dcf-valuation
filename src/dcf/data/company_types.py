@@ -21,6 +21,26 @@ DEFAULT_SECTION = "default"
 """Sección con el modelo y el VT de los tipos que no los indican (industriales incluidos)."""
 
 
+OVERRIDE_SECTION = "industry_override"
+"""Sección con la industria de las empresas que la fuente clasifica mal, por ticker."""
+
+
+@dataclass(frozen=True, slots=True)
+class IndustryOverride:
+    """Sector e industria reales de una empresa que la fuente clasifica mal.
+
+    Attributes:
+        sector_key: Clave del sector correcto (``sectorKey`` de Yahoo).
+        industry_key: Clave de la industria correcta (``industryKey`` de Yahoo): decide el
+            tipo de empresa, el modelo y la beta sectorial.
+        reason: Por qué la de la fuente no describe el negocio.
+    """
+
+    sector_key: str
+    industry_key: str
+    reason: str
+
+
 @dataclass(frozen=True, slots=True)
 class CompanyTypeRules:
     """Reglas para pasar de sector e industria a tipo de empresa, modelo y VT.
@@ -35,6 +55,7 @@ class CompanyTypeRules:
             ``DEFAULT_VALUATION_MODEL``).
         default_terminal: VT de los tipos sin ``vt`` (sección ``[default]`` o
             ``DEFAULT_TERMINAL_METHOD``).
+        overrides: Ticker → sector e industria que sustituyen a los de la fuente.
     """
 
     by_industry: Mapping[str, CompanyType] = field(default_factory=dict)
@@ -43,6 +64,7 @@ class CompanyTypeRules:
     terminal_methods: Mapping[CompanyType, TerminalMethod] = field(default_factory=dict)
     default_model: ValuationModel = ValuationModel(DEFAULT_VALUATION_MODEL)
     default_terminal: TerminalMethod = TerminalMethod(DEFAULT_TERMINAL_METHOD)
+    overrides: Mapping[str, IndustryOverride] = field(default_factory=dict)
 
     # Modelo de valoración para un tipo de empresa (o sin clasificar).
     def model_for(self, company_type: CompanyType | None) -> ValuationModel:
@@ -117,16 +139,38 @@ def _enum_value[E: (ValuationModel, TerminalMethod)](
     return enum(table[key])
 
 
+# Lee [industry_override."TICKER"]: las tres claves son obligatorias y de texto.
+def _overrides(table: object, path: Path) -> dict[str, IndustryOverride]:
+    if not isinstance(table, dict):
+        raise ValueError(f"{path}: [{OVERRIDE_SECTION}] debe tener una sección por ticker")
+    keys = ("sector_key", "industry_key", "reason")
+    result: dict[str, IndustryOverride] = {}
+    for ticker, item in table.items():
+        label = f'[{OVERRIDE_SECTION}."{ticker}"]'
+        if not isinstance(item, dict) or set(item) != set(keys):
+            raise ValueError(f"{path}: {label} debe tener exactamente {', '.join(keys)}")
+        if not all(isinstance(item[k], str) and item[k].strip() for k in keys):
+            raise ValueError(f"{path}: {label}: los valores deben ser textos no vacíos")
+        result[ticker.upper()] = IndustryOverride(
+            item["sector_key"].strip().lower(),
+            item["industry_key"].strip().lower(),
+            item["reason"].strip(),
+        )
+    return result
+
+
 # Lee config/company_types.toml y valida tipos, modelos, VT y claves repetidas.
 def load_company_type_rules(path: Path = DEFAULT_COMPANY_TYPES_PATH) -> CompanyTypeRules:
     """Carga la tabla de tipos de empresa.
 
     Args:
         path: Fichero TOML con una sección por tipo (``[banco]``, ``[aseguradora]``,
-            ``[inmobiliaria]``), listas ``industries`` y ``sectors`` y, opcionales, el
-            modelo ``model`` (fcff, fcff_cfo, fcfe, fcfe_fin) y el VT ``vt`` (gordon,
+            ``[inmobiliaria]``, ``[inmobiliaria_otras]``), listas ``industries`` y
+            ``sectors`` y, opcionales, el
+            modelo ``model`` (fcff, fcff_cfo, fcfe, fcfe_fin, ffo) y el VT ``vt`` (gordon,
             gordon_value_driver, vt_mult). La sección ``[default]`` (solo ``model`` y
             ``vt``) aplica a industriales y a los tipos que no los indican.
+            ``[industry_override."TICKER"]`` corrige la industria de una empresa.
 
     Returns:
         Reglas de clasificación y de elección de modelo y VT.
@@ -141,6 +185,7 @@ def load_company_type_rules(path: Path = DEFAULT_COMPANY_TYPES_PATH) -> CompanyT
     with path.open("rb") as f:
         data = tomllib.load(f)
 
+    overrides = _overrides(data.pop(OVERRIDE_SECTION, {}), path)
     valid = {t.value for t in CompanyType if t is not CompanyType.INDUSTRIAL}
     by_industry: dict[str, CompanyType] = {}
     by_sector: dict[str, CompanyType] = {}
@@ -186,4 +231,5 @@ def load_company_type_rules(path: Path = DEFAULT_COMPANY_TYPES_PATH) -> CompanyT
         terminal_methods=terminals,
         default_model=default_model,
         default_terminal=default_terminal,
+        overrides=overrides,
     )

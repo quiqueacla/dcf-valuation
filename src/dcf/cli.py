@@ -57,6 +57,7 @@ from dcf.settings import (
     load_settings,
     load_thresholds,
 )
+from dcf.valuation.ffo_result import FfoValuationResult
 from dcf.valuation.run import AnyValuationResult, TerminalOverrides, run_valuation
 
 DEFAULT_OUTPUT_DIR = Path("output")
@@ -109,13 +110,13 @@ def _parser() -> argparse.ArgumentParser:
         "--model",
         choices=[m.value for m in ValuationModel],
         help="Fuerza el modelo de valoración (por defecto, el de la tabla de tipos: fcfe_fin "
-        "para bancos y aseguradoras, fcff para el resto)",
+        "para bancos y aseguradoras, ffo para inmobiliarias patrimonialistas, fcff para el resto)",
     )
     p.add_argument(
         "--vt",
         choices=[m.value for m in TerminalMethod],
         help="Fuerza el método de valor terminal (por defecto, el de la tabla de tipos: "
-        "gordon_value_driver; gordon para financieras)",
+        "gordon_value_driver; gordon para financieras e inmobiliarias)",
     )
     p.add_argument(
         "--thresholds",
@@ -337,6 +338,8 @@ def _summary(company: Company, result: AnyValuationResult, path: Path) -> str:
     for s in result.scenarios:
         value = "no válido" if s.value_per_share is None else f"{s.value_per_share:,.2f} €"
         parts.append(f"{s.name}: {value}")
+    if isinstance(result, FfoValuationResult) and result.nav_per_share is not None:
+        parts.append(f"NAV: {result.nav_per_share:,.2f} €")
     kind = company.info.company_type
     if model_suitability_warning(kind, company.info.valuation_model) is not None:
         label = "sin clasificar" if kind is None else kind.value

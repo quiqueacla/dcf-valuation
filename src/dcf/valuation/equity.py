@@ -1,4 +1,4 @@
-"""Piezas comunes a los modelos FCFE (fcfe y fcfe_fin): Ke elegido, descuento y escenarios.
+"""Piezas comunes a los modelos FCFE (fcfe y fcfe_fin) y ffo: Ke elegido, descuento y escenarios.
 
 Funciones puras, sin I/O. Tasas en decimal (0.08 = 8 %), importes en EUR.
 """

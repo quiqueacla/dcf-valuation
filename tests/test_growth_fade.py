@@ -12,11 +12,12 @@ from dcf.model.fcff_cfo_ratios import compute_historical_ratios
 from dcf.model.revenue_projection import RevenueSource
 from dcf.model.terminal_methods import TerminalOptions
 from dcf.reports.markdown import render_report
-from dcf.valuation import fcfe, fcfe_fin, fcff, fcff_cfo
+from dcf.valuation import fcfe, fcfe_fin, fcff, fcff_cfo, ffo
 from dcf.valuation.run import AnyValuationResult
 from dcf.valuation.scenarios import ScenarioConfig, ScenarioMode
 from tests.test_fcfe_fin import bank  # noqa: F401
 from tests.test_fcff import industrial  # noqa: F401
+from tests.test_ffo import reit  # noqa: F401
 
 NOW = datetime(2026, 12, 31, tzinfo=UTC)
 COST = ScenarioConfig(frozenset({ScenarioMode.COST}), 0.01, 0.005)
@@ -57,6 +58,7 @@ def _value(
         ValuationModel.FCFF_CFO: fcff_cfo,
         ValuationModel.FCFE: fcfe,
         ValuationModel.FCFE_FIN: fcfe_fin,
+        ValuationModel.FFO: ffo,
     }[model]
     result: AnyValuationResult = module.value_company(
         companies[model], market, Assumptions(growth), NOW, COST, None, GORDON
@@ -70,6 +72,7 @@ def test_sensibilidad_y_escenarios_recalculan_los_flujos(
     company: Company,
     industrial: Company,  # noqa: F811
     bank: Company,  # noqa: F811
+    reit: Company,  # noqa: F811
     market_inputs: MarketInputs,
 ) -> None:
     """Cada columna de g y cada escenario deben valer lo mismo que una valoración con ese g."""
@@ -78,6 +81,7 @@ def test_sensibilidad_y_escenarios_recalculan_los_flujos(
         ValuationModel.FCFF_CFO: company,
         ValuationModel.FCFE: industrial,
         ValuationModel.FCFE_FIN: bank,
+        ValuationModel.FFO: reit,
     }
     r = _value(model, companies, market_inputs)
     assert len(r.projections) == 10

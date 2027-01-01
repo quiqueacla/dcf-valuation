@@ -24,10 +24,11 @@ Tasas en decimal en los ficheros (0.08 = 8 %). Importes en EUR.
 - [11. Modelo `fcff`: industriales](#11-modelo-fcff-industriales)
 - [12. Valor terminal y comprobaciones de consistencia](#12-valor-terminal-y-comprobaciones-de-consistencia)
 - [13. Modelo `fcfe`: industriales con mucha deuda](#13-modelo-fcfe-industriales-con-mucha-deuda)
-- [14. Ejemplo completo: Indra](#14-ejemplo-completo-indra)
-- [15. Parámetros del modelo](#15-parámetros-del-modelo)
-- [16. Fiabilidad, limitaciones y pendiente](#16-fiabilidad-limitaciones-y-pendiente)
-- [17. Mapa del código](#17-mapa-del-código)
+- [14. Modelo `ffo`: inmobiliarias](#14-modelo-ffo-inmobiliarias)
+- [15. Ejemplo completo: Indra](#15-ejemplo-completo-indra)
+- [16. Parámetros del modelo](#16-parámetros-del-modelo)
+- [17. Fiabilidad, limitaciones y pendiente](#17-fiabilidad-limitaciones-y-pendiente)
+- [18. Mapa del código](#18-mapa-del-código)
 
 ## Visión general
 
@@ -42,7 +43,7 @@ Valor = Σ Flujo_k / (1 + r)^k + VT / (1 + r)^10, con k = 1..10
 | 1 | Descarga de Yahoo 4 ejercicios, cotización, beta y previsión de ventas; pasa todo a EUR | §1 |
 | 2 | Clasifica la empresa y elige el modelo de flujo y el método de valor terminal | §1 |
 | 3 | Calcula márgenes y ratios históricos (medianas) | §2 |
-| 4 | Proyecta las ventas 10 años y, con los ratios, los flujos; la inversión converge a la que exige el crecimiento final | §3, §10, §11, §13 |
+| 4 | Proyecta las ventas 10 años y, con los ratios, los flujos; la inversión converge a la que exige el crecimiento final | §3, §10, §11, §13, §14 |
 | 5 | Calcula la tasa de descuento: rf de la moneda, beta, prima país y rating de la deuda | §4 |
 | 6 | Calcula el valor terminal, limitando la rentabilidad a perpetuidad | §12 |
 | 7 | Descuenta, resta la deuda, ajusta por la probabilidad de impago y divide entre las acciones | §5, §6 |
@@ -56,9 +57,10 @@ Valor = Σ Flujo_k / (1 + r)^k + VT / (1 + r)^10, con k = 1..10
 |---|---|---|---|
 | Industrial (y todo lo que no encaja en otro tipo) | `fcff` | `gordon_value_driver` | WACC |
 | Banco o aseguradora | `fcfe_fin` | `gordon` | Ke |
-| Inmobiliaria | `fcff`, con aviso de modelo no adecuado | `gordon_value_driver` | WACC |
+| Inmobiliaria que vive de alquilar (SOCIMI, REIT) | `ffo`, con el NAV como referencia | `gordon` | Ke |
+| Resto del sector inmobiliario (promotoras, servicios) | `fcff`, con aviso de modelo no adecuado | `gordon_value_driver` | WACC |
 
-**Los cuatro modelos de flujo:**
+**Los cinco modelos de flujo:**
 
 | Modelo | Para | Flujo | Tasa | Sección |
 |---|---|---|---|---|
@@ -66,6 +68,7 @@ Valor = Σ Flujo_k / (1 + r)^k + VT / (1 + r)^10, con k = 1..10
 | `fcff_cfo` | Industriales, como contraste | Net Income × (FCFF / Net Income histórico) | WACC | §2, §3 |
 | `fcfe` | Industriales con mucha deuda o deuda cambiante | FCFF − Int·(1−t) + ΔDeuda neta | Ke | §13 |
 | `fcfe_fin` | Bancos y aseguradoras | Net Income − g · fondos propios | Ke | §10 |
+| `ffo` | Inmobiliarias | Resultado operativo sin revalorizaciones − intereses − impuestos − minoritarios | Ke | §14 |
 
 **Los tres métodos de valor terminal**, combinables con cualquier modelo (§12):
 
@@ -73,7 +76,7 @@ Valor = Σ Flujo_k / (1 + r)^k + VT / (1 + r)^10, con k = 1..10
 |---|---|
 | `gordon` | CF_N · (1 + g) / (r − g) |
 | `gordon_value_driver` | Beneficio_N · (1 + g) · (1 − g / RONIC) / (r − g) |
-| `vt_mult` | Múltiplo × EBITDA_N (FCFF) o × Net Income_N (FCFE) |
+| `vt_mult` | Múltiplo × EBITDA_N (FCFF), × Net Income_N (FCFE) o × FFO_N (`ffo`) |
 
 **Principios:**
 
@@ -105,7 +108,7 @@ Por cada ejercicio histórico (4 años anuales de Yahoo Finance):
 
 "Obligatorio" se refiere a los modelos `fcff`, `fcff_cfo` y `fcfe`, salvo que se indique.
 Con `fcfe_fin` solo son obligatorios ventas, Net Income, fondos propios, acciones diluidas y
-cotización; el resto se carga si está (`None` si no).
+cotización; el resto se carga si está (`None` si no). Los datos propios de `ffo` están en §14.
 
 | Dato del modelo | Fila de Yahoo | Estado | Tratamiento |
 |---|---|---|---|
@@ -165,17 +168,20 @@ cotización; el resto se carga si está (`None` si no).
 - **Acciones diluidas:** media diluida del último ejercicio (NIC 33). No recoge recompras ni
   emisiones posteriores al cierre.
 - **Tipo de empresa:** se guardan `info.sector` e `info.industry` y se clasifica la empresa como
-  `industrial`, `banco`, `aseguradora` o `inmobiliaria` con la tabla `config/company_types.toml`,
+  `industrial`, `banco`, `aseguradora`, `inmobiliaria` o `inmobiliaria_otras` con la tabla `config/company_types.toml`,
   que usa las claves `industryKey` (primero) y `sectorKey`. Lo que no encaja es `industrial`;
-  sin sector ni industria queda sin clasificar, con aviso. La misma tabla fija el modelo y el
-  VT de cada tipo (`model` y `vt`): `fcfe_fin` con `gordon` para bancos y aseguradoras; el
-  resto (inmobiliarias y empresas sin clasificar incluidas) usa `[default]`: `fcff` con
-  `gordon_value_driver`.
+  sin sector ni industria queda sin clasificar, con aviso. Si Yahoo pone a una empresa en una
+  industria que no es la suya, `[industry_override."TICKER"]` la corrige, con aviso, para el tipo,
+  el modelo y la beta sectorial: Cellnex figura como servicios inmobiliarios y se trata como
+  `telecom-services`. La misma tabla fija el modelo y el
+  VT de cada tipo (`model` y `vt`): `fcfe_fin` con `gordon` para bancos y aseguradoras; `ffo`
+  con `gordon` para inmobiliarias; el resto (empresas sin clasificar incluidas) usa `[default]`:
+  `fcff` con `gordon_value_driver`.
   Las financieras no bancarias con balance financiero (`capital-markets`,
   `asset-management`, `credit-services`: GS, BLK, AXP…) se clasifican como `banco`; las
   bolsas y proveedores de datos y los corredores de seguros siguen como industriales. Modelos
   adecuados: industrial → fcff, fcff_cfo o fcfe; banco y aseguradora → fcfe_fin;
-  inmobiliaria → ninguno (el valor está en los activos: NAV, FFO). Si el modelo aplicado no es adecuado para el tipo
+  inmobiliaria → ffo; inmobiliaria_otras → ninguno (§14). Si el modelo aplicado no es adecuado para el tipo
   (o el tipo no se ha clasificado), se valora igual, pero el informe y el resumen de la línea
   de comandos lo avisan.
 
@@ -218,7 +224,8 @@ reapalancada. Con un solo año válido se usa ese año, no el legal.
 
 ## 3. Proyección de ventas
 
-Horizonte de 10 años, común a los cuatro modelos.
+Horizonte de 10 años, común a todos los modelos. El `ffo` no proyecta ventas: su flujo crece a g
+desde el primer año (§14).
 
 **Ventas:**
 
@@ -329,7 +336,7 @@ Aaa, 4,23 % en enero de 2026) y CRP la «Country Risk Premium» del país de la 
 multiplicarla por la beta (enfoque de Damodaran) y el suelo hace que ninguna acción se
 descuente a menos que el mercado de su país (manda cuando β < 1). Si Yahoo no publica el
 país o falta su prima, error (para un país sin prima, value = 0). Se aplica al Ke de los
-cuatro modelos (en los FCFF, dentro del WACC); con tasa de descuento forzada no se aplica.
+cinco modelos (en los FCFF, dentro del WACC); con tasa de descuento forzada no se aplica.
 
 - **No cuentes la prima país dos veces:** la PRM del fichero debe ser la de mercado maduro.
   Si fuera la prima total de un país (madura + país, la «Total Equity Risk Premium» de
@@ -391,7 +398,7 @@ Valor esperado = Valor si sobrevive · (1 − p) + Valor en el impago · p, con 
   Companies*, tabla 5. BB+ y D no están en ella: BB+ es el punto medio de BBB y BB (como hace
   Damodaran con BBB−) y D usa la de C−, la peor publicada.
 - **En el impago el accionista recibe 0** (criterio propio): cobra después de todos los acreedores.
-- Se aplica en `fcff`, `fcff_cfo` y `fcfe`, también a los escenarios y a la sensibilidad, con la
+- Se aplica en `fcff`, `fcff_cfo`, `fcfe` y `ffo`, también a los escenarios y a la sensibilidad, con la
   misma p. No se aplica sin deuda, sin tabla de ratings, si no se pudo calcular el Kd ni en
   `fcfe_fin` (el rating sintético no sirve para financieras).
 - **Limitaciones:** p mide el impago de un bono, y muchas empresas siguen funcionando después; la
@@ -462,6 +469,8 @@ Con `fcfe_fin` el informe cambia la sección 2 (solo Ke, sin WACC ni Kd), la 3 (
 propios, ROE y reinversión) y la 4 (sin puente deuda/caja; añade valor contable y P/VC).
 Con `fcfe` cambia la 2 (Ke y supuestos de deuda: Kd, t, D/(D+E) y deuda neta inicial), la 3
 (paso del FCFF al FCFE) y la 4 (solo se restan los minoritarios, sin puente deuda/caja).
+Con `ffo` cambia la 2 (Ke y rating sintético), la 3 (del resultado operativo al FFO, y NAV de cada
+año) y la 4 (sin puente; añade cotización / FFO y el NAV de referencia).
 
 En los modelos fcff, fcff_cfo y fcfe, la tabla de históricos (3.1) incluye EBIT_i y margen EBIT,
 NOPAT_i = EBIT_i · (1 − t), con t la mediana de los tipos efectivos; capital invertido_i = deuda total + fondos
@@ -478,7 +487,8 @@ g implícito y múltiplo implícito) y **Comprobaciones de consistencia** con lo
 ticker con empresa, modelo, método de VT, cotización, valor bajista / neutro / alcista y su margen potencial
 = valor / cotización − 1, tasa de descuento (WACC o Ke) y g con sus fuentes (rf, PRM, beta y,
 en FCFF, Kd y t), y todos los avisos (carga, modelo, tasa, proyección, escenarios no válidos
-y comprobaciones de consistencia).
+y comprobaciones de consistencia). Las inmobiliarias llevan además su NAV por acción: en una tabla
+aparte del Markdown y en la columna `nav_eur` del CSV.
 Sin escenarios, bajista y alcista quedan vacíos y el neutro es la valoración central. Los
 tickers que fallan se incluyen con su error. CSV con separador `;`, decimal `,` y UTF-8 con
 BOM (Excel en español); números sin redondear, tasas y márgenes en decimal.
@@ -593,14 +603,14 @@ minoritarios), con el VT de §12.
 
 ## 12. Valor terminal y comprobaciones de consistencia
 
-`r` es la tasa del modelo (WACC en fcff y fcff_cfo, Ke en fcfe y fcfe_fin) y `CF_N` el flujo
-del último año proyectado (FCFF o FCFE).
+`r` es la tasa del modelo (WACC en fcff y fcff_cfo, Ke en fcfe, fcfe_fin y ffo) y `CF_N` el flujo
+del último año proyectado (FCFF, FCFE o FFO).
 
 | Método | Fórmula | Datos del año N |
 |---|---|---|
 | `gordon` | VT = CF_N · (1 + g) / (r − g) | CF_N |
 | `gordon_value_driver` | VT = Beneficio_N · (1 + g) · (1 − g / RONIC) / (r − g) | NOPAT_N y RONIC (FCFF); Net Income_N y ROE (FCFE) |
-| `vt_mult` | VT = M × métrica_N | EBITDA_N y EV/EBITDA (FCFF); Net Income_N y P/E (FCFE) |
+| `vt_mult` | VT = M × métrica_N | EBITDA_N y EV/EBITDA (FCFF); Net Income_N y P/E (FCFE); FFO_N y P/FFO (`ffo`) |
 
 - **Value driver:** g / RONIC es la parte del beneficio que hay que reinvertir para crecer a
   g. Con RONIC = r el crecimiento no crea valor (VT = Beneficio_N · (1 + g) / r).
@@ -635,7 +645,7 @@ del último año proyectado (FCFF o FCFE).
 | VT muy incoherente | \|g_impl − g\| > umbral: el aviso de «VT incoherente» añade que un escenario así se excluiría (§8) | `scenario_growth_gap` = 0.01 (1 punto) |
 
 - Los flujos históricos comprobados: FCFF en fcff y fcff_cfo (el de cada modelo); FCFE
-  (FCFF_i − Int_i·(1−t) + ΔDeuda neta_i) y FCFF en fcfe; Net Income_i − ΔFP_i en fcfe_fin.
+  (FCFF_i − Int_i·(1−t) + ΔDeuda neta_i) y FCFF en fcfe; Net Income_i − ΔFP_i en fcfe_fin; FFO_i en ffo.
 - `config/thresholds.toml` es opcional (`dcf --thresholds` usa otro); sin él, los valores de
   `src/dcf/defaults.py`. Claves desconocidas o valores no positivos → error.
 
@@ -673,7 +683,95 @@ en el flujo (intereses y variación de deuda neta).
 Kd es el mismo para la deuda y para la caja; la caja inicial reduce la deuda neta y, con ella,
 los intereses.
 
-## 14. Ejemplo completo: Indra
+## 14. Modelo `ffo`: inmobiliarias
+
+Para las que viven de alquilar inmuebles propios (SOCIMI, REIT). Los modelos anteriores no les
+sirven: el EBIT de Yahoo suma las revalorizaciones de los inmuebles, que no son dinero (Colonial
+2023: −1.117 M€, con un resultado de alquilar de 304 M€), y comprar inmuebles es crecer, no
+mantener el negocio. El FFO (*Funds From Operations*) es la medida habitual del sector.
+
+**A quién se aplica** (`config/company_types.toml`): industrias `reit-*`, salvo `reit-mortgage`, que
+invierte en hipotecas. El resto del sector (`inmobiliaria_otras`: promotoras y servicios
+inmobiliarios) sigue con `fcff` y un aviso. Yahoo clasifica ahí también a algunas que sí
+alquilan inmuebles propios: con ellas, `--model ffo --vt gordon`.
+
+**FFO de cada ejercicio:**
+
+FFO_i = (Resultado operativo_i + Amortización_i − Intereses netos_i − Impuestos_i) · (1 − m_i)
+
+| Dato | Fila de Yahoo | Tratamiento |
+|---|---|---|
+| Resultado operativo | Operating Income | Obligatorio. No incluye revalorizaciones; EBIT sí |
+| Amortización | Depreciation And Amortization | Solo si los inmuebles están a coste (abajo) |
+| Intereses netos | Net Interest Income | Pagados − cobrados. Si falta, Interest Expense, con aviso |
+| Impuestos | Taxes Refund Paid o Income Tax Paid Supplemental Data | Los pagados: el gasto contable incluye diferidos por revalorizaciones. Si faltan, Tax Provision, con aviso |
+| m, parte de los minoritarios | Minority Interest, Stockholders Equity | m_i = minoritarios / (fondos propios + minoritarios), mínimo 0. Es una estimación: Yahoo solo da su parte del beneficio con revalorizaciones |
+
+**FFO de partida:** FFO_0 = (Resultado operativo + Amortización − Intereses netos del último
+ejercicio) · (1 − τ) · (1 − m), con τ la mediana de Impuestos_i / FFO antes de impuestos_i, mínimo 0.
+Así un pago puntual no se repite para siempre (Colonial 2025: 40 M€, frente a 0,6-5 M€ los otros
+años). Si no es positivo, error.
+
+**¿A valor de mercado o a coste?** Con las normas internacionales (NIC 40) casi todas llevan los
+inmuebles a valor de tasación y no los amortizan; en EE. UU. van a coste y se amortizan. Se deduce de
+la amortización / inmuebles (Investment Properties) del último año, con el límite
+`FAIR_VALUE_MAX_DEPRECIATION` = 1 %: Colonial, Merlin y Gecina están entre el 0,04 % y el 0,06 %, y
+Realty Income en el 4,7 %.
+
+- **A valor de mercado:** no se suma la amortización y se calcula el NAV.
+- **A coste:** se suma, porque es un gasto sin salida de caja, y no hay NAV, con aviso.
+- **Sin esos datos:** ni una cosa ni la otra, con aviso.
+
+**Proyección y valor:**
+
+- FFO_t = FFO_0 · (1 + g)^t desde el primer año: la subida de las rentas de los inmuebles actuales.
+  Crecer más exige comprar o construir, y ese dinero no está restado del FFO. Por eso no se usan las
+  ventas de los analistas.
+- Descuento a Ke (§4), a final de año, con VT `gordon`. Como el crecimiento es constante, el
+  resultado es el mismo con cualquier horizonte: Fondos propios = FFO_0 · (1 + g) / (Ke − g).
+- Valor por acción = Fondos propios · (1 − p) / acciones diluidas, con p la probabilidad de impago
+  (§6). Su cobertura de intereses usa el resultado operativo sin revalorizaciones. No se resta la
+  deuda: el FFO ya paga los intereses.
+- `vt_mult` usa un múltiplo P/FFO. `gordon_value_driver` exige el ROE con `--set ronic=`.
+- Sensibilidad y escenarios como en §7 y §8. El modo `ventas` no cambia nada.
+
+**NAV de referencia** (*Net Asset Value*, lo que quedaría al vender los inmuebles y pagar la deuda):
+
+NAV = Fondos propios + impuestos diferidos netos − fondo de comercio e intangibles
+
+NAV por acción = NAV / acciones en circulación al cierre (Ordinary Shares Number)
+
+Los impuestos diferidos (pasivo − activo no corriente) se suman porque solo se pagan si se vende. Se
+parece al EPRA NTA que publican las empresas. Se muestra junto al valor, pero **no interviene en
+él**: depende de las tasaciones, y la bolsa suele cotizar por debajo.
+
+**Ejemplo, datos del 2027-01-01 (M€):**
+
+| | Colonial | Merlin |
+|---|---:|---:|
+| Resultado operativo 2025 | 318,2 | 398,0 |
+| − Intereses netos | 87,9 | 105,5 |
+| × (1 − τ) | 1 − 2,05 % | 1 − 0,13 % |
+| × (1 − m) | 1 − 14,28 % | 1 − 0 % |
+| **FFO_0** | **193,4** | **292,1** |
+| × 1,025 / (9,12 % − 2,50 %) | 2.995,7 | 4.523,4 |
+| × (1 − 5 %), impago de una A− | 2.845,9 | 4.297,3 |
+| ÷ acciones diluidas (millones) | 615,45 | 562,70 |
+| **Valor por acción** | **4,62 €** | **7,64 €** |
+| Cotización | 5,08 € | 11,42 € |
+| NAV por acción | 9,73 € | 15,36 € |
+
+**Limitaciones:**
+
+- No valora los proyectos en marcha: infravalora a quien está construyendo (los centros de datos de
+  Merlin).
+- No resta la inversión de mantenimiento de los edificios, que Yahoo no separa: en eso sobrevalora.
+- Supone que la deuda se renueva al coste actual. Si vence deuda barata, los intereses subirán.
+- El FFO sale de las filas de Yahoo y no coincide con el que publica cada empresa, que hace sus
+  propios ajustes.
+- Las acciones son las del último ejercicio: no recogen ampliaciones posteriores (Merlin, 2026).
+
+## 15. Ejemplo completo: Indra
 
 IDR.MC con el modelo por defecto (`fcff` + `gordon_value_driver`) y datos de Yahoo del
 2026-12-31. Importes en M€. Se reproduce con `dcf IDR.MC`; las cifras cambiarán con la fecha.
@@ -738,7 +836,7 @@ La cotización era 72,38 € (−39,9 %).
 informe avisa de que el Capex final es un 58 % mayor que el histórico y de que el FCFF de 2025
 fue negativo (−336,5) porque el circulante subió 776,8 M€ ese año. Es una valoración orientativa, no una cifra firme.
 
-## 15. Parámetros del modelo
+## 16. Parámetros del modelo
 
 **En el código** (`src/dcf/defaults.py`), con su motivo. Son criterios, no datos:
 
@@ -754,6 +852,7 @@ fue negativo (−336,5) porque el circulante subió 776,8 M€ ese año. Es una 
 | `RONIC_EXCESS_SHARE` | 50 % | Exceso de rentabilidad que perdura | `--set ronic=` |
 | `RONIC_MAX_EXCESS` | 5 puntos | Máximo de ese exceso | `--set ronic=` |
 | `CAPEX_SHIFT_WARNING` | 50 % | Aviso si el Capex / ventas final se aleja del histórico | — |
+| `FAIR_VALUE_MAX_DEPRECIATION` | 1 % | Amortización / inmuebles que separa valor de mercado y coste en `ffo` | — |
 | `SENSITIVITY_*_STEP` | 0,5 puntos | Pasos de la tabla (± 2 pasos) | — |
 | `CACHE_MAX_AGE_HOURS` | 24 | Horas que se reutiliza una descarga | `--cache-hours` |
 | `DOWNLOAD_PAUSE_SECONDS` | 10 | Pausa entre descargas | `--pause` |
@@ -776,39 +875,43 @@ con ± 1 punto de tasa y ∓ 0,5 puntos de g; umbrales de los avisos (§12).
 | Tipo legal de sociedades (España) | 25 % | Damodaran, 2026-01-05 (54 países) |
 | Kd para intereses no publicados | 4,45 % | rf del euro + diferencial BBB |
 
-## 16. Fiabilidad, limitaciones y pendiente
+## 17. Fiabilidad, limitaciones y pendiente
 
 ### Qué resultados da
 
-IBEX 35 con datos del 2026-12-31 y los parámetros de §15: se valoran 34 de 35 empresas.
+IBEX 35 con datos del 2027-01-01 y los parámetros de §16: se valoran 34 de 35 empresas.
 
 | | Empresas | Mediana valor / cotización − 1 | Mediana de la diferencia absoluta | A menos de ± 25 % |
 |---|---:|---:|---:|---:|
-| Industriales e inmobiliarias (`fcff`) | 27 | −39,8 % | 45,1 % | 7 |
-| Bancos y aseguradoras (`fcfe_fin`) | 7 | −7,9 % | 18,2 % | 4 |
+| Industriales (`fcff`) | 25 | −36,9 % | 40,1 % | 7 |
+| Bancos y aseguradoras (`fcfe_fin`) | 7 | −8,3 % | 18,5 % | 4 |
+| Inmobiliarias (`ffo`): Colonial −9,0 %, Merlin −33,1 % | 2 | −21,0 % | 21,0 % | 1 |
 
 - El peso mediano del valor terminal es del 58 %.
-- En 11 de las 27 el informe avisa de que el Capex final se aleja más de un 50 % del histórico: ahí
+- En 9 de las 25 de `fcff` el informe avisa de que el Capex final se aleja más de un 50 % del histórico: ahí
   el valor depende mucho de que la inversión cambie así.
 - La cotización no es «la verdad»: la diferencia mide discrepancia, no error. Pero diferencias
-  de más del 100 % (ACS, IAG) o un valor de 0 (Telefónica, ANE, Grifols, Cellnex, Colonial) señalan que el modelo no
+  de más del 100 % (ACS, IAG) o un valor de 0 (Telefónica, ANE, Grifols, Cellnex) señalan que el modelo no
   describe bien esa empresa.
 
 **Conclusión:** es más coherente con el mercado en bancos y aseguradoras y en algunas industriales
 (Acerinox, Amadeus, Puig, Aena); la cercanía de Acciona es frágil, y el valor de Sacyr también: con ± 1 punto de tasa su
-valor se reduce a la mitad o se duplica. En constructoras, concesiones, eléctricas, renovables, telecos e
-inmobiliarias úsalo solo como punto de partida.
+valor se reduce a la mitad o se duplica. En constructoras, concesiones, eléctricas, renovables
+y telecos (Cellnex incluida) úsalo solo como punto de partida. En inmobiliarias da una cifra prudente: compárala
+con el NAV.
 
 ### Limitaciones conocidas
 
 | Limitación | Efecto | Dónde se ve |
 |---|---|---|
 | Capex / ventas y márgenes constantes hasta el año +5 | Una empresa en expansión quema caja cinco años y casi todo su valor queda en el VT | Solaria: Capex del 187 % de las ventas hasta 2030; el VT pesa el 140 % del VE |
-| La inversión final depende del RONIC | Con un ROIC contable bajo, crecer a g exige mucho Capex; si el ROIC no supera a g, el VT es negativo | Cellnex (ROIC 0,7 %), Telefónica (1,9 %), Colonial (3,4 %), Merlin (3,9 %) |
+| La inversión final depende del RONIC | Con un ROIC contable bajo, crecer a g exige mucho Capex; si el ROIC no supera a g, el VT es negativo | Cellnex (ROIC 0,7 %), Telefónica (1,9 %) |
 | El crecimiento de los años +3..+5 es una mediana histórica | Extrapola años excepcionales, como la subida de tipos en la banca | BBVA: 16,8 % anual |
-| Valor 0 cuando el VE no cubre la deuda | El modelo no estima el valor de una posible recuperación | Telefónica, ANE, Grifols, Cellnex y Colonial |
-| Impago según la cobertura de intereses | Penaliza a quien tiene poca cobertura aunque su deuda sea sólida o esté ligada a concesiones | Sacyr (B): −37 %; Merlin (BB+): −14 % |
-| Tipo legal si ningún año sirve | Puede ser mayor que el que paga la empresa. En estas dos no cambia el resultado: también valen 0 con un tipo del 0 % | Cellnex, Colonial |
+| Valor 0 cuando el VE no cubre la deuda | El modelo no estima el valor de una posible recuperación | Telefónica, ANE, Grifols y Cellnex |
+| Torres de telecomunicaciones: el `fcff` no las describe | La inversión para crecer no se separa de la de mantenimiento; el valor no es útil | Cellnex |
+| El FFO solo crece a g | Infravalora a las inmobiliarias con proyectos en marcha | Merlin |
+| Impago según la cobertura de intereses | Penaliza a quien tiene poca cobertura aunque su deuda sea sólida o esté ligada a concesiones | Sacyr (B): −37 % |
+| Tipo legal si ningún año sirve | Puede ser mayor que el que paga la empresa. En Cellnex no cambia el resultado (también vale 0 con un tipo del 0 %) y en Colonial solo afecta a la beta, con el suelo de Ke ya aplicado | Cellnex, Colonial |
 | Datos incompletos de Yahoo | Si falta un dato obligatorio en un año, no se valora | Logista: Net Income de 2025 |
 | Betas reapalancadas con mucha deuda | Se disparan, porque la fórmula supone deuda sin riesgo | Grifols: β 2,22; Sacyr: β 2,01 |
 | Betas de EE. UU. fuera de Europa | No recogen las diferencias de otros mercados | Asia, Latinoamérica |
@@ -821,11 +924,10 @@ inmobiliarias úsalo solo como punto de partida.
 
 Por orden de efecto esperado:
 
-1. **Modelo para inmobiliarias** (valor de los activos o FFO): Cellnex, Colonial y Merlin.
-2. **Datos de los últimos 12 meses** en lugar del último ejercicio anual.
-3. **Activos fuera de la explotación** en el puente: asociadas, preferentes y pensiones.
+1. **Datos de los últimos 12 meses** en lugar del último ejercicio anual.
+2. **Activos fuera de la explotación** en el puente: asociadas, preferentes y pensiones.
 
-## 17. Mapa del código
+## 18. Mapa del código
 
 Bajo `src/dcf/`. `model/` y `valuation/` son funciones puras; la red y los ficheros están en
 `data/`.
@@ -842,8 +944,9 @@ Bajo `src/dcf/`. `model/` y `valuation/` son funciones puras; la red y los fiche
 | `fcff_cfo` | `model/fcff_cfo_*.py`, `valuation/fcff_cfo*.py`, `reports/fcff_cfo_markdown.py` |
 | `fcfe` | `model/fcfe_projection.py`, `valuation/fcfe.py`, `valuation/fcfe_result.py`, `reports/fcfe_markdown.py` |
 | `fcfe_fin` | `model/fcfe_fin_projection.py`, `valuation/fcfe_fin*.py`, `reports/fcfe_fin_markdown.py` |
+| `ffo` | `model/ffo_projection.py`, `valuation/ffo.py`, `valuation/ffo_result.py`, `reports/ffo_markdown.py` |
 | Común a los FCFF | `valuation/enterprise.py` (VE, puente, sensibilidad, escenarios), `reports/enterprise_markdown.py` |
-| Común a los FCFE | `valuation/equity.py` |
+| Común a los FCFE y al `ffo` | `valuation/equity.py` |
 | Orquestación | `valuation/run.py` (elige modelo y VT), `valuation/discounting.py`, `valuation/scenarios.py`, `cli.py` |
 | Informes | `reports/format.py`, `reports/markdown.py`, `reports/console.py`, `reports/summary.py` |
 

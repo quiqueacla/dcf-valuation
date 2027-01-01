@@ -39,7 +39,8 @@ def rules() -> CompanyTypeRules:
         ("financial-services", "credit-services", CompanyType.BANK),  # AXP, COF
         ("financial-services", "financial-data-stock-exchanges", CompanyType.INDUSTRIAL),
         (None, "banks-regional", CompanyType.BANK),
-        ("real-estate", None, CompanyType.REAL_ESTATE),
+        ("real-estate", None, CompanyType.REAL_ESTATE_OTHER),
+        ("real-estate", "real-estate-services", CompanyType.REAL_ESTATE_OTHER),
     ],
 )
 def test_clasificacion_con_la_tabla_del_repo(
@@ -116,13 +117,14 @@ def test_build_company_banco(rules: CompanyTypeRules) -> None:
 def test_tabla_del_repo_asigna_modelos(rules: CompanyTypeRules) -> None:
     assert rules.model_for(CompanyType.BANK) is ValuationModel.FCFE_FIN
     assert rules.model_for(CompanyType.INSURANCE) is ValuationModel.FCFE_FIN
-    assert rules.model_for(CompanyType.REAL_ESTATE) is ValuationModel.FCFF
+    assert rules.model_for(CompanyType.REAL_ESTATE) is ValuationModel.FFO
+    assert rules.model_for(CompanyType.REAL_ESTATE_OTHER) is ValuationModel.FCFF
     assert rules.model_for(CompanyType.INDUSTRIAL) is ValuationModel.FCFF
     assert rules.model_for(None) is ValuationModel.FCFF
     assert rules.terminal_for(CompanyType.BANK) is TerminalMethod.GORDON
     assert rules.terminal_for(CompanyType.INSURANCE) is TerminalMethod.GORDON
     assert rules.terminal_for(CompanyType.INDUSTRIAL) is TerminalMethod.VALUE_DRIVER
-    assert rules.terminal_for(CompanyType.REAL_ESTATE) is TerminalMethod.VALUE_DRIVER
+    assert rules.terminal_for(CompanyType.REAL_ESTATE) is TerminalMethod.GORDON
     assert rules.terminal_for(None) is TerminalMethod.VALUE_DRIVER
 
 
@@ -158,6 +160,7 @@ def test_build_company_sin_tabla_no_clasifica() -> None:
         (CompanyType.INDUSTRIAL, ValuationModel.FCFF_CFO),
         (CompanyType.BANK, ValuationModel.FCFE_FIN),
         (CompanyType.INSURANCE, ValuationModel.FCFE_FIN),
+        (CompanyType.REAL_ESTATE, ValuationModel.FFO),
     ],
 )
 def test_sin_aviso_si_el_modelo_es_adecuado(kind: CompanyType, model: ValuationModel) -> None:
@@ -172,6 +175,8 @@ def test_sin_aviso_si_el_modelo_es_adecuado(kind: CompanyType, model: ValuationM
         (CompanyType.INDUSTRIAL, ValuationModel.FCFE_FIN, "usa fcff o fcfe"),
         (CompanyType.REAL_ESTATE, ValuationModel.FCFF_CFO, "NAV"),
         (CompanyType.REAL_ESTATE, ValuationModel.FCFE_FIN, "NAV"),
+        (CompanyType.REAL_ESTATE_OTHER, ValuationModel.FCFF, "promotora"),
+        (CompanyType.INDUSTRIAL, ValuationModel.FFO, "ignora la inversión"),
     ],
 )
 def test_aviso_si_el_modelo_no_es_adecuado(
@@ -228,3 +233,42 @@ def test_error_de_carga_industrial_sin_cambios(rules: CompanyTypeRules) -> None:
     with pytest.raises(ValueError) as exc:
         build_company(dataclasses.replace(raw, income_stmt=income), type_rules=rules)
     assert "tipo" not in str(exc.value)
+
+
+def _with_override(tmp_path: Path, body: str) -> CompanyTypeRules:
+    return load_company_type_rules(_table(tmp_path, body))
+
+
+def test_cellnex_es_de_telecomunicaciones(rules: CompanyTypeRules) -> None:
+    """Yahoo la pone en servicios inmobiliarios; la tabla del repositorio lo corrige."""
+    raw = _raw()
+    info = {
+        **raw.info,
+        "sector": "Real Estate",
+        "sectorKey": "real-estate",
+        "industry": "Real Estate Services",
+        "industryKey": "real-estate-services",
+    }
+    raw = dataclasses.replace(raw, ticker="CLNX.MC", info=info)
+    c = build_company(raw, type_rules=rules)
+    assert c.info.company_type is CompanyType.INDUSTRIAL
+    assert c.info.valuation_model is ValuationModel.FCFF
+    assert c.info.industry_key == "telecom-services"  # también decide la beta sectorial
+    assert c.info.sector_key == "communication-services"
+    assert c.info.industry == "telecom-services (en Yahoo: Real Estate Services)"
+    assert any("torres" in w for w in c.info.data_warnings)
+    other = build_company(dataclasses.replace(raw, ticker="OTRA"), type_rules=rules)
+    assert other.info.company_type is CompanyType.REAL_ESTATE_OTHER
+
+
+@pytest.mark.parametrize(
+    "body",
+    [
+        "industry_override = 1\n",
+        '[industry_override."X"]\nindustry_key = "a"\n',
+        '[industry_override."X"]\nsector_key = "a"\nindustry_key = ""\nreason = "b"\n',
+    ],
+)
+def test_industria_corregida_no_valida(tmp_path: Path, body: str) -> None:
+    with pytest.raises(ValueError, match="industry_override"):
+        _with_override(tmp_path, body)

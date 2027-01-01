@@ -26,10 +26,10 @@ class TerminalBasis:
         last_flow: Flujo del último año proyectado (CF_N: FCFF o FCFE), en EUR.
         profit_last: Beneficio del año N sobre el que reinvierte el value driver: NOPAT
             en los modelos FCFF y Net Income en los FCFE, en EUR.
-        profit_name: "NOPAT" o "Net Income", para el informe.
+        profit_name: "NOPAT", "Net Income" o "FFO", para el informe.
         metric_last: Métrica del múltiplo en el año N: EBITDA (FCFF) o Net Income
             (FCFE), en EUR; ``None`` si el modelo no la puede calcular.
-        metric_name: "EBITDA" o "Net Income" (múltiplo EV/EBITDA o P/E).
+        metric_name: "EBITDA", "Net Income" o "FFO" (múltiplo EV/EBITDA, P/E o P/FFO).
         return_name: "RONIC" (FCFF) o "ROE" (FCFE): rentabilidad de las nuevas
             inversiones que se reinvierten para crecer a g.
         ronic: RONIC o ROE con su origen (fichero, argumento o histórico); ``None`` si no

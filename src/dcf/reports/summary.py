@@ -17,6 +17,7 @@ from dcf.model.cost_of_equity import CostOfEquityResult, MarketRate
 from dcf.reports.format import DISCLAIMER, cost_of_debt_note, eur, num, pct, table
 from dcf.valuation.fcfe_fin_result import FcfeFinValuationResult
 from dcf.valuation.fcfe_result import FcfeValuationResult
+from dcf.valuation.ffo_result import FfoValuationResult
 from dcf.valuation.run import AnyValuationResult
 from dcf.valuation.scenarios import ScenarioName
 
@@ -28,13 +29,15 @@ class SummaryRow:
     Attributes:
         ticker: Símbolo valorado.
         name: Nombre de la empresa; ``None`` si la valoración falló antes de cargarla.
-        model: Modelo usado (fcff, fcff_cfo, fcfe, fcfe_fin); ``None`` si falló.
+        model: Modelo usado (fcff, fcff_cfo, fcfe, fcfe_fin, ffo); ``None`` si falló.
         terminal_method: Método de valor terminal (gordon, gordon_value_driver, vt_mult).
         share_price: Cotización en EUR.
         bearish: Valor por acción del escenario bajista, en EUR; ``None`` si no hay
             escenarios o el escenario no es válido.
         neutral: Valor por acción del escenario neutro (la valoración central), en EUR.
         bullish: Valor por acción del escenario alcista, en EUR.
+        nav_per_share: NAV por acción en EUR, referencia de las inmobiliarias (modelo ffo);
+            ``None`` en el resto o si no se puede calcular.
         rate_name: Tasa de descuento del modelo: "WACC" (FCFF) o "Ke" (FCFE).
         discount_rate: Tasa de descuento central, en decimal.
         terminal_growth: g terminal usado, en decimal.
@@ -52,6 +55,7 @@ class SummaryRow:
     bearish: float | None = None
     neutral: float | None = None
     bullish: float | None = None
+    nav_per_share: float | None = None
     rate_name: str | None = None
     discount_rate: float | None = None
     terminal_growth: float | None = None
@@ -127,7 +131,7 @@ def summary_row(company: Company, result: AnyValuationResult, growth_source: str
 
     choice = result.discount_rate
     sources: str | None = None
-    if isinstance(result, FcfeFinValuationResult | FcfeValuationResult):
+    if isinstance(result, FcfeFinValuationResult | FcfeValuationResult | FfoValuationResult):
         if result.cost_of_equity is not None:
             sources = _rate_sources(result.cost_of_equity, None)
     else:
@@ -178,6 +182,7 @@ def summary_row(company: Company, result: AnyValuationResult, growth_source: str
         bearish=scenario(ScenarioName.BEARISH),
         neutral=result.value_per_share,
         bullish=scenario(ScenarioName.BULLISH),
+        nav_per_share=result.nav_per_share if isinstance(result, FfoValuationResult) else None,
         rate_name=choice.name,
         discount_rate=choice.value,
         terminal_growth=result.assumptions.terminal_growth,
@@ -199,6 +204,26 @@ def error_row(ticker: str, error: str) -> SummaryRow:
         Fila con solo el ticker y el error.
     """
     return SummaryRow(ticker=ticker, error=error)
+
+
+# Tabla del NAV por acción de las inmobiliarias (cadena vacía si no hay ninguna).
+def _nav_table(rows: Sequence[SummaryRow]) -> str:
+    with_nav = [
+        [
+            f"**{r.ticker}**",
+            eur(r.share_price),
+            eur(r.neutral),
+            eur(r.nav_per_share),
+            pct(r.upside(r.nav_per_share)),
+        ]
+        for r in rows
+        if r.nav_per_share is not None
+    ]
+    if not with_nav:
+        return ""
+    return "\n\n## NAV de referencia (inmobiliarias)\n\n" + table(
+        ["Ticker", "Cotización", "Valor (FFO)", "NAV por acción", "Margen hasta el NAV"], with_nav
+    )
 
 
 # Resumen en Markdown: tabla de resultados, supuestos con fuentes y avisos por ticker.
@@ -267,6 +292,7 @@ def render_summary(rows: Sequence[SummaryRow], valuation_date: datetime, code_ve
             results,
             text_columns=frozenset({0, 1, 2, 3}),
         )
+        + _nav_table(valued)
         + "\n\n## Supuestos y fuentes\n\n"
         + table(
             ["Ticker", "Tasa", "g terminal", "Fuentes de la tasa", "Fuente de g"],
@@ -315,6 +341,7 @@ def summary_frame(rows: Sequence[SummaryRow]) -> pd.DataFrame:
                 "margen_neutro": r.upside(r.neutral),
                 "alcista_eur": r.bullish,
                 "margen_alcista": r.upside(r.bullish),
+                "nav_eur": r.nav_per_share,
                 "tasa": r.rate_name,
                 "tasa_descuento": r.discount_rate,
                 "g_terminal": r.terminal_growth,
