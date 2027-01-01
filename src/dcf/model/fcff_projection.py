@@ -16,6 +16,7 @@ import numpy as np
 
 from dcf.company import Company, HistoricalYear, ValuationModel, required
 from dcf.defaults import CAPEX_SHIFT_WARNING, GROWTH_YEARS
+from dcf.model.cost_of_equity import MarketRate
 from dcf.model.revenue_projection import (
     EstimateCase,
     RevenueProjection,
@@ -77,7 +78,7 @@ class FcffRatios:
     average_nwc_to_revenue: float
     warnings: tuple[str, ...]
 
-    # Tipo impositivo del NOPAT: mediana de los tipos efectivos.
+    # Tipo impositivo del NOPAT: mediana de los tipos efectivos o, sin ella, tipo legal.
     @property
     def tax_rate(self) -> float:
         """Tipo impositivo normalizado (mediana), en decimal."""
@@ -164,18 +165,19 @@ def trade_working_capital(year: HistoricalYear) -> float:
 
 
 # Ratios FCFF: márgenes sobre ventas, NWC, t mediano y FCFF histórico.
-def compute_fcff_ratios(company: Company) -> FcffRatios:
+def compute_fcff_ratios(company: Company, statutory: MarketRate | None = None) -> FcffRatios:
     """Calcula los ratios históricos del modelo FCFF.
 
     Args:
         company: Compañía con ventas, EBIT, D&A, Capex, circulante comercial, BAI e
             impuestos de cada ejercicio.
+        statutory: Tipo legal del país, para cuando ningún ejercicio tiene t válido.
 
     Returns:
         Ratios por ejercicio y medianas.
 
     Raises:
-        ValueError: Si falta algún dato necesario o ningún año tiene t válido.
+        ValueError: Si falta algún dato necesario o no hay ni un año con t válido ni tipo legal.
     """
     ebit_by_year = {d.fiscal_year: d.ebit for d in company.debt_cost_data}
     missing = [h.fiscal_year for h in company.historicals if h.fiscal_year not in ebit_by_year]
@@ -183,7 +185,7 @@ def compute_fcff_ratios(company: Company) -> FcffRatios:
         raise ValueError(
             f"Falta el EBIT de los ejercicios {missing}, necesario para el modelo fcff"
         )
-    taxes = tax_rates(company.debt_cost_data, "el t del NOPAT")
+    taxes = tax_rates(company.debt_cost_data, "el t del NOPAT", statutory)
 
     ebit_margin: dict[int, float] = {}
     da_ratio: dict[int, float] = {}

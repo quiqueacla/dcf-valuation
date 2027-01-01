@@ -97,7 +97,9 @@ def value_company(
         ValueError: Si algún dato o supuesto es inválido (ver cada paso).
     """
     options = terminal or TerminalOptions(company.info.terminal_method)
-    ratios = compute_fcff_ratios(company)
+    ratios = compute_fcff_ratios(
+        company, market_inputs.statutory_tax_rate_for(company.info.country)
+    )
     leverage = leverage_inputs(company, ratios.tax_rate, market_inputs)
     equity_cost, rate = resolve_cost_of_equity(company, market_inputs, rate_override)
     ke, rf, g = rate.value, market_inputs.risk_free_rate.value, assumptions.terminal_growth

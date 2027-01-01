@@ -98,7 +98,9 @@ def value_company(
         ValueError: Si algún dato o supuesto es inválido (ver cada paso).
     """
     options = terminal or TerminalOptions(company.info.terminal_method)
-    ratios = compute_fcff_ratios(company)
+    ratios = compute_fcff_ratios(
+        company, market_inputs.statutory_tax_rate_for(company.info.country)
+    )
     wacc, rate = resolve_wacc(company, market_inputs, rate_override)
     ronic = options.ronic or sustainable_return(
         historical_roic(company, ratios.tax_rate), rate.value, company.info.data_date

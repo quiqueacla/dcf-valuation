@@ -2254,3 +2254,285 @@ date = 2026-01-05
 value = 0.5644
 source = "Damodaran, betaEurope.xls (Europa occidental, enero de 2026): Insurance (Prop/Cas.), beta apalancada, 19 empresas"
 date = 2026-01-05
+
+# ---------------------------------------------------------------------------------------
+# Tipo legal del impuesto de sociedades por país de la sede (info["country"] de Yahoo). Solo se
+# usa si ningún ejercicio de la empresa da un tipo efectivo válido (BAI ≤ 0 o impuesto negativo).
+# Europa y principales mercados; la tabla de Damodaran incluye también los impuestos locales en
+# algunos países (Alemania, Italia, Portugal, EE. UU.).
+# ---------------------------------------------------------------------------------------
+
+[statutory_tax_rate."Austria"]
+value = 0.2300
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Belgium"]
+value = 0.2500
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Bulgaria"]
+value = 0.1000
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Croatia"]
+value = 0.1800
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Cyprus"]
+value = 0.1250
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Czech Republic"]
+value = 0.2100
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Czechia"]
+value = 0.2100
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Denmark"]
+value = 0.2200
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Estonia"]
+value = 0.2000
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Finland"]
+value = 0.2000
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."France"]
+value = 0.2583
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Germany"]
+value = 0.2993
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Greece"]
+value = 0.2200
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Hungary"]
+value = 0.0900
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Iceland"]
+value = 0.2100
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Ireland"]
+value = 0.1250
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Italy"]
+value = 0.2781
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Latvia"]
+value = 0.2000
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Liechtenstein"]
+value = 0.1250
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Lithuania"]
+value = 0.1500
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Luxembourg"]
+value = 0.2494
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Malta"]
+value = 0.3500
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Netherlands"]
+value = 0.2580
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Norway"]
+value = 0.2200
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Poland"]
+value = 0.1900
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Portugal"]
+value = 0.3150
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Romania"]
+value = 0.1600
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Slovakia"]
+value = 0.2100
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Slovenia"]
+value = 0.2200
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Spain"]
+value = 0.2500
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Sweden"]
+value = 0.2060
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Switzerland"]
+value = 0.1961
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."United Kingdom"]
+value = 0.2500
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."United States"]
+value = 0.2500
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Canada"]
+value = 0.2614
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Mexico"]
+value = 0.3000
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Brazil"]
+value = 0.3400
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Chile"]
+value = 0.2700
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Colombia"]
+value = 0.3500
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Peru"]
+value = 0.2950
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Argentina"]
+value = 0.3500
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Australia"]
+value = 0.3000
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."New Zealand"]
+value = 0.2800
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Japan"]
+value = 0.2974
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."South Korea"]
+value = 0.2640
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."China"]
+value = 0.2500
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Hong Kong"]
+value = 0.1650
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Taiwan"]
+value = 0.2000
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Singapore"]
+value = 0.1700
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."India"]
+value = 0.3000
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Indonesia"]
+value = 0.2200
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Israel"]
+value = 0.2300
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Turkey"]
+value = 0.2500
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."South Africa"]
+value = 0.2700
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05
+
+[statutory_tax_rate."Saudi Arabia"]
+value = 0.2000
+source = "Damodaran, ctryprem.html (actualizado 2026-01-05): Corporate Tax Rate"
+date = 2026-01-05

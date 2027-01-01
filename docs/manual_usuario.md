@@ -297,7 +297,7 @@ ninguno es adecuado (su valor está en los activos) y siempre se avisa.
 
 ### 6.2 Valor terminal (`--vt`)
 
-El valor terminal suele pesar más de la mitad del valor (mediana del 60 % en el IBEX 35, metodología
+El valor terminal suele pesar más de la mitad del valor (mediana del 58 % en el IBEX 35, metodología
 §16), así que su método importa.
 
 | Método | Idea | Necesita | Por defecto en |
@@ -365,6 +365,7 @@ Cada dato lleva `value`, `source` y `date`, que se muestran en el informe. Secci
 | `[market_risk_premium]` | Sí | Prima de riesgo de mercado (CAPM) | §4 |
 | `[default_cost_of_debt]` | No | Coste de la deuda para estimar los intereses cuando Yahoo no los publica | §1 |
 | `[country_risk_premium."PAÍS"]` | Sí, por país | Prima de riesgo país: se suma al CAPM y fija el suelo de Ke | §4 |
+| `[statutory_tax_rate."PAÍS"]` | No, por país | Tipo legal del impuesto de sociedades (decimal, entre 0 y 1). Solo se usa en `fcff` y `fcfe` si ningún año da un tipo efectivo válido | §2 |
 | `[sector_beta_europe."CLAVE"]` y `[europe]` | No | Beta desapalancada por industria o sector para las empresas con sede en los países de `[europe].countries` | §4 |
 | `[sector_beta."CLAVE"]` | No | Lo mismo para el resto de países | §4 |
 | `[beta]` y `[beta."TICKER"]` | No | Cómo se elige la beta (`mode`) y beta propia general o por ticker | §4 |
@@ -583,6 +584,7 @@ configurados, no que la valoración sea correcta.
 | Datos ausentes puestos a 0 (minoritarios, emisión o reembolso de deuda, existencias) | Yahoo no publica la fila; se toma 0 (metodología §1) |
 | Intereses estimados | Yahoo no publica los intereses; se estiman con `[default_cost_of_debt]` |
 | Años excluidos de alguna mediana | Años con pérdidas o un tipo impositivo sin sentido no entran en la mediana (§2); tampoco, en la cobertura de intereses, los años sin deuda o sin intereses (§4) |
+| Ningún ejercicio tiene un tipo efectivo válido | Se usa el tipo legal del país, que puede ser mayor que el que paga la empresa (SOCIMI, pérdidas pendientes de compensar) (§2) |
 | Ventas tomadas de «Operating Revenue» | Yahoo no publica «Total Revenue» en algún año; se usa la otra fila en todos (§1) |
 | Los analistas parten de otras ventas | Su definición de ingresos no es la publicada: se aplica solo su crecimiento a las ventas publicadas (§3) |
 | Uso la descarga del… (consola) | Se reutiliza una descarga reciente, con su cotización; `--cache-hours 0` descarga de nuevo (§8.3) |
@@ -692,6 +694,7 @@ dcf ITX.MC SAN.MC --no-extras
 | `terminal_growth (…) debe ser menor que el WACC` (o Ke, o rf) | g ≥ tasa de descuento o g ≥ rf | Baja g o revisa rf y la tasa |
 | Beta negativa o ausente | Yahoo publica una beta negativa o ninguna | Una beta sectorial en `[sector_beta_europe]` o `[sector_beta]`, según el país, o una propia en `[beta."TICKER"]` (§7.2) |
 | `falta la prima de riesgo país de "…"` | No hay `[country_risk_premium]` para el país de la empresa | Añádela en `market_inputs.toml` (0 si no tiene prima) |
+| `Ningún ejercicio tiene un tipo efectivo válido … falta el tipo legal del país` | La empresa no tiene ningún año con impuestos normales y su país no está en `[statutory_tax_rate]` | Añádelo en `market_inputs.toml` con su fuente |
 | `Falta el múltiplo de salida para vt_mult` | `vt_mult` sin múltiplo | `--set exit_multiple=` o `[exit_multiple."TICKER"]` |
 | `Falta el RONIC para gordon_value_driver` | No se puede calcular el ROIC histórico (faltan fondos propios o caja) | `--set ronic=` o `[ronic."TICKER"]` |
 | `Yahoo rechaza las descargas` (HTTP 429) | Una versión de `curl_cffi` que Yahoo no acepta (0.17.1 y 0.18.0 en diciembre de 2026) o demasiadas peticiones desde tu conexión | `uv sync`, que instala la versión fijada en `pyproject.toml` (no uses `--upgrade` con ella). Si sigue, espera antes de reintentar o usa una descarga anterior (§8.3). Para listas, `--download` con una pausa larga (§8.4) |

@@ -35,7 +35,8 @@ class WaccResult:
         cost_of_debt: Kd utilizado, antes de impuestos: rf + diferencial del rating sintético
             o, sin tabla de ratings, media histórica. ``None`` si no hay deuda.
         tax_rate_by_year: Tipo efectivo de cada ejercicio válido.
-        tax_rate: Mediana de los tipos efectivos, para el ahorro fiscal de la deuda.
+        tax_rate: Mediana de los tipos efectivos o, sin ninguno válido, tipo legal del país;
+            para el ahorro fiscal de la deuda.
         equity_value: Valor de mercado de los fondos propios (E).
         debt_value: Deuda financiera total contable (D).
         equity_weight: E / (D + E).
@@ -118,12 +119,13 @@ def compute_wacc(company: Company, market_inputs: MarketInputs) -> WaccResult:
 
     Raises:
         ValueError: Si el modo de beta no permite obtener una beta válida, si no hay
-            ningún año con tipo efectivo válido, o si la empresa tiene deuda pero ningún
-            año permite calcular Kd.
+            ningún año con tipo efectivo válido ni tipo legal del país, o si la empresa
+            tiene deuda pero ningún año permite calcular Kd.
     """
     warnings: list[str] = []
 
-    taxes = tax_rates(company.debt_cost_data, "el t del WACC")
+    statutory = market_inputs.statutory_tax_rate_for(company.info.country)
+    taxes = tax_rates(company.debt_cost_data, "el t del WACC", statutory)
     warnings.extend(taxes.warnings)
     tax_rate = taxes.median
 

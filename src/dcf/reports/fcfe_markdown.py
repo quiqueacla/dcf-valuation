@@ -42,7 +42,12 @@ def _cost_section(result: FcfeValuationResult, scale: float, unit: str) -> str:
             f"Kd antes de impuestos: {cost_of_debt_note(lev.debt_cost)}",
             pct(lev.cost_of_debt),
         ],
-        ["t (mediana de los tipos efectivos)", pct(lev.tax_rate)],
+        [
+            "t (mediana de los tipos efectivos)"
+            if result.ratios.taxes.by_year
+            else "t (tipo legal del país)",
+            pct(lev.tax_rate),
+        ],
         ["D / (D + E): parte de la reinversión financiada con deuda", pct(lev.debt_ratio)],
         [f"Deuda neta inicial = deuda total − caja ({unit})", amount(lev.net_debt_0, scale)],
     ]

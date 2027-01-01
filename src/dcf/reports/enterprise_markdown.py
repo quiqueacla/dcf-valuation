@@ -65,7 +65,7 @@ def wacc_section(company: Company, result: AnyFcffResult, scale: float, unit: st
     ]
     kd_rows.append(
         [
-            "**Kd histórico medio · t mediano**",
+            f"**Kd histórico medio · t {'mediano' if w.tax_rate_by_year else 'legal'}**",
             "",
             "",
             f"**{pct(w.cost_of_debt if w.debt_cost is None else w.debt_cost.historical)}**",

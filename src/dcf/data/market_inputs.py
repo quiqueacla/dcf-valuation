@@ -73,6 +73,18 @@ def _parse_rate(data: dict[str, Any], section: str, path: Path) -> MarketRate:
     return MarketRate(value=float(value), source=source, date=moment)
 
 
+# Tipo legal por país ([statutory_tax_rate."Spain"]), entre 0 y 1.
+def _parse_statutory_tax_rates(data: dict[str, Any], path: Path) -> dict[str, MarketRate]:
+    rates = _parse_named_rates(data, path, "statutory_tax_rate")
+    for country, rate in rates.items():
+        if rate.value > 1:
+            raise ValueError(
+                f'{path}: [statutory_tax_rate."{country}"].value va en decimal (0.25 = 25 %), '
+                f"recibido {rate.value}"
+            )
+    return rates
+
+
 # Una tabla de beta {mode?, value?, source?, date?}: value, source y date van juntos.
 def _parse_beta_settings(raw: dict[str, Any], label: str, path: Path) -> BetaSettings:
     unknown = sorted(set(raw) - BETA_KEYS)
@@ -216,6 +228,7 @@ def load_market_inputs(path: Path = DEFAULT_MARKET_INPUTS_PATH) -> MarketInputs:
         european_sector_beta_by_key=_parse_named_rates(data, path, "sector_beta_europe"),
         european_countries=_parse_european_countries(data, path),
         country_risk_premium_by_country=_parse_named_rates(data, path, "country_risk_premium"),
+        statutory_tax_rate_by_country=_parse_statutory_tax_rates(data, path),
         risk_free_rate_by_currency=_parse_currency_rates(data, path),
         synthetic_rating=_parse_synthetic_rating(data, path),
     )

@@ -138,6 +138,10 @@ class MarketInputs:
         country_risk_premium_by_country: Prima de riesgo país por país de la fuente
             (``[country_risk_premium."Spain"]``): rentabilidad extra que exige invertir en
             ese país frente a uno sin riesgo de impago. Claves en minúsculas.
+        statutory_tax_rate_by_country: Tipo legal del impuesto de sociedades por país
+            (``[statutory_tax_rate."Spain"]``): lo que pagaría una empresa con beneficios y
+            sin regímenes especiales. Solo se usa si ningún ejercicio da un tipo efectivo
+            válido. Claves en minúsculas.
         risk_free_rate_by_currency: rf de las monedas distintas del euro
             (``[risk_free_rate_by_currency."USD"]``): recoge la inflación y los tipos de
             la moneda en la que la empresa genera sus flujos. Claves en minúsculas.
@@ -158,6 +162,7 @@ class MarketInputs:
     european_sector_beta_by_key: Mapping[str, MarketRate] = field(default_factory=dict)
     european_countries: frozenset[str] = frozenset()
     country_risk_premium_by_country: Mapping[str, MarketRate] = field(default_factory=dict)
+    statutory_tax_rate_by_country: Mapping[str, MarketRate] = field(default_factory=dict)
     risk_free_rate_by_currency: Mapping[str, MarketRate] = field(default_factory=dict)
     synthetic_rating: SyntheticRatingTable | None = None
 
@@ -228,6 +233,20 @@ class MarketInputs:
         if country is None:
             return None
         return self.country_risk_premium_by_country.get(country.lower())
+
+    # Tipo legal del impuesto de sociedades del fichero; None si no está.
+    def statutory_tax_rate_for(self, country: str | None) -> MarketRate | None:
+        """Devuelve el tipo legal del impuesto de sociedades de un país.
+
+        Args:
+            country: País según la fuente (p. ej. "Spain"); no distingue mayúsculas.
+
+        Returns:
+            Tipo en decimal, con fuente y fecha, o ``None``.
+        """
+        if country is None:
+            return None
+        return self.statutory_tax_rate_by_country.get(country.lower())
 
     # Múltiplo de salida del fichero para un ticker; None si no hay.
     def exit_multiple_for(self, ticker: str) -> MarketRate | None:
@@ -456,7 +475,8 @@ def bottom_up_beta(
         if debt is None:
             raise ValueError(f"{info.ticker}: falta la deuda total para reapalancar la beta")
         equity = balance.share_price * balance.diluted_shares
-        t = tax_rates(company.debt_cost_data, "el t de la beta").median
+        statutory = market_inputs.statutory_tax_rate_for(info.country)
+        t = tax_rates(company.debt_cost_data, "el t de la beta", statutory).median
         beta = unlevered.value * (1.0 + (1.0 - t) * debt / equity)
         source = (
             f"Bottom-up: βu «{key}» {unlevered.value:g} ({unlevered.source}) reapalancada con "

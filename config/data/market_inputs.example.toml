@@ -59,6 +59,14 @@
 # source = ""
 # date = AAAA-MM-DD
 
+# OPCIONAL. Tipo legal del impuesto de sociedades por país de la sede, en decimal (0.25 = 25 %).
+# Solo se usa si ningún ejercicio da un tipo efectivo válido (p. ej. pérdidas todos los años).
+# Columna «Corporate Tax Rate» de la misma página de Damodaran.
+# [statutory_tax_rate."Spain"]
+# value =
+# source = ""
+# date = AAAA-MM-DD
+
 # OPCIONAL. Betas sectoriales DESAPALANCADAS para el modo de beta "bottom-up" (por defecto).
 # Clave: industryKey de Yahoo (p. ej. "engineering-construction") o, si no está, sectorKey
 # (p. ej. "industrials"); se ven en el informe y en data/cache/<TICKER>/<fecha>/meta.json.

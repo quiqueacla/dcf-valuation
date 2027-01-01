@@ -142,7 +142,10 @@ def summary_row(company: Company, result: AnyValuationResult, growth_source: str
                 else f"{pct(w.cost_of_debt)}: {cost_of_debt_note(w.debt_cost)},"
             )
             sources = _rate_sources(
-                equity, f"Kd {kd} y t mediano {pct(w.tax_rate)} ({result.source})"
+                equity,
+                f"Kd {kd} y t mediano {pct(w.tax_rate)} ({result.source})"
+                if w.tax_rate_by_year
+                else f"Kd {kd} y t legal {pct(w.tax_rate)}",
             )
             warnings += list(w.warnings)
         warnings += list(result.ratios.warnings)

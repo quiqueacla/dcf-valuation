@@ -203,6 +203,19 @@ mismo se aplica a los ratios de §10, §11 y §13 y al ROIC / ROE de §12.
 - Net Income_i ≤ 0: c_i no tiene sentido económico, el año no entra en c̄.
 - El margen neto sí incluye años con pérdidas (un margen negativo es información válida).
 
+**Tipo legal de respaldo.** En `fcff` y `fcfe`, si ningún año da un t_i válido (pérdidas todos los
+años, o impuesto negativo), t es el tipo legal del país de la sede, `[statutory_tax_rate."PAÍS"]`
+de `market_inputs.toml`, con aviso; si falta, error. Vale para el NOPAT, el WACC y la beta
+reapalancada. Con un solo año válido se usa ese año, no el legal.
+
+- **Fuente:** Damodaran, columna «Corporate Tax Rate» de la misma tabla que la prima país. El
+  repositorio incluye Europa y los principales mercados; quedan fuera los países con un 0 % y el resto.
+- **Motivo:** a largo plazo una empresa con beneficios paga el tipo legal; con t = 0 se
+  sobrevaloraría.
+- **Limitaciones:** es el del país de la sede, no el de donde opera. No recoge regímenes especiales
+  (una SOCIMI tributa casi a 0) ni las bases negativas pendientes, así que puede infravalorar.
+- `fcff_cfo` no lo usa: necesita el t_i de algún año para su FCFF / Net Income, y sin él da error.
+
 ## 3. Proyección de ventas
 
 Horizonte de 10 años, común a los cuatro modelos.
@@ -244,7 +257,7 @@ WACC = E/(D+E) · Ke + D/(D+E) · Kd · (1 − t)
 | β | Beta de la acción | Según `[beta].mode` de `market_inputs.toml` (ver abajo). Por defecto bottom-up: beta sectorial reapalancada o, sin ella, la de Yahoo ajustada por Blume |
 | Ke | máx(CAPM, suelo): CAPM = rf + β · PRM + CRP; suelo = rf + PRM + CRP (manda si β < 1) | PRM de mercado maduro; prima de riesgo país CRP en `[country_risk_premium."PAÍS"]` de `market_inputs.toml` (Damodaran) |
 | Kd | rf + diferencial del rating sintético (ver abajo) | rf de la moneda y tabla `[synthetic_rating]` de `market_inputs.toml` (Damodaran). Sin tabla: media de los Kd_i = Intereses_i / Deuda total_i |
-| t | **Mediana** de los t_i = Provisión_i / BAI_i válidos | Históricos (mismos criterios de exclusión que §2). La mediana evita que un año anómalo (SCYR.MC 2023: 91,6 %) distorsione el ahorro fiscal |
+| t | **Mediana** de los t_i = Provisión_i / BAI_i válidos; sin ninguno, tipo legal del país (§2) | Históricos (mismos criterios de exclusión que §2) o `[statutory_tax_rate."PAÍS"]`. La mediana evita que un año anómalo (SCYR.MC 2023: 91,6 %) distorsione el ahorro fiscal |
 | E | Cotización × acciones diluidas (valor de mercado) | Último dato |
 | D | Deuda financiera total (valor contable) | Último balance |
 
@@ -538,7 +551,7 @@ FCFF = EBIT · (1 − t) + D&A − Capex − ΔNWC
   sin coste financiero, incluidos los anticipos de clientes (Yahoo no los separa: suelen ir en
   «Other Current Liabilities» u «Other Payable»). No incluye caja, deuda, activos financieros,
   coberturas ni activos mantenidos para la venta.
-- t = mediana de los tipos efectivos (§4).
+- t = mediana de los tipos efectivos o, sin ninguno válido, tipo legal (§2, §4).
 - ΔNWC histórico_i = NWC_i − NWC_{i−1} del balance (cálculo estándar del FCFF), desde el
   segundo año. Limitación: la variación del balance incluye el circulante de las empresas
   adquiridas o vendidas y el efecto del tipo de cambio (IDR.MC 2025: +777 M€, frente a una
@@ -760,24 +773,25 @@ con ± 1 punto de tasa y ∓ 0,5 puntos de g; umbrales de los avisos (§12).
 | Prima país (España) | 1,55 % | Damodaran, 2026-01-05 |
 | Diferenciales por rating | 0,40 % (AAA) a 19 % (D) | Damodaran, enero de 2026 |
 | Impago a 10 años por rating | 0,07 % (AAA) a 87,16 % (D) | Altman (1971-2007), en Damodaran |
+| Tipo legal de sociedades (España) | 25 % | Damodaran, 2026-01-05 (54 países) |
 | Kd para intereses no publicados | 4,45 % | rf del euro + diferencial BBB |
 
 ## 16. Fiabilidad, limitaciones y pendiente
 
 ### Qué resultados da
 
-IBEX 35 con datos del 2026-12-31 y los parámetros de §15: se valoran 32 de 35 empresas.
+IBEX 35 con datos del 2026-12-31 y los parámetros de §15: se valoran 34 de 35 empresas.
 
 | | Empresas | Mediana valor / cotización − 1 | Mediana de la diferencia absoluta | A menos de ± 25 % |
 |---|---:|---:|---:|---:|
-| Industriales (`fcff`) | 25 | −36,6 % | 39,9 % | 7 |
+| Industriales e inmobiliarias (`fcff`) | 27 | −39,8 % | 45,1 % | 7 |
 | Bancos y aseguradoras (`fcfe_fin`) | 7 | −7,9 % | 18,2 % | 4 |
 
-- El peso mediano del valor terminal es del 60 %.
-- En 10 industriales el informe avisa de que el Capex final se aleja más de un 50 % del histórico: ahí
+- El peso mediano del valor terminal es del 58 %.
+- En 11 de las 27 el informe avisa de que el Capex final se aleja más de un 50 % del histórico: ahí
   el valor depende mucho de que la inversión cambie así.
 - La cotización no es «la verdad»: la diferencia mide discrepancia, no error. Pero diferencias
-  de más del 100 % (ACS, IAG) o un valor de 0 (Telefónica, ANE, Grifols) señalan que el modelo no
+  de más del 100 % (ACS, IAG) o un valor de 0 (Telefónica, ANE, Grifols, Cellnex, Colonial) señalan que el modelo no
   describe bien esa empresa.
 
 **Conclusión:** es más coherente con el mercado en bancos y aseguradoras y en algunas industriales
@@ -790,11 +804,11 @@ inmobiliarias úsalo solo como punto de partida.
 | Limitación | Efecto | Dónde se ve |
 |---|---|---|
 | Capex / ventas y márgenes constantes hasta el año +5 | Una empresa en expansión quema caja cinco años y casi todo su valor queda en el VT | Solaria: Capex del 187 % de las ventas hasta 2030; el VT pesa el 140 % del VE |
-| La inversión final depende del RONIC | Con un ROIC contable bajo, crecer a g exige mucho Capex; si el ROIC no supera a g, el VT es negativo | Telefónica (ROIC 1,9 %), Merlin (3,9 %) |
+| La inversión final depende del RONIC | Con un ROIC contable bajo, crecer a g exige mucho Capex; si el ROIC no supera a g, el VT es negativo | Cellnex (ROIC 0,7 %), Telefónica (1,9 %), Colonial (3,4 %), Merlin (3,9 %) |
 | El crecimiento de los años +3..+5 es una mediana histórica | Extrapola años excepcionales, como la subida de tipos en la banca | BBVA: 16,8 % anual |
-| Valor 0 cuando el VE no cubre la deuda | El modelo no estima el valor de una posible recuperación | Telefónica, ANE y Grifols |
+| Valor 0 cuando el VE no cubre la deuda | El modelo no estima el valor de una posible recuperación | Telefónica, ANE, Grifols, Cellnex y Colonial |
 | Impago según la cobertura de intereses | Penaliza a quien tiene poca cobertura aunque su deuda sea sólida o esté ligada a concesiones | Sacyr (B): −37 %; Merlin (BB+): −14 % |
-| Sin impuestos normales | Si ningún año tiene BAI positivo y tipo efectivo válido, no se valora | Cellnex, Colonial |
+| Tipo legal si ningún año sirve | Puede ser mayor que el que paga la empresa. En estas dos no cambia el resultado: también valen 0 con un tipo del 0 % | Cellnex, Colonial |
 | Datos incompletos de Yahoo | Si falta un dato obligatorio en un año, no se valora | Logista: Net Income de 2025 |
 | Betas reapalancadas con mucha deuda | Se disparan, porque la fórmula supone deuda sin riesgo | Grifols: β 2,22; Sacyr: β 2,01 |
 | Betas de EE. UU. fuera de Europa | No recogen las diferencias de otros mercados | Asia, Latinoamérica |
@@ -807,10 +821,9 @@ inmobiliarias úsalo solo como punto de partida.
 
 Por orden de efecto esperado:
 
-1. **Tipo impositivo de respaldo** (el legal del país, con fuente) cuando ningún año es válido.
+1. **Modelo para inmobiliarias** (valor de los activos o FFO): Cellnex, Colonial y Merlin.
 2. **Datos de los últimos 12 meses** en lugar del último ejercicio anual.
-3. **Modelo para inmobiliarias** (valor de los activos o FFO).
-4. **Activos fuera de la explotación** en el puente: asociadas, preferentes y pensiones.
+3. **Activos fuera de la explotación** en el puente: asociadas, preferentes y pensiones.
 
 ## 17. Mapa del código
 
