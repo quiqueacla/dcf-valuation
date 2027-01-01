@@ -9,9 +9,9 @@ import pytest
 from dcf import cli
 from dcf.data import download, yahoo
 from dcf.data.download import Downloader, recent_raw
-from dcf.data.yahoo import YahooRateLimitError, YahooRawData, save_raw
+from dcf.data.yahoo import YahooRateLimitError, YahooRawData, build_company, save_raw
 from tests.test_report_cli import _files
-from tests.test_yahoo import _raw
+from tests.test_yahoo import FX, _raw
 
 NOW = datetime(2026, 11, 19, 12, 0, tzinfo=UTC)
 DAY = timedelta(hours=24)
@@ -92,7 +92,9 @@ def test_valora_con_la_descarga_reciente_sin_red(
     argv = ["AAA", *files[1:cut], *files[cut + 2 :], "--cache-dir", str(tmp_path / "cache")]
     argv += ["--model", "fcff_cfo", "--vt", "gordon"]
     assert cli.main(argv, now=NOW) == 0
-    assert "uso la descarga del 2026-11-19 11:00 UTC" in capsys.readouterr().err
+    err = capsys.readouterr().err
+    assert "uso la descarga del 2026-11-19 11:00 UTC" in err
+    assert "No se ha podido pedir la cotización actual (sin red)" in err
 
 
 def test_download_para_con_el_bloqueo_y_se_reanuda(
@@ -143,3 +145,55 @@ def test_download_avisa_si_la_descarga_esta_incompleta(
 def test_download_no_admite_from_cache(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
     assert cli.main(["AAA", "--download", "--from-cache", str(tmp_path)], now=NOW) == 1
     assert "--download y --from-cache" in capsys.readouterr().err
+
+
+def test_cotizacion_actual_al_reutilizar_la_descarga(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, pauses: list[float]
+) -> None:
+    """Las cuentas son de la descarga; el precio (20 USD · 0,9 = 18 EUR), del momento."""
+    asked: list[str] = []
+
+    def price(ticker: str) -> float:
+        asked.append(ticker)
+        return 20.0
+
+    monkeypatch.setattr(yahoo, "fetch_price", price)
+    d = Downloader(tmp_path, NOW, DAY, 10.0)
+    raw = _raw_of("AAA", 5)
+    updated = d.with_current_price(raw)
+    c = build_company(updated)
+    assert c.balance.share_price == pytest.approx(20 * FX)
+    assert c.info.price_date == NOW and c.info.data_date == NOW - timedelta(hours=5)
+    assert raw.info["currentPrice"] == 11.0  # la descarga original no cambia
+    d.with_current_price(_raw_of("BBB", 5))
+    assert pauses == [1.0]  # pausa corta solo entre peticiones
+    fresh = _raw_of("CCC", 0.1)
+    assert d.with_current_price(fresh) is fresh and asked == ["AAA", "BBB"]
+
+
+@pytest.mark.parametrize("price", [0.0, -1.0, float("nan")])
+def test_cotizacion_no_valida_usa_la_guardada_con_aviso(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, price: float
+) -> None:
+    monkeypatch.setattr(yahoo, "fetch_price", lambda ticker: price)
+    c = build_company(Downloader(tmp_path, NOW, DAY, 10.0).with_current_price(_raw_of("AAA", 5)))
+    assert c.balance.share_price == pytest.approx(11 * FX) and c.info.price_date is None
+    assert any("se usa la del 2026-11-19 07:00 UTC" in w for w in c.info.data_warnings)
+
+
+def test_bloqueo_al_pedir_la_cotizacion_detiene_las_peticiones(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    asked: list[str] = []
+
+    def limited(ticker: str) -> float:
+        asked.append(ticker)
+        raise YahooRateLimitError("HTTP 429")
+
+    monkeypatch.setattr(yahoo, "fetch_price", limited)
+    d = Downloader(tmp_path, NOW, DAY, 10.0)
+    for ticker in ("AAA", "BBB"):
+        assert d.with_current_price(_raw_of(ticker, 5)).notes
+    assert asked == ["AAA"] and d.blocked
+    with pytest.raises(YahooRateLimitError, match="ya había bloqueado"):
+        d.download(lambda: 1)

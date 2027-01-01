@@ -142,6 +142,9 @@ class YahooRawData:
         balance_sheet: Balance anual.
         revenue_estimate: Consenso de ventas por periodo ("0y", "+1y"...).
         fx_to_eur: EUR por unidad de cada moneda distinta de EUR usada en los datos.
+        price_date: Momento de la cotización si se ha pedido después que el resto (ver
+            :func:`with_price`), en UTC; ``None`` = el de ``fetched_at``.
+        notes: Avisos sobre la descarga, que pasan a los de la compañía.
     """
 
     ticker: str
@@ -152,6 +155,8 @@ class YahooRawData:
     balance_sheet: pd.DataFrame
     revenue_estimate: pd.DataFrame
     fx_to_eur: dict[str, float] = field(default_factory=dict)
+    price_date: datetime | None = None
+    notes: tuple[str, ...] = ()
 
 
 # Pasa una moneda de cotización con subunidad (GBp) a su unidad principal y factor.
@@ -217,6 +222,54 @@ def fetch_yahoo(ticker: str) -> YahooRawData:  # pragma: no cover - requiere red
         revenue_estimate=revenue_estimate,
         fx_to_eur=fx,
     )
+
+
+# Pide solo la última cotización (una petición), en la misma unidad que info["currentPrice"].
+def fetch_price(ticker: str) -> float:  # pragma: no cover - requiere red
+    """Descarga la última cotización de un ticker.
+
+    Args:
+        ticker: Símbolo de Yahoo.
+
+    Returns:
+        Último precio, en la moneda de cotización de Yahoo (peniques si cotiza en GBp).
+
+    Raises:
+        YahooRateLimitError: Si Yahoo rechaza la petición (HTTP 429).
+        ValueError: Si Yahoo no devuelve un precio.
+    """
+    import yfinance as yf
+    from yfinance.exceptions import YFRateLimitError
+
+    try:
+        # Varios días: en festivo o antes de abrir, el último cierre.
+        history = yf.Ticker(ticker).history(period="5d", auto_adjust=False)
+    except YFRateLimitError as exc:
+        raise YahooRateLimitError("Yahoo rechaza las peticiones (HTTP 429)") from exc
+    closes = history["Close"].dropna() if "Close" in history.columns else pd.Series(dtype=float)
+    if closes.empty:
+        raise ValueError("Yahoo no devuelve la cotización")
+    return float(closes.iloc[-1])
+
+
+# Copia de los datos con otra cotización y su fecha.
+def with_price(raw: YahooRawData, price: float, moment: datetime) -> YahooRawData:
+    """Sustituye la cotización de una descarga por una más reciente.
+
+    Args:
+        raw: Datos crudos.
+        price: Cotización, en la misma unidad que ``info["currentPrice"]``.
+        moment: Momento en que se pidió, en UTC.
+
+    Returns:
+        Copia de los datos; los de la caché no cambian.
+
+    Raises:
+        ValueError: Si el precio no es finito y positivo.
+    """
+    if not math.isfinite(price) or price <= 0:
+        raise ValueError(f"Yahoo devuelve una cotización no válida ({price})")
+    return dataclasses.replace(raw, info={**raw.info, "currentPrice": price}, price_date=moment)
 
 
 # Guarda los datos crudos en data/cache/<ticker>/<fecha UTC>/ (CSV + JSON).
@@ -639,7 +692,7 @@ def build_company(
             o los intereses de un ejercicio sin ``default_cost_of_debt`` (salvo fcfe_fin). Si el
             modelo no es adecuado para el tipo de empresa, el mensaje lo indica.
     """
-    warnings: list[str] = []
+    warnings: list[str] = list(raw.notes)
     raw = _correct_industry(raw, type_rules, warnings)
     classification = _classification(raw.info, type_rules, warnings)
     chosen = _choose_model(classification[2], type_rules, model)
@@ -898,6 +951,7 @@ def _build_company(
         industry_key=_lower(_info_text(raw.info, "industryKey")),
         valuation_model=model,
         terminal_method=terminal,
+        price_date=raw.price_date,
     )
     return Company(
         info=info,

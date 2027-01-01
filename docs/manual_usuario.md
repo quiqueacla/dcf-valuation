@@ -521,7 +521,10 @@ falló, el error (metodología §9). Las inmobiliarias añaden su NAV por acció
 Cada descarga se guarda en `data/cache/<TICKER>/<fecha UTC>/` (no la edites a mano). Para
 repetir la valoración con otros supuestos sin volver a descargar, basta con repetir la orden:
 si hay una descarga completa de menos de 24 horas, `dcf` la usa y lo indica en la consola.
-**La cotización también es la de esa descarga**; con `--cache-hours 0` se descarga de nuevo.
+Las cuentas son las de esa descarga, pero **la cotización es la actual**: si la descarga tiene más
+de 15 minutos, `dcf` pide solo el precio (con el retraso habitual de Yahoo; con la bolsa cerrada,
+el último cierre). Si no puede, usa el guardado y lo avisa. El informe indica la fecha de la
+cotización. Con `--cache-hours 0` se descarga todo de nuevo.
 
 Para usar una descarga concreta, de cualquier fecha:
 
@@ -529,7 +532,7 @@ Para usar una descarga concreta, de cualquier fecha:
 dcf IDR.MC --from-cache data\cache\IDR.MC\20261122T171254Z --set g=2% --vt gordon
 ```
 
-`--from-cache` admite un solo ticker y comprueba que la caché es de ese ticker. Así puedes
+`--from-cache` no pide nada a Yahoo: usa también la cotización guardada. Admite un solo ticker y comprueba que la caché es de ese ticker. Así puedes
 comparar modelos y supuestos sobre exactamente los mismos datos.
 
 ### 8.4 Listas largas: descargar poco a poco
@@ -605,7 +608,8 @@ configurados, no que la valoración sea correcta.
 | Yahoo clasifica la empresa como «…» | Se usa la industria corregida en `[industry_override]` (§1) |
 | Ventas tomadas de «Operating Revenue» | Yahoo no publica «Total Revenue» en algún año; se usa la otra fila en todos (§1) |
 | Los analistas parten de otras ventas | Su definición de ingresos no es la publicada: se aplica solo su crecimiento a las ventas publicadas (§3) |
-| Uso la descarga del… (consola) | Se reutiliza una descarga reciente, con su cotización; `--cache-hours 0` descarga de nuevo (§8.3) |
+| Uso la descarga del… (consola) | Se reutiliza una descarga reciente, con la cotización actual; `--cache-hours 0` descarga de nuevo (§8.3) |
+| No se ha podido pedir la cotización actual | El margen usa la cotización guardada, de la fecha que indica el aviso (§8.3) |
 | Estimación de analistas ausente | Se proyecta con el crecimiento histórico mediano (§3) |
 | Escenario no válido | En ese escenario g ≥ tasa o g ≥ rf; el resto de la valoración sigue (§8) |
 | Escenario excluido por g implícito | El VT del bajista o el alcista no encaja con su flujo del año N (g implícito a más de 1 punto de su g); se deja vacío (§8) |

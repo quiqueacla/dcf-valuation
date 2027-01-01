@@ -225,9 +225,17 @@ def _load_company(
             return downloader.download(
                 lambda: fetch_company(ticker, kd, downloader.cache_dir, type_rules, model, terminal)
             )
+        recent = downloader.with_current_price(recent)
+        price = (
+            "; cotización actual"
+            if recent.price_date is not None
+            else f"; {recent.notes[-1]}"
+            if recent.notes
+            else ""
+        )
         print(
-            f"{ticker}: uso la descarga del {recent.fetched_at:%Y-%m-%d %H:%M} UTC, cotización "
-            "incluida (--cache-hours 0 para descargar de nuevo)",
+            f"{ticker}: uso la descarga del {recent.fetched_at:%Y-%m-%d %H:%M} UTC{price} "
+            "(--cache-hours 0 para descargar de nuevo)",
             file=sys.stderr,
         )
         return build_company(recent, kd, type_rules=type_rules, model=model, terminal=terminal)

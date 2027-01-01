@@ -25,6 +25,15 @@ def _sin_pausas(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr("dcf.data.download.time.sleep", lambda seconds: None)
 
 
+# Sin red: por defecto falla la petición de la cotización actual.
+@pytest.fixture(autouse=True)
+def _sin_cotizacion(monkeypatch: pytest.MonkeyPatch) -> None:
+    def no_network(ticker: str) -> float:
+        raise ConnectionError("sin red")
+
+    monkeypatch.setattr("dcf.data.yahoo.fetch_price", no_network)
+
+
 @pytest.fixture
 def market_inputs() -> MarketInputs:
     # Tasas sintéticas redondas para tests: no son datos de mercado reales.

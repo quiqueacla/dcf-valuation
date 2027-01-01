@@ -233,6 +233,8 @@ class CompanyInfo:
             "industrials"), para buscar la beta sectorial; ``None`` si no la publica.
         industry_key: Clave de industria de la fuente (``industryKey``, p. ej.
             "engineering-construction"); ``None`` si no la publica.
+        price_date: Momento en que se pidió la cotización, en UTC: puede ser posterior al de
+            los estados financieros. ``None`` = el de ``data_date``.
     """
 
     ticker: str
@@ -253,6 +255,7 @@ class CompanyInfo:
     country: str | None = None
     sector_key: str | None = None
     industry_key: str | None = None
+    price_date: datetime | None = None
 
     # Valida identificación, fechas con zona y coherencia de los tipos de cambio.
     def __post_init__(self) -> None:
@@ -271,6 +274,8 @@ class CompanyInfo:
                     raise ValueError(f"{name} debe ser 1.0 si la moneda es EUR")
             elif self.fx_date is None:
                 raise ValueError(f"fx_date es obligatorio al convertir desde {currency} a EUR")
+        if self.price_date is not None:
+            _require_aware("price_date", self.price_date)
         if self.fx_date is not None:
             _require_aware("fx_date", self.fx_date)
 

@@ -237,6 +237,10 @@ def company_section(company: Company, scale: float, unit: str) -> str:
         ["Moneda de cotización", _fx_label(info.price_currency, info.price_fx_rate_to_eur)],
         ["Fecha del último balance", b.balance_date.strftime("%Y-%m-%d")],
         ["Cotización", eur(b.share_price)],
+        [
+            "Fecha de la cotización (UTC)",
+            (info.price_date or info.data_date).strftime("%Y-%m-%d %H:%M"),
+        ],
         ["Acciones diluidas (millones)", num(b.diluted_shares / 1e6, 2)],
         [f"Capitalización ({unit})", amount(b.share_price * b.diluted_shares, scale)],
         [f"Deuda total, incl. arrendamientos ({unit})", amount(b.total_debt, scale)],

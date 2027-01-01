@@ -133,7 +133,7 @@ cotización; el resto se carga si está (`None` si no). Los datos propios de `ff
 | Deuda total | Total Debt (incluye arrendamientos NIIF 16); si falta, deuda a corto + largo plazo (ver abajo) | balance_sheet | Obligatorio; 0 con aviso si no hay ninguna fila de deuda |
 | Caja | Cash Cash Equivalents And Short Term Investments | balance_sheet | Obligatorio |
 | Minoritarios | Minority Interest | balance_sheet | 0 con aviso si falta; negativo aceptado con aviso |
-| Cotización | info.currentPrice | info | Obligatorio |
+| Cotización | info.currentPrice; al reutilizar una descarga, último precio de history | info | Obligatorio |
 | Beta | info.beta | info | Opcional en la carga; el modo de `[beta]` decide (§4) |
 | Ventas estimadas +1, +2 | revenue_estimate "0y", "+1y" (avg), ajustadas con yearAgoRevenue (§3) | revenue_estimate | Opcional, aviso si falta |
 
@@ -141,6 +141,11 @@ cotización; el resto se carga si está (`None` si no). Los datos propios de `ff
   año de la fecha de cierre. Si falta un dato obligatorio en esos años, error.
 - **Arrendamientos como deuda:** bajo NIIF 16 el CFO no resta los pagos de alquiler (van a
   financiación), así que se tratan como deuda en D, Kd y el puente a fondos propios.
+- **Cotización actual:** el margen y toda comparación con el precio usan la cotización del
+  momento de valorar, aunque las cuentas sean de una descarga anterior. Si la descarga tiene más de
+  `PRICE_MAX_AGE_MINUTES`, se pide solo el precio; si falla, se usa el guardado, con aviso.
+  También cambia E en el WACC y en la beta. `--from-cache` usa siempre el precio guardado. El
+  valor intrínseco es el de la fecha del último balance: no se capitaliza hasta hoy.
 - **Moneda:** importes de estados en `financialCurrency`; cotización en `currency` (las
   subunidades como GBp se pasan a la unidad principal); estimaciones en su columna `currency`.
   Cada moneda ≠ EUR se convierte con el cambio `{MONEDA}EUR=X` de Yahoo en el momento de la
@@ -855,6 +860,8 @@ fue negativo (−336,5) porque el circulante subió 776,8 M€ ese año. Es una 
 | `FAIR_VALUE_MAX_DEPRECIATION` | 1 % | Amortización / inmuebles que separa valor de mercado y coste en `ffo` | — |
 | `SENSITIVITY_*_STEP` | 0,5 puntos | Pasos de la tabla (± 2 pasos) | — |
 | `CACHE_MAX_AGE_HOURS` | 24 | Horas que se reutiliza una descarga | `--cache-hours` |
+| `PRICE_MAX_AGE_MINUTES` | 15 | Minutos desde los que se pide de nuevo la cotización | — |
+| `PRICE_PAUSE_SECONDS` | 1 | Segundos entre dos peticiones de cotización | — |
 | `DOWNLOAD_PAUSE_SECONDS` | 10 | Pausa entre descargas | `--pause` |
 
 **En `config/settings.toml` y `config/thresholds.toml`:** g = 2,5 %; escenarios en modo `coste`
@@ -922,10 +929,7 @@ con el NAV.
 
 ### Pendiente
 
-Por orden de efecto esperado:
-
-1. **Datos de los últimos 12 meses** en lugar del último ejercicio anual.
-2. **Activos fuera de la explotación** en el puente: asociadas, preferentes y pensiones.
+- **Activos fuera de la explotación** en el puente: asociadas, preferentes y pensiones.
 
 ## 18. Mapa del código
 

@@ -97,6 +97,16 @@ DOWNLOAD_PAUSE_SECONDS = 10.0
 Motivo: Yahoo no publica su límite; es una elección prudente, no un dato.
 """
 
+PRICE_MAX_AGE_MINUTES = 15.0
+"""Minutos desde los que se pide de nuevo la cotización al reutilizar una descarga.
+
+Motivo: el valor se compara con la cotización actual (elección del usuario, 2027-01-01). Yahoo da
+la bolsa española con unos 15 minutos de retraso: pedirla antes no aportaría nada.
+"""
+
+PRICE_PAUSE_SECONDS = 1.0
+"""Espera entre dos peticiones de cotización. Motivo: es una sola petición pequeña por empresa."""
+
 ANALYST_BASE_GAP = 0.01
 """Diferencia entre las ventas publicadas y las de partida de los analistas que se avisa: 1 %.
 
