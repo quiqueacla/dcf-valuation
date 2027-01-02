@@ -268,7 +268,7 @@ WACC = E/(D+E) · Ke + D/(D+E) · Kd · (1 − t)
 | PRM | Prima de riesgo de mercado | `config/data/market_inputs.toml` |
 | β | Beta de la acción | Según `[beta].mode` de `market_inputs.toml` (ver abajo). Por defecto bottom-up: beta sectorial reapalancada o, sin ella, la de Yahoo ajustada por Blume |
 | Ke | máx(CAPM, suelo): CAPM = rf + β · PRM + CRP; suelo = rf + PRM + CRP (manda si β < 1) | PRM de mercado maduro; prima de riesgo país CRP en `[country_risk_premium."PAÍS"]` de `market_inputs.toml` (Damodaran) |
-| Kd | rf + diferencial del rating sintético (ver abajo) | rf de la moneda y tabla `[synthetic_rating]` de `market_inputs.toml` (Damodaran). Sin tabla: media de los Kd_i = Intereses_i / Deuda total_i |
+| Kd | rf + impago del Estado (fuera del euro y del dólar) + diferencial del rating sintético (ver abajo) | rf de la moneda y tabla `[synthetic_rating]` de `market_inputs.toml` (Damodaran). Sin tabla: media de los Kd_i = Intereses_i / Deuda total_i |
 | t | **Mediana** de los t_i = Provisión_i / BAI_i válidos; sin ninguno, tipo legal del país (§2) | Históricos (mismos criterios de exclusión que §2) o `[statutory_tax_rate."PAÍS"]`. La mediana evita que un año anómalo (SCYR.MC 2023: 91,6 %) distorsione el ahorro fiscal |
 | E | Cotización × acciones diluidas (valor de mercado) | Último dato |
 | D | Deuda financiera total (valor contable) | Último balance |
@@ -285,19 +285,25 @@ la modifica: valor en EUR = valor en USD · cambio. La validación g < rf usa ta
   Asiático de Desarrollo y banco central de Taiwán. Euro y dólar, a diario (BCE y Tesoro).
 - **Sin riesgo de impago:** al bono se le resta el diferencial de impago del Estado (Damodaran,
   «Adj. Default Spread»): libra = 5,20 % − 0,51 % = 4,69 %. Ese riesgo ya está en la prima país, y
-  sin restarlo se contaría dos veces. Al dólar no se le resta (serían 0,23 puntos).
+  sin restarlo se contaría dos veces. El Kd, que no lleva prima país, lo vuelve a sumar. Al dólar
+  no se le resta (serían 0,23 puntos).
 - **g en monedas con tipos bajos:** el g de la configuración está pensado para el euro. Si la rf de
   la moneda es menor, g = mín(g, rf − (rf del euro − g)), con aviso: se mantiene la distancia que hay
   en el euro (0,84 puntos). Con g = 2,5 %, el yen usa 1,29 % y el franco suizo, −0,26 %. En las
   demás monedas g no cambia, y un g pasado con `--g` o `--set` nunca se toca.
-- **Limitación:** una rf muy baja da tasas de descuento bajas y valores altos (Toyota, +181 %
+- **Limitación:** una rf muy baja da tasas de descuento bajas y valores altos (Toyota, +165 %
   sobre la cotización; TSMC, +114 %). El valor depende de que esos tipos duren.
 
-**Kd por rating sintético.** Kd = rf + diferencial, con el diferencial del tramo de la tabla
-`[synthetic_rating]` que corresponde a la cobertura de intereses = mediana de EBIT_i /
+**Kd por rating sintético.** Kd = rf + impago del Estado + diferencial, con el diferencial del
+tramo de la tabla `[synthetic_rating]` que corresponde a la cobertura de intereses = mediana de EBIT_i /
 Intereses_i. Es lo que costaría endeudarse hoy: el Kd histórico refleja deuda emitida con
 otros tipos. Se aplica en los dos FCFF y en `fcfe`.
 
+- **Impago del Estado:** es lo que se restó al bono para obtener la rf (`default_spread` de cada
+  moneda), así que Kd = rentabilidad del bono público + diferencial de la empresa. Una empresa
+  india con la mejor nota: 5,41 % + 1,87 % + 0,40 % = 7,68 %; sin él saldría más barata que su
+  Estado (7,28 %). En euros y dólares no se suma: a esas rf no se les resta nada, y en el IBEX el Kd
+  ya se acerca a lo que pagan las empresas (4,04 % frente a 3,80 % de mediana).
 - Se excluyen, con aviso, los años con deuda 0 o intereses 0. Si la empresa tiene deuda y no
   queda ningún año, error. Con EBIT negativo se aplica el peor tramo.
 - En los años sin intereses publicados la cobertura usa los estimados con
@@ -305,7 +311,9 @@ otros tipos. Se aplica en los dos FCFF y en `fcfe`.
 - El informe muestra también el Kd histórico medio (Intereses_i / Deuda total_i), que solo
   informa si hay tabla.
 - **Limitaciones:** la tabla es la de Damodaran para empresas no financieras grandes de
-  EE. UU.; en las pequeñas subestima el diferencial. No se añade prima país al Kd.
+  EE. UU.; en las pequeñas subestima el diferencial. El impago del Estado es el de la moneda de
+  las cuentas, no el del país de la sede: una empresa italiana o una brasileña con cuentas en dólares
+  no lo suma.
 
 **Selección de la beta** (`[beta]` en `config/data/market_inputs.toml`, opcional):
 
@@ -676,7 +684,7 @@ encaja peor.
 - FCFF_t como en §11, con la misma convergencia del Capex. El RONIC es el ROIC histórico limitado
   con el WACC de estos supuestos: (1 − D/(D+E)) · Ke + D/(D+E) · Kd · (1 − t). `--set ronic=` fija
   en este modelo el ROE del VT, no este RONIC.
-- Kd = rf + diferencial del rating sintético (§4); t = mediana de los tipos efectivos.
+- Kd = rf + impago del Estado + diferencial del rating sintético (§4); t = mediana de los tipos efectivos.
 - D/(D+E) con D contable (deuda total) y E a mercado (cotización × acciones diluidas),
   constante: la deuda neta financia esa parte de la reinversión neta.
 - DN_0 = deuda total − caja del último balance.
@@ -935,7 +943,8 @@ con el NAV.
 | Betas reapalancadas con mucha deuda | Se disparan, porque la fórmula supone deuda sin riesgo | Grifols: β 2,22; Sacyr: β 2,01 |
 | Betas de EE. UU. fuera de Europa | No recogen las diferencias de otros mercados | Asia, Latinoamérica |
 | Beta de regresión de Yahoo donde no hay sectorial | La beta depende de una regresión ruidosa; el suelo de Ke lo amortigua | Tabaco, calzado y camiones en Europa |
-| Tabla de rating de empresas grandes de EE. UU. | Kd bajo en las pequeñas; tampoco se suma prima país al Kd | Empresas medianas |
+| Tabla de rating de empresas grandes de EE. UU. | Kd bajo en las pequeñas | Empresas medianas |
+| El Kd en euros y dólares no suma el riesgo del país | Kd bajo en países con más riesgo | Italia, Grecia, Latinoamérica con cuentas en dólares |
 | Sin asociadas, preferentes ni pensiones en el puente | Infravalora a quien tiene participaciones importantes | Holdings |
 | rf muy baja en algunas monedas | Ke bajo y valores altos | Japón, China, Taiwán, Suiza, Tailandia |
 | Monedas sin rf | Error al valorar | Real brasileño, lira turca, leu rumano, corona islandesa y monedas del Golfo |

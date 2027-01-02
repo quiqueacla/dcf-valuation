@@ -145,6 +145,10 @@ class MarketInputs:
         risk_free_rate_by_currency: rf de las monedas distintas del euro
             (``[risk_free_rate_by_currency."USD"]``): recoge la inflación y los tipos de
             la moneda en la que la empresa genera sus flujos. Claves en minúsculas.
+        default_spread_by_currency: Riesgo de impago del Estado ya restado a la rf de cada
+            moneda (clave ``default_spread`` de su sección), en decimal. Claves en minúsculas.
+        sovereign_default_spread: El de la moneda en uso; lo fija :meth:`for_currency`. Se
+            suma al Kd, que no lleva prima país. 0 = a la rf no se le ha restado nada.
         synthetic_rating: Tabla que da el diferencial de crédito según la cobertura de
             intereses (``[synthetic_rating]``): riesgo de impago que paga la deuda sobre
             rf. ``None`` = Kd histórico (intereses / deuda).
@@ -164,6 +168,8 @@ class MarketInputs:
     country_risk_premium_by_country: Mapping[str, MarketRate] = field(default_factory=dict)
     statutory_tax_rate_by_country: Mapping[str, MarketRate] = field(default_factory=dict)
     risk_free_rate_by_currency: Mapping[str, MarketRate] = field(default_factory=dict)
+    default_spread_by_currency: Mapping[str, float] = field(default_factory=dict)
+    sovereign_default_spread: float = 0.0
     synthetic_rating: SyntheticRatingTable | None = None
 
     # Datos de mercado con la rf de la moneda de los flujos; error si falta esa moneda.
@@ -176,7 +182,7 @@ class MarketInputs:
 
         Returns:
             Los mismos datos si la moneda es el euro; si no, una copia cuya
-            ``risk_free_rate`` es la de esa moneda.
+            ``risk_free_rate`` y ``sovereign_default_spread`` son los de esa moneda.
 
         Raises:
             ValueError: Si el fichero no tiene la rf de esa moneda.
@@ -190,7 +196,8 @@ class MarketInputs:
                 "estados financieros. Añade en config/data/market_inputs.toml "
                 f'[risk_free_rate_by_currency."{currency}"] con value, source y date'
             )
-        return dataclasses.replace(self, risk_free_rate=rate)
+        spread = self.default_spread_by_currency.get(currency.lower(), 0.0)
+        return dataclasses.replace(self, risk_free_rate=rate, sovereign_default_spread=spread)
 
     # Beta sectorial: tabla europea o general según el país; primero industria, después sector.
     def sector_beta_for(

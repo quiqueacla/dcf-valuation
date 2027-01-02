@@ -1,6 +1,7 @@
 """Coste de la deuda (Kd) antes de impuestos, común a los FCFF y al FCFE. Puro, sin I/O.
 
-Kd = rf + diferencial del rating sintético; sin tabla de ratings, la media histórica.
+Kd = rf + impago del Estado + diferencial del rating sintético; sin tabla de ratings, la
+media histórica.
 Fórmulas en ``docs/metodologia.md`` §4. Tasas en decimal (0.05 = 5 %), importes en EUR.
 """
 
@@ -29,6 +30,8 @@ class CostOfDebtResult:
         coverage: Mediana de las coberturas: capacidad normal de pagar los intereses.
         band: Rating sintético y diferencial; ``None`` si se usa el Kd histórico.
         warnings: Ejercicios excluidos.
+        sovereign_spread: Riesgo de impago del Estado incluido en el Kd, en decimal: una
+            empresa rara vez se financia más barato que su Estado. 0 si no se suma.
     """
 
     value: float | None
@@ -38,6 +41,7 @@ class CostOfDebtResult:
     coverage: float | None
     band: RatingBand | None
     warnings: tuple[str, ...]
+    sovereign_spread: float = 0.0
 
 
 # Kd = rf + diferencial(mediana de EBIT / intereses); sin tabla, media de intereses / deuda.
@@ -47,8 +51,9 @@ def compute_cost_of_debt(
     """Calcula el coste de la deuda antes de impuestos.
 
     Con la tabla ``[synthetic_rating]``, Kd es la rf de la moneda de las cuentas más el
-    diferencial del rating que corresponde a la cobertura de intereses mediana. Sin la
-    tabla, Kd es la media histórica de intereses / deuda total.
+    impago del Estado que se restó a esa rf y el diferencial del rating que corresponde a
+    la cobertura de intereses mediana. Sin la tabla, Kd es la media histórica
+    de intereses / deuda total.
 
     Args:
         company: Compañía con EBIT, intereses y deuda históricos.
@@ -76,10 +81,14 @@ def compute_cost_of_debt(
             warnings.append(f"{d.fiscal_year} excluido de la cobertura de intereses: intereses 0")
     historical = float(np.mean(list(by_year.values()))) if by_year else None
     median = float(np.median(list(coverage.values()))) if coverage else None
-    value, band = historical, None
+    value, band, sovereign = historical, None, 0.0
     if table is not None:
         band = None if median is None else table.band_for(median)
-        value = None if band is None else market_inputs.risk_free_rate.value + band.spread
+        sovereign = market_inputs.sovereign_default_spread
+        rf = market_inputs.risk_free_rate.value
+        value = None if band is None else rf + sovereign + band.spread
     if current_debt > 0 and value is None:
         raise ValueError("La empresa tiene deuda pero ningún ejercicio permite calcular Kd")
-    return CostOfDebtResult(value, by_year, historical, coverage, median, band, tuple(warnings))
+    return CostOfDebtResult(
+        value, by_year, historical, coverage, median, band, tuple(warnings), sovereign
+    )

@@ -13,6 +13,7 @@ from dcf.model.cost_of_equity import MarketInputs
 from dcf.model.fcfe_projection import leverage_inputs
 from dcf.model.synthetic_rating import RatingBand, SyntheticRatingTable
 from dcf.model.wacc import compute_wacc
+from dcf.reports.format import cost_of_debt_note
 from dcf.reports.markdown import render_report
 from dcf.valuation import fcff_cfo
 
@@ -125,3 +126,40 @@ def test_informe_muestra_el_rating(company: Company, rated: MarketInputs) -> Non
     md = render_report(c, fcff_cfo.value_company(c, rated, Assumptions(0.02), NOW))
     assert "Kd utilizado: **4,00 %** = rf + 1,00 % (rating sintético A-, cobertura" in md
     assert "Kd histórico medio" in md
+
+
+def test_kd_suma_el_impago_del_estado_restado_a_la_rf(
+    company: Company, rated: MarketInputs
+) -> None:
+    """Rupia: rf 5 % + impago 2 % + A- 1 % = 8 %; el Ke solo cambia por la rf."""
+    rupee = dataclasses.replace(rated.risk_free_rate, value=0.05)
+    market = dataclasses.replace(rated, risk_free_rate_by_currency={"inr": rupee})
+    spread = dataclasses.replace(market, default_spread_by_currency={"inr": 0.02})
+    c = _with_coverage(company, [5.0] * 4)
+    without, with_spread = (compute_wacc(c, m.for_currency("INR")) for m in (market, spread))
+    assert without.cost_of_debt == pytest.approx(0.06, rel=REL)
+    assert with_spread.cost_of_debt == pytest.approx(0.08, rel=REL)
+    assert with_spread.cost_of_equity == without.cost_of_equity
+    assert compute_wacc(c, spread.for_currency("EUR")).cost_of_debt == pytest.approx(0.04, rel=REL)
+    note = cost_of_debt_note(with_spread.debt_cost)
+    assert note.startswith("rf + 2,00 % (impago del Estado) + 1,00 % (rating sintético A-")
+
+
+@pytest.mark.parametrize("value", ["-0.01", "1.87", "true", '"x"'])
+def test_default_spread_no_valido(tmp_path: Path, value: str) -> None:
+    path = tmp_path / "m.toml"
+    section = '[risk_free_rate_by_currency."INR"]\nvalue = 0.05\nsource = "x"\ndate = 2026-12-01\n'
+    path.write_text(f"{RATES}{section}default_spread = {value}\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="default_spread"):
+        load_market_inputs(path)
+
+
+def test_default_spread_del_repositorio() -> None:
+    """Coincide con la rf: 7,28 % del bono indio − 1,87 %; euro, dólar y países Aaa, 0."""
+    market = load_market_inputs(Path("config/data/market_inputs.toml"))
+    india = market.for_currency("INR")
+    assert india.risk_free_rate.value + india.sovereign_default_spread == pytest.approx(0.0728)
+    for currency in ("EUR", "USD", "CHF", "SEK"):
+        assert market.for_currency(currency).sovereign_default_spread == 0
+    for currency, rate in market.risk_free_rate_by_currency.items():
+        assert ("de impago" in rate.source) == (currency in market.default_spread_by_currency)

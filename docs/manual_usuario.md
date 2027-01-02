@@ -367,7 +367,7 @@ Cada dato lleva `value`, `source` y `date`, que se muestran en el informe. Secci
 | Sección | Obligatoria | Para qué | Metodología |
 |---|---|---|---|
 | `[risk_free_rate]` | Sí | Rentabilidad libre de riesgo del euro (CAPM y límite de g) | §4 |
-| `[risk_free_rate_by_currency."USD"]` | Si la empresa presenta sus cuentas en esa moneda | Rentabilidad libre de riesgo de esa moneda: bono a 10 años menos el riesgo de impago del país. El repositorio trae 28 | §4 |
+| `[risk_free_rate_by_currency."USD"]` | Si la empresa presenta sus cuentas en esa moneda | Rentabilidad libre de riesgo de esa moneda: bono a 10 años menos el riesgo de impago del país. Lo restado va en `default_spread` (opcional, en decimal) y se suma al Kd. El repositorio trae 28 | §4 |
 | `[market_risk_premium]` | Sí | Prima de riesgo de mercado (CAPM) | §4 |
 | `[default_cost_of_debt]` | No | Coste de la deuda para estimar los intereses cuando Yahoo no los publica | §1 |
 | `[country_risk_premium."PAÍS"]` | Sí, por país | Prima de riesgo país: se suma al CAPM y fija el suelo de Ke | §4 |
@@ -377,7 +377,7 @@ Cada dato lleva `value`, `source` y `date`, que se muestran en el informe. Secci
 | `[beta]` y `[beta."TICKER"]` | No | Cómo se elige la beta (`mode`) y beta propia general o por ticker | §4 |
 | `[discount_rate."TICKER"]` | No | Fuerza el WACC o Ke de un ticker | §4 |
 | `[exit_multiple."TICKER"]` | No | Múltiplo de salida de un ticker (`vt_mult`) | §12 |
-| `[synthetic_rating]` | Recomendada | Tabla cobertura de intereses → rating → diferencial: Kd = rf + diferencial. Sin ella, Kd histórico. Con `default_probability` en cada tramo, ajusta el valor por la probabilidad de impago | §4, §6 |
+| `[synthetic_rating]` | Recomendada | Tabla cobertura de intereses → rating → diferencial: Kd = rf + `default_spread` de la moneda + diferencial. Sin ella, Kd histórico. Con `default_probability` en cada tramo, ajusta el valor por la probabilidad de impago | §4, §6 |
 | `[ronic."TICKER"]` | No | RONIC / ROE de un ticker (`gordon_value_driver`) | §12 |
 
 **Beta** (`[beta]`, campo `mode`):

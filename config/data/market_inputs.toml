@@ -17,10 +17,12 @@ date = 2026-12-29
 # Las siguientes son el bono público a 10 años menos el diferencial de impago del país ("Adj. Default
 # Spread" de Damodaran, ctryprem.html, 2026-01-05). Motivo: el riesgo de impago del Estado ya está en
 # [country_risk_premium]; sin restarlo se contaría dos veces. Los países Aaa no restan nada.
+# default_spread es lo restado: el coste de la deuda lo vuelve a sumar, porque no lleva prima país.
 [risk_free_rate_by_currency."GBP"]
 value = 0.046874
 source = "Reino Unido: OCDE, bono público a 10 años, media de noviembre de 2026 (FRED, IRLTLT01GBM156N): 5,20 % − 0,51 % de impago (Aa3, Damodaran)"
 date = 2026-11-30
+default_spread = 0.0051
 
 [risk_free_rate_by_currency."SEK"]
 value = 0.030321
@@ -46,16 +48,19 @@ date = 2026-10-31
 value = 0.054600
 source = "Polonia: OCDE, bono público a 10 años, media de noviembre de 2026 (FRED, IRLTLT01PLM156N): 6,18 % − 0,72 % de impago (A2, Damodaran)"
 date = 2026-11-30
+default_spread = 0.0072
 
 [risk_free_rate_by_currency."CZK"]
 value = 0.047324
 source = "Chequia: OCDE, bono público a 10 años, media de noviembre de 2026 (FRED, IRLTLT01CZM156N): 5,24 % − 0,51 % de impago (Aa3, Damodaran)"
 date = 2026-11-30
+default_spread = 0.0051
 
 [risk_free_rate_by_currency."HUF"]
 value = 0.038200
 source = "Hungría: OCDE, bono público a 10 años, media de noviembre de 2026 (FRED, IRLTLT01HUM156N): 5,44 % − 1,62 % de impago (Baa2, Damodaran)"
 date = 2026-11-30
+default_spread = 0.0162
 
 [risk_free_rate_by_currency."CAD"]
 value = 0.037230
@@ -76,56 +81,67 @@ date = 2026-11-30
 value = 0.062000
 source = "Sudáfrica: OCDE, bono público a 10 años, media de noviembre de 2026 (FRED, IRLTLT01ZAM156N): 8,76 % − 2,56 % de impago (Ba2, Damodaran)"
 date = 2026-11-30
+default_spread = 0.0256
 
 [risk_free_rate_by_currency."ILS"]
 value = 0.028700
 source = "Israel: OCDE, bono público a 10 años, media de noviembre de 2026 (FRED, IRLTLT01ILM156N): 4,23 % − 1,36 % de impago (Baa1, Damodaran)"
 date = 2026-11-30
+default_spread = 0.0136
 
 [risk_free_rate_by_currency."MXN"]
 value = 0.076600
 source = "México: OCDE, bono público a 10 años, media de noviembre de 2026 (FRED, IRLTLT01MXM156N): 9,28 % − 1,62 % de impago (Baa2, Damodaran)"
 date = 2026-11-30
+default_spread = 0.0162
 
 [risk_free_rate_by_currency."CLP"]
 value = 0.053000
 source = "Chile: OCDE, bono público a 10 años, media de noviembre de 2026 (FRED, IRLTLT01CLM156N): 6,02 % − 0,72 % de impago (A2, Damodaran)"
 date = 2026-11-30
+default_spread = 0.0072
 
 [risk_free_rate_by_currency."COP"]
 value = 0.113800
 source = "Colombia: OCDE, bono público a 10 años, media de octubre de 2026 (FRED, COLIRLTLT01STM): 13,25 % − 1,87 % de impago (Baa3, Damodaran)"
 date = 2026-10-31
+default_spread = 0.0187
 
 [risk_free_rate_by_currency."INR"]
 value = 0.054100
 source = "India: OCDE, bono público a 10 años, media de noviembre de 2026 (FRED, INDIRLTLT01STM): 7,28 % − 1,87 % de impago (Baa3, Damodaran)"
 date = 2026-11-30
+default_spread = 0.0187
 
 [risk_free_rate_by_currency."CNY"]
 value = 0.009330
 source = "China: Banco Asiático de Desarrollo, AsianBondsOnline, bono público a 10 años, cierre del 2026-12-28: 1,53 % − 0,60 % de impago (A1, Damodaran)"
 date = 2026-12-28
+default_spread = 0.0060
 
 [risk_free_rate_by_currency."JPY"]
 value = 0.021260
 source = "Japón: Banco Asiático de Desarrollo, AsianBondsOnline, bono público a 10 años, cierre del 2026-12-28: 2,73 % − 0,60 % de impago (A1, Damodaran)"
 date = 2026-12-28
+default_spread = 0.0060
 
 [risk_free_rate_by_currency."KRW"]
 value = 0.032040
 source = "Corea del Sur: Banco Asiático de Desarrollo, AsianBondsOnline, bono público a 10 años, cierre del 2026-12-28: 3,62 % − 0,42 % de impago (Aa2, Damodaran)"
 date = 2026-12-28
+default_spread = 0.0042
 
 [risk_free_rate_by_currency."HKD"]
 value = 0.033890
 source = "Hong Kong: Banco Asiático de Desarrollo, AsianBondsOnline, bono público a 10 años, cierre del 2026-12-28: 3,90 % − 0,51 % de impago (Aa3, Damodaran)"
 date = 2026-12-28
+default_spread = 0.0051
 
 [risk_free_rate_by_currency."TWD"]
 value = 0.013490
 source = "Taiwán: Banco central de Taiwán, subasta del bono público a 10 años (A15109R), tipo medio aceptado: 1,86 % − 0,51 % de impago (Aa3, Damodaran)"
 date = 2026-12-07
+default_spread = 0.0051
 
 [risk_free_rate_by_currency."SGD"]
 value = 0.022650
@@ -136,21 +152,25 @@ date = 2026-12-28
 value = 0.028480
 source = "Malasia: Banco Asiático de Desarrollo, AsianBondsOnline, bono público a 10 años, cierre del 2026-12-28: 3,87 % − 1,02 % de impago (A3, Damodaran)"
 date = 2026-12-28
+default_spread = 0.0102
 
 [risk_free_rate_by_currency."IDR"]
 value = 0.065310
 source = "Indonesia: Banco Asiático de Desarrollo, AsianBondsOnline, bono público a 10 años, cierre del 2026-12-28: 8,15 % − 1,62 % de impago (Baa2, Damodaran)"
 date = 2026-12-28
+default_spread = 0.0162
 
 [risk_free_rate_by_currency."THB"]
 value = 0.007050
 source = "Tailandia: Banco Asiático de Desarrollo, AsianBondsOnline, bono público a 10 años, cierre del 2026-12-28: 2,06 % − 1,36 % de impago (Baa1, Damodaran)"
 date = 2026-12-28
+default_spread = 0.0136
 
 [risk_free_rate_by_currency."VND"]
 value = 0.018350
 source = "Vietnam: Banco Asiático de Desarrollo, AsianBondsOnline, bono público a 10 años, cierre del 2026-12-28: 4,39 % − 2,56 % de impago (Ba2, Damodaran)"
 date = 2026-12-28
+default_spread = 0.0256
 
 [market_risk_premium]
 # Prima de MERCADO MADURO (países Aaa). La prima de cada país va en [country_risk_premium].

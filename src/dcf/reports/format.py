@@ -319,8 +319,10 @@ def cost_of_debt_note(debt_cost: CostOfDebtResult | None) -> str:
     if debt_cost is None or debt_cost.band is None or debt_cost.coverage is None:
         return "media histórica de intereses / deuda"
     band = debt_cost.band
+    sovereign = debt_cost.sovereign_spread
+    country = f" + {pct(sovereign)} (impago del Estado)" if sovereign else ""
     return (
-        f"rf + {pct(band.spread)} (rating sintético {band.rating}, cobertura "
+        f"rf{country} + {pct(band.spread)} (rating sintético {band.rating}, cobertura "
         f"EBIT / intereses mediana {num(debt_cost.coverage, 2)}x)"
     )
 

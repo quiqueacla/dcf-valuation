@@ -138,13 +138,37 @@ def _parse_discount_rates(
 
 # rf por moneda ([risk_free_rate_by_currency."USD"]); el euro va en [risk_free_rate].
 def _parse_currency_rates(data: dict[str, Any], path: Path) -> dict[str, MarketRate]:
-    rates = _parse_named_rates(data, path, "risk_free_rate_by_currency")
+    section = "risk_free_rate_by_currency"
+    tables = {
+        currency: {k: v for k, v in table.items() if k != "default_spread"}
+        if isinstance(table, dict)
+        else table
+        for currency, table in data.get(section, {}).items()
+    }
+    rates = _parse_named_rates({section: tables}, path, section)
     if WORKING_CURRENCY.lower() in rates:
         raise ValueError(
             f"{path}: la rf de {WORKING_CURRENCY} va en [risk_free_rate], no en "
             "[risk_free_rate_by_currency]"
         )
     return rates
+
+
+# Diferencial de impago restado a la rf de cada moneda (clave opcional default_spread), en decimal.
+def _parse_default_spreads(data: dict[str, Any], path: Path) -> dict[str, float]:
+    section = "risk_free_rate_by_currency"
+    spreads: dict[str, float] = {}
+    for currency, table in data.get(section, {}).items():
+        if "default_spread" not in table:
+            continue
+        value = table["default_spread"]
+        if isinstance(value, bool) or not isinstance(value, int | float) or not 0 <= value < 1:
+            raise ValueError(
+                f'{path}: [{section}."{currency}"].default_spread va en decimal, entre 0 y 1 '
+                f"(0.01 = 1 %), recibido {value!r}"
+            )
+        spreads[currency.strip().lower()] = float(value)
+    return spreads
 
 
 # Sección [synthetic_rating]: source, date y bands = [{min_coverage, rating, spread}, ...], con
@@ -230,5 +254,6 @@ def load_market_inputs(path: Path = DEFAULT_MARKET_INPUTS_PATH) -> MarketInputs:
         country_risk_premium_by_country=_parse_named_rates(data, path, "country_risk_premium"),
         statutory_tax_rate_by_country=_parse_statutory_tax_rates(data, path),
         risk_free_rate_by_currency=_parse_currency_rates(data, path),
+        default_spread_by_currency=_parse_default_spreads(data, path),
         synthetic_rating=_parse_synthetic_rating(data, path),
     )

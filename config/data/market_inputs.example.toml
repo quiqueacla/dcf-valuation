@@ -13,10 +13,12 @@
 # OBLIGATORIO para empresas con las cuentas en otra moneda (financialCurrency de Yahoo). La rf
 # de esa moneda, p. ej. el bono del Tesoro de EE. UU. a 10 años: https://fred.stlouisfed.org/series/DGS10
 # El euro va en [risk_free_rate], no aquí.
+# Si a value le has restado el diferencial de impago del país, ponlo en default_spread: se suma al Kd.
 # [risk_free_rate_by_currency."USD"]
 # value =
 # source = ""
 # date = AAAA-MM-DD
+# default_spread =
 
 [market_risk_premium]
 # Prima de un mercado MADURO (p. ej. la «Equity Risk Premium» de un país Aaa de Damodaran).
