@@ -1,0 +1,1255 @@
+# EE. UU.. Small caps: de 300 a 2.000 M€. 1251 empresas, de mayor a menor capitalización.
+# NYSE, Nasdaq, NYSE American y Cboe; sin el mercado OTC. Incluye extranjeras que se negocian sobre todo allí.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+ERO          # Ero Copper Corp.
+CRCT         # Cricut, Inc.
+NG           # NovaGold Corporation
+CNXN         # PC Connection, Inc.
+BHE          # Benchmark Electronics, Inc.
+SAM          # The Boston Beer Company, Inc.
+SHOO         # Steven Madden, Ltd.
+RLX          # RLX Technology Inc.
+FBK          # FB Financial Corporation
+MRVI         # Maravai LifeSciences Holdings, Inc.
+BRBR         # BellRing Brands, Inc.
+AZTA         # Azenta, Inc.
+CLOV         # Clover Health Investments, Corp.
+CTOS         # Custom Truck One Source, Inc.
+VC           # Visteon Corporation
+FRME         # First Merchants Corporation
+ETY          # Eaton Vance Tax-Managed Diversified Equity Income Fund
+STOK         # Stoke Therapeutics, Inc.
+NTB          # The Bank of N.T. Butterfield & Son Limited
+ROG          # Rogers Corporation
+FIVN         # Five9, Inc.
+LBRT         # Liberty Energy Inc.
+SNDA         # Sonida Senior Living, Inc.
+ECPG         # Encore Capital Group, Inc.
+MAN          # ManpowerGroup Inc.
+AXTI         # AXT, Inc.
+NWN          # Northwest Natural Holding Company
+NGL          # NGL Energy Partners LP
+SYBT         # Stock Yards Bancorp, Inc.
+PBI          # Pitney Bowes Inc.
+FLOC         # Flowco Holdings Inc.
+TRVI         # Trevi Therapeutics, Inc.
+BULL         # Webull Corporation
+ATEX         # Anterix Inc.
+MBIN         # Merchants Bancorp
+BKE          # The Buckle, Inc.
+CSR          # Centerspace
+KRP          # Kimbell Royalty Partners, LP
+BTU          # Peabody Energy Corporation
+GRBK         # Green Brick Partners, Inc.
+BUSE         # First Busey Corporation
+RUN          # Sunrun Inc.
+OUST         # Ouster, Inc.
+DHC          # Diversified Healthcare Trust
+XHR          # Xenia Hotels & Resorts, Inc.
+WEN          # The Wendy's Company
+INFQ         # Infleqtion, Inc.
+PPTA         # Perpetua Resources Corp.
+TRAX         # First Tracks Biotherapeutics, Inc.
+CENTA        # Central Garden & Pet Company
+IDT          # IDT Corporation
+AUPH         # Aurinia Pharmaceuticals Inc.
+ADEA         # Adeia Inc.
+BCC          # Boise Cascade Company
+ESTA         # Establishment Labs Holdings Inc.
+DEI          # Douglas Emmett, Inc.
+RARE         # Ultragenyx Pharmaceutical Inc.
+LYNX         # Lyntris Inc.
+LILAK        # Liberty Latin America Ltd.
+NGVT         # Ingevity Corporation
+HMN          # Horace Mann Educators Corporation
+IOSP         # Innospec Inc.
+HLF          # Herbalife Ltd.
+KMT          # Kennametal Inc.
+AMR          # Alpha Metallurgical Resources, Inc.
+DRVN         # Driven Brands Holdings Inc.
+GTY          # Getty Realty Corp.
+NCNO         # nCino, Inc.
+WWW          # Wolverine World Wide, Inc.
+MCRI         # Monarch Casino & Resort, Inc.
+NWBI         # Northwest Bancshares, Inc.
+ETON         # Eton Pharmaceuticals, Inc.
+AGIO         # Agios Pharmaceuticals, Inc.
+BLX          # Bladex Inc.
+IEP          # Icahn Enterprises L.P.
+EFSC         # Enterprise Financial Services Corp
+UWMC         # UWM Holdings Corporation
+SFL          # SFL Corporation Ltd.
+CNXC         # Concentrix Corporation
+SDGR         # Schrödinger, Inc.
+UAA          # Under Armour, Inc.
+WKC          # World Kinect Corporation
+AGM          # Federal Agricultural Mortgage Corporation
+NRP          # Natural Resource Partners L.P.
+SRCE         # 1st Source Corporation
+SAH          # Sonic Automotive, Inc.
+BHVN         # Biohaven Ltd.
+WU           # The Western Union Company
+OFG          # OFG Bancorp
+PRG          # PROG Holdings, Inc.
+RXRX         # Recursion Pharmaceuticals, Inc.
+WMK          # Weis Markets, Inc.
+PRLB         # Proto Labs, Inc.
+BCRX         # BioCryst Pharmaceuticals, Inc.
+ULCC         # Frontier Group Holdings, Inc.
+NEXT         # NextDecade Corporation
+NUVB         # Nuvation Bio Inc.
+RLJ          # RLJ Lodging Trust
+GLOB         # Globant S.A.
+WS           # Worthington Steel, Inc.
+NVTS         # Navitas Semiconductor Corporation
+GRC          # The Gorman-Rupp Company
+COHU         # Cohu, Inc.
+FOIL         # Londian Wason New Energy Tech Inc.
+ENR          # Energizer Holdings, Inc.
+GENI         # Genius Sports Limited
+UPBD         # Upbound Group, Inc.
+HCSG         # Healthcare Services Group, Inc.
+ANIP         # ANI Pharmaceuticals, Inc.
+TBBK         # The Bancorp, Inc.
+HTH          # Hilltop Holdings Inc.
+NAT          # Nordic American Tankers Limited
+ASAN         # Asana, Inc.
+UUUU         # Energy Fuels Inc.
+PRCT         # PROCEPT BioRobotics Corporation
+KMPR         # Kemper Corporation
+EVTC         # EVERTEC, Inc.
+MARA         # MARA Holdings, Inc.
+WAFD         # WaFd, Inc.
+TTAM         # Titan America SA
+CHCO         # City Holding Company
+ARR          # ARMOUR Residential REIT, Inc.
+SSMR         # Sunshine Silver Mining & Refining Company
+PRDO         # Perdoceo Education Corporation
+BXMT         # Blackstone Mortgage Trust, Inc.
+CMRE         # Costamare Inc.
+CTS          # CTS Corporation
+GIC          # Global Industrial Company
+KALU         # Kaiser Aluminum Corporation
+BLKB         # Blackbaud, Inc.
+INTR         # Inter & Co, Inc.
+MAZE         # Maze Therapeutics, Inc.
+FCF          # First Commonwealth Financial Corporation
+LMAT         # LeMaitre Vascular, Inc.
+AIN          # Albany Innovative Materials, Inc.
+SIND         # Sinda Ltd.
+NOMD         # Nomad Foods Limited
+UPST         # Upstart Holdings, Inc.
+OLN          # Olin Corporation
+DBD          # Diebold Nixdorf, Incorporated
+ZYME         # Zymeworks Inc.
+TRUP         # Trupanion, Inc.
+NRIX         # Nurix Therapeutics, Inc.
+MTX          # Minerals Technologies Inc.
+EPAC         # Enerpac Tool Group Corp.
+WD           # Walker & Dunlop, Inc.
+BHF          # Brighthouse Financial, Inc.
+PGEN         # Precigen, Inc.
+MQ           # Marqeta, Inc.
+JJSF         # J&J Snack Foods Corp.
+KLRA         # Kailera Therapeutics, Inc.
+UCTT         # Ultra Clean Holdings, Inc.
+ALG          # Alamo Group Inc.
+HAPN         # Happen, Inc.
+TYRA         # Tyra Biosciences, Inc.
+GEL          # Genesis Energy, L.P.
+TRIN         # Trinity Capital Inc.
+LUXE         # LuxExperience B.V.
+STNE         # StoneCo Ltd.
+NSP          # Insperity, Inc.
+CERT         # Certara, Inc.
+KRSA         # Korsana Biosciences, Inc.
+INSP         # Inspire Medical Systems, Inc.
+STUB         # StubHub Holdings, Inc.
+PBT          # PBT Land and Minerals, Inc.
+RPD          # Rapid7, Inc.
+LUNR         # Intuitive Machines, Inc.
+REAL         # The RealReal, Inc.
+TY           # Tri-Continental Corporation
+IMNM         # Immunome, Inc.
+ASST         # Strive, Inc.
+ZD           # Ziff Davis, Inc.
+VIR          # Vir Biotechnology, Inc.
+QS           # QuantumScape Corporation
+CC           # The Chemours Company
+CSWC         # Capital Southwest Corporation
+WERN         # Werner Enterprises, Inc.
+WWB          # Windward Bio Group AG
+LEU          # Centrus Energy Corp.
+AVLN         # Avalyn Pharma Inc.
+ARLO         # Arlo Technologies, Inc.
+TSLX         # Sixth Street Specialty Lending, Inc.
+CET          # Central Securities Corporation
+GSL          # Global Ship Lease, Inc.
+ENOV         # Enovis Corporation
+TILE         # Interface, Inc.
+GABC         # German American Bancorp, Inc.
+WLTH         # Wealthfront Corporation
+CMPS         # COMPASS Pathways plc
+SG           # Sweetgreen, Inc.
+SAFT         # Safety Insurance Group, Inc.
+NN           # NextNav Inc.
+BRSL         # Brightstar Lottery PLC
+GLP          # Global Partners LP
+UTI          # Universal Technical Institute, Inc.
+HYMC         # Hycroft Mining Holding Corporation
+RUM          # RUM Group Inc.
+ITG          # ITG, Inc.
+EFOR         # Everforth, Inc.
+STBA         # S&T Bancorp, Inc.
+TRLN         # Treeline Biosciences, Inc.
+EFC          # Ellington Financial Inc.
+BXDC         # Blackstone Digital Infrastructure Trust Inc.
+ZBIO         # Zenas BioPharma, Inc.
+SPB          # Spectrum Brands Holdings, Inc.
+AGL          # agilon health, inc.
+IMCR         # Immunocore Holdings plc
+TEN          # Tsakos Energy Navigation Limited
+RDW          # Redwire Corporation
+SBH          # Sally Beauty Holdings, Inc.
+INVX         # Innovex International, Inc.
+XRAY         # DENTSPLY SIRONA Inc.
+OCFC         # OceanFirst Financial Corp.
+BL           # BlackLine, Inc.
+ANDE         # The Andersons, Inc.
+AAT          # American Assets Trust, Inc.
+NVCR         # NovoCure Limited
+ESRT         # Empire State Realty Trust, Inc.
+WGS          # GeneDx Holdings Corp.
+SVM          # Silvercorp Metals Inc.
+CRAI         # CRA International, Inc.
+AAPG         # Ascentage Pharma Group Internat
+PAX          # Patria Investments Limited
+AEHR         # Aehr Test Systems, Inc.
+ALHC         # Alignment Healthcare, Inc.
+BJRI         # BJ's Restaurants, Inc.
+SRPT         # Sarepta Therapeutics, Inc.
+GENB         # Generate Biomedicines, Inc.
+PLUG         # Plug Power Inc.
+BORR         # Borr Drilling Limited
+BH-A         # Biglari Holdings Inc.
+USPH         # U.S. Physical Therapy, Inc.
+DCOM         # Dime Commercial Bancshares, Inc.
+NHP          # National Healthcare Properties, Inc.
+BY           # Byline Bancorp, Inc.
+OMCL         # Omnicell, Inc.
+RBCAA        # Republic Bancorp, Inc.
+RSKD         # Riskified Ltd.
+SVV          # Savers Value Village, Inc.
+ANAB         # AnaptysBio, Inc.
+FSUN         # FirstSun Capital Bancorp
+HLIO         # Helios Technologies, Inc.
+RYZ          # Ryerson Holding Corporation
+SLVM         # Sylvamo Corporation
+HUN          # Huntsman Corporation
+LMRI         # Lumexa Imaging Holdings, Inc.
+BFC          # Bank First Corporation
+ASTH         # Astrana Health, Inc.
+EYE          # National Vision Holdings, Inc.
+TDOC         # Teladoc Health, Inc.
+THRM         # Gentherm Incorporated
+ETOR         # eToro Group Ltd.
+PAHC         # Phibro Animal Health Corporation
+ICFI         # ICF International, Inc.
+CBRL         # Cracker Barrel Old Country Store, Inc.
+PRKS         # United Parks & Resorts Inc.
+TRLV         # Trulieve Cannabis Corp.
+CXM          # Sprinklr, Inc.
+BBNX         # Beta Bionics, Inc.
+AMBA         # Ambarella, Inc.
+CBL          # CBL & Associates Properties, Inc.
+ADRX         # ADARx Pharmaceuticals, Inc.
+TCBK         # TriCo Bancshares
+WOLF         # Wolfspeed, Inc.
+AADX         # Applied Aerospace & Defense, Inc.
+PDFS         # PDF Solutions, Inc.
+MNKD         # MannKind Corporation
+DFIN         # Donnelley Financial Solutions, Inc.
+STC          # Stewart Information Services Corporation
+IMC          # IMC Rare Earths Ltd
+URGN         # UroGen Pharma Ltd.
+ARHS         # Arhaus, Inc.
+BFLY         # Butterfly Network, Inc.
+IMKTA        # Ingles Markets, Incorporated
+NEXA         # Nexa Resources S.A.
+CPRI         # Capri Holdings Limited
+QCRH         # QCR Holdings, Inc.
+BAND         # Bandwidth Inc.
+ARCO         # Arcos Dorados Holdings Inc.
+SCL          # Stepan Company
+ABSI         # Absci Corporation
+GPCR         # Structure Therapeutics Inc.
+RVLV         # Revolve Group, Inc.
+RHLD         # Resolute Holdings Management, Inc.
+AGBK         # Agi Inc.
+HOPE         # Hope Bancorp, Inc.
+PD           # PagerDuty, Inc.
+HROW         # Harrow, Inc.
+TRS          # TriMas Corporation
+EZPW         # EZCORP, Inc.
+DOLE         # Dole plc
+ALKT         # Alkami Technology, Inc.
+NBHC         # National Bank Holdings Corporation
+HLMN         # Hillman Solutions Corp.
+VOYG         # Voyager Technologies, Inc.
+CLVT         # Clarivate Plc
+KMTS         # Kestra Medical Technologies, Ltd.
+HIMX         # Himax Technologies, Inc.
+NTLA         # Intellia Therapeutics, Inc.
+CRTO         # Criteo S.A.
+ESQ          # Esquire Financial Holdings, Inc.
+CDRE         # Cadre Holdings, Inc.
+ALNT         # Allient Inc.
+CNOB         # ConnectOne Bancorp, Inc.
+DMLP         # Dorchester Minerals, L.P.
+TSHA         # Taysha Gene Therapies, Inc.
+SBGI         # Sinclair, Inc.
+PRSU         # Pursuit Attractions and Hospitality, Inc.
+TMC          # TMC the metals company Inc.
+TH           # Target Hospitality Corp.
+LBRX         # LB Pharmaceuticals Inc
+INVA         # Innoviva, Inc.
+WHR          # Whirlpool Corporation
+GAM          # General American Investors Company, Inc.
+GSHD         # Goosehead Insurance, Inc.
+CASH         # Pathward Financial, Inc.
+IBTA         # Ibotta, Inc.
+ANRO         # Alto Neuroscience, Inc.
+AVEX         # AEVEX Corp.
+RAPP         # Rapport Therapeutics, Inc.
+BHRB         # Burke & Herbert Financial Services Corp.
+INNV         # InnovAge Holding Corp.
+AGRO         # Adecoagro S.A.
+LOB          # Live Oak Bancshares, Inc.
+QURE         # uniQure N.V.
+WB           # Weibo Corporation
+GDYN         # Grid Dynamics Holdings, Inc.
+SLN          # Silence Therapeutics plc
+HE           # Hawaiian Electric Industries, Inc.
+GNL          # Global Net Lease, Inc.
+AMPH         # Amphastar Pharmaceuticals, Inc.
+MLCO         # Melco Resorts & Entertainment Limited
+DMC          # Del Monte Corporation
+LKFN         # Lakeland Financial Corporation
+TK           # Teekay Corporation Ltd.
+CRI          # Carter's, Inc.
+OPRA         # Opera Limited
+ALX          # Alexander's, Inc.
+SPH          # Suburban Propane Partners, L.P.
+NVAX         # Novavax, Inc.
+PONY         # Pony AI Inc.
+CCEC         # Capital Clean Energy Carriers Corp.
+PEBO         # Peoples Bancorp Inc.
+SOUN         # SoundHound AI, Inc.
+UVE          # Universal Insurance Holdings, Inc.
+UFCS         # United Fire Group, Inc.
+MNR          # Mach Natural Resources LP
+RES          # RPC, Inc.
+UMH          # UMH Properties, Inc.
+ASIC         # Ategrity Specialty Insurance Company Holdings
+SEDG         # SolarEdge Technologies, Inc.
+AMAL         # Amalgamated Financial Corp.
+CLSK         # CleanSpark, Inc.
+VOR          # Vor Biopharma Inc.
+SENEA        # Seneca Foods Corporation
+PLPC         # Preformed Line Products Company
+NANO         # Forge Nano Holdings Inc.
+STAA         # STAAR Surgical Company
+PRGS         # Progress Software Corporation
+HOS          # Hornbeck Offshore Services, Inc
+BLBD         # Blue Bird Corporation
+TNC          # Tennant Company
+LSPD         # Lightspeed Commerce Inc.
+CBLL         # CeriBell, Inc.
+WABC         # Westamerica Bancorporation
+CMPR         # Cimpress plc
+TMP          # Tompkins Financial Corporation
+NVGS         # Navigator Gas plc
+CNMD         # CONMED Corporation
+CRSR         # Corsair Gaming, Inc.
+AMSC         # American Superconductor Corporation
+ATEC         # Alphatec Holdings, Inc.
+MLTX         # MoonLake Immunotherapeutics
+FRNM         # Freenome, Inc.
+INR          # Infinity Natural Resources, Inc.
+XZO          # Exzeo Group, Inc.
+HQH          # Abrdn Healthcare Investors
+AMN          # AMN Healthcare Services, Inc.
+PNTG         # The Pennant Group, Inc.
+DXYZ         # Destiny Tech100 Inc.
+NWCL         # newcleo plc
+SMR          # NuScale Power Corporation
+QUBT         # Quantum Computing Inc.
+OPK          # OPKO Health, Inc.
+CCS          # Century Communities, Inc.
+TNDM         # Tandem Diabetes Care, Inc.
+OMER         # Omeros Corporation
+WBTN         # WEBTOON Entertainment Inc.
+XPRO         # Expro Ltd
+FLNG         # FLEX LNG Ltd.
+AIIR         # AIR Global PLC
+GHRS         # GH Research PLC
+PGY          # Pagaya Technologies Ltd.
+RDVT         # Red Violet, Inc.
+AMRC         # Ameresco, Inc.
+NBR          # Nabors Industries Ltd.
+EPC          # Edgewell Personal Care Company
+TFIN         # Triumph Financial, Inc.
+ASBH         # American Savings Bank, National Association
+LADR         # Ladder Capital Corp
+AMPX         # Amprius Technologies, Inc.
+HBNB         # Hotel101 Global Holdings Corp.
+BKV          # BKV Corporation
+HLIT         # Harmonic Inc.
+AFYA         # Afya Limited
+ELE          # Elemental Royalty Corporation
+OCUL         # Ocular Therapeutix, Inc.
+CTY          # City Therapeutics, Inc.
+QNST         # QuinStreet, Inc.
+DRTS         # Alpha Tau Medical Ltd.
+HBT          # HBT Financial, Inc.
+STDN         # Standard Nuclear, Inc.
+FLNC         # Fluence Energy, Inc.
+VTOL         # Bristow Group Inc.
+ALVO         # Alvotech
+SMPL         # The Simply Good Foods Company
+IIPR         # Innovative Industrial Properties, Inc.
+REX          # REX American Resources Corporation
+LCID         # Lucid Group, Inc.
+PDM          # Piedmont Realty Trust, Inc.
+PUBM         # PubMatic, Inc.
+NSSC         # Napco Security Technologies, Inc.
+PLAB         # Photronics, Inc.
+IRMD         # IRADIMED CORPORATION
+MLYS         # Mineralys Therapeutics, Inc.
+FMBH         # First Mid Bancshares, Inc.
+GNK          # Genco Shipping & Trading Limited
+VYX          # NCR Voyix Corporation
+ATLC         # Atlanticus Holdings Corporation
+STRA         # Strategic Education, Inc.
+JBLU         # JetBlue Airways Corporation
+VZLA         # Vizsla Silver Corp.
+RPC          # Ridgepost Capital, Inc
+HUBG         # Hub Group, Inc.
+SHLS         # Shoals Technologies Group, Inc.
+CTBI         # Community Trust Bancorp, Inc.
+FLO          # Flowers Foods, Inc.
+JCAP         # Jefferson Capital, Inc.
+AMBQ         # Ambiq Micro, Inc.
+MPT          # Medical Properties Trust, Inc.
+SIBN         # SI-BONE, Inc.
+JBIO         # Jade Biosciences, Inc.
+WLDN         # Willdan Group, Inc.
+OSPN         # OneSpan Inc.
+PSQL         # Pasqal Holding SA
+SPTX         # Seaport Therapeutics, Inc.
+FEIM         # Frequency Electronics, Inc.
+CBIO         # Crescent Biopharma, Inc.
+OPEN         # Opendoor Technologies Inc.
+VVVV         # vVARDIS Holding AG
+INBX         # Inhibrx Biosciences, Inc.
+GIII         # G-III Apparel Group, Ltd.
+ADNT         # Adient plc
+CRON         # Cronos Group Inc.
+NPK          # National Presto Industries, Inc.
+TPB          # Turning Point Brands, Inc.
+KARD         # Kardigan, Inc.
+IART         # Integra LifeSciences Holdings Corporation
+ITRN         # Ituran Location and Control Ltd.
+NUTX         # Nutex Health Inc.
+ACEL         # Accel Entertainment, Inc.
+INOD         # Innodata Inc.
+CSTL         # Castle Biosciences, Inc.
+ECVT         # Ecovyst Inc.
+MSEX         # Middlesex Water Company
+LIME         # Neutron Holdings, Inc.
+SHAZ         # SharonAI Holdings Inc.
+FRMI         # Fermi Inc.
+GO           # Grocery Outlet Holding Corp.
+LQDT         # Liquidity Services, Inc.
+OSBC         # Old Second Bancorp, Inc.
+CODI         # Compass Diversified
+KODK         # Eastman Kodak Company
+MYE          # Myers Industries, Inc.
+PFBC         # Preferred Bank
+TV           # Grupo Televisa, S.A.B.
+INN          # Summit Hotel Properties, Inc.
+NXDR         # Nextdoor Holdings, Inc.
+EVLV         # Evolv Technologies Holdings, Inc.
+AHCO         # AdaptHealth Corp.
+GOLD         # Gold.com, Inc.
+XIFR         # XPLR Infrastructure, LP
+SB           # Safe Bulkers, Inc.
+IGIC         # International General Insurance Holdings Ltd.
+EVCM         # EverCommerce Inc.
+IRWD         # Ironwood Pharmaceuticals, Inc.
+DEA          # Easterly Government Properties, Inc.
+ANGX         # Angel Studios, Inc.
+GBX          # The Greenbrier Companies, Inc.
+ICHR         # Ichor Holdings, Ltd.
+UAN          # CVR Partners, LP
+UTL          # Unitil Corporation
+DLX          # Deluxe Corporation
+IE           # Ivanhoe Electric Inc.
+COUR         # Coursera, Inc.
+AORT         # Artivion, Inc.
+DCBO         # Docebo Inc.
+RH           # RH
+KOS          # Kosmos Energy Ltd.
+CHRN         # ChronoScale Holdings Corporation
+AMTB         # Amerant Bancorp Inc.
+MCB          # Metropolitan Bank Holding Corp.
+OCSL         # Oaktree Specialty Lending Corporation
+ODC          # Oil-Dri Corporation of America
+NBN          # Northeast Bank
+DCH          # Dauch Corporation
+FOR          # Forestar Group Inc.
+SWIM         # Latham Group, Inc.
+AVO          # Mission Produce, Inc.
+CYRX         # Cryoport, Inc.
+YELP         # Yelp Inc.
+VSTM         # Verastem, Inc.
+OIG          # Orion180 Insurance Group Inc.
+NABL         # N-able, Inc.
+EVER         # EverQuote, Inc.
+HFWA         # Heritage Financial Corporation
+FSCO         # FS Credit Opportunities Corp.
+MBC          # MasterBrand, Inc.
+UNIT         # Uniti Group Inc.
+SLGL         # Sol-Gel Therapeutics Ltd.
+BFS          # Saul Centers, Inc.
+FET          # Forum Energy Technologies, Inc.
+TRNS         # Transcat, Inc.
+EVV          # Eaton Vance Limited Duration Income Fund
+PSTL         # Postal Realty Trust, Inc.
+XPEL         # XPEL, Inc.
+XNDU         # Xanadu Quantum Technologies Limited
+SBET         # Sharplink, Inc.
+BMBL         # Bumble Inc.
+UVSP         # Univest Financial Corporation
+MRTN         # Marten Transport, Ltd.
+ANDG         # Andersen Group Inc.
+TYG          # Tortoise Energy Infrastructure Corporation
+APPS         # Digital Turbine, Inc.
+HRTG         # Heritage Insurance Holdings, Inc.
+IMTX         # Immatics N.V.
+HPK          # HighPeak Energy, Inc.
+EVC          # Entravision Communications Corporation
+SVRA         # Savara Inc.
+SCSC         # ScanSource, Inc.
+VISN         # Vistance Networks, Inc.
+LNN          # Lindsay Corporation
+VLRS         # Controladora Vuela Compañía de Aviación, S.A.B. de C.V.
+FRBT         # Forbright, Inc.
+TDAY         # USA TODAY Co., Inc.
+AHG          # Akso Health Group
+NKTR         # Nektar Therapeutics
+TASK         # TaskUs, Inc.
+PRME         # Prime Medicine, Inc.
+MLKN         # MillerKnoll, Inc.
+QMCO         # Quantum Corporation
+YALA         # Yalla Group Limited
+KFRC         # Kforce Inc.
+GPRE         # Green Plains Inc.
+DJT          # Trump Media & Technology Group Corp.
+TLS          # Telos Corporation
+SXC          # SunCoke Energy, Inc.
+FUN          # Six Flags Entertainment Corporation
+TOP          # TOP Financial Group Limited
+JBGS         # JBG SMITH Properties
+ORC          # Orchid Island Capital, Inc.
+CLMB         # Climb Global Solutions, Inc.
+TUYA         # Tuya Inc.
+BFST         # Business First Bancshares, Inc.
+GLIBK        # Liberty Capital Corporation
+FTK          # Flotek Industries, Inc.
+FSBC         # Five Star Bancorp
+AIP          # Arteris, Inc.
+AKTS         # Aktis Oncology, Inc.
+CAC          # Camden National Corporation
+SBR          # Sabine Royalty Trust
+IAUX         # i-80 Gold Corp.
+SMP          # Standard Motor Products, Inc.
+APEI         # American Public Education, Inc.
+CARS         # Cars.com Inc.
+HBNC         # Horizon Bancorp, Inc.
+BTDR         # Bitdeer Technologies Group
+MTRI         # Mentari Therapeutics, Inc.
+MBWM         # Mercantile Bank Corporation
+IAM          # Iambic Therapeutics, Inc.
+WLFC         # Willis Lease Finance Corporation
+ASC          # Ardmore Shipping Corporation
+EGBN         # Eagle Bancorp, Inc.
+NBBK         # NB Bancorp, Inc.
+BLMN         # Bloomin' Brands, Inc.
+SWBI         # Smith & Wesson Brands, Inc.
+UVV          # Universal Corporation
+OBX          # Obsidian Therapeutics, Inc.
+RERE         # ATRenew Inc.
+ORIC         # ORIC Pharmaceuticals, Inc.
+UROY         # Uranium Royalty Corp.
+SGHT         # Sight Sciences, Inc.
+AIFU         # AIFU Inc.
+APOG         # Apogee Enterprises, Inc.
+HIPO         # Hippo Holdings Inc.
+CTKB         # Cytek Biosciences, Inc.
+ADSE         # ADS-TEC Energy PLC
+MCBS         # MetroCity Bankshares, Inc.
+OPY          # Oppenheimer Holdings Inc.
+KEEL         # Keel Infrastructure Corp.
+RJET         # Republic Airways Holdings Inc.
+CNL          # Collective Mining Ltd.
+BBDC         # Barings BDC, Inc.
+DEC          # Diversified Energy Company
+MTW          # The Manitowoc Company, Inc.
+LZB          # La-Z-Boy Incorporated
+BUUU         # BUUU Group Limited
+UPWK         # Upwork Inc.
+REPX         # Riley Exploration Permian, Inc.
+SBSI         # Southside Bancshares, Inc.
+GTN          # Gray Media, Inc.
+FWRG         # First Watch Restaurant Group, Inc.
+REF          # Reformation Inc.
+CRVS         # Corvus Pharmaceuticals, Inc.
+PUMP         # ProPetro Holding Corp.
+HSHP         # Himalaya Shipping Ltd.
+MITK         # Mitek Systems, Inc.
+MLAB         # Mesa Laboratories, Inc.
+EQBK         # Equity Bancshares, Inc.
+CCNE         # CNB Financial Corporation
+IBEX         # IBEX Limited
+LINC         # Lincoln Educational Services Corporation
+GPRK         # GeoPark Limited
+RGR          # Sturm, Ruger & Company, Inc.
+SGP          # SpyGlass Pharma, Inc.
+CFFN         # Capitol Federal Financial, Inc.
+WINA         # Winmark Corporation
+GLUE         # Monte Rosa Therapeutics, Inc.
+TRIP         # Tripadvisor, Inc.
+SIFY         # Sify Technologies Limited
+TTI          # TETRA Technologies, Inc.
+QSPC         # Quantum Space, Inc.
+MMI          # Marcus & Millichap, Inc.
+ASTE         # Astec Industries, Inc.
+NXP          # Nuveen Select Tax-Free Income Portfolio
+KIDS         # OrthoPediatrics Corp.
+CPF          # Central Pacific Financial Corp.
+SKYH         # Sky Harbour Group Corporation
+DDI          # DoubleDown Interactive Co., Ltd.
+VMET         # Versamet Royalties Corporation
+CMP          # Compass Minerals International, Inc.
+MFIC         # MidCap Financial Investment Corporation
+COLL         # Collegium Pharmaceutical, Inc.
+GT           # The Goodyear Tire & Rubber Company
+PAYS         # Paysign, Inc.
+TRON         # Tron Inc.
+NXRT         # NexPoint Residential Trust, Inc.
+NMAX         # Newsmax, Inc.
+PAR          # PAR Technology Corporation
+SECZ         # Securitize Corp.
+CVLG         # Covenant Logistics Group, Inc.
+ODTX         # Odyssey Therapeutics, Inc.
+HAFC         # Hanmi Financial Corporation
+SCZM         # Santacruz Silver Mining Ltd.
+PSIX         # Power Solutions International, Inc.
+GMRS         # GMR Solutions Inc.
+SMC          # Summit Midstream Corporation
+APC          # ARKO Petroleum Corp.
+PLOW         # Douglas Dynamics, Inc.
+NWPX         # NWPX Infrastructure, Inc.
+ASA          # ASA Gold and Precious Metals Limited
+ARDX         # Ardelyx, Inc.
+HELE         # Helen of Troy Limited
+VREX         # Varex Imaging Corporation
+GSBD         # Goldman Sachs BDC, Inc.
+KPLT         # Katapult Holdings, Inc.
+TRST         # TrustCo Bank Corp NY
+MCS          # The Marcus Corporation
+HSTM         # HealthStream, Inc.
+PWP          # Perella Weinberg Partners
+HOWL         # Werewolf Therapeutics, Inc.
+RSVR         # Reservoir Media, Inc.
+KBDC         # Kayne Anderson BDC, Inc.
+MAX          # MediaAlpha, Inc.
+HTLD         # Heartland Express, Inc.
+THFF         # First Financial Corporation
+BBAI         # BigBear.ai Holdings, Inc.
+AI           # C3.ai, Inc.
+NEWP         # New Pacific Metals Corp.
+WEST         # Westrock Coffee Company
+RCBC         # River City Bank
+FDUS         # Fidus Investment Corporation
+SMWB         # Similarweb Ltd.
+HELP         # Helus Pharma Inc
+TBN          # Tamboran Resources Corporation
+PXED         # Phoenix Education Partners, Inc.
+KRO          # Kronos Worldwide, Inc.
+CCBG         # Capital City Bank Group, Inc.
+CYD          # China Yuchai International Limited
+ADIG         # ADI Global Distribution Inc.
+ATTO         # Attovia Therapeutics, Inc.
+LTGO         # Latigo Biotherapeutics, Inc.
+AESI         # Atlas Energy Solutions Inc.
+ONT          # Onterris, Inc.
+MPB          # Mid Penn Bancorp, Inc.
+FMNB         # Farmers National Banc Corp.
+YSWY         # Yesway, Inc.
+LGIH         # LGI Homes, Inc.
+HEPS         # D-Market Elektronik Hizmetler ve Ticaret A.S.
+BVS          # Bioventus Inc.
+PLTK         # Playtika Holding Corp.
+MGTX         # MeiraGTx Holdings plc
+CRML         # Critical Metals Corp.
+CGBD         # Carlyle Secured Lending, Inc.
+OPFI         # OppFi Inc.
+GCMG         # GCM Grosvenor Inc.
+LIS          # LIS Technologies Inc.
+TATT         # TAT Technologies Ltd.
+BBTX         # Bambusa Therapeutics, Inc.
+SLDB         # Solid Biosciences Inc.
+CTO          # CTO Realty Growth, Inc.
+GTM          # ZoomInfo Technologies Inc.
+CPAC         # Cementos Pacasmayo S.A.A.
+BV           # BrightView Holdings, Inc.
+USAS         # Americas Gold and Silver Corporation
+GSBC         # Great Southern Bancorp, Inc.
+APMD         # Apnimed, Inc.
+LXU          # LSB Industries, Inc.
+LXRX         # Lexicon Pharmaceuticals, Inc.
+ORRF         # Orrstown Financial Services, Inc.
+AOSL         # Alpha and Omega Semiconductor Limited
+INMD         # InMode Ltd.
+OOMA         # Ooma, Inc.
+ANL          # Adlai Nortye Group Ltd.
+NPKI         # NPK International Inc.
+YEXT         # Yext, Inc.
+GDRX         # GoodRx Holdings, Inc.
+TIGR         # UP Fintech Holding Limited
+ALRS         # Alerus Financial Corporation
+RIGL         # Rigel Pharmaceuticals, Inc.
+SANA         # Sana Biotechnology, Inc.
+NX           # Quanex Building Products Corporation
+KRT          # Karat Packaging Inc.
+STRW         # Strawberry Fields REIT, Inc.
+FWRD         # Forward Air Corporation
+NVRI         # Enviri Corporation
+WLKP         # Westlake Chemical Partners LP
+ACDC         # ProFrac Holding Corp.
+EIG          # Employers Holdings, Inc.
+ELMT         # The Elmet Group Co.
+WHK          # WhiteHawk Minerals Corp.
+PHR          # Phreesia, Inc.
+CARL         # Carlsmed, Inc.
+BKSY         # BlackSky Technology Inc.
+BUR          # Burford Capital Limited
+ROCK         # Gibraltar Industries, Inc.
+FCBC         # First Community Bankshares, Inc.
+GRNT         # Granite Ridge Resources, Inc.
+AEBI         # Aebi Schmidt Holding AG
+SRZN         # Surrozen, Inc.
+FLGT         # Fulgent Genetics, Inc.
+SPFI         # South Plains Financial, Inc.
+MTUS         # Metallus Inc.
+SNDX         # Syndax Pharmaceuticals, Inc.
+VPG          # Vishay Precision Group, Inc.
+PMT          # PennyMac Mortgage Investment Trust
+FISI         # Financial Institutions, Inc.
+AURA         # Aura Biosciences, Inc.
+OABI         # OmniAb, Inc.
+CEVA         # CEVA, Inc.
+LZ           # LegalZoom.com, Inc.
+DCTH         # Delcath Systems, Inc.
+OMDA         # Omada Health, Inc.
+JBSS         # John B. Sanfilippo & Son, Inc.
+AVZO         # Avenzo Therapeutics, Inc.
+SMBK         # SmartFinancial, Inc.
+PSEC         # Prospect Capital Corporation
+PRTH         # Priority Technology Holdings, Inc.
+BBSI         # Barrett Business Services, Inc.
+CGNT         # Cognyte Software Ltd.
+SVC          # Service Properties Trust
+ASM          # Avino Silver & Gold Mines Ltd.
+FINV         # FinVolution Group
+WGO          # Winnebago Industries, Inc.
+MAKO         # Mako Mining Corp.
+DAKT         # Daktronics, Inc.
+TXO          # TXO Partners, L.P.
+TCMD         # Tactile Systems Technology, Inc.
+FOXF         # Fox Factory Holding Corp.
+BLZE         # Backblaze, Inc.
+MG           # Mistras Group, Inc.
+TIPT         # Tiptree Inc.
+AEVA         # Aeva Technologies, Inc.
+PGC          # Peapack-Gladstone Financial Corporation
+DGICA        # Donegal Group Inc.
+SGMT         # Sagimet Biosciences Inc.
+CCSI         # Consensus Cloud Solutions, Inc.
+LMB          # Limbach Holdings, Inc.
+MUX          # McEwen Inc.
+SHBI         # Shore Bancshares, Inc.
+LEGH         # Legacy Housing Corporation
+RCEL         # AVITA Medical, Inc.
+SABR         # Sabre Corporation
+NGVC         # Natural Grocers by Vitamin Cottage, Inc.
+ZIP          # ZipRecruiter, Inc.
+VRTS         # Virtus Investment Partners, Inc.
+PFLT         # PennantPark Floating Rate Capital Ltd.
+OBIO         # Orchestra BioMed Holdings, Inc.
+SMBC         # Southern Missouri Bancorp, Inc.
+PICS         # PicS N.V.
+BCSF         # Bain Capital Specialty Finance, Inc.
+PANL         # Pangaea Logistics Solutions Ltd.
+FENC         # Fennec Pharmaceuticals Inc.
+OLMA         # Olema Oncology, Inc.
+GERN         # Geron Corporation
+MTA          # Metalla Royalty & Streaming Ltd.
+ABX          # Abacus Global Management, Inc.
+CLYM         # Climb Bio Inc
+CNNE         # Cannae Holdings, Inc.
+KURA         # Kura Oncology, Inc.
+BCAL         # California BanCorp
+CLDT         # Chatham Lodging Trust
+POET         # POET Technologies Inc.
+DJCO         # Daily Journal Corporation
+DQ           # Daqo New Energy Corp.
+MFA          # MFA Financial, Inc.
+NTGR         # NETGEAR, Inc.
+WASH         # Washington Trust Bancorp, Inc.
+NVCT         # Nuvectis Pharma, Inc.
+OI           # O-I Glass, Inc.
+HTB          # HomeTrust Bancshares, Inc.
+AROW         # Arrow Financial Corporation
+GROY         # Gold Royalty Corp.
+DSP          # Viant Technology Inc.
+IVR          # Invesco Mortgage Capital Inc.
+MOBI         # Mobia Medical, Inc.
+KRNT         # Kornit Digital Ltd.
+PKOH         # Park-Ohio Holdings Corp.
+SBC          # SBC Medical Group Holdings Incorporated
+CWBC         # Community West Bancshares
+IRLA         # IRulya Therapeutics Inc.
+WCCB         # West Coast Community Bancorp
+CAPL         # CrossAmerica Partners LP
+JANX         # Janux Therapeutics, Inc.
+ULH          # Universal Logistics Holdings, Inc.
+SLRC         # SLR Investment Corp.
+VINP         # Vinci Compass Investments Ltd.
+FPH          # Five Point Holdings, LLC
+EOSE         # Eos Energy Enterprises, Inc.
+BW           # Babcock & Wilcox Enterprises, Inc.
+NEXN         # Nexxen International Ltd.
+NMFC         # New Mountain Finance Corporation
+UMAC         # Unusual Machines, Inc.
+LAR          # Lithium Argentina AG
+CASS         # Cass Information Systems, Inc.
+NUAI         # New Era Energy & Digital, Inc.
+MOV          # Movado Group, Inc.
+ARRY         # Array Technologies, Inc.
+RRBI         # Red River Bancshares, Inc.
+VEL          # Velocity Financial, Inc.
+NRGV         # Energy Vault Holdings, Inc.
+GDOT         # Green Dot Corporation
+HIFS         # Hingham Institution for Savings
+BOT          # Robostrategy, Inc.
+BGIN         # Bgin Blockchain Limited
+YDES         # YD Bio Ltd
+MATW         # Matthews International Corporation
+XTND         # Xtend AI Robotics, Inc.
+BCAX         # Bicara Therapeutics Inc.
+PFIS         # Peoples Financial Services Corp.
+ZJYL         # Jin Medical International Ltd.
+VNET         # VNET Group, Inc.
+MATV         # Mativ Holdings, Inc.
+FVR          # FrontView REIT, Inc.
+ACNB         # ACNB Corporation
+BHB          # Bar Harbor Bankshares
+CBNK         # Capital Bancorp, Inc.
+SENS         # Senseonics Holdings, Inc.
+AII          # American Integrity Insurance Group, Inc.
+MOMO         # Hello Group Inc.
+KOP          # Koppers Holdings Inc.
+GRPN         # Groupon, Inc.
+CRD-A        # Crawford & Company
+BNED         # Barnes & Noble Education, Inc.
+OIO          # OIO Group
+ARQQ         # Arqit Quantum Inc.
+SHEN         # Shenandoah Telecommunications Company
+VTS          # Vitesse Energy, Inc.
+ROOT         # Root, Inc.
+SAFE         # Safehold Inc.
+PDT          # John Hancock Premium Dividend Fund
+PROK         # ProKidney Corp.
+NAVI         # Navient Holdings, Inc.
+TCBX         # Third Coast Bancshares, Inc.
+CARE         # Carter Bankshares, Inc.
+AVR          # Anteris Technologies Global Corp.
+OFRM         # Once Upon A Farm, PBC
+ADTN         # ADTRAN Holdings, Inc.
+DC           # Dakota Gold Corp.
+GAIN         # Gladstone Investment Corporation
+ENTX         # Entera Bio Ltd.
+AHRT         # AH REALTY TRUST INC
+SWRD         # Stewards Inc.
+IRD          # Opus Genetics, Inc.
+YB           # Yuanbao Inc.
+QDEL         # QuidelOrtho Corporation
+GRVY         # Gravity Co., Ltd.
+ACRS         # Aclaris Therapeutics, Inc.
+PZZA         # Papa John's International, Inc.
+SOPH         # SOPHiA GENETICS SA
+CCB          # Coastal Financial Corporation
+BSVN         # Bank7 Corp.
+XRN          # Chiron Real Estate Inc.
+MYGN         # Myriad Genetics, Inc.
+MUJ          # BlackRock MuniHoldings New Jersey Quality Fund, Inc.
+GCBC         # Greene Bancorp, Inc.
+JMIA         # Jumia Technologies AG
+NRC          # NRC Health
+NCDL         # Nuveen Churchill Direct Lending Corp.
+FBIZ         # First Business Financial Services, Inc.
+MSBI         # Midland States Bancorp, Inc.
+DFH          # Dream Finders Homes, Inc.
+PKE          # Park Aerospace Corp.
+ALLT         # Allot Ltd.
+WVE          # Wave Life Sciences, Inc.
+DMAC         # DiaMedica Therapeutics Inc.
+UNTY         # Unity Bancorp, Inc.
+VLGEA        # Village Super Market, Inc.
+DBVT         # DBV Technologies S.A.
+SPT          # Sprout Social, Inc.
+DSGN         # Design Therapeutics, Inc.
+PWRL         # Powerlaw Corp.
+AVBP         # ArriVent BioPharma, Inc.
+FDMT         # 4D Molecular Therapeutics, Inc.
+CMCO         # Columbus McKinnon Corporation
+TKNO         # Alpha Teknova, Inc.
+BWB          # Bridgewater Bancshares, Inc.
+GORO         # Goldgroup Mining Inc.
+CIM          # Chimera Investment Corporation
+YSS          # York Space Systems, Inc.
+ZVRA         # Zevra Therapeutics, Inc.
+UHT          # Universal Health Realty Income Trust
+PACB         # Pacific Biosciences of California, Inc.
+ODD          # Oddity Tech Ltd.
+ETRA         # Electra Therapeutics, Inc.
+QUIT         # Achieve Life Sciences, Inc.
+WRLD         # World Acceptance Corporation
+OXLC         # Oxford Lane Capital Corp.
+TBLA         # Taboola.com Ltd.
+SCHL         # Scholastic Corporation
+MCFT         # MasterCraft Boat Holdings, Inc.
+TRXB         # TRex Bio, Inc.
+IIIV         # i3 Verticals, Inc.
+FMC          # FMC Corporation
+RXT          # Rackspace Technology, Inc.
+CSV          # Carriage Services, Inc.
+LAES         # SEALSQ Corp
+AQST         # Aquestive Therapeutics, Inc.
+GAU          # Galiano Gold Inc.
+TRTX         # TPG RE Finance Trust, Inc.
+MDXG         # MiMedx Group, Inc.
+LYTS         # LSI Industries Inc.
+TREE         # LendingTree, Inc.
+EMD          # Western Asset Emerging Markets Debt Fund Inc.
+CIVB         # Civista Bancshares, Inc.
+EGY          # VAALCO Energy, Inc.
+VHI          # Valhi, Inc.
+OPRT         # Oportun Financial Corporation
+MNPR         # Monopar Therapeutics Inc.
+DNUT         # Krispy Kreme, Inc.
+NRDS         # NerdWallet, Inc.
+BWMX         # Betterware de México, S.A.P.I. de C.V.
+VTEX         # VTEX
+SFST         # Southern First Bancshares, Inc.
+BDN          # Brandywine Realty Trust
+IMMX         # Immix Biopharma, Inc.
+GNE          # Genie Energy Ltd.
+ABUS         # Arbutus Biopharma Corporation
+OCS          # Oculis Holding AG
+JLHL         # Julong Holding Limited
+YORW         # The York Water Company
+KOPN         # Kopin Corporation
+CERS         # Cerus Corporation
+AOMC         # American Ocean Minerals Corporation
+MAMA         # Mama's Creations, Inc.
+BWFG         # Bankwell Financial Group, Inc.
+HQL          # Abrdn Life Sciences Investors
+GLRE         # Greenlight Capital Re, Ltd.
+SI           # Shoulder Innovations, Inc.
+FBRT         # Franklin BSP Realty Trust, Inc.
+HQ           # Horizon Quantum Holdings Ltd.
+MLR          # Miller Industries, Inc.
+KRNY         # Kearny Financial Corp.
+NPB          # Northpointe Bancshares, Inc.
+HNST         # The Honest Company, Inc.
+EBF          # Ennis, Inc.
+LPTH         # LightPath Technologies, Inc.
+PDLB         # Ponce Financial Group, Inc.
+LUCK         # Lucky Strike Entertainment Corporation
+LOCO         # El Pollo Loco Holdings, Inc.
+RMIX         # Suncrete, Inc.
+IIIN         # Insteel Industries Inc.
+WIW          # Western Asset Inflation-Linked Opportunities & Income Fund
+EVGO         # EVgo, Inc.
+JBI          # Janus International Group, Inc.
+ANGO         # AngioDynamics, Inc.
+NRIM         # Northrim BanCorp, Inc.
+CRMD         # CorMedix Inc.
+CBAN         # Colony Bankcorp, Inc.
+SSYS         # Stratasys Ltd.
+CGEM         # Cullinan Therapeutics, Inc.
+CWH          # Camping World Holdings, Inc.
+GSM          # Ferroglobe PLC
+ACIC         # American Coastal Insurance Corporation
+LAC          # Lithium Americas Corp.
+INDP         # Indaptus Therapeutics, Inc.
+DIN          # Dine Brands Global, Inc.
+ESEA         # Euroseas Ltd.
+SGML         # Sigma Lithium Corporation
+ASMB         # Assembly Biosciences, Inc.
+OLP          # One Liberty Properties, Inc.
+CMDB         # Costamare Bulkers Holdings Limited
+WNC          # Wabash National Corporation
+EVEX         # Eve Holding, Inc.
+BBCP         # Concrete Pumping Holdings, Inc.
+HBCP         # Home Bancorp, Inc.
+COFS         # ChoiceOne Financial Services, Inc.
+CIX          # CompX International Inc.
+PHAT         # Phathom Pharmaceuticals, Inc.
+MNTN         # MNTN, Inc.
+MAGN         # Magnera Corporation
+BSRR         # Sierra Bancorp
+FCEL         # FuelCell Energy, Inc.
+OBT          # Orange County Bancorp, Inc.
+EOLS         # Evolus, Inc.
+WTI          # W&T Offshore, Inc.
+GOTU         # Gaotu Techedu Inc.
+OVID         # Ovid Therapeutics Inc.
+RMNI         # Rimini Street, Inc.
+RLGT         # Radiant Logistics, Inc.
+CHCT         # Community Healthcare Trust Incorporated
+KE           # Kimball Electronics, Inc.
+LYEL         # Lyell Immunopharma, Inc.
+EMAT         # Evolution Metals & Technologies Corp.
+DNA          # Ginkgo Bioworks Holdings, Inc.
+CTMX         # CytomX Therapeutics, Inc.
+AMRN         # Amarin Corporation plc
+ATNI         # ATN International, Inc.
+SFIX         # Stitch Fix, Inc.
+FRBA         # First Bank
+HNRG         # Hallador Energy Company
+ACCO         # ACCO Brands Corporation
+LWLG         # Lightwave Logic, Inc.
+PBAM         # Private Bancorp of America, Inc.
+RGNX         # REGENXBIO Inc.
+TITN         # Titan Machinery Inc.
+ALIT         # Alight, Inc.
+RZLV         # Rezolve AI PLC
+IPX          # IperionX Limited
+EVH          # Evolent Health, Inc.
+CHW          # Calamos Global Dynamic Income Fund
+CSHR         # CoinShares PLC
+RZLT         # Rezolute, Inc.
+METC         # Ramaco Resources, Inc.
+FOSL         # Fossil Group, Inc.
+CZNC         # Citizens & Northern Corporation
+SD           # SandRidge Energy, Inc.
+UAMY         # United States Antimony Corporation
+FAC          # Factorial Energy Inc.
+TECX         # Tectonic Therapeutic, Inc.
+TRC          # Tejon Ranch Co.
+INDI         # indie Semiconductor, Inc.
+GOOD         # Gladstone Commercial Corporation
+ALEC         # Alector, Inc.
+ITIC         # Investors Title Company
+OIS          # Oil States International, Inc.
+PBFS         # Pioneer Bancorp, Inc.
+FMAO         # Farmers & Merchants Bancorp, Inc.
+NNE          # NANO Nuclear Energy Inc.
+IA           # Innovative Solutions and Support, Inc.
+HUYA         # HUYA Inc.
+WTBA         # West Bancorporation, Inc.
+SGU          # Star Group, L.P.
+SOR          # Source Capital
+VALU         # Value Line, Inc.
+ALMS         # Alumis Inc.
+GEVO         # Gevo, Inc.
+PEPG         # PepGen Inc.
+IQ           # iQIYI, Inc.
+SPPP         # Sprott Physical Platinum & Palladium Tr
+STTK         # Shattuck Labs, Inc.
+AVTX         # Avalo Therapeutics, Inc.
+STRZ         # Starz Entertainment Corp.
+PRAA         # PRA Group, Inc.
+ADAM         # Adamas Trust, Inc.
+KELYA        # Kelly Services, Inc.
+BALY         # Bally's Corporation
+DDL          # Dingdong (Cayman) Limited
+LAW          # CS Disco, Inc.
+PHOE         # Phoenix Asia Holdings Limited
+IPI          # Intrepid Potash, Inc.
+BLDP         # Ballard Power Systems Inc.
+GLAD         # Gladstone Capital Corporation
+GYRE         # Gyre Therapeutics, Inc.
+FNKO         # Funko, Inc.
+ILPT         # Industrial Logistics Properties Trust
+BLSM         # BlossomHill Therapeutics, Inc.
+KNOP         # KNOT Offshore Partners LP
+MFI          # mF International Limited
+WOOF         # Petco Health and Wellness Company, Inc.
+NGS          # Natural Gas Services Group, Inc.
+EMBC         # Embecta Corp.
+FPI          # Farmland Partners Inc.
+VITL         # Vital Farms, Inc.
+HPP          # Hudson Pacific Properties, Inc.
+BWAY         # BrainsWay Ltd.
+AGCC         # Agencia Comercial Spirits Ltd
+CBK          # Commercial Bancgroup, Inc.
+DSX          # Diana Shipping Inc.
+SATL         # Satellogic Inc.
+CWCO         # Consolidated Water Co. Ltd.
+ASPN         # Aspen Aerogels, Inc.
+PNRG         # PrimeEnergy Resources Corporation
+HIVE         # HIVE Digital Technologies Ltd.
+WEYS         # Weyco Group, Inc.
+MASS         # 908 Devices Inc.
+ACTG         # Acacia Research Corporation
+PLAY         # Dave & Buster's Entertainment, Inc.
+SLTE         # Slate Medicines, Inc.
+BRSP         # BrightSpire Capital, Inc.
+PBYI         # Puma Biotechnology, Inc.
+MBUU         # Malibu Boats, Inc.
+QVCG         # QVC Group, Inc.
+SRTA         # Strata Critical Medical, Inc.
+AMCX         # AMC Global Media Inc.
+EGG          # Enigmatig Limited
+GBC          # Georgia Banking Company, Inc.
+NVEC         # NVE Corporation
+CCCC         # C4 Therapeutics, Inc.
+FSTR         # L.B. Foster Company
+TCI          # Transcontinental Realty Investors, Inc.
+SHIP         # Seanergy Maritime Holdings Corp
+PRTA         # Prothena Corporation plc
+TLWR         # Talawar Tx Inc.
+AGNT         # AGNT, Inc
+ARVN         # Arvinas, Inc.
+BXC          # BlueLinx Holdings Inc.
+SOHU         # Sohu.com Limited
+CLB          # Core Laboratories Inc.
+BOC          # Boston Omaha Corporation
+ZKH          # ZKH Group Limited
+GILT         # Gilat Satellite Networks Ltd.
+PCT          # PureCycle Technologies, Inc.
+BMRC         # Bank of Marin Bancorp
+PTLO         # Portillo's Inc.
+CDRO         # Codere Online Luxembourg, S.A.
+SSP          # The E.W. Scripps Company
+ARKO         # Arko Corp.
+TRVG         # trivago N.V.
+BTGO         # BitGo Holdings, Inc.
+IPSC         # Century Therapeutics, Inc.
+XMAX         # XMax Inc.
+FCBM         # First Carolina Financial Services, Inc.
+NGNE         # Neurogene Inc.
+CINT         # CI&T Inc.
+PRLD         # Prelude Therapeutics Incorporated
+ASIX         # AdvanSix Inc.
+ALOY         # REalloys Inc.
+CTNM         # Contineum Therapeutics, Inc.
+GTE          # Gran Tierra Energy Inc.
+BRUN         # Boost Run, Inc.
+JXG          # JX Luxventure Group Inc.
+PERI         # Perion Network Ltd.
+SSII         # SS Innovations International, Inc.
+MTLS         # Materialise NV
+TBI          # TrueBlue, Inc.
+LZM          # Lifezone Metals Limited
+NL           # NLI Holdings, Inc.
+HBB          # Hamilton Beach Brands Holding Company
+CLFD         # Clearfield, Inc.
+ROMA         # Roma Green Finance Limited
+NNBR         # NN, Inc.
+RBB          # RBB Bancorp
+BGS          # B&G Foods, Inc.
+NB           # NioCorp Developments Ltd.
+JAKK         # JAKKS Pacific, Inc.
+WDH          # Waterdrop Inc.
+ZOAR         # Zoar Limited
+CCAP         # Crescent Capital BDC, Inc.
+NECB         # Northeast Community Bancorp, Inc.
+CTEV         # Claritev Corporation
+PLBC         # Plumas Bancorp
+LSAK         # Lesaka Technologies, Inc.
+AVBC         # Avidia Bancorp, Inc.
+MPLT         # MapLight Therapeutics, Inc.
+STLN         # Starling Oncology, Inc.
+SDHC         # Smith Douglas Homes Corp.
+ERII         # Energy Recovery, Inc.
+VMD          # Viemed Healthcare, Inc.
+AVBH         # Avidbank Holdings, Inc.
+OXM          # Oxford Industries, Inc.
+JKS          # Jinko Holdings Limited
+CMCL         # Caledonia Mining Corporation Plc
+FNLC         # The First Bancorp, Inc.
+PIII         # P3 Health Partners Inc.
+GFUZ         # General Fusion Group Ltd.
+FRA          # BlackRock Floating Rate Income Strategies Fund, Inc.
+LEO          # BNY Mellon Strategic Municipals, Inc.
+CRNC         # Cerence Inc.
+ASPI         # ASP Isotopes Inc.
+CVEO         # Civeo Corporation
+CMRC         # Commerce.com, Inc.
+PCB          # PCB Bancorp
+HVT          # Haverty Furniture Companies, Inc.
+QUAD         # Quad/Graphics, Inc.
+HYLN         # Hyliion Holdings Corp.
+RCAT         # Red Cat Holdings, Inc.
+CZFS         # Citizens Financial Services, Inc.
+ASPE         # Aspen Neuroscience, Inc.
+REAX         # Real REMAX Group Inc.
+USNA         # USANA Health Sciences, Inc.
+ISTR         # Investar Holding Corporation
+FDBC         # Fidelity D & D Bancorp, Inc.
+TCPC         # BlackRock TCP Capital Corp.
+RPAY         # Repay Holdings Corporation
+CHPT         # ChargePoint Holdings, Inc.
+FRPH         # FRP Holdings, Inc.
+SLDP         # Solid Power, Inc.
+CTGO         # Contango Silver & Gold Inc.
+RYAM         # Rayonier Advanced Materials Inc.
+FTW          # Presidio Production Company
+GCO          # Genesco Inc.
+RCKY         # Rocky Brands, Inc.
+GOGO         # Gogo Inc.
+ASUR         # Asure Software, Inc.
+BSRT         # BSR Real Estate Investment Trust
+API          # Agora, Inc.
+OTLY         # Oatly Group AB (publ)
+ETD          # Ethan Allen Interiors Inc.
+SPRY         # ARS Pharmaceuticals, Inc.
+PKBK         # Parke Bancorp, Inc.
+FIP          # FTAI Infrastructure Inc.
+PPHC         # Public Policy Holding Company, Inc.
+ECC          # Eagle Point Credit Company
+CHMG         # Chemung Financial Corporation
+RLMD         # Relmada Therapeutics, Inc.
+CV           # CapsoVision, Inc.
+VGZ          # Vista Gold Corp.
+FRD          # Friedman Industries, Incorporated
+TWIN         # Twin Disc, Incorporated
+KYTX         # Kyverna Therapeutics, Inc.
+AMSF         # AMERISAFE, Inc.
+TMCI         # Treace Medical Concepts, Inc.
+NWFL         # Norwood Financial Corp.
+MTC          # MMTec, Inc.
+SHOE         # Shoe Station Group Inc.
+CASK         # Sempreon, Inc.
+ARTNA        # Artesian Resources Corporation
+ECX          # ECARX Holdings Inc.
+HY           # Hyster-Yale, Inc.
+SMTI         # Sanara MedTech Inc.

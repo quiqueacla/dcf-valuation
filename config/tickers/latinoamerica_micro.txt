@@ -1,0 +1,248 @@
+# Latinoamérica. Micro caps: menos de 300 M€. 244 empresas, de mayor a menor capitalización.
+# Brasil, México, Chile, Argentina y Colombia. Yahoo no cubre Perú ni Venezuela.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+CAML3.SA     # Camil Alimentos S.A.
+FIHO12.MX    # Fibra Hotelera
+MLAS3.SA     # Grupo Multilaser S.A.
+CTAXTELA.MX  # Controladora Axtel S.A.B. de C.V.
+GBAN.BA      # Naturgy BAN, S.A.
+PGMN3.SA     # Empreendimentos Pague Menos S.A.
+BPAR3.SA     # Banco do Estado do Pará S.A
+EISA.SN      # Echeverría Izquierdo S.A.
+VENTANAS.SN  # Puerto Ventanas S.A.
+CGPA2.BA     # Camuzzi Gas Pampeana S.A.
+LOGG3.SA     # LOG Commercial Properties e Participações S.A.
+PAZ.SN       # Paz Corp S.A.
+EUCA4.SA     # Eucatex S.A. Indústria e Comércio
+CEBR5.SA     # Companhia Energética de Brasília - CEB
+PNVL3.SA     # Dimed S.A. Distribuidora de Medicamentos
+LWSA3.SA     # Locaweb Serviços de Internet S.A.
+PASAB.MX     # Promotora Ambiental, S.A.B. de C.V.
+MDNE3.SA     # Moura Dubeux Engenharia S.A.
+LAVV3.SA     # Lavvi Empreendimentos Imobiliários S.A.
+CAPX.BA      # Capex S.A.
+MATD3.SA     # Hospital Mater Dei S.A.
+RANI3.SA     # Irani Papel e Embalagem S.A.
+JSLG3.SA     # JSL S.A.
+MOLI.BA      # Molinos Rio de la Plata S.A.
+GPAR3.SA     # Companhia CELG de Participações S/A
+PATA.BA      # Sociedad Anónima Importadora y Exportadora de la Patagonia
+MYPK3.SA     # Iochpe-Maxion S.A.
+FESA4.SA     # Cia de Ferro Ligas da Bahia S.A. - FERBASA
+SEER3.SA     # Ser Educacional S.A.
+AGRO3.SA     # BrasilAgro - Companhia Brasileira de Propriedades Agrícolas
+EDSH.BA      # EDESA Holding S.A.
+LAS-CONDES.SN # Clínica Las Condes S.A.
+SONDA.SN     # Sonda S.A.
+HARG.BA      # Holcim (Argentina) S.A.
+ARML3.SA     # Armac Locação, Logística e Serviços S.A.
+TFCO4.SA     # Track & Field Co S.A.
+CEED4.SA     # Companhia Estadual de Distribuição de Energia Elétrica
+TRICOT.SN    # Empresas Tricot S.A.
+SHUL4.SA     # Schulz S.A.
+OFSA3.SA     # Ouro Fino Saúde Animal Participações S.A.
+MEDICAB.MX   # Médica Sur, S.A.B. de C.V.
+RAPT4.SA     # Randoncorp S.A.
+INGEVEC.SN   # Ingevec S.A.
+FRIO3.SA     # Metalfrio Solutions S.A.
+GISSAA.MX    # Grupo Industrial Saltillo, S.A.B. de C.V.
+BRKM5.SA     # Braskem S.A.
+KEPL3.SA     # Kepler Weber S.A.
+VLID3.SA     # Valid Soluções S.A.
+ZOFRI.SN     # Zona Franca de Iquique S.A.
+CSED3.SA     # Cruzeiro do Sul Educacional S.A.
+GICSAB.MX    # Grupo Gicsa S.A.B. de C.V.
+ODER4.SA     # Conservas Oderich SA
+AZEV3.SA     # Azevedo & Travassos S.A.
+TRIS3.SA     # Trisul S.A.
+B1003.SA     # B100 S.A.
+ANIM3.SA     # Ânima Holding S.A.
+GASCO.SN     # Empresas Gasco S.A.
+BRST3.SA     # Brisanet Serviços de Telecomunicações S.A.
+WATTS.SN     # Watt's S.A.
+BHIP.BA      # Banco Hipotecario S.A.
+FINN13.MX    # Fideicomiso Irrevocable DB/1616
+SOCOVESA.SN  # Socovesa S.A.
+HOTEL.MX     # Grupo Hotelero Santa Fe, S.A.B. de C.V.
+PFRM3.SA     # Profarma Distribuidora de Produtos Farmacêuticos S.A.
+CECO2.BA     # Central Costanera S.A.
+WIZC3.SA     # Wiz Co Participações e Corretagem de Seguros S.A.
+INVERCAP.SN  # Invercap S.A.
+BSLI3.SA     # BRB - Banco de Brasília S.A.
+MIRG.BA      # Mirgor Sociedad Anónima, Comercial, Industrial, Financiera, Inmobiliaria y Agropecuaria
+DGCU2.BA     # Distribuidora de Gas Cuyana S.A.
+LEDE.BA      # Ledesma Sociedad Anónima Agrícola Industrial
+LAND3.SA     # Terra Santa Propriedades Agrícolas S.A.
+PLPL3.SA     # Plano & Plano Desenvolvimento Imobiliário S.A.
+SBFG3.SA     # Grupo SBF S.A.
+ALPK3.SA     # Allpark Empreendimentos, Participações e Serviços S.A.
+CONCONCRET.CL # Constructora Conconcreto S.A.
+PATI4.SA     # Panatlântica S.A.
+COME.BA      # Sociedad Comercial del Plata S.A.
+DEXP3.SA     # Dexxos Participações S.A.
+BGIP4.SA     # Banco do Estado de Sergipe S.A.
+RPAD3.SA     # Alfa Holdings S.A.
+AUSO.BA      # Autopistas Del Sol SA
+ALLD3.SA     # Allied Tecnologia S.A.
+TPIS3.SA     # Triunfo Participações e Investimentos S.A.
+MOLLER.SN    # Empresa Constructora Moller y Pérez Cotapos S.A.
+TELB4.SA     # Telecomunicações Brasileiras S.A. - Telebras
+ETB.CL       # Empresa de Telecomunicaciones de Bogotá S.A. E.S.P.
+BIOM3.SA     # Biomm S.A.
+AMER3.SA     # Americanas S.A.
+SPORTS.MX    # Grupo Sports World, S.A.B. de C.V.
+JALL3.SA     # Jalles Machado S/A
+HCITY.MX     # Promotora de Hoteles Norte 19, S.A.B. de C.V.
+GCLA.BA      # Grupo Clarín S.A.
+SCAR3.SA     # São Carlos Empreendimentos e Participações S.A.
+SCHWAGER.SN  # Schwager S.A.
+TMMA.MX      # Grupo TMM, S.A.B.
+TASA4.SA     # Taurus Armas S.A.
+PRNR3.SA     # Priner Serviços Industriais S.A.
+VVEO3.SA     # CM Hospitalar S/A
+WLMM4.SA     # WLM Participações e Comércio de Máquinas e Veículos S.A.
+CSUD3.SA     # CSU Digital S.A.
+CADUA.MX     # Corpovael, S.A.B. de C.V.
+SOJA3.SA     # Boa Safra Sementes S.A.
+ONCO3.SA     # Oncoclínicas do Brasil Serviços Médicos S.A.
+HAVA.BA      # Havanna Holding S.A.
+BOLT.BA      # Boldt S.A.
+BHIA3.SA     # Grupo Casas Bahia S.A.
+FIBRAHD15.MX # Fideicomiso Irrevocable No. F/1523
+OBTC3.SA     # Oranjebtc S.A. - Educação e Investimento
+FINDEP.MX    # Financiera Independencia S.A.B. de C.V. SOFOM E.N.R.
+ROMI3.SA     # Romi S.A.
+EVEN3.SA     # Even Construtora e Incorporadora S.A.
+VITROA.MX    # Vitro, S.A.B. de C.V.
+TECN3.SA     # Technos S.A.
+CGRA4.SA     # Grazziotin S.A.
+AUTLANB.MX   # Compañía Minera Autlán, S.A.B. de C.V.
+PMAM3.SA     # Paranapanema S.A.
+QUAL3.SA     # Qualicorp Consultoria e Corretora de Seguros S.A.
+POSI3.SA     # Positivo Tecnologia S.A.
+MELK3.SA     # Melnick Desenvolvimento Imobiliário S.A.
+AFLT3.SA     # Afluente Transmissão de Energia Elétrica S.A.
+HITES.SN     # Empresas Hites S.A.
+SYNE3.SA     # Syn Prop & Tech S.A.
+GAMI.BA      # B-Gaming S.A.
+VITT3.SA     # Vittia S.A.
+ENKA.CL      # Enka de Colombia S.A.
+CASH3.SA     # Méliuz S.A.
+OEST.BA      # Grupo Concesionario del Oeste S.A.
+RICH.BA      # Laboratorios Richmond S.A.C.I.F.
+MTSA4.SA     # METISA Metalúrgica Timboense S.A.
+BOBR4.SA     # Bombril S.A.
+CIDMEGA.MX   # Grupe, S.A.B. de C.V.
+AMOB3.SA     # Automob Participações S.A.
+MTRE3.SA     # Mitre Realty Empreendimentos e Participações S.A.
+CVCB3.SA     # CVC Brasil Operadora e Agência de Viagens S.A.
+VSTE3.SA     # Veste S.A. Estilo
+HBTS5.SA     # Companhia Habitasul de Participações
+AMAR3.SA     # Marisa Lojas S.A.
+HBRE3.SA     # HBR Realty Empreendimentos Imobiliários S.A.
+ALTERNAB.MX  # Alterna Asesoría Internacional, S.A.B. de C.V.
+MNPR3.SA     # Minupar Participações S.A.
+GRIM.BA      # Grimoldi S.A.
+DOHL4.SA     # Döhler S.A.
+INAG.BA      # Insumos Agroquímicos S.A.
+CAMB3.SA     # Cambuci S.A.
+MANQUEHUE.SN # Inmobiliaria Manquehue S.A.
+RSUL4.SA     # Metalúrgica Riosulense S.A.
+ABC.SN       # abc S.A.
+EALT4.SA     # Electro Aço Altona S.A.
+DMVF3.SA     # d1000 Varejo Farma Participações S.A.
+FERR.BA      # Ferrum S.A. de Cerámica y Metalurgia
+MSPA3.SA     # Companhia Melhoramentos de São Paulo
+CINTAC.SN    # Cintac S.A.
+ETER3.SA     # Eternit S.A.
+GMD.MX       # Grupo Mexicano de Desarrollo, S.A.B.
+NUTRISAA.MX  # Grupo Nutrisa, S.A.B. de C.V.
+MEAL3.SA     # International Meal Company Alimentação S.A.
+CADO.BA      # Carlos Casado S.A.
+SEQL3.SA     # Sequoia Logística e Transportes S.A.
+LJQQ3.SA     # Lojas Quero-Quero S.A.
+JOPA3.SA     # JOSAPAR Joaquim Oliveira S.A. Participações
+ESPA3.SA     # MPM Corpóreos S.A.
+CRPG5.SA     # Tronox Pigmentos do Brasil S.A.
+RIGO.BA      # Rigolleau S.A.
+AHEB3.SA     # São Paulo Turismo S.A.
+MASISA.SN    # Masisa S.A.
+CMRB.MX      # CMR, S.A.B. de C.V.
+AMBP3.SA     # Ambipar Participações e Empreendimentos S.A.
+CTKA4.SA     # Karsten S.A.
+CALI3.SA     # Construtora Adolpho Lindenberg S.A.
+MNDL3.SA     # Mundial S.A. - Produtos de Consumo
+PTBL3.SA     # PBG S.A.
+SOND6.SA     # Sondotécnica Engenharia de Solos S.A.
+NUTRAVALOR.SN # Inversiones Nutravalor S.A.
+HBOR3.SA     # Helbor Empreendimentos S.A.
+BMKS3.SA     # Bicicletas Monark S.A.
+BALM4.SA     # Baumer S.A.
+HOOT4.SA     # Hotéis Othon S.A.
+PDTC3.SA     # Padtec Holding S.A.
+WDCN3.SA     # Livetech da Bahia Indústria e Comércio S.A.
+MORI.BA      # Morixe Hermanos S.A.C.I.
+ENJU3.SA     # Enjoei S.A.
+FHER3.SA     # Fertilizantes Heringer S.A.
+LPSB3.SA     # LPS Brasil - Consultoria de Imóveis S.A.
+GASCOINV.SN  # Gasco Inversiones S.A.
+SEMI.BA      # Molinos Juan Semino S.A.
+LUXM4.SA     # Trevisa Investimentos S.A.
+BIED3.SA     # Bioma Educação S.A.
+VASCONI.MX   # Grupo Vasconia, S.A.B.
+INTR.BA      # Compañía Introductora de Buenos Aires S.A.
+MMAQ3.SA     # Minasmáquinas S/A
+AGRO.BA      # Agrometal S.A.I.
+AERI3.SA     # Aeris Indústria e Comércio de Equipamentos para Geração de Energia S.A.
+DOTZ3.SA     # Dotz S.A.
+FIGE3.SA     # Investimentos Bemge S.A.
+AALR3.SA     # Alliança Saúde e Participações S.A.
+FIPL.BA      # Fiplasto S.A.
+CARC.BA      # Carboclor S.A.
+RNEW3.SA     # Renova Energia S.A.
+UCAS3.SA     # Unicasa Indústria de Móveis S.A.
+RVEE3.SA     # Revee S.A.
+MWET3.SA     # Wetzel S.A.
+CEDO4.SA     # Companhia de Fiação e Tecidos Cedro e Cachoeira S.A.
+INEP3.SA     # Inepar S.A. Indústria e Construções
+TCSA3.SA     # Tecnisa S.A.
+TEAKCPO.MX   # Proteak Uno, S.A.B. de C.V.
+WEST3.SA     # Westwing Comércio Varejista S.A.
+PLAS3.SA     # Plascar Participações Industriais S.A.
+NUTR3.SA     # Nutriplant Indústria e Comércio S/A
+JFEN3.SA     # João Fortes Engenharia S.A.
+RSID3.SA     # Rossi Residencial S.A.
+ECOM3.SA     # Economatica S.A.
+GFSA3.SA     # Gafisa S.A.
+MGEL4.SA     # Mangels Industrial S.A.
+LONG.BA      # Longvie S.A.
+GCDI.BA      # GCDI S.A.
+ESTR3.SA     # Manufatura de Brinquedos Estrela S.A.
+AZTE3.SA     # Azevedo & Travassos Energia S.A.
+HAGA4.SA     # HAGA S/A Indústria e Comércio
+DOME.BA      # DOMEC Compañía de Artefactos Domésticos S.A.I.C.y F.
+IFCM3.SA     # Infracommerce CXaaS S.A.
+HETA3.SA     # Hercules SA Fabrica de Talheres
+LUPA3.SA     # Lupatech S.A.
+ROSE.BA      # Instituto Rosenbusch S.A.
+DTCY3.SA     # DTCOM - Direct to Company S.A.
+SNSY5.SA     # Sansuy S.A.
+FEXI21.MX    # México Infrastructure Partners F1 S.A.P.I. de C.V.
+EPAR3.SA     # Embpar Participacoes S.A.
+ENJOY.SN     # Enjoy S.A.
+ATED3.SA     # Atom Educação E Editora S.A.
+RCSL4.SA     # Recrusul S/A
+CTSA3.SA     # Companhia Tecidos Santanense Ltda.
+TOKY3.SA     # Grupo Toky S.A.
+FIEI3.SA     # Fica Empreendimentos Imobiliarios S.A
+VIVR3.SA     # Viver Incorporadora e Construtora S.A.
+CTAX3.SA     # Contax Participações S.A.
+POLL.BA      # Polledo Sociedad Anonima, Industrial, Constructora y Financiera
+BDLL4.SA     # Bardella S.A. Indústrias Mecânicas
+GSHP3.SA     # General Shopping e Outlets do Brasil S.A.
+NEXP3.SA     # Nexpe Participações S.A.
+AGXY3.SA     # AgroGalaxy Participações S.A.
+MAPT4.SA     # Cemepe Investimentos S.A.
+OSXB3.SA     # OSX Brasil S.A.
+PDGR3.SA     # PDG Realty S.A. Empreendimentos e Participações

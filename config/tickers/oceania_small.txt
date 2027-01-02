@@ -1,0 +1,247 @@
+# Oceanía. Small caps: de 300 a 2.000 M€. 243 empresas, de mayor a menor capitalización.
+# Australia y Nueva Zelanda.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+MFF.AX       # MFF Capital Investments Limited
+LOV.AX       # Lovisa Holdings Limited
+FBU.NZ       # Fletcher Building Limited
+BWP.AX       # BWP Trust
+ILU.AX       # Iluka Resources Limited
+TEA.AX       # Tasmea Limited
+SRL.AX       # Sunrise Energy Metals Limited
+SUL.AX       # Super Retail Group Limited
+OBM.AX       # Ora Banda Mining Limited
+DDR.AX       # Dicker Data Limited
+DTL.AX       # Data3 Limited
+DBI.AX       # Dalrymple Bay Infrastructure Limited
+ZIP.AX       # Zip Co Limited
+NEU.AX       # Neuren Pharmaceuticals Limited
+GNE.NZ       # Genesis Energy Limited
+SMR.AX       # Stanmore Resources Limited
+RGN.AX       # Region Group
+GYG.AX       # Guzman y Gomez Limited
+AUI.AX       # Australian United Investment Company Limited
+CLW.AX       # Charter Hall Long WALE REIT
+HDN.AX       # HomeCo Daily Needs REIT
+RSG.AX       # Resolute Mining Limited
+BJY.AX       # Barrenjoey Group Limited
+EVT.AX       # EVT Limited
+CQR.AX       # Charter Hall Retail REIT
+NIC.AX       # Nickel Industries Limited
+GNZ.NZ       # Goodman Property Trust
+DMP.AX       # Domino's Pizza Enterprises Limited
+GNP.AX       # GenusPlus Group Ltd
+SRG.AX       # SRG Global Limited
+BGL.AX       # Bellevue Gold Limited
+ALK.AX       # Alkane Resources Ltd
+FLT.AX       # Flight Centre Travel Group Limited
+MSB.AX       # Mesoblast Limited
+BPT.AX       # Beach Energy Limited
+VGN.AX       # Virgin Australia Holdings Limited
+PPT.AX       # Perpetual Limited
+BGA.AX       # Bega Cheese Limited
+MI6.AX       # Minerals 260 Limited
+MAQ.AX       # Macquarie Technology Group Limited
+ORA.AX       # Orora Limited
+IMD.AX       # Imdex Limited
+DRR.AX       # Deterra Royalties Limited
+MAH.AX       # Macmahon Holdings Limited
+ASB.AX       # Austal Limited
+RDX.AX       # Redox Limited
+LTR.AX       # Liontown Limited
+FRW.NZ       # Freightways Group Limited
+PRN.AX       # Perenti Limited
+BVS.AX       # Bravura Solutions Limited
+EOS.AX       # Electro Optic Systems Holdings Limited
+SSM.AX       # Service Stream Limited
+CIP.AX       # Centuria Industrial REIT
+PMV.AX       # Premier Investments Limited
+SIQ.AX       # Smartgroup Corporation Ltd
+TAH.AX       # Tabcorp Holdings Limited
+GNG.AX       # GR Engineering Services Limited
+REG.AX       # Regis Healthcare Limited
+EQR.AX       # EQ Resources Limited
+ARB.AX       # ARB Corporation Limited
+GOZ.AX       # Growthpoint Properties Australia
+DRO.AX       # DroneShield Limited
+SNL.AX       # Supply Network Limited
+PNR.AX       # Pantoro Gold Limited
+WPR.AX       # Waypoint REIT
+ELD.AX       # Elders Limited
+HMC.AX       # HMC Capital Limited
+MLX.AX       # Metals X Limited
+SKG.AX       # Storage King Group
+INA.AX       # Ingenia Communities Group
+BKI.AX       # BKI Investment Company Limited
+BCI.AX       # BCI Minerals Limited
+NEC.AX       # Nine Entertainment Co. Holdings Limited
+PYC.AX       # PYC Therapeutics Limited
+ZIM.AX       # Zimplats Holdings Limited
+CBO.AX       # Cobram Estate Olives Limited
+PWH.AX       # PWR Holdings Limited
+PCT.NZ       # Precinct Properties NZ Ltd & Precinct Properties Investments Ltd
+SKL.NZ       # Skellerup Holdings Limited
+SXE.AX       # Southern Cross Electrical Engineering Limited
+DGT.AX       # DigiCo Infrastructure REIT
+GNC.AX       # GrainCorp Limited
+FDC.AX       # FDC Consolidated Holdings Limited
+SGR.AX       # The Star Entertainment Group Limited
+GQG.AX       # GQG Partners Inc.
+RYM.NZ       # Ryman Healthcare Limited
+ABB.AX       # Aussie Broadband Limited
+MAD.AX       # Mader Group Limited
+HLI.AX       # Helia Group Limited
+KPG.NZ       # Kiwi Property Group Limited
+4DX.AX       # 4DMedical Limited
+CYL.AX       # Catalyst Metals Limited
+FFM.AX       # FireFly Metals Ltd
+ARF.AX       # Arena REIT
+PXA.AX       # PEXA Group Limited
+MMS.AX       # McMillan Shakespeare Limited
+SUM.NZ       # Summerset Group Holdings Limited
+NGI.AX       # Navigator Global Investments Limited
+LLC.AX       # Lendlease Group
+IRE.AX       # Iress Limited
+SLC.AX       # Superloop Limited
+TCG.AX       # Turaco Gold Limited
+NUF.AX       # Nufarm Limited
+MGH.AX       # MAAS Group Holdings Limited
+VHP.NZ       # Vital Healthcare Property Trust
+CNI.AX       # Centuria Capital Group
+CHI.NZ       # Channel Infrastructure NZ Limited
+KLS.AX       # Kelsian Group Limited
+CCL.AX       # Cuscal Limited
+NCK.AX       # Nick Scali Limited
+WAM.AX       # WAM Capital Limited
+CCP.AX       # Credit Corp Group Limited
+HGH.NZ       # Heartland Group Holdings Limited
+FPR.AX       # FleetPartners Group Limited
+GLF.AX       # GemLife Communities Group
+KCN.AX       # Kingsgate Consolidated Limited
+UOS.AX       # United Overseas Australia Ltd
+KAR.AX       # Karoon Energy Ltd
+GDG.AX       # Generation Development Group Limited
+AIR.NZ       # Air New Zealand Limited
+CMW.AX       # Cromwell Property Group
+ARU.AX       # Arafura Rare Earths Limited
+APZ.AX       # Aspen Group
+PL8.AX       # Plato Income Maximiser Limited
+WEB.AX       # WebBeds Group Limited
+MAF.AX       # MA Financial Group Limited
+RIC.AX       # Ridley Corporation Limited
+LFG.AX       # Liberty Financial Group Limited
+CQE.AX       # Charter Hall Social Infrastructure REIT
+SMI.AX       # Santana Minerals Limited
+PFI.NZ       # Property For Industry Limited
+CIN.AX       # Carlton Investments Ltd.
+TUA.AX       # Tuas Limited
+CKF.AX       # Collins Foods Limited
+NAN.AX       # Nanosonics Limited
+SGLLV.AX     # Ricegrowers Limited
+IPH.AX       # IPH Limited
+C79.AX       # Chrysos Corporation Limited
+BMN.AX       # Bannerman Energy Ltd
+CAT.AX       # Catapult Sports Ltd
+JDO.AX       # Judo Capital Holdings Limited
+LFS.AX       # Latitude Group Holdings Limited
+SBM.AX       # St Barbara Limited
+MEI.AX       # Meteoric Resources Limited
+SDR.AX       # SiteMinder Limited
+AMI.AX       # Aurelia Metals Limited
+WGN.AX       # Wagners Holding Company Limited
+SCL.NZ       # Scales Corporation Limited
+RXL.AX       # Rox Resources Limited
+BTR.AX       # Brightstar Resources Limited
+SLX.AX       # Silex Systems Limited
+RPL.AX       # Regal Partners Limited
+CXO.AX       # Core Lithium Ltd
+AAC.AX       # Australian Agricultural Company Limited
+MYS.AX       # MyState Limited
+CVL.AX       # Civmec Limited
+VSL.NZ       # Vulcan Steel Limited
+VUL.AX       # Vulcan Energy Resources Limited
+FCL.AX       # FINEOS Corporation Holdings plc
+LYL.AX       # Lycopodium Limited
+DVP.AX       # Develop Global Limited
+WIA.AX       # WIA Gold Limited
+HSN.AX       # Hansen Technologies Limited
+BGP.NZ       # Briscoe Group Limited
+AFG.AX       # Australian Finance Group Limited
+DJW.AX       # Djerriwarrh Investments Limited
+CU6.AX       # Clarity Pharmaceuticals Ltd
+SKS.AX       # SKS Technologies Group Limited
+ARG.NZ       # Argosy Property Limited
+PPM.AX       # Pepper Money Limited
+DXI.AX       # Dexus Industria REIT
+QAL.AX       # Qualitas Limited
+AOV.AX       # Amotiv Limited
+LIN.AX       # Lindian Resources Limited
+RFF.AX       # Rural Funds Group
+NXL.AX       # Nuix Limited
+IEL.AX       # IDP Education Limited
+OCL.AX       # Objective Corporation Limited
+IDX.AX       # Integral Diagnostics Limited
+TPW.AX       # Temple & Webster Group Ltd
+AXQ.AX       # Aura Consolidated Group, Inc.
+ING.AX       # Inghams Group Limited
+A1M.AX       # AIC Mines Limited
+ABG.AX       # Abacus Group
+DYL.AX       # Deep Yellow Limited
+BRE.AX       # Brazilian Rare Earths Limited
+CGS.AX       # Cogstate Limited
+SHV.AX       # Select Harvests Limited
+ELV.AX       # Elevra Lithium Limited
+BMC.AX       # BMC Minerals Limited
+ACL.AX       # Australian Clinical Labs Limited
+SHA.AX       # SHAPE Australia Corporation Limited
+HM1.AX       # Hearts and Minds Investments Limited
+FRS.AX       # Forrestania Resources Limited
+HLG.NZ       # Hallenstein Glasson Holdings Limited
+BOE.AX       # Boss Energy Limited
+WHF.AX       # Whitefield Industrials Limited
+FGG.AX       # Future Generation Global Limited
+AEL.AX       # Amplitude Energy Limited
+A4N.AX       # Alpha HPA Limited
+G6M.AX       # Group 6 Metals Limited
+TWR.NZ       # Tower Limited
+CTD.AX       # Corporate Travel Management Limited
+SKC.NZ       # SkyCity Entertainment Group Limited
+NPH.NZ       # Napier Port Holdings Limited
+RG1.AX       # Regal Partners Global Investments Limited
+IPG.AX       # IPD Group Limited
+EQT.AX       # EQT Holdings Limited
+TRA.NZ       # Turners Automotive Group Limited
+PNV.AX       # PolyNovo Limited
+MIR.AX       # Mirrabooka Investments Limited
+EHL.AX       # Emeco Holdings Limited
+SYL.AX       # Symal Group Limited
+BAP.AX       # Bapcor Limited
+WQG.AX       # WCM Global Growth Limited
+WA1.AX       # WA1 Resources Ltd
+RGS.AX       # Ramsay Générale de Santé SA
+MYX.AX       # Mayne Pharma Group Limited
+CWP.AX       # Cedar Woods Properties Limited
+SRV.AX       # Servcorp Limited
+DUR.AX       # Duratec Limited
+NMG.AX       # New Murchison Gold Limited
+VGL.NZ       # Vista Group International Limited
+THL.NZ       # Tourism Holdings Limited
+SAN.NZ       # Sanford Limited
+KOA.AX       # The Koala Company Limited
+WBT.AX       # Weebit Nano Limited
+COF.AX       # Centuria Office REIT
+FGX.AX       # Future Generation Australia Limited
+JMS.AX       # Jupiter Mines Limited
+ALI.AX       # Argo Global Listed Infrastructure Limited
+GWA.AX       # GWA Group Limited
+VMM.AX       # Viridis Mining and Minerals Limited
+GTK.NZ       # Gentrack Group Limited
+SPG.NZ       # Stride Property Group
+AEF.AX       # Australian Ethical Investment Limited
+FML.AX       # Focus Minerals Limited
+OBL.AX       # Omni Bridgeway Limited
+APX.AX       # Appen Limited
+AIS.AX       # Aeris Resources Limited
+EOL.AX       # Energy One Limited
+29M.AX       # 29Metals Limited
+OMA.AX       # Omega Oil & Gas Limited

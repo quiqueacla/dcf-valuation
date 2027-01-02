@@ -1,0 +1,2032 @@
+# Asia. Mid caps: de 2.000 a 10.000 M€. 2028 empresas, de mayor a menor capitalización.
+# Japón, China, Hong Kong, Corea, Taiwán, India, Singapur, Malasia, Indonesia, Tailandia y Vietnam. Yahoo no cubre Filipinas, Pakistán ni Sri Lanka.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+7309.T       # Shimano Inc.
+001246.SZ    # Lygend Resources
+002460.SZ    # Ganfeng Lithium Group Co., Ltd.
+5819.KL      # Hong Leong Bank Berhad
+1876.HK      # Budweiser Brewing Company APAC Limited
+001979.SZ    # China Merchants Shekou Industrial Zone Holdings Co., Ltd.
+IRFC.NS      # Indian Railway Finance Corporation Limited
+002422.SZ    # Sichuan Kelun Pharmaceutical Co., Ltd.
+7272.T       # Yamaha Motor Co., Ltd.
+035720.KS    # Kakao Corp.
+000807.SZ    # Yunnan Aluminium Co., Ltd.
+7259.T       # Aisin Corporation
+6361.T       # Ebara Corporation
+3661.TW      # Alchip Technologies, Limited
+LUPIN.NS     # Lupin Limited
+GMRAIRPORT.NS # GMR Airports Limited
+2801.T       # Kikkoman Corporation
+000977.SZ    # Inspur Electronic Information Industry Co., Ltd.
+8421.T       # Shinkin Central Bank
+010140.KS    # Samsung Heavy Industries Co., Ltd.
+UNITDSPR.NS  # United Spirits Limited
+000975.SZ    # Shanjin International Gold Co., Ltd.
+GLENMARK.NS  # Glenmark Pharmaceuticals Limited
+0004.HK      # The Wharf (Holdings) Limited
+0322.HK      # Tingyi (Cayman Islands) Holding Corp.
+000708.SZ    # CITIC Special Steel Group Co., Ltd.
+0291.HK      # China Resources Beer (Holdings) Company Limited
+601168.SS    # Western Mining Co.,Ltd.
+5713.T       # Sumitomo Metal Mining Co., Ltd.
+028050.KS    # Samsung E&A Co., Ltd.
+1803.T       # Shimizu Corporation
+5838.T       # Rakuten Bank, Ltd.
+INDUSTOWER.NS # Indus Towers Limited
+600233.SS    # YTO Express Group Co.,Ltd.
+4768.T       # Otsuka Corporation
+5285.KL      # SD Guthrie Berhad
+196170.KQ    # ALTEOGEN Inc.
+9201.T       # Japan Airlines Co., Ltd.
+307950.KS    # Hyundai Autoever Corporation
+8331.T       # The Chiba Bank, Ltd.
+601127.SS    # Seres Group Co.,Ltd
+TMPV.NS      # Tata Motors Passenger Vehicles Limited
+1787.HK      # Shandong Gold Mining Co., Ltd.
+2368.TW      # Gold Circuit Electronics Ltd.
+4911.T       # Shiseido Company, Limited
+002653.SZ    # Haisco Pharmaceutical Group Co., Ltd.
+9602.T       # Toho Co., Ltd.
+6488.TWO     # GlobalWafers Co., Ltd.
+2587.T       # Suntory Beverage & Food Limited
+BHARATFORG.NS # Bharat Forge Limited
+2207.TW      # Hotai Motor Co.,Ltd.
+BDMS.BK      # Bangkok Dusit Medical Services Public Company Limited
+JSWENERGY.NS # JSW Energy Limited
+688729.SS    # Beijing E-Town Semiconductor Technology Co., Ltd.
+600048.SS    # Poly Developments and Holdings Group Co., Ltd.
+9021.T       # West Japan Railway Company
+301638.SZ    # CSG Digital Power Grid Research Institute Co.,Ltd.
+9926.HK      # Akeso, Inc.
+2382.HK      # Sunny Optical Technology (Group) Company Limited
+8046.TW      # Nan Ya Printed Circuit Board Corporation
+9202.T       # ANA Holdings Inc.
+000625.SZ    # Chongqing Changan Automobile Company Limited
+300628.SZ    # Yealink Network Technology Co., Ltd.
+688396.SS    # China Resources Microelectronics Limited
+VEDL.NS      # Vedanta Limited
+5334.T       # Niterra Co., Ltd.
+000301.SZ    # Jiangsu Eastern Shenghong Co.,Ltd.
+6479.T       # MINEBEA MITSUMI Inc.
+688146.SS    # Peric Special Gases Co., Ltd.
+7202.T       # Isuzu Motors Limited
+301377.SZ    # Guangdong Dtech Technology Co., Ltd.
+247540.KQ    # EcoPro BM Co., Ltd.
+MAHACOAL.NS  # Mahanadi Coalfields Limited
+601808.SS    # China Oilfield Services Limited
+300666.SZ    # Konfoong Materials International Co., Ltd
+000630.SZ    # Tongling Nonferrous Metals Group Co.,Ltd.
+ICICIGI.NS   # ICICI Lombard General Insurance Company Limited
+GODREJCP.NS  # Godrej Consumer Products Limited
+601607.SS    # Shanghai Pharmaceuticals Holding Co., Ltd
+688585.SS    # Swancor Advanced Materials Co., Ltd.
+5831.T       # Shizuoka Financial Group,Inc.
+603799.SS    # Zhejiang Huayou Cobalt Co., Ltd
+7701.T       # Shimadzu Corporation
+600009.SS    # Shanghai International Airport Co., Ltd.
+4958.TW      # Zhen Ding Technology Holding Limited
+0126Z0.KS    # Samsung Epis Holdings Co., Ltd.
+2097.HK      # MIXUE Group
+PHOENIXLTD.NS # The Phoenix Mills Limited
+688818.SS    # CETC Lantian Technology Co., Ltd.
+3003.T       # Hulic Co., Ltd.
+601958.SS    # Jinduicheng Molybdenum Co., Ltd.
+600801.SS    # Huaxin Building Materials Group Co., Ltd.
+2615.TW      # Wan Hai Lines Ltd.
+601788.SS    # Everbright Securities Company Limited
+4523.T       # Eisai Co., Ltd.
+002156.SZ    # Tongfu Microelectronics Co.,Ltd
+0135.HK      # Kunlun Energy Company Limited
+FEDERALBNK.NS # The Federal Bank Limited
+5801.T       # Furukawa Electric Co., Ltd.
+000988.SZ    # HGTECH Company Limited
+6223.TWO     # MPI Corporation
+MOTILALOFS.NS # Motilal Oswal Financial Services Limited
+600027.SS    # Huadian Power International Corporation Limited
+9868.HK      # XPeng Inc.
+600673.SS    # Guangdong HEC Technology Holding Co., Ltd
+002304.SZ    # Jiangsu Yanghe Distillery Co., Ltd.
+ATHERENERG.NS # Ather Energy Limited
+688017.SS    # Leader Harmonious Drive Systems Co., Ltd.
+4716.T       # Oracle Corporation Japan
+U96.SI       # Sembcorp Industries Ltd
+900948.SS    # Inner Mongolia Yitai Coal Co.,Ltd.
+301200.SZ    # Shenzhen Han's CNC Technology Co., Ltd.
+4188.T       # Mitsubishi Chemical Group Corporation
+3816.KL      # MISC Berhad
+BAY.BK       # Bank of Ayudhya Public Company Limited
+HINDPETRO.NS # Hindustan Petroleum Corporation Limited
+000768.SZ    # AVIC Xi'an Aircraft Industry Group Company Ltd.
+000039.SZ    # China International Marine Containers (Group) Co., Ltd.
+LLOYDSME.NS  # Lloyds Metals and Energy Limited
+3698.HK      # Huishang Bank Corporation Limited
+301526.SZ    # Chongqing Polycomp International Corporation
+CPN.BK       # Central Pattana Public Company Limited
+688525.SS    # BIWIN Storage Technology Co., Ltd.
+UNOMINDA.NS  # Uno Minda Limited
+010950.KS    # S-Oil Corporation
+6033.KL      # PETRONAS Gas Berhad
+600845.SS    # Shanghai Baosight Software Co.,Ltd.
+003490.KS    # Korean Airlines Co.,Ltd.
+300017.SZ    # Wangsu Science & Technology Co.,Ltd.
+5019.T       # Idemitsu Kosan Co.,Ltd.
+1888.HK      # Kingboard Laminates Holdings Limited
+000150.KS    # Doosan Corporation
+600196.SS    # Shanghai Fosun Pharmaceutical (Group) Co., Ltd.
+7735.T       # SCREEN Holdings Co., Ltd.
+688009.SS    # China Railway Signal & Communication Corporation Limited
+603256.SS    # Grace Fabric Technology Co.,Ltd.
+2313.HK      # Shenzhou International Group Holdings Limited
+AMBUJACEM.NS # Ambuja Cements Limited
+278470.KS    # APR Co., Ltd.
+688183.SS    # Shengyi Electronics Co., Ltd.
+SHREECEM.NS  # Shree Cement Limited
+9CI.SI       # CapitaLand Investment Limited
+INDOMIM.NS   # INDO-MIM Limited
+601901.SS    # Founder Securities Co., Ltd.
+ASHOKLEY.BO  # Ashok Leyland Limited
+OFSS.NS      # Oracle Financial Services Software Limited
+600118.SS    # China Spacesat Co.,Ltd.
+601598.SS    # Sinotrans Limited
+8303.T       # SBI Shinsei Bank, Limited
+AUBANK.NS    # AU Small Finance Bank Limited
+180640.KS    # Hanjin Kal
+5333.T       # NGK Corporation
+688002.SS    # Raytron Technology Co.,Ltd.
+600549.SS    # Xiamen Tungsten Co.,Ltd.
+300054.SZ    # Hubei Dinglong CO.,Ltd.
+030200.KS    # KT Corporation
+INDUSINDBK.NS # IndusInd Bank Limited
+688172.SS    # Beijing YanDong MicroElectronic Co., Ltd.
+6586.T       # Makita Corporation
+267250.KS    # HD Hyundai Co., Ltd.
+688037.SS    # KINGSEMI Co., Ltd.
+688783.SS    # Xi'an ESWIN Material Technology Co., Ltd.
+688469.SS    # United Nova Technology Co.,Ltd.
+2702.T       # McDonald's Holdings Company (Japan), Ltd.
+000157.SZ    # Zoomlion Heavy Industry Science and Technology Co., Ltd.
+2801.TW      # Chang Hwa Commercial Bank, Ltd.
+6869.T       # Sysmex Corporation
+SCC.BK       # The Siam Cement Public Company Limited
+JSWINFRA.NS  # JSW Infrastructure Limited
+CTG.VN       # Vietnam Joint Stock Commercial Bank for Industry and Trade
+000596.SZ    # Anhui Gujing Distillery Co., Ltd.
+NHPC.NS      # NHPC Limited
+9147.T       # Nippon Express Holdings, Inc.
+IDBI.NS      # IDBI Bank Limited
+688249.SS    # Nexchip Semiconductor Corporation
+002202.SZ    # Goldwind Science&Technology Co., Ltd.
+002466.SZ    # Tianqi Lithium Corporation
+0100.HK      # MiniMax Group Inc.
+3034.TW      # Novatek Microelectronics Corp.
+4151.T       # Kyowa Kirin Co., Ltd.
+047810.KS    # Korea Aerospace Industries, Ltd.
+A17U.SI      # CapitaLand Ascendas REIT
+8439.T       # Tokyo Century Corporation
+600741.SS    # HUAYU Automotive Systems Company Limited
+BID.VN       # Joint Stock Commercial Bank for Investment and Development of Vietnam
+3036.TW      # WT Microelectronics Co., Ltd.
+002850.SZ    # Shenzhen Kedali Industry Co., Ltd.
+002595.SZ    # Himile Mechanical Science and Technology (Shandong) Co., Ltd
+277810.KQ    # Rainbow Robotics Co.,Ltd.
+005830.KS    # DB Insurance Co., Ltd.
+0966.HK      # China Taiping Insurance Holdings Company Limited
+688629.SS    # Sichuan Huafeng Technology Co., LTD.
+688777.SS    # Supcon Technology Co.,Ltd
+086520.KQ    # Ecopro Co., Ltd.
+2269.T       # Meiji Holdings Co., Ltd.
+4755.T       # Rakuten Group, Inc.
+9684.T       # Square Enix Holdings Co., Ltd.
+MAZDOCK.NS   # Mazagon Dock Shipbuilders Limited
+NAUKRI.NS    # Info Edge (India) Limited
+600426.SS    # Shandong Hualu-Hengsheng Chemical Co., Ltd.
+2618.TW      # EVA Airways Corp.
+601618.SS    # Metallurgical Corporation of China Ltd.
+1768.HK      # Busy Ming Group Co., Ltd.
+600372.SS    # AVIC Airborne Systems Co., Ltd.
+2002.TW      # China Steel Corporation
+3044.TW      # Tripod Technology Corporation
+323410.KS    # KakaoBank Corp.
+SRF.NS       # SRF Limited
+C07.SI       # Jardine Matheson Southeast Asia Limited
+RECLTD.NS    # REC Limited
+603129.SS    # Zhejiang Cfmoto Power Co.,Ltd
+ASTERDM.NS   # Aster DM Quality Care Limited
+1066.KL      # RHB Bank Berhad
+300857.SZ    # Sharetronic Data Technology Co., Ltd.
+BANKINDIA.NS # Bank of India
+603228.SS    # Shenzhen Kinwong Electronic Co., Ltd.
+Y92.SI       # Thai Beverage Public Company Limited
+7167.T       # Mebuki Financial Group,Inc.
+600256.SS    # Guanghui Energy Co., Ltd.
+064400.KS    # LG CNS Co., Ltd.
+600885.SS    # Hongfa Technology Co., Ltd.
+DNET.JK      # PT Indoritel Makmur Internasional Tbk.
+5411.T       # JFE Holdings, Inc.
+002080.SZ    # Sinoma Science & Technology Co.,Ltd.
+2099.HK      # China Gold International Resources Corp. Ltd.
+600350.SS    # Shandong Hi-speed Company Limited
+002709.SZ    # Guangzhou Tinci Materials Technology Co., Ltd.
+8354.T       # Fukuoka Financial Group, Inc.
+BHARTIHEXA.NS # Bharti Hexacom Limited
+6862.HK      # Haidilao International Holding Ltd.
+PRESTIGE.NS  # Prestige Estates Projects Limited
+600096.SS    # Yunnan Yuntianhua Co., Ltd.
+000720.KS    # Hyundai Engineering & Construction Co.,Ltd.
+6963.T       # ROHM Co., Ltd.
+KALYANKJIL.NS # Kalyan Jewellers India Limited
+301269.SZ    # Empyrean Technology Co., Ltd.
+VHM.VN       # Vinhomes Joint Stock Company
+601179.SS    # China XD Electric Co., Ltd
+688331.SS    # RemeGen Co., Ltd.
+2688.HK      # ENN Energy Holdings Limited
+DIXON.NS     # Dixon Technologies (India) Limited
+601877.SS    # Zhejiang Chint Electrics Co., Ltd.
+300450.SZ    # Wuxi Lead Intelligent Equipment CO.,LTD.
+301550.SZ    # Zhejiang Sling Automobile Bearing Co., Ltd.
+IDFCFIRSTB.NS # IDFC First Bank Limited
+6742.KL      # YTL Power International Berhad
+600438.SS    # Tongwei Co.,Ltd
+688019.SS    # Anji Microelectronics Technology (Shanghai) Co., Ltd.
+002472.SZ    # Zhejiang Shuanghuan Driveline Co.,Ltd.
+600570.SS    # Hundsun Technologies Inc.
+079550.KS    # LIG Defense&Aerospace Co., Ltd.
+002236.SZ    # Zhejiang Dahua Technology Co., Ltd.
+BIOCON.NS    # Biocon Limited
+TCB.VN       # Vietnam Technological and Commercial Joint Stock Bank
+2618.HK      # JD Logistics, Inc.
+2588.HK      # BOC Aviation Limited
+600219.SS    # Shandong Nanshan Aluminium Co.,Ltd.
+4938.TW      # Pegatron Corporation
+047050.KS    # Posco International Corporation
+601233.SS    # Tongkun Group Co., Ltd.
+300979.SZ    # Huali Industrial Group Company Limited
+005940.KS    # NH Investment & Securities Co., Ltd.
+FORTIS.NS    # Fortis Healthcare Limited
+9660.HK      # Horizon Robotics
+002821.SZ    # Asymchem Laboratories (Tianjin) Co., Ltd.
+300765.SZ    # CSPC Innovation Pharmaceutical Co., Ltd.
+5101.T       # The Yokohama Rubber Company, Limited
+002064.SZ    # Huafon Chemical Co.,Ltd
+300832.SZ    # Shenzhen New Industries Biomedical Engineering Co., Ltd.
+443060.KS    # HD Hyundai Marine Solution CO.,LTD.
+600642.SS    # Shenergy Company Limited
+OIL.NS       # Oil India Limited
+1942.T       # Kandenko Co.,Ltd.
+8136.T       # Sanrio Company, Ltd.
+1364.HK      # Guming Holdings Limited
+3481.TW      # Innolux Corporation
+5876.TW      # The Shanghai Commercial & Savings Bank, Ltd.
+3665.TW      # BizLink Holding Inc.
+002008.SZ    # Han's Laser Technology Industry Group Co., Ltd.
+3105.TWO     # WIN Semiconductors Corp.
+002049.SZ    # Unigroup Guoxin Microelectronics Co., Ltd.
+9042.T       # Hankyu Hanshin Holdings, Inc.
+5211.KL      # Sunway Berhad
+1099.HK      # Sinopharm Group Co. Ltd.
+3998.HK      # Bosideng International Holdings Limited
+6506.T       # YASKAWA Electric Corporation
+000933.SZ    # Henan Shenhuo Coal Industry and Electricity Power Co. Ltd
+002920.SZ    # Huizhou Desay SV Automotive Co., Ltd.
+6448.T       # Brother Industries, Ltd.
+1818.HK      # Zhaojin Mining Industry Company Limited
+SMMA.JK      # PT Sinar Mas Multiartha Tbk
+LTF.NS       # L&T Finance Limited
+2638.HK      # HK Electric Investments and HK Electric Investments Limited
+5183.KL      # PETRONAS Chemicals Group Berhad
+002532.SZ    # Tianshan Aluminum Group Co.,Ltd
+YESBANK.NS   # Yes Bank Limited
+DABUR.NS     # Dabur India Limited
+601117.SS    # China National Chemical Engineering Co., Ltd
+1878.T       # Daito Trust Construction Co.,Ltd.
+NTPCGREEN.NS # NTPC Green Energy Limited
+7911.T       # TOPPAN Holdings Inc.
+MAHABANK.NS  # Bank of Maharashtra
+6947.KL      # Celcomdigi Berhad
+VPB.VN       # Vietnam Prosperity Joint Stock Commercial Bank
+300661.SZ    # SG Micro Corp
+300413.SZ    # Mango Excellent Media Co., Ltd.
+090430.KS    # Amorepacific Corporation
+3939.HK      # Wanguo Gold Group Limited
+6012.KL      # Maxis Berhad
+SRAJ.JK      # PT Sejahteraraya Anugrahjaya Tbk
+7912.T       # Dai Nippon Printing Co., Ltd.
+600968.SS    # CNOOC Energy Technology & Services Limited
+002414.SZ    # Wuhan Guide Infrared Co., Ltd.
+3064.T       # MonotaRO Co., Ltd.
+6841.T       # Yokogawa Electric Corporation
+4528.T       # Ono Pharmaceutical Co., Ltd.
+600292.SS    # SPIC Hydropower Co., Ltd.
+000703.SZ    # Hengyi Petrochemical Co., Ltd.
+HAVELLS.NS   # Havells India Limited
+1944.T       # Kinden Corporation
+259960.KS    # KRAFTON, Inc.
+2768.T       # Sojitz Corporation
+3563.T       # Food & Life Companies Ltd.
+3293.TWO     # International Games System Co.,Ltd.
+6770.TW      # Powerchip Semiconductor Manufacturing Corporation
+SONACOMS.NS  # Sona BLW Precision Forgings Limited
+BAJAJHFL.NS  # Bajaj Housing Finance Limited
+8951.T       # Nippon Building Fund Inc.
+600895.SS    # Shanghai Zhangjiang Hi-Tech Park Development Co., Ltd.
+600901.SS    # Jiangsu Financial Leasing Co., Ltd.
+RBLBANK.NS   # RBL Bank Limited
+000831.SZ    # China Rare Earth Resources And Technology Co., Ltd.
+2313.TW      # Compeq Manufacturing Co., Ltd.
+001309.SZ    # Shenzhen Techwinsemi Technology Co., Ltd.
+3311.HK      # China State Construction International Holdings Limited
+6525.T       # Kokusai Electric Corporation
+3099.T       # Isetan Mitsukoshi Holdings Ltd.
+4863.KL      # Telekom Malaysia Berhad
+TTB.BK       # TMBThanachart Bank Public Company Limited
+002185.SZ    # Tianshui Huatian Technology Co., Ltd.
+7747.T       # Asahi Intecc Co., Ltd.
+AEGISLOG.NS  # Aegis Logistics Limited
+000999.SZ    # China Resources Sanjiu Medical & Pharmaceutical Co., Ltd.
+071050.KS    # Korea Investment Holdings Co., Ltd.
+6305.T       # Hitachi Construction Machinery Co., Ltd.
+4204.T       # Sekisui Chemical Co., Ltd.
+3088.T       # MatsukiyoCocokara & Co.
+ALKEM.NS     # Alkem Laboratories Limited
+ICICILIFE.NS # ICICI Life Insurance Limited
+NAM-INDIA.NS # Nippon Life India Asset Management Limited
+1519.TW      # Fortune Electric Co., Ltd.
+601377.SS    # Industrial Securities Co.,Ltd.
+301217.SZ    # Anhui Tongguan Copper Foil Group Co., Ltd.
+4704.T       # Trend Micro Incorporated
+000066.SZ    # China Greatwall Technology Group Co., Ltd.
+1961.KL      # IOI Corporation Berhad
+5347.TWO     # Vanguard International Semiconductor Corporation
+3391.T       # Tsuruha Holdings Inc.
+BBNI.JK      # PT Bank Negara Indonesia (Persero) Tbk
+601021.SS    # Spring Airlines Co., Ltd.
+002436.SZ    # Shenzhen Fastprint Circuit Tech Co.,Ltd.
+5844.T       # Kyoto Financial Group,Inc.
+2413.T       # M3, Inc.
+002078.SZ    # Shandong Sunpaper Co., Ltd.
+001391.SZ    # Air China Cargo Co., Ltd.
+600295.SS    # Inner Mongolia ERDOS Resources Co.,Ltd.
+601456.SS    # Guolian Minsheng Securities Co., Ltd.
+OBEROIRLTY.NS # Oberoi Realty Limited
+TORNTPOWER.NS # Torrent Power Limited
+2609.TW      # Yang Ming Marine Transport Corporation
+2449.TW      # King Yuan Electronics Co., Ltd.
+002032.SZ    # Zhejiang Supor Co., Ltd.
+601061.SS    # CITIC Metal Co., Ltd
+FLUOROCHEM.NS # Gujarat Fluorochemicals Limited
+MBB.VN       # Military Commercial Joint Stock Bank
+600177.SS    # Youngor Fashion Co., Ltd.
+WELCORP.NS   # Welspun Corp Limited
+688200.SS    # Beijing Huafeng Test & Control Technology Co.,Ltd.
+688617.SS    # APT Medical Inc.
+5326.KL      # 99 Speed Mart Retail Holdings Berhad
+601665.SS    # Qilu Bank Co., Ltd.
+601091.SS    # SHENGU GROUP CO LTD
+688188.SS    # Shanghai BOCHU Electronic Technology Corporation Limited
+2875.T       # Toyo Suisan Kaisha, Ltd.
+2912.TW      # President Chain Store Corporation
+APARINDS.NS  # APAR Industries Limited
+1508.HK      # China Reinsurance (Group) Corporation
+9866.HK      # NIO Inc.
+601238.SS    # Guangzhou Automobile Group Co., Ltd.
+5398.KL      # Gamuda Berhad
+000963.SZ    # Huadong Medicine Co., Ltd
+300418.SZ    # Kunlun Tech Co., Ltd.
+688809.SS    # Maxone Semiconductor (Suzhou) Co., Ltd.
+5201.T       # AGC Inc.
+002966.SZ    # Bank of Suzhou Co., Ltd.
+002812.SZ    # Yunnan Energy New Material (Group) Co., Ltd.
+688521.SS    # VeriSilicon Microelectronics (Shanghai) Co., Ltd.
+VPL.VN       # Vinpearl Joint Stock Company
+688169.SS    # Beijing Roborock Technology Co., Ltd.
+TPIA.JK      # PT Chandra Asri Pacific Tbk
+SAIL.NS      # Steel Authority of India Limited
+601058.SS    # Sailun Group Co., Ltd.
+8729.T       # Sony Financial Group Inc.
+POLICYBZR.NS # PB Fintech Limited
+601216.SS    # Inner Mongolia Junzheng Energy & Chemical Group Co.,Ltd.
+011070.KS    # LG Innotek Co., Ltd.
+603369.SS    # Jiangsu King's Luck Brewery Joint-Stock Co.,Ltd.
+003230.KS    # Samyang Foods Co., Ltd.
+6976.T       # Taiyo Yuden Co., Ltd.
+9962.T       # MISUMI Group Inc.
+600863.SS    # Inner Mongolia MengDian HuaNeng Thermal Power Corporation Limited
+ANTHEM.NS    # Anthem Biosciences Limited
+300058.SZ    # BlueFocus Intelligent Communications Group Co., Ltd.
+601399.SS    # SINOMACH HEAVY EQUIPMENT GROUP CO.,LTD
+3189.TW      # Kinsus Interconnect Technology Corp.
+642A.T       # KYUDEN Holdings Inc.
+9143.T       # SG Holdings Co.,Ltd.
+2076.HK      # Kanzhun Limited
+688385.SS    # Shanghai Fudan Microelectronics Group Company Limited
+9401.T       # TBS Holdings,Inc.
+300620.SZ    # Advanced Fiber Resources (Zhuhai), Ltd.
+ABBOTINDIA.NS # Abbott India Limited
+1590.TW      # Airtac International Group
+688322.SS    # Orbbec Inc.
+SCHAEFFLER.NS # Schaeffler India Limited
+MPRO.JK      # PT Maha Properti Indonesia Tbk
+RADICO.NS    # Radico Khaitan Limited
+JSL.NS       # Jindal Stainless Limited
+601577.SS    # Bank of Changsha Co., Ltd.
+COROMANDEL.NS # Coromandel International Limited
+NAVINFLUOR.NS # Navin Fluorine International Limited
+352820.KS    # HYBE Co., Ltd.
+MRF.NS       # MRF Limited
+603175.SS    # Dynamic Electronics Co., Ltd.
+600221.SS    # Hainan Airlines Holding Co., Ltd.
+688027.SS    # QuantumCTek Co., Ltd.
+1828.HK      # FWD Group Holdings Limited
+3533.TW      # Lotes Co., Ltd.
+064350.KS    # Hyundai Rotem Company
+600918.SS    # Zhongtai Securities Co., Ltd.
+600060.SS    # Hisense Visual Technology Co., Ltd.
+GAS.VN       # Petrovietnam Gas Joint Stock Corporation
+300223.SZ    # Ingenic Semiconductor Co., Ltd.
+002837.SZ    # Shenzhen Envicool Technology Co., Ltd.
+688428.SS    # InnoCare Pharma Limited
+688796.SS    # Biocytogen Pharmaceuticals (Beijing) Co., Ltd.
+300316.SZ    # Zhejiang Jingsheng Mechanical & Electrical Co., Ltd.
+603659.SS    # Shanghai Putailai New Energy Technology Group Co.,Ltd.
+6645.T       # OMRON Corporation
+002428.SZ    # Yunnan Lincang Xinyuan Germanium Industry Co.,LTD
+360ONE.NS    # 360 One Wam Limited
+0270.HK      # Guangdong Investment Limited
+300803.SZ    # Beijing Compass Technology Development Co., Ltd.
+GLAND.NS     # Gland Pharma Limited
+6800.HK      # Rayson HI-TECH(SZ) Co., Ltd.
+NMDC.NS      # NMDC Limited
+161390.KS    # Hankook Tire & Technology Co., Ltd.
+002074.SZ    # Gotion High-tech Co.,Ltd.
+300115.SZ    # Shenzhen Everwin Precision Technology Co., Ltd.
+MCH.VN       # Masan Consumer Corporation
+CPPLUS.NS    # Aditya Infotech Limited
+HPG.VN       # Hoa Phat Group Joint Stock Company
+600352.SS    # Zhejiang Longsheng Group Co.,Ltd
+688432.SS    # GRINM Semiconductor Materials Co., Ltd.
+7752.T       # Ricoh Company, Ltd.
+3092.T       # ZOZO, Inc.
+3626.T       # TISI Inc.
+7201.T       # Nissan Motor Co., Ltd.
+603179.SS    # Jiangsu Xinquan Automotive Trim Co.,Ltd.
+601963.SS    # Bank of Chongqing Co., Ltd.
+603156.SS    # Hebei Yangyuan ZhiHui Beverage Co., Ltd.
+600378.SS    # Haohua Chemical Science & Technology Corp., Ltd.
+8359.T       # Hachijuni Nagano Bank, Ltd.
+GICRE.NS     # General Insurance Corporation of India
+603766.SS    # Loncin Motor Co., Ltd.
+5246.KL      # Westports Holdings Berhad
+ALTIUSINVIT.BO # Altius Telecom Infrastructure Trust
+WAAREEENER.NS # Waaree Energies Limited
+2245.HK      # Lygend Resources & Technology Co., Ltd.
+603298.SS    # Hangcha Group Co., Ltd
+000729.SZ    # Beijing Yanjing Brewery Co.,Ltd.
+0916.HK      # China Longyuan Power Group Corporation Limited
+6724.T       # Seiko Epson Corporation
+301689.SZ    # Ceyear
+8060.T       # Canon Marketing Japan Inc.
+001286.SZ    # Shaanxi Energy Investment Group Co., Ltd.
+1070.HK      # TCL Electronics Holdings Limited
+002948.SZ    # Bank of Qingdao Co., Ltd.
+001257.SZ    # Luoyang Shenglong Mining Group Co., Ltd.
+601231.SS    # Universal Scientific Industrial (Shanghai) Co., Ltd.
+600061.SS    # SDIC Capital Co.,Ltd
+2445.KL      # Kuala Lumpur Kepong Berhad
+601699.SS    # Shanxi Lu'an Environmental Energy Development Co., Ltd.
+601878.SS    # Zheshang Securities Co., Ltd.
+6969.HK      # Smoore International Holdings Limited
+GODREJPROP.NS # Godrej Properties Limited
+603087.SS    # Gan & Lee Pharmaceuticals.
+300037.SZ    # Shenzhen Capchem Technology Co., Ltd.
+603198.SS    # Anhui Yingjia Distillery Co., Ltd.
+1256.HK      # Beijing ESWIN Computing Technology Co., Ltd.
+600428.SS    # COSCO SHIPPING Specialized Carriers Co.,Ltd.
+688018.SS    # Espressif Systems (Shanghai) Co., Ltd.
+600995.SS    # China Southern Power Grid Energy Storage Co., Ltd.
+000559.SZ    # Wanxiang Qianchao Co.,Ltd.
+IOB.NS       # Indian Overseas Bank
+600879.SS    # China Aerospace Times Electronics CO., LTD.
+2799.HK      # China CITIC Financial Asset Management Co., Ltd.
+0241.HK      # Alibaba Health Information Technology Limited
+4324.T       # Dentsu Group Inc.
+600985.SS    # Huaibei Mining Holdings Co.,Ltd.
+9005.T       # Tokyu Corporation
+600871.SS    # Sinopec Oilfield Service Corporation
+4707.KL      # Nestlé (Malaysia) Berhad
+CASA.JK      # PT Capital Financial Indonesia Tbk
+600498.SS    # Fiberhome Telecommunication Technologies Co., Ltd.
+2376.TW      # Giga-Byte Technology Co., Ltd.
+000426.SZ    # Inner Mongolia Xingye Silver & Tin Mining Co., Ltd
+000783.SZ    # Changjiang Securities Company Limited
+3289.T       # Tokyu Fudosan Holdings Corporation
+600588.SS    # Yonyou Network Technology Co.,Ltd.
+9024.T       # Seibu Holdings Inc.
+002558.SZ    # Giant Network Group Co., Ltd.
+000021.SZ    # Shenzhen Kaifa Technology Co., Ltd.
+NATIONALUM.NS # National Aluminium Company Limited
+300748.SZ    # JL Mag Rare-Earth Co., Ltd.
+603699.SS    # Neway Valve (Suzhou) Co., Ltd.
+1101.TW      # TCC Group Holdings Co., Ltd.
+6181.HK      # Laopu Gold Co., Ltd.
+5555.KL      # Sunway Healthcare Holdings Berhad
+002945.SZ    # ChinaLin Securities Co., Ltd
+LINDEINDIA.NS # Linde India Limited
+000983.SZ    # Shanxi Coking Coal Energy Group Co., Ltd.
+300475.SZ    # Shannon Semiconductor Technology Co.,Ltd.
+688728.SS    # GalaxyCore Inc.
+601555.SS    # Soochow Securities Co., Ltd.
+000921.SZ    # Hisense Home Appliances Group Co., Ltd.
+2404.TW      # United Integrated Services Co., Ltd.
+8334.T       # The Gunma Bank, Ltd.
+4186.T       # Tokyo Ohka Kogyo Co., Ltd.
+3197.T       # Skylark Holdings Co., Ltd.
+300347.SZ    # Hangzhou Tigermed Consulting Co., Ltd
+326030.KS    # SK Biopharmaceuticals Co., Ltd.
+CRC.BK       # Central Retail Corporation Public Company Limited
+600460.SS    # Hangzhou Silan Microelectronics Co., Ltd.
+688815.SS    # Xphor Co., Ltd.
+688578.SS    # Shanghai Allist Pharmaceuticals Co., Ltd.
+6656.HK      # Sigenergy Technology Co., Ltd
+600601.SS    # Founder Technology Group Co.,Ltd.
+301358.SZ    # Hunan Yuneng New Energy Battery Material Co.,Ltd.
+6963.HK      # Sunshine Insurance Group Company Limited
+016360.KS    # Samsung Securities Co.,Ltd.
+POONAWALLA.NS # Poonawalla Fincorp Limited
+688519.SS    # Nanya New Material Technology Co.,Ltd
+600079.SS    # Humanwell Healthcare (Group) Co.,Ltd.
+ATGL.NS      # Adani Total Gas Limited
+688387.SS    # CICT Mobile Communication Technology Co., Ltd.
+0392.HK      # Beijing Enterprises Holdings Limited
+4021.T       # Nissan Chemical Corporation
+002851.SZ    # Shenzhen Megmeet Electrical Co., LTD
+002409.SZ    # Jiangsu Yoke Technology Co., Ltd.
+KRT.BO       # Knowledge Realty Trust
+300136.SZ    # Shenzhen Sunway Communication Co., Ltd.
+9023.T       # Tokyo Metro Co., Ltd.
+2272.HK      # Keytop Parking Inc.
+688223.SS    # Jinko Solar Co., Ltd.
+2212.T       # Yamazaki Baking Co., Ltd.
+SBICARD.NS   # SBI Cards and Payment Services Limited
+SWIGGY.NS    # Swiggy Limited
+BERGEPAINT.NS # Berger Paints India Limited
+603049.SS    # Zhongce Rubber Group Co., Ltd.
+9863.HK      # Zhejiang Leapmotor Technology Co., Ltd.
+000423.SZ    # Dong-E-E-Jiao Co., Ltd.
+PETRONET.NS  # Petronet LNG Limited
+688303.SS    # Xinjiang Daqo New Energy Co.,Ltd.
+600685.SS    # CSSC Offshore & Marine Engineering (Group) Company Limited
+1258.HK      # China Nonferrous Mining Corporation Limited
+600580.SS    # Wolong Electric Group Co.,Ltd.
+002831.SZ    # ShenZhen YUTO Packaging Technology Co., Ltd.
+1015.KL      # AMMB Holdings Berhad
+0023.HK      # The Bank of East Asia, Limited
+600703.SS    # Sanan Optoelectronics Co.,Ltd
+5332.T       # TOTO LTD.
+000500.KS    # GAON CABLE Co., Ltd.
+GLAXO.NS     # GlaxoSmithKline Pharmaceuticals Limited
+8069.TWO     # E Ink Holdings Inc.
+FACT.NS      # The Fertilisers and Chemicals Travancore Limited
+HDB.VN       # Ho Chi Minh City Development Joint Stock Commercial Bank
+688313.SS    # Henan Shijia Photons Technology Co., Ltd.
+688047.SS    # Loongson Technology Corporation Limited
+600497.SS    # Yunnan Chihong Zinc & Germanium Co., Ltd.
+1735.HK      # Central AI Technology Group Limited
+001389.SZ    # Delton Technology (Guangzhou) Inc.
+300285.SZ    # Shandong Sinocera Functional Material Co., Ltd.
+688775.SS    # Arashi Vision Inc.
+603459.SS    # Jiangxi Redboard Technology Co., Ltd.
+2018.HK      # AAC Technologies Holdings Inc.
+4506.T       # Sumitomo Pharma Co., Ltd.
+688234.SS    # SICC Co., Ltd.
+3436.T       # Sumco Corporation
+0285.HK      # BYD Electronic (International) Company Limited
+300757.SZ    # RoboTechnik Intelligent Technology Co., Ltd.
+MFSL.NS      # Max Financial Services Limited
+601975.SS    # Nanjing Tanker Corporation
+0148.HK      # Kingboard Holdings Limited
+0576.HK      # Zhejiang Expressway Co., Ltd.
+002517.SZ    # Kingnet Network Co., Ltd.
+600418.SS    # Anhui Jianghuai Automobile Group Corp.,Ltd.
+8952.T       # Japan Real Estate Investment Corporation
+603939.SS    # Yifeng Pharmacy Chain Co., Ltd.
+TATACOMM.NS  # Tata Communications Limited
+6856.T       # HORIBA, Ltd.
+301236.SZ    # iSoftStone Information Technology (Group) Co., Ltd.
+5830.T       # Iyogin Holdings, Inc.
+1193.HK      # China Resources Gas Group Limited
+688099.SS    # Amlogic (Shanghai) Co.,Ltd.
+603338.SS    # Zhejiang Dingli Machinery Co.,Ltd
+601156.SS    # Eastern Air Logistics Co., Ltd.
+5406.T       # Kobe Steel, Ltd.
+000960.SZ    # Yunnan Tin Company Limited
+5929.T       # Sanwa Holdings Corporation
+600663.SS    # Shanghai Lujiazui Finance & Trade Zone Development Co.,Ltd.
+8953.T       # Japan Metropolitan Fund Investment Corporation
+543A.T       # ARCHION Corporation
+601880.SS    # Liaoning Port Co., Ltd.
+078930.KS    # GS Holdings Corp.
+2897.T       # Nissin Foods Holdings Co.,Ltd.
+002625.SZ    # Kuang-Chi Technologies Co., Ltd.
+4733.T       # OBIC Business Consultants Co., Ltd.
+G13.SI       # Genting Singapore Limited
+0020.HK      # SenseTime Group Inc.
+002601.SZ    # LB Group Co., Ltd.
+600583.SS    # Offshore Oil Engineering Co.,Ltd
+3288.T       # Open House Group Co., Ltd.
+300346.SZ    # Jiangsu Nata Opto-electronic Material Co., Ltd.
+PTTGC.BK     # PTT Global Chemical Public Company Limited
+LTTS.NS      # L&T Technology Services Limited
+603979.SS    # JCHX Mining Management Co.,Ltd.
+6845.T       # Azbil Corporation
+301656.SZ    # Suzhou Inovance Automotive Co., Ltd.
+5871.TW      # Chailease Holding Company Limited
+2327.T       # NS Solutions Corporation
+6274.TWO     # Taiwan Union Technology Corporation
+600312.SS    # Henan Pinggao Electric Co.,Ltd.
+3774.HK      # Fameglow Holdings Limited
+600483.SS    # Fujian Funeng Co., Ltd.
+0008.HK      # PCCW Limited
+600085.SS    # Beijing Tongrentang Co., Ltd
+021240.KS    # COWAY Co., Ltd.
+8377.T       # Hokuhoku Financial Group, Inc.
+DSSA.JK      # PT Dian Swastatika Sentosa Tbk
+003031.SZ    # Hebei Sinopack Electronic Technology Co.,Ltd.
+002555.SZ    # 37 Interactive Entertainment Network Technology Group Co., Ltd.
+6806.T       # Hirose Electric Co.,Ltd.
+9626.HK      # Bilibili Inc.
+4005.T       # Sumitomo Chemical Company, Limited
+300487.SZ    # Sunresin New Materials Co.,Ltd
+688630.SS    # Circuit Fabology Microelectronics Equipment Co., Ltd.
+000880.KS    # Hanwha Corporation
+000987.SZ    # Guangzhou Yuexiu Capital Holdings Group Co., Ltd.
+600909.SS    # Huaan Securities Co., Ltd.
+4732.T       # USS Co., Ltd.
+002444.SZ    # Hangzhou Greatstar Industrial Co., Ltd
+3231.T       # Nomura Real Estate Holdings, Inc.
+603650.SS    # Red Avenue New Materials Group Co., Ltd.
+0220.HK      # Uni-President China Holdings Ltd
+IPCALAB.NS   # Ipca Laboratories Limited
+036930.KQ    # JUSUNG ENGINEERING Co.,Ltd.
+CPAXT.BK     # CP Axtra Public Company Limited
+603083.SS    # CIG Shanghai Co., Ltd.
+601136.SS    # Capital Securities Corporation Limited
+603486.SS    # Ecovacs Robotics Co., Ltd.
+2501.T       # Sapporo Breweries Limited
+688561.SS    # Qi An Xin Technology Group Inc.
+300122.SZ    # Chongqing Zhifei Biological Products Co., Ltd.
+002203.SZ    # Zhejiang Hailiang Co., Ltd.
+4042.T       # Tosoh Corporation
+2670.T       # ABC-Mart,Inc.
+9513.T       # Electric Power Development Co., Ltd.
+301536.SZ    # SigmaStar Technology Ltd.
+688375.SS    # Guobo Electronics Co., Ltd.
+300373.SZ    # Yangzhou Yangjie Electronic Technology Co., Ltd.
+002252.SZ    # Shanghai RAAS Blood Products Co., Ltd.
+2834.TW      # Taiwan Business Bank, Ltd.
+0659.HK      # CTF Services Limited
+600206.SS    # Grinm Advanced Materials Co., Ltd.
+2409.TW      # AUO Corporation
+9501.T       # Tokyo Electric Power Company Holdings, Incorporated
+2267.T       # Yakult Honsha Co.,Ltd.
+SAILIFE.NS   # Sai Life Sciences Limited
+601108.SS    # Caitong Securities Co.,Ltd.
+600298.SS    # Angel Yeast Co., Ltd
+600578.SS    # Beijing Jingneng Power Co., Ltd.
+000883.SZ    # Hubei Energy Group Co., Ltd.
+601212.SS    # Baiyin Nonferrous Group Co., Ltd.
+5076.T       # INFRONEER Holdings Inc.
+000878.SZ    # Yunnan Copper Co.,Ltd
+300395.SZ    # Hubei Feilihua Quartz Glass Co., Ltd.
+688433.SS    # Farsoon Technologies Co., Ltd.
+600398.SS    # Hla Group Corp., Ltd.
+600012.SS    # Anhui Expressway Company Limited
+SUNDARMFIN.NS # Sundaram Finance Limited
+000876.SZ    # New Hope Liuhe Co.,Ltd.
+3774.T       # Internet Initiative Japan Inc.
+006260.KS    # LS Corp.
+601000.SS    # TangShan Port Group Co.,Ltd
+688192.SS    # Dizal (Jiangsu) Pharmaceutical Co., Ltd.
+600332.SS    # Guangzhou Baiyunshan Pharmaceutical Holdings Company Limited
+ENDURANCE.NS # Endurance Technologies Limited
+601866.SS    # COSCO SHIPPING Development Co., Ltd.
+032640.KS    # LG Uplus Corp.
+688122.SS    # Western Superconducting Technologies Co., Ltd.
+4677.KL      # YTL Corporation Berhad
+D01.SI       # DFI Retail Group Holdings Limited
+3702.TW      # WPG Holdings Limited
+300751.SZ    # Suzhou Maxwell Technologies Co., Ltd.
+1082.KL      # Hong Leong Financial Group Berhad
+STB.VN       # Saigon Treasure Commercial Joint Stock Bank
+300919.SZ    # CNGR Advanced Material Co., Ltd.
+300251.SZ    # Beijing Enlight Media Co., Ltd
+688213.SS    # Smartsens Technology (Shanghai) Co., Ltd.
+6139.TW      # L&K Engineering Co., Ltd.
+5681.KL      # PETRONAS Dagangan Berhad
+688409.SS    # Shenyang Fortune Precision Equipment Co., Ltd.
+PIRAMALFIN.NS # Piramal Finance Limited
+2371.T       # Kakaku.com, Inc.
+600392.SS    # Shenghe Resources Holding Co., Ltd
+603119.SS    # Zhejiang Rongtai Electric Material Co.,Ltd.
+600143.SS    # Kingfa Sci. & Tech. Co., Ltd.
+VJC.VN       # VietJet Aviation Joint Stock Company
+6113.T       # Amada Co., Ltd.
+600536.SS    # China National Software & Service Company Limited
+600348.SS    # Shan Xi Hua Yang Group New Energy Co.,Ltd.
+MPHASIS.NS   # Mphasis Limited
+002636.SZ    # Goldenmax International Group Ltd.
+9064.T       # Yamato Holdings Co., Ltd.
+009830.KS    # Hanwha Solutions Corporation
+603379.SS    # Zhejiang Sanmei Chemical Industry Co.,Ltd.
+5706.T       # Mitsui Kinzoku Company, Limited
+9009.T       # Keisei Electric Railway Co., Ltd.
+COLPAL.NS    # Colgate-Palmolive (India) Limited
+6213.TW      # ITEQ Corporation
+002841.SZ    # Guangzhou Shiyuan Electronic Technology Company Limited
+000250.KQ    # Sam Chun Dang Pharm. Co., Ltd
+U14.SI       # UOL Group Limited
+300567.SZ    # Wuhan Jingce Electronics Group Co., Ltd.
+0656.HK      # Fosun International Limited
+2681.HK      # HOSIN Electronics Co., LTD.
+688781.SS    # Hefei SeeYa Technology Co., Ltd.
+2282.HK      # MGM China Holdings Limited
+000636.SZ    # Guangdong Fenghua Advanced Technology (Holding) Co., Ltd.
+6465.T       # Hoshizaki Corporation
+SUZLON.NS    # Suzlon Energy Limited
+APLAPOLLO.NS # APL Apollo Tubes Limited
+KPRMILL.NS   # K.P.R. Mill Limited
+MEDANTA.NS   # Global Health Limited
+688220.SS    # ASR Microelectronics Co., Ltd.
+6473.T       # JTEKT Corporation
+7618.HK      # JINGDONG Industrials, Inc.
+N2IU.SI      # Mapletree Pan Asia Commercial Trust
+3861.T       # Oji Holdings Corporation
+601001.SS    # Jinneng Holding Shanxi Coal Industry Co.,ltd.
+ITCHOTELS.NS # ITC Hotels Limited
+BALKRISIND.NS # Balkrishna Industries Limited
+301696.SZ    # Nanchang Sanrui Intelligence Technology Co., Ltd.
+6526.TW      # Airoha Technology Corp.
+1802.TW      # Taiwan Glass Ind. Corp.
+300972.SZ    # Fujian Wanchen Food Group Co., Ltd.
+000429.SZ    # Guangdong Provincial Expressway Development Co., Ltd.
+2089.KL      # United Plantations Berhad
+EMCURE.NS    # Emcure Pharmaceuticals Limited
+2331.T       # Alsok Co.,Ltd.
+PWL.NS       # Physicswallah Limited
+603345.SS    # Anjoy Foods Group Co., Ltd.
+000027.SZ    # Shenzhen Energy Group Co., Ltd.
+603260.SS    # Hoshine Silicon Industry Co., Ltd.
+002261.SZ    # Talkweb Information System Co.,Ltd.
+8804.T       # Tokyo Tatemono Co., Ltd.
+9880.HK      # Ubtech Robotics Corp Ltd
+601717.SS    # ZCZL Industrial Technology Group Company Limited
+600688.SS    # Sinopec Shanghai Petrochemical Company Limited
+600329.SS    # Tianjin Pharmaceutical Da Ren Tang Group Corporation Limited
+9404.T       # Nippon Television Holdings, Inc.
+600021.SS    # Shanghai Electric Power Co., Ltd.
+301529.SZ    # WuHu Foresight Technology Co.,Ltd.
+039490.KS    # Kiwoom Securities Co., Ltd.
+AIIL.NS      # Authum Investment & Infrastructure Limited
+UNTR.JK      # PT United Tractors Tbk
+002223.SZ    # Jiangsu Yuyue Medical Equipment & Supply Co., Ltd.
+600320.SS    # Shanghai Zhenhua Heavy Industries Co., Ltd.
+600562.SS    # Glarun Technology Co.,Ltd
+600105.SS    # Jiangsu Etern Company Limited
+ICBP.JK      # PT Indofood CBP Sukses Makmur Tbk
+ZETWERK.NS   # Zetwerk Manufacturing Businesses Limited
+6880.HK      # Momenta Global Limited
+601236.SS    # Hongta Securities Co., Ltd.
+2356.TW      # Inventec Corporation
+601162.SS    # Tianfeng Securities Co., Ltd.
+8253.T       # Credit Saison Co., Ltd.
+ANANDRATHI.NS # Anand Rathi Wealth Limited
+000100.KS    # Yuhan Corporation
+VNM.VN       # Vietnam Dairy Products Joint Stock Company
+600109.SS    # Sinolink Securities Co., Ltd.
+600699.SS    # Ningbo Joyson Electronic Corp.
+CPF.BK       # Charoen Pokphand Foods Public Company Limited
+8227.T       # SHIMAMURA Co., Ltd.
+0868.HK      # Xinyi Glass Holdings Limited
+0257.HK      # China Everbright Environment Group Limited
+AJANTPHARM.NS # Ajanta Pharma Limited
+000088.SZ    # Shenzhen Yan Tian Port Holdings Co.,Ltd.
+000728.SZ    # Guoyuan Securities Company Limited
+300548.SZ    # EverProX Technologies Co., Ltd.
+002294.SZ    # Shenzhen Salubris Pharmaceuticals Co., Ltd.
+300001.SZ    # Qingdao TGOOD Electric Co., Ltd.
+1504.TW      # TECO Electric & Machinery Co., Ltd.
+2380.HK      # China Power International Development Limited
+002195.SZ    # Shanghai Stonehill Technology Co., Ltd.
+603127.SS    # Joinn Laboratories(China)Co.,Ltd.
+002608.SZ    # Jiangsu Guoxin Corp. Ltd.
+OR.BK        # PTT Oil and Retail Business Public Company Limited
+603806.SS    # Hangzhou First Applied Material Co., Ltd.
+3635.T       # Koei Tecmo Holdings Co., Ltd.
+C09.SI       # City Developments Limited
+HMSP.JK      # PT Hanjaya Mandala Sampoerna Tbk
+128940.KS    # Hanmi Pharm. Co., Ltd.
+600301.SS    # Guangxi Huaxi Nonferrous Metal Co.,Ltd
+0097.KL      # ViTrox Corporation Berhad
+BH.BK        # Bumrungrad Hospital Public Company Limited
+600566.SS    # Hubei Jumpcan Pharmaceutical Co., Ltd.
+300207.SZ    # Sunwoda Electronic Co.,Ltd
+688608.SS    # Bestechnic (Shanghai) Co., Ltd.
+603236.SS    # Quectel Wireless Solutions Co., Ltd.
+600323.SS    # Grandblue Environment Co., Ltd.
+600282.SS    # Nanjing Iron & Steel Co., Ltd.
+3283.T       # Nippon Prologis REIT, Inc.
+603565.SS    # Shanghai Zhonggu Logistics Co., Ltd.
+AJBU.SI      # Keppel DC REIT
+8572.T       # Acom Co., Ltd.
+EMBASSY.BO   # Embassy Office Parks REIT
+300677.SZ    # Intco Medical Technology Co., Ltd.
+301511.SZ    # Jiujiang Defu Technology Co., Limited
+300953.SZ    # Ningbo Zhenyu Technology Co., Ltd.
+5444.T       # Yamato Kogyo Co., Ltd.
+002129.SZ    # TCL Zhonghuan Renewable Energy Technology Co.,Ltd.
+8341.T       # The 77 Bank, Ltd.
+002432.SZ    # Andon Health Co., Ltd.
+688692.SS    # Wuhan Dameng Database Company Limited
+1808.T       # HASEKO Corporation
+6239.TW      # Powertech Technology Inc.
+UPL.NS       # UPL Limited
+PTCIL.NS     # PTC Industries Limited
+NH.NS        # Narayana Hrudayalaya Limited
+601696.SS    # BOC International (China) Co., Ltd.
+002939.SZ    # China Great Wall Securities Co.,Ltd.
+0522.HK      # ASMPT Limited
+603233.SS    # DaShenLin Pharmaceutical Group Co., Ltd.
+1402.TW      # Far Eastern New Century Corporation
+4816.T       # Toei Animation Co.,Ltd.
+688536.SS    # 3Peak Incorporated
+603009.SS    # Shanghai Beite Technology group Co., Ltd.
+2049.TW      # Hiwin Technologies Corporation
+3132.T       # Macnica Holdings, Inc.
+600956.SS    # China Suntien Green Energy Corporation Limited
+2633.TW      # Taiwan High Speed Rail Corporation
+002273.SZ    # Zhejiang Crystal-Optech Co., Ltd
+HDBFS.NS     # HDB Financial Services Limited
+600977.SS    # China Film Industry Group Co., Ltd.
+2331.HK      # Li Ning Company Limited
+ACB.VN       # Asia Commercial Joint Stock Bank
+7261.T       # Mazda Motor Corporation
+3281.T       # GLP J-REIT
+4203.T       # Sumitomo Bakelite Company Limited
+1359.HK      # China Cinda Asset Management Co., Ltd.
+3081.TWO     # LandMark Optoelectronics Corporation
+6082.HK      # Shanghai Biren Technology Co., Ltd.
+6285.TW      # WNC Corporation
+3086.T       # J. Front Retailing Co., Ltd.
+002268.SZ    # CETC Cyberspace Security Technology Co., Ltd.
+603225.SS    # Xinfengming Group Co., Ltd.
+1721.T       # COMSYS Holdings Corporation
+BDL.NS       # Bharat Dynamics Limited
+7276.T       # Koito Manufacturing Co., Ltd.
+2579.T       # Coca-Cola Bottlers Japan Holdings Inc.
+VMM.NS       # Vishal Mega Mart Limited
+9041.T       # Kintetsu Group Holdings Co.,Ltd.
+600726.SS    # Huadian Energy Company Limited
+002138.SZ    # Shenzhen Sunlord Electronics Co.,Ltd.
+6302.T       # Sumitomo Heavy Industries, Ltd.
+002439.SZ    # Venustech Group Inc.
+002155.SZ    # Hunan Gold Corporation Limited
+1530.HK      # 3SBio Inc.
+000002.SZ    # China Vanke Co., Ltd.
+300012.SZ    # Centre Testing International Group Co. Ltd.
+600704.SS    # Wuchan Zhongda Group Co.,Ltd.
+DHOOTTRANS.NS # Dhoot Transmission Limited
+S58.SI       # SATS Ltd.
+300339.SZ    # Jiangsu Hoperun Software Co., Ltd.
+601990.SS    # Nanjing Securities Co., Ltd.
+002340.SZ    # GEM Co., Ltd.
+JKCEMENT.NS  # J.K. Cement Limited
+STARHEALTH.NS # Star Health and Allied Insurance Company Limited
+1605.TW      # Walsin Lihwa Corporation
+7459.T       # MediPal Holdings Corporation
+601777.SS    # Chongqing Afari Technology Co., Ltd.
+603568.SS    # Zhejiang Weiming Environment Protection Co., Ltd.
+0101.HK      # Hang Lung Properties Limited
+TIINDIA.NS   # Tube Investments of India Limited
+688548.SS    # Guangzhou Guanggang Gases & Energy Co.,Ltd.
+000661.SZ    # Changchun High-Tech Industry (Group) Co., Ltd.
+601611.SS    # China Nuclear Engineering Corporation Limited
+5901.T       # Toyo Seikan Group Holdings, Ltd.
+007660.KS    # ISU Petasys Co., Ltd.
+1911.T       # Sumitomo Forestry Co., Ltd.
+2002.T       # Nisshin Seifun Group Inc.
+1969.T       # Takasago Thermal Engineering Co., Ltd.
+4088.T       # Air Water Inc.
+5E2.SI       # Seatrium Limited
+000786.SZ    # Beijing New Building Materials Public Limited Company
+9506.T       # Tohoku Electric Power Company, Incorporated
+301717.SZ    # Chengdu Ultra Pure Applied Materials Co., Ltd.
+THAI.BK      # Thai Airways International Public Company Limited
+6460.T       # Sega Sammy Holdings Inc.
+003021.SZ    # Shenzhen Zhaowei Machinery & Electronics Co., Ltd.
+2451.TW      # Transcend Information, Inc.
+6324.T       # Harmonic Drive Systems Inc.
+000951.SZ    # Sinotruk Jinan Truck Co.,Ltd
+002131.SZ    # Leo Group Co., Ltd.
+6965.T       # Hamamatsu Photonics K.K.
+300390.SZ    # Canmax Technologies Co., Ltd.
+600839.SS    # Sichuan Changhong Electric Co.,Ltd.
+603596.SS    # Bethel Automotive Safety Systems Co., Ltd
+M&MFIN.NS    # Mahindra & Mahindra Financial Services Limited
+0631.HK      # Sany Heavy Equipment International Holdings Company Limited
+M44U.SI      # Mapletree Logistics Trust
+600925.SS    # Jiangsu Xukuang Energy Co., Ltd.
+301606.SZ    # Ugreen Group Limited
+600598.SS    # Heilongjiang Agriculture Company Limited
+600998.SS    # Jointown Pharmaceutical Group Co., Ltd
+4183.T       # Mitsui Chemicals, Inc.
+603606.SS    # Ningbo Orient Wires & Cables Co.,Ltd.
+688110.SS    # Dosilicon Co., Ltd.
+600777.SS    # Shandong Xinchao Energy Corporation Limited
+FORCEMOT.NS  # Force Motors Limited
+689009.SS    # Ninebot Limited
+603816.SS    # Jason Furniture (Hangzhou) Co.,Ltd.
+002429.SZ    # Shenzhen MTC Co., Ltd.
+688180.SS    # Shanghai Junshi Biosciences Co., Ltd.
+000513.SZ    # Livzon Pharmaceutical Group Inc.
+002126.SZ    # Zhejiang Yinlun Machinery Co.,Ltd.
+GPSC.BK      # Global Power Synergy Public Company Limited
+000400.SZ    # XJ Electric Co., Ltd.
+BAGMANE.BO   # Bagmane Prime Office REIT
+002673.SZ    # Western Securities Co.,Ltd.
+300782.SZ    # Maxscend Microelectronics Company Limited
+PPLPHARMA.NS # Piramal Pharma Limited
+2871.T       # Nichirei Corporation
+600641.SS    # Shanghai Vital Deeptech Co., Ltd.
+0486.HK      # United Company RUSAL, International Public Joint-Stock Company
+600862.SS    # Avic Aviation High-Technology Co., Ltd.
+7282.T       # Toyoda Gosei Co., Ltd.
+0425.HK      # Minth Group Limited
+002747.SZ    # Estun Automation Co., Ltd
+601918.SS    # China Coal Xinji Energy Co.,Ltd
+SUPREMEIND.NS # The Supreme Industries Limited
+2809.T       # Kewpie Corporation
+688835.SS    # Jiangsu Gao Kai Precision Fluid Technology Co., Ltd.
+603728.SS    # Shanghai Moons' Electric Co., Ltd.
+3320.HK      # China Resources Pharmaceutical Group Limited
+0268.HK      # Kingdee International Software Group Company Limited
+601928.SS    # Jiangsu Phoenix Publishing & Media Corporation Limited
+1199.HK      # COSCO SHIPPING Ports Limited
+8050.T       # Seiko Group Corporation
+002603.SZ    # Shijiazhuang Yiling Pharmaceutical Co., Ltd.
+600141.SS    # Hubei Xingfa Chemicals Group Co., Ltd.
+RVNL.NS      # Rail Vikas Nigam Limited
+MINT.BK      # Minor International Public Company Limited
+HINDCOPPER.NS # Hindustan Copper Limited
+ANGELONE.NS  # Angel One Limited
+000158.SZ    # Shijiazhuang ChangShan BeiMing Technology Co.,Ltd
+9903.HK      # Shanghai Iluvatar CoreX Semiconductor Co., Ltd.
+WOCKPHARMA.NS # Wockhardt Limited
+4912.T       # Lion Corporation
+002157.SZ    # Jiangxi ZhengBang Technology Co., Ltd.
+CRAFTSMAN.NS # Craftsman Automation Limited
+6888.KL      # Axiata Group Berhad
+4751.T       # CyberAgent, Inc.
+000800.SZ    # FAW Jiefang Group Co.,Ltd
+6370.T       # Kurita Water Industries Ltd.
+4536.T       # Santen Pharmaceutical Co., Ltd.
+300458.SZ    # Allwinner Technology Co.,Ltd.
+002244.SZ    # Hangzhou Binjiang Real Estate Group Co.,Ltd
+3462.T       # Nomura Real Estate Master Fund, Inc.
+600299.SS    # Bluestar Adisseo Company
+0384.HK      # China Gas Holdings Limited
+688114.SS    # MGI Tech Co., Ltd.
+3396.HK      # Legend Holdings Corporation
+301611.SZ    # Suzhou Kematek, Inc.
+688295.SS    # Zhongfu Shenying Carbon Fiber Co.,Ltd.
+IVL.BK       # Indorama Ventures Public Company Limited
+2181.T       # Persol Holdings Co.,Ltd.
+RUBICON.NS   # Rubicon Research Limited
+VOLTAS.NS    # Voltas Limited
+4182.T       # Mitsubishi Gas Chemical Company, Inc.
+600517.SS    # State Grid Yingda Co.,Ltd.
+600637.SS    # Oriental Pearl Group Co.,Ltd.
+GVR.VN       # Vietnam Rubber Group - Joint Stock Company
+600737.SS    # Cofco Sugar Holding CO.,LTD.
+KEI.NS       # KEI Industries Limited
+9007.T       # Odakyu Electric Railway Co., Ltd.
+002738.SZ    # Sinomine Resource Group Co., Ltd.
+ACUTAAS.NS   # Acutaas Chemicals Limited
+1585.HK      # Yadea Group Holdings Ltd.
+002056.SZ    # Hengdian Group DMEGC Magnetics Co., Ltd.
+600563.SS    # Xiamen Faratronic Co., Ltd.
+5991.T       # NHK Spring Co., Ltd.
+6481.T       # THK Co., Ltd.
+688097.SS    # Bozhon Precision Industry Technology Co.,Ltd.
+002430.SZ    # Hangzhou Oxygen Plant Group Co., Ltd.
+4403.T       # NOF Corporation
+600499.SS    # Keda Industrial Group Co., Ltd.
+URBANCO.NS   # Urban Company Limited
+601208.SS    # Sichuan Em Technology Co., Ltd.
+AEGISVOPAK.NS # Aegis Vopak Terminals Limited
+000893.SZ    # Asia-potash International Investment (Guangzhou)Co.,Ltd.
+4385.T       # Mercari, Inc.
+688475.SS    # Hangzhou EZVIZ Network Co., Ltd.
+6919.TW      # Caliway Biopharmaceuticals Co., Ltd.
+6415.TW      # Silergy Corp.
+3769.T       # GMO Payment Gateway, Inc.
+688336.SS    # Sunshine Guojian Pharmaceutical (Shanghai) Co., Ltd
+600331.SS    # Sichuan Hongda Co.,Ltd
+5235SS.KL    # KLCC Property Holdings Berhad
+1882.HK      # Haitian International Holdings Limited
+688065.SS    # Cathay Biotech Inc.
+EXIDEIND.NS  # Exide Industries Limited
+603920.SS    # Olympic Circuit Technology Co., Ltd
+300496.SZ    # Thunder Software Technology Co.,Ltd.
+GODREJIND.NS # Godrej Industries Limited
+600521.SS    # Zhejiang Huahai Pharmaceutical Co., Ltd.
+9142.T       # Kyushu Railway Company
+MWG.VN       # Mobile World Investment Corporation
+2347.TW      # Synnex Technology International Corporation
+600369.SS    # Southwest Securities Co., Ltd.
+601228.SS    # Guangzhou Port Company Limited
+9412.T       # SKY Perfect JSAT Corporation
+4197.KL      # Sime Darby Berhad
+601933.SS    # Yonghui Superstores Co., Ltd.
+8233.T       # Takashimaya Company, Limited
+5832.T       # Chugin Financial Group,Inc.
+002222.SZ    # CASTECH Inc.
+603444.SS    # G-bits Network Technology (Xiamen) Co., Ltd.
+1797.HK      # East Buy Holding Limited
+000683.SZ    # Inner Mongolia Berun Chemical Company Limited
+IRCTC.NS     # Indian Railway Catering & Tourism Corporation Limited
+7337.T       # Hirogin Holdings, Inc.
+3038.T       # Kobe Bussan Co., Ltd.
+688766.SS    # Puya Semiconductor (Shanghai) Co., Ltd.
+688797.SS    # Chongqing Genori Technology Co., Ltd.
+600515.SS    # Hainan Airport Infrastructure Co., Ltd
+AADI.JK      # PT Adaro Andalan Indonesia Tbk
+600098.SS    # Guangzhou Development Group Incorporated
+047040.KS    # Daewoo Engineering & Construction Co., Ltd.
+5249.KL      # IOI Properties Group Berhad
+000539.SZ    # Guangdong Electric Power Development Co., Ltd.
+300672.SZ    # Hunan Goke Microelectronics Co.,Ltd.
+1788.HK      # Guotai Junan International Holdings Limited
+7189.T       # Nishi-Nippon Financial Holdings, Inc.
+2337.TW      # Macronix International Co., Ltd.
+EMI.SI       # Emperador Inc.
+SANSERA.NS   # Sansera Engineering Limited
+688279.SS    # Fortior Technology (Shenzhen) Co., Ltd.
+001203.SZ    # Dazhong Mining Co., Ltd.
+7951.T       # Yamaha Corporation
+MINDSPACE.BO # Mindspace Business Parks REIT
+688778.SS    # XTC New Energy Materials(Xiamen) Co.,Ltd.
+ENCUBE.NS    # Encube Ethicals Limited
+603160.SS    # Shenzhen Goodix Technology Co., Ltd.
+7750.TW      # Syntec Technology Co., Ltd.
+LPB.VN       # Fortune Vietnam Joint Stock Commercial Bank
+300236.SZ    # Shanghai Sinyang Semiconductor Materials Co., Ltd.
+603658.SS    # Autobio Diagnostics Co., Ltd.
+029780.KS    # Samsung Card Co., Ltd.
+0552.HK      # China Communications Services Corporation Limited
+301626.SZ    # Suzhou Tianmai Thermal Technology Co., Ltd.
+2386.HK      # SINOPEC Engineering (Group) Co., Ltd.
+600153.SS    # Xiamen C&D Inc.
+300896.SZ    # Imeik Technology Development Co.,Ltd.
+8996.TW      # Kaori Heat Treatment Co., Ltd.
+688828.SS    # CIQTEK Co., Ltd.
+002484.SZ    # Nantong Jianghai Capacitor Co. Ltd.
+603014.SS    # Shandong Weigao Blood Purification Products Co., Ltd.
+688141.SS    # JoulWatt Technology Co., Ltd.
+ME8U.SI      # Mapletree Industrial Trust
+000688.SZ    # GuoCheng Mining CO.,LTD
+NUVAMA.NS    # Nuvama Wealth Management Limited
+271560.KS    # ORION Corp.
+DMX.VN       # Dien May Xanh Investment Joint Stock Company
+000598.SZ    # Chengdu Xingrong Environment Co., Ltd.
+601333.SS    # Guangshen Railway Company Limited
+4676.T       # Fuji Media Holdings, Inc.
+1959.T       # Kraftia Corporation
+688411.SS    # Beijing HyperStrong Technology Co., Ltd.
+ADRO.JK      # PT Alamtri Resources Indonesia Tbk
+241560.KS    # Doosan Bobcat Inc.
+SHYAMMETL.NS # Shyam Metalics and Energy Limited
+000932.SZ    # Hunan Valin Steel Co., Ltd.
+8972.T       # KDX Realty Investment Corporation
+2788.HK      # Chuangxin Industries Holdings Limited
+3360.HK      # Far East Horizon Limited
+002180.SZ    # Pantum Technology Co., Ltd.
+TOP.BK       # Thai Oil Public Company Limited
+3888.HK      # Kingsoft Corporation Limited
+2696.HK      # Shanghai Henlius Biotech, Inc.
+601155.SS    # Seazen Holdings Co., Ltd
+6269.T       # MODEC, Inc.
+000629.SZ    # Pangang Group Vanadium & Titanium Resources Co., Ltd.
+002271.SZ    # Beijing Oriental Yuhong Waterproof Technology Co., Ltd.
+9831.T       # Yamada Holdings Co., Ltd.
+LALPATHLAB.NS # Dr. Lal PathLabs Limited
+1951.T       # EXEO Group, Inc.
+KIMS.NS      # Krishna Institute of Medical Sciences Limited
+000739.SZ    # Apeloa Pharmaceutical Co.,Ltd
+002262.SZ    # Jiangsu Nhwa Pharmaceutical Co., LTD
+UBL.NS       # United Breweries Limited
+603392.SS    # Beijing Wantai Biological Pharmacy Enterprise Co., Ltd.
+5021.T       # Cosmo Energy Holdings Co., Ltd.
+9706.T       # Japan Airport Terminal Co., Ltd.
+603667.SS    # Zhejiang XCC Group Co.,Ltd
+002025.SZ    # Guizhou Space Appliance Co., Ltd
+0696.HK      # TravelSky Technology Limited
+1963.T       # JGC Holdings Corporation
+600754.SS    # Shanghai Jin Jiang International Hotels Co., Ltd.
+9001.T       # Tobu Railway Co., Ltd.
+688568.SS    # Geovis Technology Co.,Ltd
+2228.HK      # XtalPi Holdings Limited
+4527.T       # Rohto Pharmaceutical Co.,Ltd.
+1908.HK      # C&D International Investment Group Limited
+002468.SZ    # STO Express Co.,Ltd
+688472.SS    # CSI Solar Co., Ltd.
+6186.HK      # China Feihe Limited
+INDF.JK      # PT Indofood Sukses Makmur Tbk
+MSN.VN       # Masan Group Corporation
+0151.HK      # Want Want China Holdings Limited
+601118.SS    # China Hainan Rubber Industry Group Co.,Ltd.
+002768.SZ    # Qingdao Gon Technology Co., Ltd.
+002152.SZ    # GRG Banking Equipment Co., Ltd.
+300903.SZ    # Guangdong Kingshine Electronic Technology Co.,Ltd.
+600511.SS    # China National Medicines Corporation Ltd.
+7729.T       # Tokyo Seimitsu Co., Ltd.
+600869.SS    # Far East Smarter Energy Co., Ltd.
+DELHIVERY.NS # Delhivery Limited
+688297.SS    # AVIC (Chengdu)UAS Co., Ltd.
+600388.SS    # Zijin Longking Co., Ltd.
+2282.T       # NH Foods Ltd.
+603337.SS    # Jack Technology Co.,Ltd
+7731.T       # Nikon Corporation
+300432.SZ    # Fulin Precision Co., Ltd.
+5393.T       # Nichias Corporation
+PAGEIND.NS   # Page Industries Limited
+300570.SZ    # T&S Communications Co.,Ltd.
+6787.T       # Meiko Electronics Co., Ltd.
+377300.KS    # Kakao Pay Corp.
+603885.SS    # Juneyao Airlines Co., Ltd
+IREDA.NS     # Indian Renewable Energy Development Agency Limited
+BSR.VN       # Petrovietnam Refining and Petrochemical Corporation
+301661.SZ    # Suzhou Lieqi Intelligent Equipment Co., Ltd.
+4812.T       # Dentsu Soken Inc.
+EMAS.JK      # PT Merdeka Gold Resources Tbk
+688052.SS    # Suzhou Novosense Microelectronics Co., Ltd.
+000034.SZ    # Digital China Group Co., Ltd.
+002396.SZ    # Fujian Star-net Communication Co., LTD.
+BLUESTARCO.NS # Blue Star Limited
+7327.T       # Daishi Hokuetsu Financial Group, Inc.
+1102.TW      # Asia Cement Corporation
+002407.SZ    # Do-Fluoride New Materials Co., Ltd.
+600582.SS    # Tiandi Science & Technology Co.Ltd
+688025.SS    # Shenzhen JPT Opto-Electronics Co., Ltd.
+8418.T       # Yamaguchi Financial Group, Inc.
+601128.SS    # Jiangsu Changshu Rural Commercial Bank Co., Ltd.
+688131.SS    # Shanghai Haoyuan Chemexpress Co., Ltd.
+3706.TW      # MiTAC Holdings Corporation
+600535.SS    # Tasly Pharmaceutical Group Co., Ltd
+688502.SS    # MLOptic Corp.
+688676.SS    # Hainan Jinpan Smart Technology Co., Ltd.
+1318.HK      # Mao Geping Cosmetics Co., Ltd.
+2324.TW      # Compal Electronics, Inc.
+001339.SZ    # JWIPC Technology Co., Ltd.
+300474.SZ    # Changsha Jingjia Microelectronics Co., Ltd.
+8984.T       # Daiwa House REIT Investment Corporation
+002797.SZ    # First Capital Securities Co., Ltd.
+002465.SZ    # Guangzhou Haige Communications Group Incorporated Company
+600546.SS    # Shanxi Coal International Energy Group Co.,Ltd
+6471.T       # NSK Ltd.
+600161.SS    # Beijing Tiantan Biological Products Co., Ltd.
+TLI.BK       # Thai Life Insurance Public Company Limited
+603899.SS    # Shanghai M&G Stationery Inc.
+603355.SS    # Kingclean Electric Co.,Ltd
+8056.T       # BIPROGY Inc.
+688549.SS    # GrandiT Co., Ltd.
+600732.SS    # Shanghai Aiko Solar Energy Co.,Ltd.
+600548.SS    # Shenzhen Expressway Corporation Limited
+BRPT.JK      # PT Barito Pacific Tbk
+688425.SS    # China Railway Construction Heavy Industry Corporation Limited
+4613.T       # Kansai Paint Co., Ltd.
+688147.SS    # Jiangsu Leadmicro Nano-Equipment Technology Ltd
+SYRMA.NS     # Syrma SGS Technology Limited
+2027.TW      # Ta Chen Stainless Pipe Co., Ltd.
+3291.T       # Iida Group Holdings Co., Ltd.
+5344.T       # Maruwa Co.,Ltd.
+9468.T       # Kadokawa Corporation
+002683.SZ    # Guangdong Hongda Holdings Group Co., Ltd.
+PREMIERENE.NS # Premier Energies Limited
+6979.HK      # ZJLD Group Inc
+000973.SZ    # FSPG Hi-Tech CO., Ltd.
+600100.SS    # Tsinghua Tongfang Co., Ltd.
+7180.T       # Kyushu Financial Group, Inc.
+3405.T       # Kuraray Co., Ltd.
+9072.T       # NIKKON Holdings Co.,Ltd.
+J69U.SI      # Frasers Centrepoint Trust
+7084.KL      # QL Resources Berhad
+600007.SS    # China World Trade Center Co., Ltd.
+688826.SS    # Shanghai Precilasers Technology Co., Ltd.
+000582.SZ    # Beibu Gulf Port Co., Ltd.
+0683.HK      # Kerry Properties Limited
+010060.KS    # OCI Holdings Company Ltd.
+ANTM.JK      # PT Antam (Persero) Tbk
+600733.SS    # BAIC BluePark New Energy Technology Co., Ltd.
+5110.T       # Sumitomo Rubber Industries, Ltd.
+062040.KS    # Sanil Electric Co., Ltd.
+641A.T       # NOK Group Corporation
+7649.T       # Sugi Holdings Co.,Ltd.
+LICHSGFIN.NS # LIC Housing Finance Limited
+600004.SS    # Guangzhou Baiyun International Airport Company Limited
+8954.T       # ORIX JREIT Inc.
+600667.SS    # Wuxi Taiji Industry Limited Corporation
+688538.SS    # Everdisplay Optronics (Shanghai) Co., Ltd.
+601997.SS    # Bank of Guiyang Co.,Ltd.
+601126.SS    # Beijing Sifang Automation Co.,Ltd
+688349.SS    # Sany Renewable Energy Co.,Ltd.
+004020.KS    # Hyundai Steel Company
+2531.T       # Takara Holdings Inc.
+V03.SI       # Venture Corporation Limited
+002423.SZ    # COFCO Capital Holdings Co., Ltd.
+605589.SS    # Jinan Shengquan Group Share Holding Co., Ltd.
+600575.SS    # Huaihe Energy (Group) Co.,Ltd
+601112.SS    # Zhejiang Zhenshi New Materials Co., Ltd.
+175330.KS    # JB Financial Group Co., Ltd.
+1476.TW      # Eclat Textile Co., Ltd.
+2377.TW      # Micro-Star International Co., Ltd.
+600884.SS    # Ningbo Shanshan Co.,Ltd.
+3MINDIA.NS   # 3M India Limited
+2232.HK      # Crystal International Group Limited
+267270.KS    # HD Construction Equipment Co., Ltd.
+NEULANDLAB.NS # Neuland Laboratories Limited
+300003.SZ    # Lepu Medical Technology (Beijing) Co., Ltd.
+8252.T       # Marui Group Co., Ltd.
+PRISMOYO.NS  # Oravel Stays Limited
+2492.TW      # Walsin Technology Corporation
+CARLINDIA.NS # Carlsberg India Limited
+300811.SZ    # POCO Holding Co., Ltd.
+ASAHIINDIA.NS # Asahi India Glass Limited
+FPT.VN       # FPT Corporation
+STLTECH.NS   # Sterlite Technologies Limited
+601098.SS    # China South Publishing & Media Group Co., Ltd
+108490.KQ    # ROBOTIS Co., Ltd.
+8464.TW      # Nien Made Enterprise Co., LTD.
+HUDCO.NS     # Housing and Urban Development Corporation Limited
+5711.T       # Mitsubishi Materials Corporation
+3491.TWO     # Universal Microwave Technology, Inc.
+688318.SS    # Shenzhen Fortune Trend Technology Co., Ltd.
+601107.SS    # Sichuan Expressway Group Company Limited
+4967.T       # Kobayashi Pharmaceutical Co., Ltd.
+GABRIEL.NS   # Gabriel India Limited
+001440.KS    # Taihan Cable & Solution Co., Ltd.
+601083.SS    # Shanghai Jinjiang Shipping (Group) Co., Ltd.
+603301.SS    # Zhende Medical Co., Ltd.
+1044.HK      # Hengan International Group Company Limited
+KARURVYSYA.NS # The Karur Vysya Bank Limited
+0290.HK      # GoFintech Quantum Innovation Limited
+PATANJALI.NS # Patanjali Foods Limited
+CONCOR.NS    # Container Corporation of India Limited
+4626.T       # Taiyo Holdings Co., Ltd.
+002568.SZ    # Shanghai Bairun Investment Holding Group Co., Ltd.
+001040.KS    # CJ Corporation
+601099.SS    # The Pacific Securities Co., Ltd
+600970.SS    # Sinoma International Engineering Co.,Ltd
+1980.T       # Dai-Dan Co., Ltd.
+8012.T       # Nagase & Co., Ltd.
+603737.SS    # SKSHU Paint Co.,Ltd.
+000060.SZ    # Shenzhen Zhongjin Lingnan Nonfemet Co. Ltd.
+000959.SZ    # Beijing Shougang Co., Ltd.
+1133.HK      # Harbin Electric Company Limited
+310210.KQ    # Voronoi, Inc.
+300623.SZ    # Jiangsu JieJie Microelectronics Co., Ltd.
+138930.KS    # BNK Financial Group Inc.
+000791.SZ    # GEPIC Energy Development Co., Ltd.
+ASTRAL.NS    # Astral Limited
+600602.SS    # INESA Intelligent Tech Inc.
+3549.T       # Kusuri No Aoki Holdings Co., Ltd.
+K71U.SI      # Keppel REIT
+002739.SZ    # Ruyi Film Entertainment Company Limited
+5105.T       # Toyo Tire Corporation
+6268.T       # Nabtesco Corporation
+000062.SZ    # Shenzhen Huaqiang Industry Co., Ltd.
+6323.T       # Rorze Corporation
+NLCINDIA.NS  # NLC India Limited
+8960.T       # United Urban Investment Corporation
+PNBHOUSING.NS # PNB Housing Finance Limited
+600132.SS    # Chongqing Brewery Co., Ltd.
+000623.SZ    # Jilin Aodong Pharmaceutical Group Co., Ltd.
+5483.TWO     # Sino-American Silicon Products Inc.
+002065.SZ    # DHC Software Co.,Ltd.
+THERMAX.NS   # Thermax Limited
+300024.SZ    # Siasun Robot&Automation Co.,Ltd.
+601326.SS    # Qinhuangdao Port Co., Ltd.
+002378.SZ    # Chongyi Zhangyuan Tungsten Co., Ltd.
+301297.SZ    # Ferrotec (An Hui) Technology Development Co.,LTD
+600316.SS    # Jiangxi Hongdu Aviation Industry Co., Ltd.
+2096.HK      # Simcere Pharmaceutical Group Limited
+603529.SS    # AIMA Technology Group CO., LTD
+002895.SZ    # Guizhou Chanhen Chemical Corporation
+AIAENG.NS    # AIA Engineering Limited
+6696.TWO     # Lin BioScience, Inc.
+600707.SS    # Caihong Display Devices Co.,Ltd.
+603730.SS    # Shanghai Daimay Automotive Interior Co., Ltd
+301018.SZ    # Guangdong Shenling Environmental Systems Co., Ltd.
+000887.SZ    # Anhui Zhongding Sealing Parts Co., Ltd.
+008930.KS    # Hanmi Science Co., Ltd.
+000750.SZ    # Sealand Securities Co., Ltd.
+000997.SZ    # Newland Digital Technology Co.,Ltd.
+300806.SZ    # Jiangsu Sidike New Materials Science & Technology Co., Ltd.
+058470.KQ    # LEENO Industrial Inc.
+002299.SZ    # Fujian Sunner Development Co., Ltd.
+ACMESOLAR.NS # ACME Solar Holdings Limited
+605358.SS    # Hangzhou Lion Electronics Co.,Ltd
+688563.SS    # Baimtec Material Co.,Ltd.
+CENTRALBK.NS # Central Bank of India
+000733.SZ    # China Zhenhua (Group) Science & Technology Co., Ltd
+AETHER.NS    # Aether Industries Limited
+000738.SZ    # Aecc Aero-Engine Control Co.,Ltd.
+HSCL.NS      # Himadri Speciality Chemical Limited
+603308.SS    # Anhui Yingliu Electromechanical Co., Ltd.
+600008.SS    # Beijing Capital Eco-Environment Protection Group Co., Ltd.
+301716.SZ    # HFC
+DATAPATTNS.NS # Data Patterns (India) Limited
+300456.SZ    # Sai MicroElectronics Inc.
+TATAINVEST.NS # Tata Investment Corporation Limited
+6952.T       # Casio Computer Co.,Ltd.
+CUPID.NS     # Cupid Limited
+028300.KQ    # HLB Co., Ltd.
+5536.TWO     # Acter Group Corporation Limited
+353200.KS    # DAEDUCK ELECTRONICS Co., Ltd.
+002153.SZ    # Beijing Shiji Information Technology Co., Ltd.
+601606.SS    # Anhui Great Wall Military Industry Co., Ltd.
+018880.KS    # Hanon Systems
+300085.SZ    # Shenzhen InfoGem Technologies Co., Ltd.
+2474.TW      # Catcher Technology Co., Ltd.
+051900.KS    # LG H&H Co., Ltd.
+3931.HK      # CALB Group Co., Ltd.
+TCX.VN       # Techcom Securities Joint Stock Company
+6887.HK      # Sunshine Lake Pharma Co., Ltd.
+CRISIL.NS    # CRISIL Limited
+CDSL.NS      # Central Depository Services (India) Limited
+688300.SS    # Novoray Corporation
+600038.SS    # Avicopter Plc
+2726.HK      # Epiworld International Co., Ltd.
+5938.T       # LIXIL Corporation
+688248.SS    # China Southern Power Grid Technology Co.,Ltd
+HEXT.NS      # Hexaware Technologies Limited
+600933.SS    # IKD Co., Ltd.
+5947.T       # Rinnai Corporation
+6147.TWO     # Chipbond Technology Corporation
+2162.HK      # Keymed Biosciences Inc.
+601158.SS    # Chongqing Water Group Co.,Ltd.
+002670.SZ    # Guosheng Securities Inc
+3260.TWO     # ADATA Technology Co., Ltd.
+BEM.BK       # Bangkok Expressway and Metro Public Company Limited
+002265.SZ    # Jianshe Industry Group (Yunnan) Co., Ltd.
+002317.SZ    # Guangdong Zhongsheng Pharmaceutical Co., Ltd.
+600259.SS    # China Rare Earth Nonferrous Metals Co.,Ltd.
+TISCO.BK     # TISCO Financial Group Public Company Limited
+601799.SS    # Changzhou Xingyu Automotive Lighting Systems Co., Ltd.
+UCOBANK.NS   # UCO Bank
+600848.SS    # Shanghai Lingang Holdings Co.,Ltd.
+2510.HK      # T.S. Lines Limited
+454910.KS    # Doosan Robotics Inc.
+2357.HK      # AviChina Industry & Technology Company Limited
+EB5.SI       # First Resources Limited
+688301.SS    # iRay Group
+4631.T       # DIC Corporation
+600390.SS    # Minmetals Capital Company Limited
+688266.SS    # Suzhou Zelgen Biopharmaceuticals Co., Ltd.
+002461.SZ    # Guangzhou Zhujiang Brewery Co., Ltd
+JYOTICNC.NS  # Jyoti CNC Automation Limited
+COCHINSHIP.NS # Cochin Shipyard Limited
+6674.T       # GS Yuasa Corporation
+APOLLOTYRE.NS # Apollo Tyres Limited
+688615.SS    # Intsig Information Co., Ltd.
+8985.T       # Japan Hotel REIT Investment Corporation
+002007.SZ    # Hualan Biological Engineering Inc.
+9989.T       # Sundrug Co.,Ltd.
+SCGP.BK      # SCG Packaging Public Company Limited
+2812.TW      # Taichung Commercial Bank Co., Ltd.
+003022.SZ    # Levima Advanced Materials Corporation
+7762.T       # Citizen Watch Co., Ltd.
+5714.T       # Dowa Holdings Co., Ltd.
+301699.SZ    # Luoyang Bearing Group Co., Ltd.
+0622.HK      # Oshidori International Holdings Limited
+9364.T       # Kamigumi Co., Ltd.
+000902.SZ    # YONFER Agricultural Technology Co., Ltd.
+0960.HK      # Longfor Group Holdings Limited
+601608.SS    # CITIC Heavy Industries Co., Ltd.
+688048.SS    # Suzhou Everbright Photonics Co., Ltd.
+600967.SS    # Inner Mongolia First Machinery Group Co.,Ltd.
+TQ5.SI       # Frasers Property Limited
+UNVR.JK      # PT Unilever Indonesia Tbk
+600873.SS    # MeiHua Holdings Group Co.,Ltd
+8963.T       # Invincible Investment Corporation
+6789.TW      # VisEra Technologies Company Ltd.
+ESCORTS.NS   # Escorts Kubota Limited
+6515.TW      # WinWay Technology Co., Ltd.
+0867.HK      # China Medical System Holdings Limited
+300073.SZ    # Beijing Easpring Material Technology CO.,LTD.
+000737.SZ    # North Copper Co., Ltd.
+BELRISE.NS   # Belrise Industries Limited
+1860.T       # Toda Corporation
+601139.SS    # Shenzhen Gas Corporation Ltd.
+4065.KL      # PPB Group Berhad
+ABSLAMC.NS   # Aditya Birla Sun Life AMC Limited
+000811.SZ    # Moon Environment Technology Co.,Ltd.
+5227.KL      # IGB Real Estate Investment Trust
+6134.T       # Fuji Corporation
+300747.SZ    # Wuhan Raycus Fiber Laser Technologies Co., Ltd.
+3277.HK      # Gpixel Changchun Microelectronics Inc.
+TATATECH.NS  # Tata Technologies Limited
+002979.SZ    # China Leadshine Technology Co., Ltd.
+688545.SS    # Hubei Sinophorus Electronic Materials Co.,Ltd.
+002926.SZ    # HUAXI Securities Co., Ltd.
+601106.SS    # China First Heavy Industries
+600157.SS    # Wintime Energy Group Co.,Ltd.
+002913.SZ    # Aoshikang Technology Co., Ltd.
+1503.TW      # Shihlin Electric & Engineering Corp.
+603605.SS    # Proya Cosmetics Co.,Ltd.
+7988.T       # Nifco Inc.
+300843.SZ    # Shenglan Technology Co., Ltd.
+BIRET.BO     # Brookfield India Real Estate Trust
+301707.SZ    # Jiangsu X-chip Semiconductor Technology Co., Ltd.
+002832.SZ    # BIEM.L.FDLKK Garment Co.,Ltd.
+600095.SS    # Xiangcai Co.,Ltd
+3397.T       # TORIDOLL Holdings Corporation
+601069.SS    # Western Region Gold Co., Ltd.
+002708.SZ    # Changzhou Nrb Corporation
+2353.TW      # Acer Incorporated
+AWC.BK       # Asset World Corp Public Company Limited
+192820.KS    # Cosmax, Inc.
+T82U.SI      # Suntec Real Estate Investment Trust
+2433.T       # Hakuhodo DY Holdings Inc
+CGCL.NS      # Capri Global Capital Limited
+THELEELA.NS  # Leela Palaces Hotels & Resorts Limited
+BNLI.JK      # PT Bank Permata Tbk
+601666.SS    # Pingdingshan Tianan Coal. Mining Co., Ltd.
+002266.SZ    # Zhefu Holding Group Co., Ltd.
+000700.SZ    # Jiangnan Mould & Plastic Technology Co., Ltd.
+002487.SZ    # Dajin Heavy Industry Co.,Ltd.
+KKP.BK       # Kiatnakin Phatra Bank Public Company Limited
+603000.SS    # People.cn CO., LTD
+1729.HK      # Time Interconnect Technology Limited
+036570.KS    # NC Corporation
+000709.SZ    # HBIS Company Limited
+000830.SZ    # Luxi Chemical Group Co., Ltd.
+022100.KS    # Posco Dx Company Ltd.
+9301.T       # Mitsubishi Logistics Corporation
+222800.KQ    # SIMMTECH Co., Ltd.
+002048.SZ    # Ningbo Huaxiang Electronic Co., Ltd.
+141A.T       # TRIAL Holdings, Inc.
+3349.T       # COSMOS Pharmaceutical Corporation
+605090.SS    # Jiangxi Jovo Energy Co., Ltd
+301583.SZ    # Tolerance Technology (Jiangsu) Co., Ltd.
+301396.SZ    # Glory View Technology Co., Ltd.
+JUBLFOOD.NS  # Jubilant FoodWorks Limited
+002130.SZ    # ShenZhen Woer Heat-Shrinkable Material Co.,Ltd.
+300761.SZ    # Jiangsu Lihua Foods Group Co., Ltd
+CJLU.SI      # NetLink NBN Trust
+600927.SS    # Yongan Futures Co.,Ltd.
+600380.SS    # Joincare Pharmaceutical Group Industry Co.,Ltd.
+8020.T       # Kanematsu Corporation
+600208.SS    # Quzhou Xin'an Development Co., Ltd.
+002716.SZ    # Hunan Silver Co.,Ltd.
+000603.SZ    # Shengda Resources Co.,Ltd.
+600410.SS    # Beijing Teamsun Technology Co.,Ltd.
+002245.SZ    # Jiangsu Azure Corporation
+MILKYMIST.NS # Milky Mist Dairy Food Limited
+003035.SZ    # China Southern Power Grid Energy Efficiency & Clean Energy Co., Ltd.
+688343.SS    # Shenzhen Intellifusion Technologies Co., Ltd.
+9533.T       # Toho Gas Co., Ltd.
+6805.TW      # Fositek Corp.
+688819.SS    # Tianneng Battery Group Co., Ltd.
+603626.SS    # Kunshan Kersen Science & Technology Co.,Ltd.
+MSUMI.NS     # Motherson Sumi Wiring India Limited
+2105.TW      # Cheng Shin Rubber Ind. Co., Ltd.
+U06.SI       # Singapore Land Group Limited
+2525.HK      # Hesai Group
+600906.SS    # Caida Securities Co., Ltd.
+7867.T       # TOMY Company, Ltd.
+600131.SS    # State Grid Information & Communication Co., Ltd.
+039030.KQ    # EO Technics Co., Ltd.
+600166.SS    # Beiqi Foton Motor Co.,Ltd.
+603186.SS    # Zhejiang Wazam New Materials Co.,LTD.
+KTC.BK       # Krungthai Card Public Company Limited
+8088.T       # Iwatani Corporation
+002120.SZ    # Yunda Holding Group Co., Ltd.
+600595.SS    # Henan Zhongfu Industrial Co.,Ltd
+002815.SZ    # Suntak Technology Co.,Ltd.
+9896.HK      # MINISO Group Holding Limited
+NXST.BO      # Nexus Select Trust
+2400.HK      # XD Inc.
+7164.T       # ZENKOKU HOSHO Co.,Ltd.
+6417.T       # Sankyo Co., Ltd.
+688772.SS    # Zhuhai CosMX Battery Co., Ltd.
+MRPL.NS      # Mangalore Refinery and Petrochemicals Limited
+9677.HK      # Weihai Bank Co., Ltd.
+5233.T       # Taiheiyo Cement Corporation
+0142.HK      # First Pacific Company Limited
+300083.SZ    # Guangdong Create Century Intelligent Equipment Group Corporation Limited
+000967.SZ    # Infore Environment Technology Group Co., Ltd.
+002773.SZ    # Chengdu Kanghong Pharmaceutical Group Co., Ltd
+1560.TW      # Kinik Company
+000581.SZ    # Weifu High-Technology Group Co., Ltd.
+601016.SS    # CECEP Wind-power Corporation Co.,Ltd.
+6368.T       # Organo Corporation
+3323.HK      # China National Building Material Company Limited
+2222.T       # Kotobuki Spirits Co., Ltd.
+3110.T       # Nitto Boseki Co., Ltd.
+002624.SZ    # Perfect World Co., Ltd.
+WELSPUNLIV.NS # Welspun Living Limited
+001386.SZ    # MarcoPolo Holdings Co., Ltd.
+9698.HK      # GDS Holdings Limited
+1893.T       # Penta-Ocean Construction Co., Ltd.
+HFCL.NS      # HFCL Limited
+600126.SS    # Hang Zhou Iron & Steel Co.,Ltd.
+002270.SZ    # Huaming Power Equipment Co.,Ltd
+2518.HK      # Autohome Inc.
+CHOLAHLDNG.NS # Cholamandalam Financial Holdings Limited
+6592.T       # Mabuchi Motor Co., Ltd.
+7277.KL      # Dialog Group Berhad
+0772.HK      # China Literature Limited
+603171.SS    # Servyou Software Group Co., Ltd.
+300146.SZ    # Byhealth Co., Ltd
+688333.SS    # Xi'an Bright Laser Technologies Co.,Ltd.
+600765.SS    # AVIC Heavy Machinery Co., Ltd.
+002756.SZ    # Yongxing Special Materials Technology Co.,Ltd
+SCHNEIDER.NS # Schneider Electric Infrastructure Limited
+034220.KS    # LG Display Co., Ltd.
+2602.HK      # Onewo Inc.
+002456.SZ    # OFILM Group Co., Ltd.
+002500.SZ    # Shanxi Securities Co., Ltd.
+9889.HK      # Dongguan Rural Commercial Bank Co., Ltd.
+001450.KS    # Hyundai Marine & Fire Insurance Co., Ltd.
+0551.HK      # Yue Yuen Industrial (Holdings) Limited
+BRIS.JK      # PT Bank Syariah Indonesia Tbk
+5269.TW      # ASMedia Technology Inc.
+301316.SZ    # Hydsoft Technology Co.,Ltd.
+GODFRYPHLP.NS # Godfrey Phillips India Limited
+IKS.NS       # Inventurus Knowledge Solutions Limited
+DALBHARAT.NS # Dalmia Bharat Limited
+5631.T       # The Japan Steel Works, Ltd.
+9008.T       # Keio Corporation
+9504.T       # The Chugoku Electric Power Co., Inc.
+1961.T       # Sanki Engineering Co., Ltd.
+001221.SZ    # Higold Group Co., LTD.
+TIMKEN.NS    # Timken India Limited
+688627.SS    # Shenzhen SEICHI Technologies Co., Ltd.
+HONAUT.NS    # Honeywell Automation India Limited
+300558.SZ    # Betta Pharmaceuticals Co., Ltd.
+603025.SS    # Beijing Dahao Technology Corp.,Ltd
+600612.SS    # Lao Feng Xiang Co., Ltd.
+2689.HK      # Nine Dragons Paper (Holdings) Limited
+CEMPRO.NS    # Cemindia Projects Limited
+688599.SS    # Trina Solar Co., Ltd.
+601886.SS    # Jangho Group Co., Ltd.
+603833.SS    # Oppein Home Group Inc.
+300489.SZ    # Optics Technology Holding Co.,Ltd
+000962.SZ    # Ningxia Orient Tantalum Industry Co., Ltd.
+600961.SS    # Zhuzhou Smelter Group Co.,Ltd.
+4401.T       # Adeka Corporation
+601811.SS    # Xinhua Winshare Publishing and Media Co., Ltd.
+6141.T       # DMG Mori Co., Ltd.
+002583.SZ    # Hytera Communications Corporation Limited
+002318.SZ    # Zhejiang JIULI Hi-tech Metals Co., Ltd
+5471.T       # Daido Steel Co., Ltd.
+002085.SZ    # Zhejiang Wanfeng Auto Wheel Co., Ltd.
+053800.KQ    # AhnLab, Inc.
+300503.SZ    # Guangzhou Haozhi Industrial Co.,Ltd.
+600120.SS    # Zhejiang Orient Holdings Group Co., Ltd.
+600170.SS    # Shanghai Construction Group Co., Ltd.
+4202.T       # Daicel Corporation
+2229.T       # Calbee, Inc.
+9065.T       # Sankyu Inc.
+AFFLE.NS     # Affle 3i Limited
+300674.SZ    # Yusys Technologies Co., Ltd.
+000519.SZ    # North Industries Group Red Arrow Co., Ltd
+9076.T       # Seino Holdings Co., Ltd.
+GRSE.NS      # Garden Reach Shipbuilders & Engineers Limited
+000825.SZ    # Shanxi Taigang Stainless Steel Co., Ltd.
+601677.SS    # Henan Mingtai Al.Industrial Co.,Ltd.
+688278.SS    # Xiamen Amoytop Biotech Co., Ltd.
+688596.SS    # Shanghai GenTech Co., Ltd.
+688102.SS    # Shaanxi Sirui Advanced Materials Co., Ltd.
+8366.T       # The Shiga Bank, Ltd.
+300568.SZ    # Shenzhen Senior Technology Material Co., Ltd.
+0053.HK      # Guoco Group Limited
+011790.KS    # SKC Co., Ltd.
+REDINGTON.NS # Redington Limited
+300776.SZ    # Wuhan DR Laser Technology Corp.,Ltd
+012750.KS    # S-1 Corporation
+688690.SS    # Suzhou Nanomicro Technology Co., Ltd.
+403870.KQ    # HPSP Co., Ltd.
+002335.SZ    # Kehua Data Co., Ltd.
+7564.T       # Workman Co.,Ltd.
+603662.SS    # Keli Sensing Technology (Ningbo) Co.,Ltd.
+NETWEB.NS    # Netweb Technologies India Limited
+603871.SS    # Jiayou International Logistics Co.,Ltd
+000990.KS    # DB HiTek CO., LTD.
+000547.SZ    # Addsino Co., Ltd.
+601038.SS    # First Tractor Company Limited
+7211.T       # Mitsubishi Motors Corporation
+2343.HK      # Pacific Basin Shipping Limited
+002389.SZ    # Aerospace CH UAV Co.,Ltd
+BANDHANBNK.NS # Bandhan Bank Limited
+000564.SZ    # Ccoop Group Co., Ltd
+2784.T       # Alfresa Holdings Corporation
+688652.SS    # Beijing Jingyi Automation Equipment Co., Ltd.
+3269.T       # Advance Residence Investment Corporation
+600623.SS    # Shanghai Huayi Group Corporation Limited
+601921.SS    # Zhejiang Publishing & Media Co., Ltd.
+240810.KQ    # Wonik IPS Co., Ltd.
+300199.SZ    # Hybio Pharmaceutical Co., Ltd.
+000543.SZ    # An Hui Wenergy Company Limited
+BJC.BK       # Berli Jucker Public Company Limited
+9899.HK      # NetEase Cloud Music Inc.
+7003.T       # MITSUI E&S Co., Ltd.
+2810.T       # House Foods Group Inc.
+000528.SZ    # Guangxi Liugong Machinery Co., Ltd.
+300814.SZ    # Shenzhen Jove Enterprise Limited
+7672.HK      # Jiangsu Xinde Semiconductor Technology Co., Ltd
+002690.SZ    # Hefei Meyer Optoelectronic Technology Inc.
+301171.SZ    # Easy Click Worldwide Network Technology Co., Ltd.
+9006.T       # Keikyu Corporation
+5296.KL      # Mr D.I.Y. Group (M) Berhad
+0013.HK      # HUTCHMED (China) Limited
+002046.SZ    # Sinomach Precision Industry Group Co., Ltd.
+1910.HK      # Samsonite Group S.A.
+300888.SZ    # Winner Medical Co., Ltd.
+1606.HK      # China Development Bank Financial Leasing Co., Ltd.
+MSB.VN       # Vietnam Maritime Commercial Joint Stock Bank
+600057.SS    # Xiamen Xiangyu Co., Ltd.
+ABDL.NS      # Allied Blenders and Distillers Limited
+002242.SZ    # Joyoung Co.,Ltd
+601187.SS    # Xiamen Bank Co., Ltd.
+300699.SZ    # Weihai Guangwei Composites Co., Ltd.
+417A.T       # Blue Zones Holdings Co.,Ltd.
+002044.SZ    # Meinian Onehealth Healthcare Holdings Co., Ltd.
+000969.SZ    # Advanced Technology & Materials Co., Ltd.
+9507.T       # Shikoku Electric Power Company, Incorporated
+601865.SS    # Flat Glass Group Co., Ltd.
+TCAP.BK      # Thanachart Capital Public Company Limited
+300383.SZ    # Beijing Sinnet Technology Co.,Ltd
+601101.SS    # Beijing Haohua Energy Resource Co., Ltd.
+INOXINDIA.NS # INOX India Limited
+603061.SS    # JHT Design Co.,Ltd.
+TVSHLTD.BO   # TVS Holdings Limited
+002901.SZ    # Double Medical Technology Inc.
+603112.SS    # Shanxi Huaxiang Group Co., Ltd.
+600820.SS    # Shanghai Tunnel Engineering Co., Ltd.
+603629.SS    # Jiangsu Lettall Electronic Co.,Ltd
+002491.SZ    # Tongding Interconnection Information Co., Ltd.
+301275.SZ    # Hanshow Technology Co., Ltd.
+8368.T       # The Hyakugo Bank, Ltd.
+OV8.SI       # Sheng Siong Group Ltd
+600710.SS    # Sumec Corporation Limited
+4205.T       # Zeon Corporation
+603991.SS    # Shenzhen Leading Semiconductor Industry Co., Ltd.
+MEGA.JK      # PT Bank Mega Tbk
+688046.SS    # GemPharmatech Co., Ltd.
+600201.SS    # Jinyu Bio-technology Co., Ltd.
+300438.SZ    # Guangzhou Great Power Energy and Technology Co., Ltd
+8410.T       # Seven Bank, Ltd.
+8425.T       # Mizuho Leasing Company, Limited
+600550.SS    # Baoding Tianwei Baobian Electric Co.,Ltd.
+HATSUN.NS    # Hatsun Agro Product Limited
+601375.SS    # Central China Securities Co., Ltd.
+APLLTD.NS    # Alembic Pharmaceuticals Limited
+002380.KS    # KCC Corporation
+1662.T       # Japan Petroleum Exploration Co., Ltd.
+5031.KL      # TIME dotCom Berhad
+4680.T       # Round One Corporation
+002611.SZ    # Guangdong Dongfang Precision Science & Technology Co., Ltd.
+002563.SZ    # Zhejiang Semir Garment Co., Ltd.
+031980.KQ    # PSK HOLDINGS Inc.
+9987.T       # Suzuken Co., Ltd.
+603638.SS    # Yantai Eddie Precision Machinery Co., Ltd.
+0780.HK      # Tongcheng Travel Holdings Limited
+002958.SZ    # Qingdao Rural Commercial Bank Co., Ltd.
+GODIGIT.NS   # Go Digit General Insurance Limited
+GILLETTE.NS  # Gillette India Limited
+001270.SZ    # Zhejiang Chengchang Technology Co., Ltd.
+2356.HK      # Dah Sing Banking Group Limited
+002459.SZ    # JA Solar Technology Co., Ltd.
+6923.T       # Stanley Electric Co., Ltd.
+PANI.JK      # PT Pantai Indah Kapuk Dua Tbk
+300627.SZ    # Shanghai Huace Navigation Technology Ltd
+600330.SS    # TDG Holding Co., Ltd.
+BDMN.JK      # PT Bank Danamon Indonesia Tbk
+TATAELXSI.NS # Tata Elxsi Limited
+300277.SZ    # Hangzhou Turbine Power Group Co., Ltd.
+8876.T       # Relo Group, Inc.
+2264.T       # Morinaga Milk Industry Co., Ltd.
+300613.SZ    # Shanghai Fullhan Microelectronics Co., Ltd.
+KIRLOSENG.NS # Kirloskar Oil Engines Limited
+002240.SZ    # Chengxin Lithium Group Co., Ltd.
+MANAPPURAM.NS # Manappuram Finance Limited
+603881.SS    # Shanghai @hub Co.,Ltd.
+2367.HK      # Giant Biogene Holding Co., Ltd.
+300369.SZ    # NSFOCUS Technologies Group Co., Ltd.
+6442.TW      # EZconn Corporation
+ISAT.JK      # PT Indosat Tbk
+9616.T       # Kyoritsu Maintenance Co., Ltd.
+600776.SS    # Eastern Communications Co.,Ltd.
+300260.SZ    # Kunshan Kinglai Hygienic Materials Co.,Ltd.
+COHANCE.NS   # Cohance Lifesciences Limited
+300768.SZ    # Hangzhou DPtech Technologies Co.,Ltd.
+301029.SZ    # Dongguan Yiheda Automation Co., Ltd
+603317.SS    # Sichuan Teway Food Group Co.,Ltd
+603868.SS    # Shanghai Flyco Electrical Appliance Co., Ltd.
+6935.HK      # Adaspace Technology Co., Ltd.
+301080.SZ    # Acrobiosystems Co.,Ltd.
+HMN.SI       # CapitaLand Ascott Trust
+2593.T       # Ito En, Ltd.
+300724.SZ    # Shenzhen S.C New Energy Technology Corporation
+600928.SS    # Bank of Xi'an Co.,Ltd.
+S59.SI       # SIA Engineering Company Limited
+4118.T       # Kaneka Corporation
+600835.SS    # Shanghai Mechanical & Electrical Industry Co.,Ltd.
+688195.SS    # Optowide Technologies Co., Ltd.
+BUMI.JK      # PT Bumi Resources Tbk
+4194.T       # Visional, Inc.
+3116.T       # Toyota Boshoku Corporation
+6508.T       # Meidensha Corporation
+3406.TW      # Genius Electronic Optical Co.,Ltd.
+ITI.NS       # ITI Limited
+688400.SS    # LUSTER LightTech Co., LTD.
+688785.SS    # Shenzhen CSL Vacuum Science and Technology Co., Ltd.
+HMPRO.BK     # Home Product Center Public Company Limited
+SJVN.NS      # SJVN Limited
+8524.T       # North Pacific Bank,Ltd.
+2838.TW      # Union Bank of Taiwan
+DIACABS.NS   # Diamond Power Infrastructure Limited
+009420.KS    # Hanall Biopharma Co., Ltd.
+600179.SS    # Antong Holdings Co., Ltd.
+3330.HK      # Lingbao Gold Group Company Ltd.
+002145.SZ    # Tinergy Chemical Co., Ltd.
+3387.T       # create restaurants holdings inc.
+3336.KL      # IJM Corporation Berhad
+603132.SS    # Jinhui Mining Incorporation Limited
+002498.SZ    # Qingdao Hanhe Cable Co.,Ltd
+5434.TW      # Topco Scientific Co.,Ltd.
+002911.SZ    # Foran Energy Group Co., Ltd.
+600339.SS    # China Petroleum Engineering Corporation
+1229.TW      # Lien Hwa Industrial Holdings Corporation
+8304.T       # Aozora Bank, Ltd.
+GRANULES.NS  # Granules India Limited
+600516.SS    # FangDa Carbon New Material Co.,Ltd
+7419.T       # Nojima Corporation
+000591.SZ    # CECEP Solar Energy Co.,Ltd.
+002003.SZ    # Zhejiang Weixing Industrial Development Co., Ltd.
+8358.T       # Suruga Bank Ltd.
+688281.SS    # Shaanxi Huaqin Technology Industry Co.,Ltd.
+2466.TW      # Cosmo Electronics Corporation
+7581.T       # Saizeriya Co.,Ltd.
+NIACL.NS     # The New India Assurance Company Limited
+300170.SZ    # HAND Enterprise Solutions Co., Ltd.
+FINEORG.NS   # Fine Organic Industries Limited
+DEEPAKNTR.NS # Deepak Nitrite Limited
+036460.KS    # Korea Gas Corporation
+301035.SZ    # Shandong Weifang Rainbow Chemical Co., Ltd
+028670.KS    # Pan Ocean Co., Ltd.
+300638.SZ    # Fibocom Wireless Inc.
+SUNTV.NS     # Sun TV Network Limited
+5289.TWO     # Innodisk Corporation
+8424.T       # Fuyo General Lease Co., Ltd.
+601567.SS    # Ningbo Sanxing Medical Electric Co.,Ltd.
+3005.TW      # Getac Holdings Corporation
+000981.SZ    # Sensteed Hi-Tech Group
+METROBRAND.NS # Metro Brands Limited
+688449.SS    # Maxio Technology (Hangzhou) Co., Ltd.
+2419.HK      # Dekon Food and Agriculture Group
+000009.SZ    # China Baoan Group Co., Ltd.
+052690.KS    # KEPCO Engineering & Construction Company, Inc.
+AMRT.JK      # PT Sumber Alfaria Trijaya Tbk
+300209.SZ    # Xingyun Technology Co., Ltd.
+2225.HK      # Jinhai Medical Technology Limited
+8955.T       # Japan Prime Realty Investment Corporation
+EIHOTEL.NS   # EIH Limited
+9048.T       # Nagoya Railroad Co., Ltd.
+4114.T       # Nippon Shokubai Co., Ltd.
+ZFCVINDIA.NS # ZF Commercial Vehicle Control Systems India Limited
+688686.SS    # OPT Machine Vision Tech Co., Ltd.
+000837.SZ    # Qinchuan Machine Tool & Tool Group Share Co., Ltd.
+4681.T       # Resorttrust, Inc.
+301301.SZ    # Yili Chuanning Biotechnology Co.,Ltd.
+000905.SZ    # Xiamen Port Development Co., Ltd.
+302440.KS    # SK bioscience Co.,Ltd.
+9605.T       # Toei Company, Ltd.
+SHRIPISTON.NS # SPR Auto Technologies Limited
+603530.SS    # Jiangsu Shemar Electric Co.,Ltd
+088350.KS    # Hanwha Life Insurance Co., Ltd.
+603929.SS    # L&K Engineering (Suzhou) Co.,Ltd.
+A7RU.SI      # Keppel Infrastructure Trust
+VCK.VN       # VPS Securities Joint Stock Company
+600528.SS    # China Railway Hi-tech Industry Corporation Limited
+601609.SS    # Ningbo Jintian Copper (Group) Co., Ltd.
+605296.SS    # Yunnan Shennong Agricultural Industry Group Co., Ltd.
+MTARTECH.NS  # MTAR Technologies Limited
+600500.SS    # Sinochem International Corporation
+2855.TW      # President Securities Corporation
+2542.TW      # Highwealth Construction Corp.
+103590.KS    # Iljin Electric Co.,Ltd
+605376.SS    # Jiangsu Boqian New Materials Stock Co., Ltd.
+1128.HK      # Wynn Macau, Limited
+002946.SZ    # New Hope Dairy Co., Ltd.
+600258.SS    # BTG Hotels (Group) Co., Ltd.
+603688.SS    # Jiangsu Pacific Quartz Co., Ltd
+002249.SZ    # Zhongshan Broad-Ocean Motor Co., Ltd.
+002936.SZ    # Bank of Zhengzhou Co., Ltd.
+300364.SZ    # COL Group Co.,Ltd.
+3532.TW      # Formosa Sumco Technology Corporation
+000686.SZ    # Northeast Securities Co., Ltd.
+300726.SZ    # Zhuzhou Hongda Electronics Corp.,Ltd.
+3231.HK      # EXCELLAND ROBOT
+PGHH.NS      # Procter & Gamble Hygiene and Health Care Limited
+000155.SZ    # Sichuan New Energy Power Company Limited
+603341.SS    # Shanghai Longcheer Technology Co., Ltd.
+603663.SS    # Sanxiang Advanced Materials Co., Ltd.
+300140.SZ    # CECEP Environmental Protection Co., Ltd.
+300602.SZ    # Shenzhen FRD Science & Technology Co., Ltd.
+688352.SS    # Hefei Chipmore Technology Co.,Ltd.
+9336.T       # Daiei Kankyo Co., Ltd.
+300773.SZ    # Lakala Payment Co., Ltd.
+300676.SZ    # BGI Genomics Co., Ltd.
+6770.T       # Alps Alpine Co., Ltd.
+603786.SS    # KEBODA TECHNOLOGY Co., Ltd.
+600577.SS    # Tongling Jingda Special Magnet Wire Co., Ltd.
+097950.KS    # CJ Cheiljedang Corporation
+2607.T       # Fuji Oil Co., Ltd.
+2460.HK      # China Resources Beverage (Holdings) Company Limited
+5214.T       # Nippon Electric Glass Co., Ltd.
+603305.SS    # Ningbo Xusheng Group Co., Ltd.
+AMBER.NS     # Amber Enterprises India Limited
+603858.SS    # Shandong Buchang Pharmaceuticals Co., Ltd.
+KPIL.NS      # Kalpataru Projects International Limited
+600850.SS    # CETC Digital Technology Co.,Ltd.
+9418.T       # U-NEXT HOLDINGS Co.,Ltd.
+111770.KS    # Youngone Corporation
+300969.SZ    # NINGBO HENGSHUAI Co., LTD.
+002164.SZ    # Ningbo Donly Co.,Ltd
+298380.KQ    # ABL Bio Inc.
+002859.SZ    # Zhejiang Jiemei Electronic And Technology Co., Ltd.
+300763.SZ    # Ginlong Technologies Co., Ltd.
+2698.HK      # Softcare Limited
+000685.SZ    # Zhongshan Public Utilities Group Co.,Ltd
+7799.TW      # Heron Neutron Medical Corp.
+HVN.VN       # Vietnam Airlines JSC
+6993.HK      # Blue Moon Group Holdings Limited
+2577.HK      # InnoScience (Suzhou) Technology Holding Co., Ltd.
+300142.SZ    # Walvax Biotechnology Co., Ltd.
+688127.SS    # Zhejiang Lante Optics Co., Ltd.
+VC2.SI       # Olam Group Limited
+601123.SS    # FUJIAN MAKENG MINING CO LTD.
+3374.TWO     # Xintec Inc.
+600062.SS    # China Resources Double-Crane Pharmaceutical Co.,Ltd.
+301225.SZ    # Hengbo Holdings Co.,Ltd.
+BUOU.SI      # Frasers Logistics & Commercial Trust
+603162.SS    # Fujian Highton Development Co., Ltd.
+7984.T       # Kokuyo Co., Ltd.
+300398.SZ    # PhiChem Corporation
+6691.TW      # Yankey Engineering Co., Ltd.
+603407.SS    # Changyu Holding Group Co., Ltd.
+BEML.NS      # BEML Limited
+002139.SZ    # Shenzhen Topband Co., Ltd.
+601033.SS    # Grandtop Yongxing Group Co.,Ltd
+000898.SZ    # Angang Steel Company Limited
+6890.T       # Ferrotec Corporation
+001213.SZ    # China Railway Special Cargo Logistics Co., Ltd.
+CUBEINVIT.BO # Cube Highways Trust
+SUNDRMFAST.NS # Sundram Fasteners Limited
+5358.KL      # Big Caring Group Bhd
+600619.SS    # Shanghai Highly (Group) Co., Ltd.
+600761.SS    # Anhui Heli Co.,Ltd.
+600808.SS    # Maanshan Iron & Steel Company Limited
+1440.HK      # Star Shine Holdings Group Limited
+600872.SS    # Jonjee Hi-Tech Industrial and Commercial Holding Co.,Ltd
+300100.SZ    # Shuanglin Co., Ltd.
+600186.SS    # Lotus Holdings Co.,Ltd.
+9856.HK      # Ligent Technologies, Inc.
+9069.T       # SENKO Group Holdings Co., Ltd.
+688362.SS    # Forehope Electronic (Ningbo) Co., Ltd.
+066970.KS    # L&F Co., Ltd.
+300002.SZ    # Beijing Ultrapower Software Co., Ltd.
+002015.SZ    # GCL Energy Technology Co.,Ltd.
+0136.HK      # China Ruyi Holdings Limited
+9945.TW      # Ruentex Development Co.,Ltd.
+600739.SS    # Liaoning Cheng Da Co., Ltd.
+600655.SS    # Shanghai Yuyuan Tourist Mart (Group) Co., Ltd.
+601019.SS    # Shandong Publishing&Media Co.,Ltd
+601615.SS    # Ming Yang Smart Energy Group Limited
+TENNIND.NS   # Tenneco Clean Air India Limited
+000550.SZ    # Jiangling Motors Corporation, Ltd.
+000628.SZ    # ChengDu Hi-Tech Development Co., Ltd.
+6871.T       # Micronics Japan Co., Ltd.
+3023.TW      # SINBON Electronics Co., Ltd.
+603077.SS    # Sichuan Hebang Biotechnology Corporation Limited
+603435.SS    # Quanzhou Jiadeli Electronics Material Co., Ltd.
+600529.SS    # Shandong Pharmaceutical Glass Co.Ltd
+011780.KS    # Kumho Petro Chemical Co.,Ltd
+3941.T       # Rengo Co., Ltd.
+601965.SS    # China Automotive Engineering Research Institute Co., Ltd.
+5463.T       # Maruichi Steel Tube Ltd.
+2385.TW      # Chicony Electronics Co., Ltd.
+3264.TWO     # Ardentec Corporation
+GUJENERGY.NS # Gujarat Energy Limited
+688635.SS    # Wuhan Changjin Photonics Technology Co., Ltd
+600267.SS    # Zhejiang Hisun Pharmaceutical Co., Ltd.
+300738.SZ    # Guangdong Aofei Data Technology Co., Ltd.
+161890.KS    # Kolmar Korea Co., Ltd.
+U10.SI       # UOB-Kay Hian Holdings Limited
+600171.SS    # Shanghai Belling Co., Ltd.
+9409.T       # TV Asahi Holdings Corporation
+001301.SZ    # Shijiazhuang Shangtai Technology Co., Ltd.
+CDIA.JK      # PT Chandra Daya Investasi TBK.
+301285.SZ    # HONG RI DA Technology Company Limited
+002237.SZ    # Shandong Humon Smelting Co., Ltd.
+1513.TW      # Chung-Hsin Electric and Machinery Manufacturing Corp.
+1551.HK      # Guangzhou Rural Commercial Bank Co., Ltd.
+CHALET.BO    # Chalet Hotels Limited
+300529.SZ    # Jafron Biomedical Co.,Ltd.
+RATCH.BK     # Ratch Group Public Company Limited
+HBLENGINE.NS # HBL Engineering Limited
+2276.HK      # Shanghai Conant Optical Co., Ltd.
+600518.SS    # Kangmei Pharmaceutical Co., Ltd.
+000937.SZ    # Jizhong Energy Resources Co., Ltd.
+600114.SS    # NBTM New Materials Group Co., Ltd.
+603290.SS    # StarPower Semiconductor Ltd.
+688363.SS    # Bloomage BioTechnology Corporation Limited
+000555.SZ    # Digital China Information Service Group Company Ltd.
+GEMS.JK      # PT Golden Energy Mines Tbk
+688368.SS    # Shanghai Bright Power Semiconductor Co., Ltd.
+002925.SZ    # Xiamen Intretech Inc.
+3324.TWO     # Auras Technology Co., Ltd.
+600867.SS    # Tonghua Dongbao Pharmaceutical Co., Ltd.
+600763.SS    # Topchoice Medical Co., Inc.
+3697.T       # SHIFT Inc.
+600032.SS    # Zhejiang Provincial New Energy Investment Group Co., Ltd.
+MDKA.JK      # PT Merdeka Copper Gold Tbk
+000032.SZ    # Shenzhen SED Industry Co., Ltd.
+601858.SS    # China Science Publishing & Media Ltd.
+1415.HK      # Cowell e Holdings Inc.
+1332.T       # Nissui Corporation
+002987.SZ    # Northking Information Technology Co., Ltd.
+002508.SZ    # Hangzhou Robam Appliances Co., Ltd.
+300255.SZ    # Hebei Changshan Biochemical Pharmaceutical Co., Ltd.
+IMPC.JK      # PT Impack Pratama Industri Tbk
+300253.SZ    # Winning Health Technology Group Co., Ltd.
+3696.HK      # InSilico Medicine Cayman TopCo
+IGIL.NS      # International Gemological Institute Limited
+600285.SS    # Henan Lingrui Pharmaceutical Co., Ltd.
+605020.SS    # Zhejiang Yonghe Refrigerant Co., Ltd.
+603997.SS    # Ningbo Jifeng Auto Parts Co., Ltd.
+600750.SS    # China Resources Jiangzhong Pharmaceutical Co.,Ltd
+2285.HK      # Chervon Holdings Limited
+002984.SZ    # Qingdao Sentury Tire Co., Ltd.
+301589.SZ    # Xi'an NovaStar Tech Co., Ltd.
+POLYMED.NS   # Poly Medicure Limited
+AWL.NS       # AWL Agri Business Limited
+CARBORUNIV.NS # Carborundum Universal Limited
+603456.SS    # Zhejiang Jiuzhou Pharmaceutical Co., Ltd
+9985.HK      # WEILONG Delicious Global Holdings Ltd
+000410.SZ    # Shenyang Machine Tool Co., Ltd.
+300718.SZ    # Zhejiang Changsheng Sliding Bearings Co., Ltd.
+601969.SS    # Hainan Mining Co., Ltd.
+600959.SS    # Jiangsu Broadcasting Cable Information Network Corporation Limited
+688392.SS    # SBT Ultrasonic Technology Co., Ltd.
+600717.SS    # Tianjin Port Holdings Co., Ltd.
+688001.SS    # Suzhou HYC Technology Co.,Ltd.
+688167.SS    # Focuslight Technologies Inc
+5878.KL      # KPJ Healthcare Berhad
+9904.TW      # Pou Chen Corporation
+1686.HK      # SUNeVision Holdings Ltd.
+300607.SZ    # Guangdong Topstar Technology Co., Ltd.
+600271.SS    # Aisino Co.Ltd.
+688029.SS    # Micro-Tech (Nanjing) Co.,Ltd
+6951.T       # JEOL Ltd.
+601966.SS    # Shandong Linglong Tyre Co.,Ltd.
+301061.SZ    # MotoMotion China Corporation
+603707.SS    # Nanjing King-Friend Biochemical Pharmaceutical Co.,Ltd.
+002226.SZ    # Anhui Jiangnan Chemical Industry Co.,Ltd.
+600629.SS    # Arcplus Group PLC
+001337.SZ    # Sichuan Gold Co., Ltd.
+1579.HK      # Yihai International Holding Ltd.
+H02.SI       # Haw Par Corporation Limited
+COM7.BK      # Com7 Public Company Limited
+6214.TW      # Systex Corporation
+3896.HK      # Kingsoft Cloud Holdings Limited
+600962.SS    # SDIC Zhonglu Fruit Juice Co.,Ltd.
+450080.KS    # Ecopro Materials Co., Ltd.
+7173.T       # Tokyo Kiraboshi Financial Group, Inc.
+1477.TW      # Makalot Industrial Co., Ltd.
+141080.KQ    # LigaChem Biosciences Inc.
+002827.SZ    # Xizang Gaozheng Civil Explosives Co., Ltd.
+NCKL.JK      # PT Trimegah Bangun Persada Tbk
+600246.SS    # Vantone Neo Development Group Co., Ltd.
+ADMR.JK      # PT Alamtri Minerals Indonesia Tbk
+3249.T       # Industrial & Infrastructure Fund Investment Corporation
+688372.SS    # Shanghai V-Test Semiconductor Tech. Co., Ltd.
+LMW.NS       # LMW Limited
+GESHIP.NS    # The Great Eastern Shipping Company Limited
+KCE.BK       # KCE Electronics Public Company Limited
+688185.SS    # CanSino Biologics Inc.
+HONASA.NS    # Honasa Consumer Limited
+300133.SZ    # Zhejiang Huace Film & TV Co., Ltd.

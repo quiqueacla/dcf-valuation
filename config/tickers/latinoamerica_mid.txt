@@ -1,0 +1,104 @@
+# Latinoamérica. Mid caps: de 2.000 a 10.000 M€. 100 empresas, de mayor a menor capitalización.
+# Brasil, México, Chile, Argentina y Colombia. Yahoo no cubre Perú ni Venezuela.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+SUZB3.SA     # Suzano S.A.
+CXSE3.SA     # Caixa Seguridade Participações S.A.
+TIMS3.SA     # TIM S.A.
+ENEV3.SA     # Eneva S.A.
+GGBR4.SA     # Gerdau S.A.
+CPFE3.SA     # CPFL Energia S.A.
+PRIO3.SA     # Prio S.A.
+ENELAM.SN    # Enel Américas S.A.
+ISA.CL       # Interconexión Eléctrica S.A. E.S.P.
+COPEC.SN     # Empresas Copec S.A.
+CPLE3.SA     # Companhia Paranaense de Energia - COPEL
+GRUPOSURA.CL # Grupo de Inversiones Suramericana S.A.
+QUINENCO.SN  # Quiñenco SA
+EQTL3.SA     # Equatorial S.A.
+FIBRAPL14.MX # FIBRA Prologis
+TBBBN.MX     # BBB Foods Inc.
+ASURB.MX     # Grupo Aeroportuario del Sureste, S. A. B. de C. V.
+SAUD3.SA     # Bradsaúde S.A.
+MALLPLAZA.SN # Plaza S.A.
+TAEE11.SA    # Transmissora Aliança de Energia Elétrica S.A.
+VBBR3.SA     # Vibra Energia S.A.
+FPLUS16.MX   # Fibra Plus
+FUNO11.MX    # Fideicomiso FIBRA UNO
+GEB.CL       # Grupo Energía Bogotá S.A. E.S.P.
+LIVEPOLC-1.MX # El Puerto de Liverpool, S.A.B. de C.V.
+EGIE3.SA     # Engie Brasil Energia S.A.
+UGPA3.SA     # Ultrapar Participações S.A.
+PINFRA.MX    # Promotora y Operadora de Infraestructura, S. A. B. de C. V.
+SIGMAFA.MX   # Sigma Foods, S.A.B. de C.V.
+MOTV3.SA     # Motiva Infraestrutura de Mobilidade S.A.
+CMIG4.SA     # Companhia Energética de Minas Gerais - CEMIG
+RENT3.SA     # Localiza Rent a Car S.A.
+MFRISCOA-1.MX # Minera Frisco, S.A.B. de C.V.
+KIMBERA.MX   # Kimberly-Clark de México, S. A. B. de C. V.
+RAIL3.SA     # Rumo S.A.
+ITAUCL.SN    # Banco Itaú Chile
+ENELGXCH.SN  # Enel Generación Chile S.A.
+GRUMAB.MX    # Gruma, S.A.B. de C.V.
+CHDRAUIB.MX  # Grupo Comercial Chedraui, S.A.B. de C.V.
+GGAL.BA      # Grupo Financiero Galicia S.A.
+RADL3.SA     # Raia Drogasil S.A.
+MBRF3.SA     # MBRF Global Foods Company S.A.
+TECO2.BA     # Telecom Argentina S.A.
+CMIN3.SA     # CSN Mineração S.A.
+OMAB.MX      # Grupo Aeroportuario del Centro Norte, S.A.B. de C.V.
+PSSA3.SA     # Porto Seguro S.A.
+ANDINA-B.SN  # Embotelladora Andina S.A.
+GRUPOARGOS.CL # Grupo Argos S.A.
+CENCOSUD.SN  # Cencosud S.A.
+BICE.SN      # Bicecorp S.A.
+PFAVAL.CL    # Grupo Aval Acciones y Valores S.A.
+PFDAVVNDA.CL # Banco Davivienda S.A.
+Q.MX         # Quálitas Controladora, S.A.B. de C.V.
+AXTELCPO.MX  # Axtel, S.A.B. de C.V.
+CSMG3.SA     # Companhia de Saneamento de Minas Gerais
+MRSA3B.SA    # MRS Logística S.A.
+CMOCTEZ.MX   # Corporación Moctezuma, S.A.B. de C.V.
+FHIPO14.MX   # Fideicomiso Irrevocable F/2061 FHipo
+BMA.BA       # Banco Macro S.A.
+BOGOTA.CL    # Banco de Bogotá S.A.
+EDUCA18.MX   # Fideicomiso Irrevocable No. F/3277 en Banco Invex, S. A. Institución de Banca Múltiple, INVEX Grupo
+CENCOMALLS.SN # Cencosud Shopping S.A.
+SORIANAB.MX  # Organización Soriana, S. A. B. de C. V.
+TGSU2.BA     # Transportadora de Gas del Sur S.A.
+CEMARGOS.CL  # Cementos Argos S.A.
+SIMECB.MX    # Grupo Simec, S.A.B. de C.V.
+PARAUCO.SN   # Parque Arauco S.A.
+ANTARCHILE.SN # AntarChile S.A.
+VESTA.MX     # Corporación Inmobiliaria Vesta, S.A.B. de C.V.
+BBAJIOO.MX   # Banco del Bajío, S.A., Institución de Banca Múltiple
+ISAE4.SA     # ISA Energía Brasil S.A.
+ICHB.MX      # Industrias CH, S. A. B. de C. V.
+GENTERA.MX   # Gentera, S.A.B. de C.V.
+TOTS3.SA     # TOTVS S.A.
+ENAEX.SN     # Enaex S.A.
+GCC.MX       # GCC, S.A.B. de C.V.
+ALUP11.SA    # Alupar Investimento S.A.
+HYPE3.SA     # Hypera S.A.
+PASS3.SA     # Compass Gas e Energia S.A.
+GOAU4.SA     # Metalurgica Gerdau S.A.
+ENGI11.SA    # Energisa S.A.
+COLBUN.SN    # Colbún S.A.
+CGAS5.SA     # Companhia de Gás de São Paulo - COMGÁS
+ILC.SN       # Inversiones La Construcción S.A.
+VAPORES.SN   # Compañía Sud Americana de Vapores S.A.
+ASAI3.SA     # Sendas Distribuidora S.A.
+ALOS3.SA     # Allos S.A.
+MULT3.SA     # Multiplan Empreendimentos Imobiliários S.A.
+DANHOS13.MX  # Fibra Danhos
+ALSEA.MX     # Alsea, S.A.B. de C.V.
+FRAGUAB.MX   # Corporativo Fragua, S.A.B. de C.V.
+SITES1A-1.MX # Operadora de Sites Mexicanos, S.A.B. de C.V.
+CUERVO.MX    # Becle, S.A.B. de C.V.
+REDE3.SA     # Rede Energia Participações S.A.
+CMPC.SN      # Empresas CMPC S.A.
+CSAN3.SA     # Cosan S.A.
+PUCOBRE.SN   # Sociedad Punta del Cobre S.A.
+SMFT3.SA     # Smartfit Escola de Ginástica e Dança S.A.
+FMTY14.MX    # Fibra Mty, S.A.P.I. de C.V.
+AURE3.SA     # Auren Energia S.A.

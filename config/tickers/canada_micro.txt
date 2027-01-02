@@ -1,0 +1,1926 @@
+# Canadá. Micro caps: menos de 300 M€. 1922 empresas, de mayor a menor capitalización.
+# Toronto (TSX y TSX Venture), CSE y Cboe Canada.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+CSW-A.TO     # Corby Spirit and Wine Limited
+PCU.V        # Pecoy Copper Corp.
+FWZ.TO       # Fireweed Metals Corp.
+SBC.TO       # Brompton Split Banc Corp.
+BPF-UN.TO    # Boston Pizza Royalties Income Fund
+CEI.V        # Coelacanth Energy Inc.
+VREO.CN      # Vireo Growth Inc.
+PAIN.V       # Vector Science and Therapeutics Corp.
+MOON.V       # Blue Moon Metals Inc.
+QNC.V        # Quantum eMotion Corp.
+DGS.TO       # Dividend Growth Split Corporation
+TBL.TO       # Taiga Building Products Ltd.
+SNDL.CN      # SNDL Inc.
+SLVR.TO      # Silver Tiger Metals Inc.
+CPH.TO       # Cipher Pharmaceuticals Inc.
+CBR.V        # Cabral Gold Inc.
+CVO.TO       # Coveo Solutions Inc.
+PMET.TO      # PMET Resources Inc.
+PBL.TO       # Pollard Banknote Limited
+WRN.TO       # Western Copper and Gold Corporation
+CPKR.TO      # Canada Packers Inc.
+SIG.V        # Sitka Gold Corp.
+XLY.TO       # Auxly Cannabis Group Inc.
+ACB.TO       # Aurora Cannabis Inc.
+CKI.TO       # Clarke Inc.
+VLN.TO       # Velan Inc.
+QTRH.TO      # Quarterhill Inc.
+NOU.TO       # Nouveau Monde Graphite Inc.
+UCU.V        # Ucore Rare Metals Inc.
+ACT.TO       # Aduro Clean Technologies Inc.
+FC.TO        # Firm Capital Mortgage Investment Corporation
+CDPR.V       # Cerro de Pasco Resources Inc.
+PZA.TO       # Pizza Pizza Royalty Corp.
+KRY.V        # Koryx Copper S.A.
+FVL.TO       # Freegold Limited
+SICO.V       # Silverco Mining Ltd.
+NOA.TO       # North American Construction Group Ltd.
+CAD.V        # Colonial Coal International Corp.
+TF.TO        # Timbercreek Financial Corp.
+GBT.TO       # BMTC Group Inc.
+WSTR.V       # WELLSTAR Technologies Corp.
+ENS.TO       # E Split Corp.
+XTC.TO       # Exco Technologies Limited
+CDR.TO       # Condor Energies Inc.
+QTWO.V       # Q2 Metals Corp.
+JOY.TO       # Journey Energy Inc.
+LA.V         # Los Andes Copper Ltd.
+AMAP.TO      # Amapá Minerals Holdings Inc.
+BTB-UN.TO    # BTB Real Estate Investment Trust
+ECU.V        # Element 29 Resources Inc.
+RIC.TO       # Richards Group Inc.
+URB-A.TO     # Urbana Corporation
+CLCH.TO      # Clinch Resources Ltd.
+CMG.TO       # Computer Modelling Group Ltd.
+HFPC-U.TO    # Helios Fairfax Partners Corporation
+ADN.TO       # Acadian Timber Corp.
+BTQ.NE       # BTQ Technologies Corp.
+TBX.TO       # Tributary Exploration Inc.
+JAG.TO       # Jaguar Mining Inc.
+IFOS.V       # Itafos Inc.
+ALV.V        # Alvopetro Energy Ltd.
+GAL.TO       # Galantas Gold Corporation
+CAPT.V       # Capitan Silver Corp.
+HMM-A.TO     # Hammond Manufacturing Company Limited
+SAU.TO       # St. Augustine Gold and Copper Limited
+BSX.TO       # Belo Sun Mining Corp
+CERT.V       # Cerrado Gold Inc.
+DC-A.TO      # Dundee Corporation
+MAI.TO       # Mining Americas Inc.
+D-UN.TO      # Dream Office Real Estate Investment Trust
+GASX.TO      # NG Energy International Corp.
+SM.V         # Sierra Madre Gold and Silver Ltd.
+PIF.TO       # Polaris Renewable Energy Inc.
+SVRS.V       # Silver Storm Mining Ltd.
+ERD.TO       # Erdene Resource Development Corporation
+MAXQ.TO      # Maritime Launch Services Inc.
+WILD.TO      # WildBrain Ltd.
+DR.TO        # Medical Facilities Corporation
+MPC.TO       # Madison Pacific Properties Inc.
+SALT.V       # Atlas Salt Inc.
+PHOS.CN      # First Phosphate Corp.
+RBY.TO       # Rubellite Energy Corp.
+ACX.TO       # ACT Energy Technologies Ltd.
+STGO.TO      # Steppe Gold Ltd.
+FSZ.TO       # Fiera Capital Corporation
+AIM.TO       # Aimia Inc.
+MXG.TO       # Maxim Power Corp.
+CUU.V        # Copper Fox Metals Inc.
+VCM.TO       # Vecima Networks Inc.
+FLT.TO       # Volatus Aerospace Inc.
+HITI.V       # High Tide Inc.
+EDT.TO       # Spectral Medical Inc.
+PML.V        # Panoro Minerals Ltd.
+GENM.TO      # Generation Mining Limited
+SASK.V       # Atha Energy Corp.
+WI.V         # The Western Investment Company of Canada Limited
+ANRG.TO      # Anaergia Inc.
+RECO.V       # Reconnaissance Energy Africa Ltd.
+FCD-UN.TO    # Firm Capital Property Trust
+PRQ.TO       # Petrus Resources Ltd.
+GQC.V        # Goldquest Mining Corp.
+MLP.V        # Millennial Potash Corp.
+DNG.TO       # Dynacor Group Inc.
+PESO.V       # PesoRama Inc.
+WGO.V        # White Gold Corp.
+OLY.TO       # Olympia Financial Group Inc.
+SCRI.NE      # Silver Crown Royalties Inc.
+GRID.TO      # Tantalus Systems Holding Inc.
+MMY.V        # Monument Mining Limited
+NDM.TO       # Northern Dynasty Minerals Ltd.
+TNGD.V       # Tiernan Gold Corp.
+LUCA.V       # Luca Mining Corp.
+AXO.V        # Axo Metals Corp.
+NCF.TO       # Northcliff Resources Ltd.
+FAR.TO       # Foraco International SA
+OGN.V        # Orogen Royalties Inc.
+PGLD.V       # P2 Gold Inc.
+BRVO.V       # Bravo Mining Corp.
+HBFG.CN      # Happy Belly Food Group Inc.
+GRA.TO       # NanoXplore Inc.
+MACK.V       # Mackay Gold & Silver Corp.
+WEED.TO      # Canopy Growth Corporation
+RVG.V        # Revival Gold Inc.
+S.TO         # Sherritt International Corporation
+MFG.V        # Mayfair Gold Corp.
+LTC.V        # Lotus Creek Exploration Inc.
+MLM.CN       # McFarlane Lake Mining Limited
+ANDC.V       # Andina Copper Corp.
+HME.V        # Hemisphere Energy Corporation
+EM.V         # Errington Metals Inc.
+SUGR.V       # Sucro Limited
+BMM.V        # Black Mammoth Metals Corporation
+AHR.V        # Amarc Resources Ltd.
+CAMB.V       # Cambria Gold Mines Inc.
+BRC.TO       # Blackrock Silver Corp.
+CRRX.TO      # CareRx Corporation
+MOG.V        # Mogotes Metals Inc.
+ROCK.V       # Trident Resources Corp.
+GTRE.CN      # G3 Goldfields Inc.
+HHH.V        # Helius Minerals Limited
+AKT.TO       # AKITA Drilling Ltd.
+GDC.TO       # Genesis Land Development Corp.
+GGO.V        # Galleon Gold Corp.
+MAXX.CN      # Max Power Mining Corp.
+SEI.V        # Sintana Energy Inc.
+CNC.V        # Canada Nickel Company Inc.
+CGNT.V       # Copper Giant Resources Corp.
+LRA.V        # Lara Exploration Ltd.
+METX.CN      # ME Therapeutics Holdings Inc.
+STCK.TO      # Stack Capital Group Inc.
+RX.V         # BioSyent Inc.
+DBG.V        # Doubleview Gold Corp.
+MDP.TO       # Medexus Pharmaceuticals Inc.
+TDG.V        # TDG Gold Corp.
+PALI.V       # Palisades Goldcorp Ltd.
+DBO.TO       # D-BOX Technologies Inc.
+BNE.TO       # Bonterra Energy Corp.
+BETR.CN      # BetterLife Pharma Inc.
+KFR.V        # Kingfisher Metals Corp.
+REAL.TO      # Real Matters Inc.
+LOVE.TO      # Cannara Biotech Inc.
+FLCN.V       # Falcon Energy Materials plc
+GOT.V        # Goliath Resources Limited
+KCP.V        # King Copper Discovery Corp.
+TINY.TO      # Tiny Ltd.
+TECT.V       # Tectonic Metals Inc.
+TUF.V        # Honey Badger Silver Inc.
+TUD.V        # Tudor Gold Corp.
+KLD.V        # Kenorland Minerals Ltd.
+AFN.TO       # Ag Growth International Inc.
+PIC-A.TO     # Premium Income Corporation
+LCX.V        # Lycos Energy Inc.
+CXI.TO       # Currency Exchange International, Corp.
+GOLD.TO      # GoldMining Inc.
+GMG.V        # Graphene Manufacturing Group Ltd
+LFE.TO       # Canadian Life Companies Split Corp.
+NURS.V       # Hydreight Technologies Inc.
+SFR.V        # Sandfire Resources America Inc.
+PSD.TO       # Pulse Seismic Inc.
+WRG.TO       # Western Energy Services Corp.
+PNE.TO       # Pine Cliff Energy Ltd.
+SSV.V        # Southern Silver Exploration Corp.
+MOLY.TO      # Greenland Resources Inc.
+SCOT.V       # Scottie Resources Corp.
+GSI.V        # Gatekeeper Systems Inc.
+BOS.TO       # AirBoss of America Corp.
+EVR.CN       # Evolve Royalties Ltd
+GSVR.V       # Guanajuato Silver Company Ltd.
+THNC.TO      # Thinkific Labs Inc.
+MTEK.TO      # Metatek-Group Ltd.
+KTO.V        # K2 Gold Corporation
+GG.V         # Golconda Gold Ltd.
+ZNG.V        # Group Eleven Resources Corp.
+AMT.V        # AmeriTrust Financial Technologies Inc.
+WEF.TO       # Western Forest Products Inc.
+DCM.TO       # DATA Communications Management Corp.
+GLO.TO       # Global Atomic Corporation
+DE.V         # Decisive Dividend Corporation
+PLSR.V       # Pulsar Helium Inc.
+AE.V         # American Eagle Gold Corp.
+FTZ.V        # Fitzroy Minerals Inc.
+CKG.V        # Chesapeake Gold Corp.
+MGA.TO       # Mega Uranium Ltd.
+BLU.V        # BluEnergies Ltd.
+GLAD.V       # Gladiator Metals Corp.
+XAU.TO       # Goldmoney Inc.
+Y.TO         # Yellow Pages Limited
+BAMI.TO      # Blue Ant Media Corporation
+STLR.TO      # STLLR Gold Inc.
+AURO.V       # Auro Metals Inc.
+PNPN.V       # Power Metallic Mines Inc.
+PPX.V        # PPX Mining Corp.
+CVW.V        # CVW Sustainable Royalties Inc.
+MGM.V        # Maple Gold Mines Ltd.
+VALX.V       # Valiente Resources Inc.
+BUFF.V       # Buffalo Potash Corp.
+DRT.TO       # DIRTT Environmental Solutions Ltd.
+COV.V        # Covalon Technologies Ltd.
+BRAU.V       # Big Ridge Gold Corp.
+SUM.V        # Summit Royalties Ltd.
+GEO.TO       # Geodrill Limited
+GHRT.V       # Greenheart Gold Inc.
+NEXG.V       # NeXGold Mining Corp.
+SKP.V        # StrikePoint Gold Inc.
+WRLG.V       # West Red Lake Gold Mines Ltd.
+CRDL.TO      # Cardiol Therapeutics Inc.
+ELO.TO       # Eloro Resources Ltd.
+AXL.V        # Arrow Exploration Corp.
+TVA-B.TO     # TVA Group Inc.
+CHLT.TO      # Custom Health Holdings Inc.
+AIDX.TO      # Healwell AI Inc.
+IFA.TO       # iFabric Corp.
+ENA.TO       # Enablence Technologies Inc.
+YGR.TO       # Yangarra Resources Ltd.
+SCMI.V       # Selkirk Copper Mines Inc.
+LIXX.V       # Lithium X2 Mining Inc.
+FPC.V        # Falco Resources Ltd.
+SERV.V       # Elevate Service Group Inc.
+AAG.V        # Aftermath Silver Ltd.
+SNDY.TO      # Sunday Lake Gold Corp.
+ORV.TO       # Orvana Minerals Corp.
+CL.CN        # Cresco Labs Inc.
+KPT.TO       # KP Tissue Inc.
+TSND.TO      # TerrAscend Corp.
+CCM.TO       # Canagold Resources Ltd.
+NET-UN.V     # Canadian Net Real Estate Investment Trust
+AMQ.CN       # Abitibi Metals Corp.
+EMPR.V       # Empress Royalty Corp.
+URL.CN       # NameSilo Technologies Corp.
+ASE.V        # Asante Gold Corporation
+DPRO.CN      # Draganfly Inc.
+AZS.V        # Arizona Gold & Silver Inc.
+NIM.V        # Nicola Mining Inc.
+SPRQ.V       # SPARQ Systems Inc.
+FEO.V        # Oceanic Iron Ore Corp.
+FLY.CN       # Lunr Aerospace Corporation
+GRIN.CN      # Grown Rogue International Inc.
+HLS.TO       # HLS Therapeutics Inc.
+AGMR.TO      # Silver Mountain Resources Inc.
+SPA.V        # Spanish Mountain Gold Ltd.
+MMET.V       # Miata Metals Corp.
+SRV-UN.TO    # SIR Royalty Income Fund
+GWM.V        # Galway Metals Inc.
+SVE.V        # Silver One Resources Inc.
+LAM.TO       # Laramide Resources Ltd.
+ADE.V        # Adex Mining Inc.
+SWP.TO       # Swiss Water Decaffeinated Coffee Inc.
+ARK.V        # Arras Minerals Corp.
+SURG.V       # Surge Copper Corp.
+AGX.V        # Silver X Mining Corp.
+FLNT.TO      # Flint Corp.
+AUMB.V       # 1911 Gold Corporation
+TSK.TO       # Talisker Resources Ltd.
+PKT.V        # Parkit Enterprise Inc.
+RET-A.V      # Reitmans (Canada) Limited
+SHLE.TO      # Source Energy Services Ltd.
+OGI.TO       # Organigram Global Inc.
+JUN-A.V      # Juno International Corporation
+VLAB.CN      # Vesalius Longevity Labs Inc.
+NRC.V        # Nations Royalty Corp.
+BILD.V       # BuildDirect.com Technologies Inc.
+HAI.TO       # Haivision Systems Inc.
+GRSL.V       # GR Silver Mining Ltd.
+MGG.V        # Minaurum Silver Inc.
+WPG.V        # West Point Gold Corp.
+CTH.V        # CoTec Holdings Corp.
+TNT-UN.TO    # True North Commercial Real Estate Investment Trust
+ARIC.V       # Awalé Resources Limited
+QEC.TO       # Questerre Energy Corporation
+IRR.V        # Irruptive Metals Corp.
+CCI.CN       # Canadian Copper Inc.
+LCS.TO       # Brompton Lifeco Split Corporation A
+MLM.NE       # McFarlane Lake Mining Limited
+AUUA.V       # Aluula Composites Inc.
+BGAU.TO      # Blossom Gold Inc.
+XTG.TO       # Xtra-Gold Resources Corp.
+E.TO         # Evolution PowerX Corp.
+NVRO.V       # NVRO Metals Limited
+FURY.TO      # Fury Gold Mines Limited
+EBM.V        # Eastwood Bio-Medical Canada Inc.
+PGDC.V       # Patagonia Gold Corp.
+HI.V         # Highland Copper Company Inc.
+NAU.TO       # Nevgold Corp.
+SOI.V        # Sirios Mining Inc.
+SRL.V        # Salazar Resources Limited
+GPH.V        # Graphite One Inc.
+SCD.V        # Scandium Canada Ltd.
+TPL.V        # Tethys Petroleum Limited
+GDL.TO       # Goodfellow Inc.
+GMX.TO       # Globex Mining Enterprises Inc.
+XTRA.TO      # Xtract One Technologies Inc.
+BQE.V        # BQE Water Inc.
+EXN.V        # Excellon Resources Inc.
+TNR.V        # TNR Gold Corp.
+LGC.V        # Lavras Gold Corp.
+PNP.TO       # Pinetree Capital Ltd.
+APGO.V       # Apollo Silver Corp.
+OCO.V        # Oroco Resource Corp.
+VIMY.V       # Vimy Pharmaceuticals Inc.
+ARN.TO       # Asarian Energy Limited
+CUAU.CN      # Forte Minerals Corp.
+BOIL.TO      # Beyond Oil Ltd.
+ECO.TO       # EcoSynthetix Inc.
+ALYA.TO      # Alithya Group Inc.
+REVX.CN      # Rev Exploration Corp.
+BRM.V        # BioRem Inc.
+ONYX.V       # Onyx Gold Corp.
+CAM.V        # Cascadia Minerals Ltd.
+BMR.V        # Battery Mineral Resources Corp.
+ADY.V        # Adyton Resources Corporation
+AGC.CN       # Avanti Gold Corp.
+PCRX.V       # PharmaCorp Rx Inc.
+CANX.V       # CANEX Metals Inc.
+LIFT.V       # Li-FT Power Ltd.
+LIB.V        # LibertyStream Infrastructure Partners Inc.
+AGAG.V       # Argenta Silver Corp.
+DND.TO       # Dye & Durham Limited
+APXC.CN      # Apex Critical Metals Corp.
+PPP.V        # Prospector Metals Corp.
+OGO.V        # Organto Foods Inc.
+JUSH.CN      # Jushi Holdings Inc.
+SANU.CN      # Sanu Gold Corp.
+LCC.V        # Libra Copper Corporation
+VUL.V        # Vulcan Minerals Inc.
+OCG.TO       # Outcrop Silver & Gold Corporation
+BLLG.CN      # Blue Lagoon Resources Inc.
+BNKR.TO      # Bunker Hill Silver Corp.
+INTR.V       # Intrepid Metals Corp.
+NANO.TO      # Nano One Materials Corp.
+HAM.V        # Highwood Asset Management Ltd.
+WVM.V        # West Vault Mining Inc.
+MMA.V        # Midnight Sun Mining Corp.
+NKL.V        # Nickel 28 Capital Corp.
+NCAU.V       # Newcore Gold Ltd.
+PGE.V        # Stillwater Critical Minerals Corp.
+KLDC.V       # Kirkland Lake Discoveries Corp.
+MJS.V        # Majestic Gold Corp.
+KC.V         # Kutcho Copper Corp.
+VCU.V        # Vizsla Copper Corp.
+WHN.V        # Westhaven Gold Corp.
+VGC.TO       # Valor Gold Corp.
+NOM.CN       # Norsemont Mining Inc.
+SHL.V        # Homeland Nickel Inc.
+KUYA.CN      # Kuya Silver Corporation
+GSR.V        # Gold Strike Resources Corp.
+SGO.V        # Sonoro Gold Corp.
+CENT.V       # CENTAURI MINERALS INC
+LTH.V        # Lithium Ionic Corp.
+FAN.V        # First Atlantic Nickel & Cobalt Corp.
+RUA.TO       # Rua Gold Inc.
+PCA.TO       # Phoenix Metals Corp.
+NXLV.V       # NexLiving Communities Inc.
+EDCU.TO      # Edge Copper Corporation
+YARR.V       # Pirate Gold Corp.
+FOG.CN       # Fields of Gold Corp.
+TIG.V        # Triumph Gold Corp.
+YGT.V        # Gold Terra Resource Corp.
+ECR.V        # Cartier Resources Inc.
+EQ.V         # EQ Inc.
+ESM.TO       # Euro Sun Mining Inc.
+CGD.V        # Carlin Gold Corporation
+ARGH.V       # Argo Corporation
+ROS.V        # Roscan Gold Corporation
+PWM.V        # Power Metals Corp.
+NSE.V        # New Stratus Energy Inc.
+NEXM.V       # NexMetals Mining Corp.
+HBP.TO       # Helix BioPharma Corp.
+IPT.V        # IMPACT Silver Corp.
+CEMX.TO      # CEMATRIX Corporation
+LIO.V        # Lion One Metals Limited
+KTN.V        # Kootenay Silver Inc.
+LG.V         # Lahontan Gold Corp.
+WOLF.V       # Grey Wolf Health Corp.
+TLT.V        # Theralase Technologies Inc.
+FPX.V        # FPX Nickel Corp.
+SYH.V        # Skyharbour Resources Ltd.
+MTAU.V       # Monteoro Minerals Ltd.
+GURU.TO      # GURU Organic Energy Corp.
+BEW.V        # BeWhere Holdings Inc.
+ZEN.V        # Zentek Ltd.
+TUO.V        # Teuton Resources Corp.
+LVG.V        # Lake Victoria Gold Ltd.
+THM.V        # Thunder Mountain Gold, Inc.
+ICE.TO       # Canlan Ice Sports Corp.
+MCB.TO       # McCoy Global Inc.
+FL.V         # Frontier Lithium Inc.
+QIMC.CN      # Quebec Innovative Materials Corp.
+EDG.V        # Endurance Gold Corporation
+BRW.V        # Brunswick Exploration Inc.
+AVN.V        # Avanti Helium Corp.
+REH.V        # Responsible Energy Corporation
+VMXX.V       # Valhalla Metals Inc.
+CCCM.V       # C3 Metals Inc.
+AEC.V        # Anfield Energy Inc.
+AUOZ.CN      # Emperor Metals Inc.
+LI.V         # American Lithium Corp.
+MPH.V        # Medicure Inc.
+AZSC.V       # Arizona Standard Copper Inc.
+ANK.V        # Angkor Resources Corp.
+SUNV.V       # Sun Valley Minerals Inc.
+ZIGY.V       # STARDUST METAL CORP
+CRE.V        # Critical Elements Lithium Corporation
+TSG.V        # TriStar Gold, Inc.
+OML.V        # Omni-Lite Industries Canada Inc.
+KDK.V        # Kodiak Copper Corp.
+SFD.TO       # NXT Energy Solutions Inc.
+ELBM.V       # Electra Battery Materials Corporation
+HAN.V        # Hannan Metals Ltd.
+VST.CN       # Victory Square Technologies Inc.
+NWST.V       # NorthWest Copper Corp.
+PEAK.V       # Sun Peak Metals Corp.
+PALS.V       # Paragon Advanced Labs Inc.
+PSIL.CN      # Pacifica Silver Corp.
+ARCH.V       # Arch Biopartners Inc.
+FMAN.V       # Freeman Gold Corp.
+RAIL.CN      # Railtown AI Technologies Inc.
+TIGR.V       # Tiger Gold Corp.
+RYR.V        # Royal Road Minerals Limited
+SXP.TO       # Supremex Inc.
+DB.V         # Decibel Cannabis Company Inc.
+CRTL.CN      # Critical One Energy Inc.
+AIRX.CN      # Redwood AI Corp.
+OTC.V        # Ocumetics Technology Corp.
+CVV.V        # CanAlaska Uranium Ltd.
+SYZ.TO       # Sylogist Ltd.
+ROK.V        # ROK Resources Inc.
+OYL.V        # CGX Energy Inc.
+QNCR.CN      # QuantumCore Ltd
+BPAG.V       # BP Silver Corp.
+AIOS.CN      # Algo8 AI Inc.
+SDI.V        # Stampede Drilling Inc.
+ETL.V        # E3 Lithium Limited
+RME.V        # Roland Mineral Enterprises Corp.
+AZT.V        # Aztec Minerals Corp.
+UNI.TO       # Unisync Corp.
+ZAU.V        # Zodiac Resources Inc.
+UGD.V        # Unigold Inc.
+XXIX.V       # XXIX Metal Corp.
+TSL.TO       # Tree Island Steel Ltd.
+ATLE.V       # Atlas Energy Corp.
+CWEB.TO      # Charlotte's Web Holdings, Inc.
+CCDS.V       # Carrier Connect Data Solutions Inc.
+ERTH.CN      # Replenish Nutrients Holding Corp.
+OCI.V        # Orecap Invest Corp.
+FUU.V        # F3 Uranium Corp.
+TRZ.TO       # Transat A.T. Inc.
+JG.V         # Japan Gold Corp.
+PGZ.V        # Pan Global Resources Inc.
+TGOL.V       # Thunder Gold Corp.
+OGW.V        # Ongwe Minerals Inc.
+EK.V         # Everkind Wellness Inc.
+WMK.V        # Whitemud Resources Inc.
+NOAL.V       # NOA Lithium Brines Inc.
+TUNG.V       # American Tungsten Corp.
+NPS.TO       # Canadian Large Cap Leaders Split Corp.
+MNLX.V       # MiniLuxe Holding Corp.
+GSP.V        # Gensource Potash Corporation
+ISTK.CN      # Intellistake Technologies Corp.
+SRR.V        # Source Rock Royalties Ltd.
+SOMA.V       # Soma Gold Corp.
+RK.V         # Rockhaven Resources Ltd.
+LSL.V        # LSL Pharma Group Inc.
+RGC.V        # Relevant Gold Corp.
+IVS.V        # Inventus Mining Corp.
+HEVI.V       # Helium Evolution Incorporated
+ALTA.V       # Altamira Gold Corp.
+CZZL.NE      # Cizzle Brands Corporation
+RCK.V        # Rock Tech Lithium Inc.
+LEEF.CN      # Leef Brands Inc.
+FT.TO        # Fortune Minerals Limited
+SME.V        # Sama Resources Inc.
+RPX.V        # RPX Gold Inc.
+DMGI.V       # DMG Blockchain Solutions Inc.
+SPMC.V       # South Pacific Metals Corp.
+GVC.TO       # Glacier Media Inc.
+EMO.V        # Emerita Resources Corp.
+COPR.TO      # Coppernico Metals Inc.
+IMP.TO       # Intermap Technologies Corporation
+ABI.V        # Abcourt Mines Inc.
+GFG.V        # GFG Resources Inc
+AAWH-U.CN    # Ascend Wellness Holdings, Inc.
+XX.V         # Avante Corp.
+NAHF.CN      # North America Home Finance Inc.
+UFC.V        # Urbanfund Corp.
+NKG.V        # Nevada King Gold Corp.
+PHNM.V       # Phenom Resources Corp.
+AZM.V        # Azimut Exploration Inc.
+M.CN         # Myriad Uranium Corp.
+GTCH.CN      # Getchell Gold Corp.
+MENE.V       # Mene Inc.
+GPG.V        # Grande Portage Resources Ltd.
+LEGY.V       # Legacy Gold Mines Ltd.
+RDU.V        # Radius Gold Inc.
+SPAI.CN      # Sparc AI Inc.
+IEI.V        # Imperial Equities Inc.
+DAN.V        # Arianne Phosphate Inc.
+BOGO.V       # Borealis Mining Company Limited
+VITA.V       # Vitalist Inc.
+VCI.V        # Vitreous Glass Inc.
+WG.CN        # Westward Gold Inc.
+EDM.V        # EDM Resources Inc.
+B.V          # BCM Resources Corporation
+OGD.TO       # Orbit Garant Drilling Inc.
+ACM.CN       # Allied Critical Metals Inc.
+JEV.V        # Jericho Energy Ventures Inc.
+JAY.V        # Blue Jay Gold Corp.
+UVC.V        # Illumisoft Lighting Corp.
+XTD.TO       # TDb Split Corp.
+TGO.TO       # TeraGo Inc.
+VLC.V        # Velocity Minerals Ltd.
+KG.V         # Klondike Gold Corp.
+NEXT.TO      # NextSource Materials Inc.
+ONE.V        # 01 Quantum Inc.
+VRDN.CN      # Viridian Metals Inc.
+VEIL.CN      # Integrated Quantum Technologies Inc.
+CCMM.V       # Coyote Copper Mines Inc.
+CD.V         # Cantex Mine Development Corp.
+DMX.V        # District Metals Corp.
+DII-B.TO     # Dorel Industries Inc.
+DLP.V        # DLP Resources Inc.
+TAJ.V        # Tajiri Resources Corp.
+CTM.V        # Canterra Minerals Corporation
+DAU.V        # Desert Gold Ventures Inc.
+HOH.V        # High Arctic Overseas Holdings Corp.
+HWG.CN       # Headwater Gold Inc.
+CEQ.V        # Criterium Energy Ltd.
+NXG.V        # NexgenRx Inc.
+LITH.V       # Lithium Chile Inc.
+NDA.V        # Neptune Digital Assets Corp.
+ROB.V        # Robinson Energy Limited
+SAG.V        # Sterling Metals Corp.
+ATY.V        # Atico Mining Corporation
+NMC.V        # Nuvau Minerals Inc.
+ESK.V        # Eskay Mining Corp.
+GLDC.V       # Cassiar Gold Corp.
+WAM.V        # Alaska Silver Corp.
+ORIO.TO      # Orion Digital Corp.
+MMG.V        # Metallic Minerals Corp.
+MSM.CN       # Metalsource Mining Inc.
+FRED.V       # Fredonia Mining Inc.
+PKK.CN       # Tenet Fintech Group Inc.
+DTEA.V       # DAVIDsTEA Inc.
+BTR.V        # Bonterra Resources Inc.
+BLM.V        # BluMetric Environmental Inc.
+MBX.TO       # Microbix Biosystems Inc.
+TOC.CN       # Tocvan Ventures Corp.
+NVX.V        # NV Gold Corporation
+NLH.V        # Nova Leap Health Corp.
+ZNX.V        # ZincX Resources Corp.
+MD.V         # Midland Exploration Inc.
+NMI.V        # Namibia Critical Metals Inc.
+AEP.V        # Atlas Engineered Products Ltd.
+VLTA.CN      # Volta Metals Ltd.
+BLO.CN       # Cannabix Technologies Inc.
+BBB.V        # Brixton Metals Corporation
+NRX.V        # NurExone Biologic Inc.
+FORA.TO      # VerticalScope Holdings Inc.
+FOXT.V       # Fox Tungsten Ltd.
+DRY.V        # Dryden Gold Corp.
+WEX.V        # Western Exploration Inc.
+GRDM.V       # Grid Metals Corp.
+PLAN.V       # Progressive Planet Solutions Inc.
+BANQ.CN      # Tiger Financial Services, Inc.
+TTI.V        # Thiogenesis Therapeutics, Corp.
+HPQ.V        # HPQ Silicon Inc.
+SPOT.V       # EarthLabs Inc.
+BUX.CN       # Biomark Diagnostics Inc.
+FRSH.V       # The Fresh Factory B.C. Ltd.
+COSA.V       # Cosa Resources Corp.
+IAN.CN       # iAnthus Capital Holdings, Inc.
+VAU.V        # Viva Gold Corp.
+RSS.V        # RESAAS Services Inc.
+NHHH.V       # FuelPositive Corporation
+GEMG.V       # Gemdale Gold Inc.
+LEM.V        # Leading Edge Materials Corp.
+DNTE.V       # Dante Metals Corp.
+STS.V        # South Star Battery Metals Corp.
+HOT-UN.TO    # American Hotel Income Properties REIT LP
+PEPT.CN      # Peptide Development Labs Inc.
+VML.V        # Viscount Mining Corp.
+AUAU.V       # A2 Gold Corp.
+WATT.V       # Energen Canada Inc.
+STRK.CN      # STRYK Brands Corp.
+LMS.V        # Latin Metals Inc.
+IGO.V        # Independence Gold Corp.
+CYBT.CN      # Cybeats Technologies Corp.
+KCC.V        # Kincora Copper Limited
+CDA.V        # Canuc Resources Corporation
+CSR.CN       # Copper Standard Resources Inc.
+KRI.V        # Kobo Resources Inc.
+AIDR.CN      # Rocket Doctor AI Inc.
+GTC.V        # Getty Copper Inc.
+SRC.V        # Stakeholder Gold Corp.
+REKO.V       # Reko International Group Inc.
+RDG.V        # Ridgeline Minerals Corp.
+CSOC-B.V     # Canso Select Opportunities Corporation
+CWV-H.V      # Crown Point Energy Inc.
+RRI.V        # Riverside Resources Inc.
+TK.V         # Tinka Resources Limited
+NICE.V       # Ni-Co Energy Inc.
+FMS.V        # Focus Graphite Inc.
+SEVA.V       # Seva Mining Corp.
+DGC.V        # Daura Gold Corp.
+CTZ.V        # NamSys Inc.
+MGRO.V       # MustGrow Biologics Corp.
+GLEN.CN      # Glenrosa Gold Mining Corp.
+MCC.V        # Morocco Strategic Minerals Corporation
+BNXT.CN      # BioNxt Solutions Inc.
+FOMO.CN      # Formation Metals Inc
+ADK.V        # DIAGNOS Inc.
+EOX.V        # Euromax Resources Ltd.
+ONAU.V       # ONGold Resources Ltd.
+SAGA.V       # Saga Metals Corp.
+AIAI.TO      # NetraMark Holdings Inc.
+ZOMD.V       # Zoomd Technologies Ltd.
+WCM-A.TO     # Wilmington Capital Management Inc.
+HODL.CN      # Sol Strategies Inc.
+MYID.V       # Reklaim Ltd.
+ASTR.V       # Astra Exploration Inc.
+JUNO.V       # Juno Industries Ltd.
+CWL.TO       # The Caldwell Partners International Inc.
+XBOT.V       # Realbotix Corp.
+XGC.V        # Xali Gold Corp.
+MSV.TO       # Minco Silver Corporation
+FNAU.CN      # Four Nines Gold Inc.
+LCE.V        # Century Lithium Corp.
+BCF.V        # Builders Capital Mortgage Corp.
+QSE.CN       # Quantum Secure Encryption Corp.
+QESS.CN      # Aegis Critical Energy Defence Corp.
+DYA.TO       # dynaCERT Inc.
+LFLR.CN      # LaFleur Minerals Inc.
+SVA.TO       # Sernova Biotherapeutics Inc
+HART.V       # Gold Hart Copper Corp.
+ESAU.CN      # ESGold Corp.
+ARU.V        # Aurania Resources Ltd.
+DEF.V        # Defiance Silver Corp.
+RAK.V        # Rackla Metals Inc.
+OZ.V         # Valkea Resources Corp
+SMN.V        # Sun Summit Minerals Corp.
+PYR.TO       # PyroGenesis Inc.
+FLOW.CN      # Flow Capital Corp.
+PVT.V        # Pivotree Inc.
+VM.V         # Voyageur Pharmaceuticals Ltd.
+NPTH.V       # NeuPath Health Inc.
+DEFN.V       # Defense Metals Corp.
+ANOR.V       # AnorTech Inc.
+USGD.CN      # American Pacific Mining Corp.
+ARO.V        # Arc Mineral Royalties Ltd.
+YMC.CN       # Yukon Metals Corp.
+FOR.V        # Fortune Bay Corp.
+SCY.V        # Scandium International Mining Corp.
+VIO.V        # Vior Gold Corporation Inc.
+AUM.V        # AuMEGA Metals Ltd
+SPC.V        # SPC Nickel Corp.
+GRMI.V       # Global Receivables Management Inc.
+AUGC.V       # Au Gold Corp.
+BRU.CN       # BrutusMin
+VEXT.CN      # Vext Science, Inc.
+NOW.V        # NowVertical Group Inc.
+AFI.CN       # Affinor Growers Inc.
+CHER.V       # Cheelcare Inc.
+COMP.V       # Uniserve Communications Corporation
+RNTX.V       # Rent X Residential Corp.
+AEG.TO       # Aegis Brands Inc.
+MOO.V        # Moon River Moly Ltd.
+CCEC.V       # Cancambria Energy Corp.
+FCA-UN.V     # Firm Capital Apartment Real Estate Investment Trust
+FCI.V        # First Canadian Graphite Inc.
+GMR.CN       # Gelum Resources Ltd.
+NPR.V        # North Peak Resources Ltd.
+ATMY.CN      # Antimony Resources Corp.
+WHY.V        # West High Yield (W.H.Y.) Resources Ltd.
+ROMJ.V       # Rubicon Organics Inc.
+SONA.CN      # Sona Nanotech Inc.
+YTY.V        # Wi2Wi Corporation
+CANU.CN      # Canadian Uranium Corp.
+NPRA.CN      # Nepra Foods Inc.
+BYL.TO       # Baylin Technologies Inc.
+ARGO.CN      # Argo Graphene Solutions Corp.
+DEC.V        # Decade Resources Ltd.
+OPTI.CN      # Optimi Health Corp.
+TELY.TO      # TelyRx Holdings Inc.
+GRN.TO       # Greenlane Renewables Inc.
+CH.V         # Charbone Corporation
+GRB.V        # Greenbriar Sustainable Living Inc.
+VLLC.V       # Argentina Metals Corp.
+NINE.CN      # Nine Mile Metals Ltd.
+QZM.V        # Quartz Mountain Resources Ltd.
+ALCH.V       # Alchemy Labs Inc.
+MUN.V        # Mundoro Capital Inc.
+LBNK.V       # LithiumBank Resources Corp.
+CTRL.V       # Edge Total Intelligence Inc.
+THOR.CN      # Tungsten Eagle Development Corp.
+CDB.V        # Cordoba Minerals Corp.
+ILLM.TO      # illumin Holdings Inc.
+WTWO.V       # W2 Critical Minerals Corp.
+LABS.TO      # MediPharm Labs Corp.
+RI.CN        # Royalties Inc.
+PMI.V        # Perseverance Metals Inc.
+EVNT.V       # Eventer Technologies Ltd
+VCG.V        # Visionary Copper and Gold Mines Inc.
+AMM.V        # Almaden Minerals Ltd.
+FCLX.V       # FCL-X Fire & Safety Inc.
+SHLF.CN      # Shelfie-Tech Ltd.
+STUV.V       # Stuve Gold Corp.
+SMD.V        # Strategic Metals Ltd.
+QGR.V        # Q-Gold Resources Ltd.
+YAI.CN       # Yocale.Ai Inc.
+V.V          # Verdera Energy Corp.
+TELI.CN      # Telescope Innovations Corp.
+FRLX.V       # FeralX Systems Inc.
+CMI.V        # C-Com Satellite Systems Inc.
+LVX.V        # Leviathan Metals Corp.
+PWR.CN       # Captiva Verde Wellness Corp.
+HPL.V        # Horizon Petroleum Ltd.
+CCMC.V       # Core Critical Metals Corp.
+CTEK.V       # Cleantek Industries Inc.
+YES.V        # CHAR Technologies Ltd.
+GMA.V        # Geomega Resources Inc.
+RVX.TO       # Resverlogix Corp.
+GFP.TO       # GreenFirst Forest Products Inc.
+CNO.V        # California Nanotechnologies Corp.
+FRG.CN       # Forge Resources Corp.
+ESAF.V       # Syntholene Energy Corp.
+AZEM.V       # Arizona Eagle Mining Corp.
+NVO.TO       # Novo Resources Corp.
+ENW.V        # EnWave Corporation
+SAM.TO       # Starcore International Mines Ltd.
+WEB.V        # Westbridge Renewable Energy S.A.
+SWAN.V       # Black Swan Graphene Inc.
+BRAG.TO      # Bragg Gaming Group Inc.
+DEX.V        # Almadex Minerals Ltd.
+NPK.TO       # Verde AgriTech Limited
+BEX.V        # Benton Resources Inc.
+IRO.V        # Inter-Rock Minerals Inc.
+NSCI.V       # Nanalysis Scientific Corp.
+BEK-B.TO     # The Becker Milk Company Limited
+MHUB.V       # Minehub Technologies Inc.
+PUR.V        # Premier American Uranium Inc.
+VRR.V        # VR Resources Ltd.
+PAU.CN       # Provenance Gold Corp.
+CMU.V        # Comet Industries Ltd.
+CYBE.V       # CyberCatch Holdings, Inc.
+AMC.TO       # Arizona Metals Corp.
+ICGH.V       # IC Group Holdings Inc.
+ELR.TO       # Eastern Platinum Limited
+CEC.V        # CanAsia Energy Corp.
+DBAY.V       # Elton Resources Corp.
+LAF.V        # Lithium Africa Corp.
+TWR.V        # Tower Resources Ltd.
+RSM.V        # Resouro Strategic Metals Inc.
+KNG.V        # Kingsmen Resources Ltd.
+VTX.V        # Vertex Resource Group Ltd.
+NICO.CN      # Class 1 Nickel and Technologies Limited
+MPCT-UN.TO   # Dream Impact Trust
+PLAS.CN      # PlasCred Circular Innovations Inc.
+NQC.V        # Nordique Critical Metals Inc.
+PRME.CN      # Prime Drink Group Corp.
+CXC.CN       # CMX Gold & Silver Corp.
+PRCG.CN      # Precore Gold Corp.
+SOU.V        # Southern Energy Corp.
+TMPL.CN      # Timeplay Holdings Inc.
+ARS.CN       # Ares Strategic Mining Inc.
+TVI.V        # TVI Pacific Inc.
+SFI.TO       # Solution Financial Inc.
+MRZ.V        # Mirasol Resources Ltd.
+ALGR.V       # Algo Grande Copper Corp.
+W.V          # Spartan Metals Corp.
+BKI.TO       # Black Iron Inc.
+GPAC.V       # Great Pacific Gold Corp.
+EMPS.CN      # EMP Metals Corp.
+NXH.V        # Next Hydrogen Solutions Inc.
+YRB.TO       # Yorbeau Resources Inc.
+WUC.CN       # Western Uranium & Vanadium Corp.
+DLTA.V       # Delta Resources Limited
+PRG.V        # Precipitate Gold Corp.
+TMG.V        # Thermal Energy International Inc.
+PSE.CN       # Pasinex Resources Limited
+NZ.V         # New Zealand Energy Corp.
+SQG.V        # Spackman Equities Group Inc.
+WAU.CN       # Walhalla Gold Corp.
+LME.V        # Laurion Mineral Exploration Inc.
+PURE.CN      # Purecore Metals Inc.
+SGC.V        # Solstice Gold Corp.
+PNTR.V       # Pantera Silver Corp.
+NBM.V        # NEO Battery Materials Ltd.
+FRI.V        # Freeport Resources Inc.
+GSD.V        # Devonian Health Group Inc.
+FREQ.V       # Frequency Exchange Corp.
+EONX.CN      # EonX Technologies Inc.
+SEND.V       # Sendero Resources Corp.
+ERDA.V       # ERDA Resource Opportunities Inc.
+INIK.V       # Ionik Corporation
+DGEN.CN      # DGEN Technologies Corp.
+HMR.V        # Homerun Resources Inc.
+ALEX.V       # Alpha Exploration Ltd.
+GZD.V        # Grizzly Discoveries Inc.
+HWO.TO       # High Arctic Energy Services Inc
+PX.V         # Pelangio Exploration Inc.
+COR.V        # Camino Minerals Corporation
+QBTQ.CN      # SuperQ Quantum Computing Inc.
+PRM.TO       # Big Pharma Split Corp A Shares
+TT.V         # TOTAL METALS CORP
+TRR.V        # Terra Rossa Gold Ltd.
+AUCU.CN      # Inflection Resources Ltd.
+ATC.CN       # ATERRA Metals Inc.
+ROAR.V       # Lion Rock Resources Inc.
+PJX.V        # PJX Resources Inc.
+RLGC.CN      # Great Red Lake Gold Corp.
+LOD.V        # Lode Gold Resources Inc.
+RSG.CN       # Rocky Shore Gold Ltd.
+MTT.V        # Magna Terra Minerals Inc.
+CGM.V        # Canadian Goldfields Discovery Corp.
+FHYD.V       # First Hydrogen Corp.
+DTC.CN       # Defence Therapeutics Inc.
+PEL.CN       # Pelican AI Corp.
+MDMA.CN      # Pharmala Biotech Holdings Inc.
+ZYUS.V       # ZYUS Life Sciences Corporation
+UG.CN        # Upside Gold Corp.
+CBG.V        # Chibougamau Independent Mines Inc.
+AUME.V       # Auriginal Mining Corp.
+ALX.V        # ALEX METALS CORP
+AFCC-H.V     # Automotive Finco Corp.
+WSR.CN       # Western Star Resources Inc.
+COCO.V       # Coast Copper Corp.
+FFOX.V       # FireFox Gold Corp.
+MN.V         # Manganese X Energy Corp.
+VIPR.V       # Silver Viper Minerals Corp.
+NTMC.CN      # Neotech Metals Corp.
+ABA.V        # Abasca Resources Inc.
+KING.CN      # King Global Critical Minerals Inc.
+EPL.V        # Eagle Plains Resources Ltd.
+API.CN       # Appia Rare Earths & Uranium Corp.
+CVB.V        # Compass Gold Corporation
+PINK.V       # Perimeter Medical Imaging AI, Inc.
+FROG.V       # Bullfrog Gold Corporation
+EVGN.V       # EverGen Infrastructure Corp.
+MDNA.TO      # Medicenna Therapeutics Corp.
+FTRC.V       # The FUTR Corporation
+SNAG.V       # Silver North Resources Ltd.
+MCI.V        # Minnova Corp.
+ZTE.CN       # ZTEST Electronics Inc.
+BCU.V        # Bell Copper Corporation
+FNX.CN       # FNX Inc.
+BAR.CN       # Barranco Gold Mining Corp.
+PTU.V        # Purepoint Uranium Group Inc.
+WML.V        # Wealth Minerals Ltd.
+BAU.V        # Blue Star Gold Corp.
+TRBC.V       # Tribeca Resources Corporation
+DIAM.TO      # Star Diamond Corporation
+HTRC.CN      # High Tide Resources Corp.
+MIM.V        # MiMedia Holdings Inc.
+WBGD.CN      # Waraba Gold Limited
+CAF.V        # Canaf Investments Inc.
+VIVI.CN      # TempraMed Technologies Ltd.
+QIM.CN       # Quimbaya Gold Inc.
+JUGR.V       # Juggernaut Exploration Ltd.
+EYE.CN       # Rise Nano Optics Ltd.
+DPF.V        # Dr. Phone Fix Canada Corporation
+PTX.V        # PTX Metals Inc.
+CC.CN        # Core Silver Corp.
+PUMA.V       # Puma Exploration Inc.
+PCQ.V        # Petrolympic Ltd.
+MAPS.V       # ProStar Holdings Inc.
+PREV.CN      # PreveCeutical Medical Inc.
+VZZ.V        # Val-d'Or Mining Corporation
+FTEL.CN      # First Tellurium Corp.
+GC.CN        # Goldcana Resources Inc.
+TITI.V       # Titiminas Silver Inc.
+BEA.V        # Belmont Resources Inc.
+BNG.TO       # Bengal Energy Ltd.
+BTCT.V       # Bitcoin Treasury Corporation
+GPS.V        # Great Plains Metals Corp.
+TWO.V        # T2 Metals Corp.
+BVA.V        # Bravada Gold Corporation
+HEAT.CN      # Hillcrest Energy Technologies Ltd.
+AVL.TO       # Avalon Advanced Materials Inc.
+SKUR.CN      # Sekur Private Data Ltd.
+ECOM.V       # EMERGE Commerce Ltd.
+EMNT.V       # Eminent Gold Corp.
+KBX.CN       # Kobrea Exploration Corp.
+SEAS.CN      # Deep Sea Minerals Corp.
+BTT.V        # Bitterroot Resources Ltd.
+EML.V        # Electric Metals (USA) Limited
+WGT.V        # Westgate Energy Inc.
+IRV.CN       # Irving Resources Inc.
+PER.V        # Peruvian Metals Corp.
+STRM.V       # Storm Exploration Inc.
+EQTY.V       # Equity Metals Corporation
+ELEF.TO      # Silver Elephant Mining Corp.
+EPIC.CN      # 1CM Inc.
+QYOU.V       # QYOU Media Inc.
+BHS.V        # Bayhorse Silver Inc.
+INO-UN.TO    # Inovalis Real Estate Investment Trust
+MIVO.V       # Miivo AI Inc
+AIML.CN      # AI/ML Innovations Inc.
+STGX.CN      # StrategX Elements Corp.
+NSTR.TO      # NorthStar Earth & Space Enterprises, Inc.
+STCU.CN      # Star Copper Corp.
+SCU.CN       # Sankamap Metals Inc.
+HWY.V        # Highway 50 Gold Corp.
+WIL.V        # Wilton Resources Inc.
+GSTM.V       # Goldstorm Metals Corp.
+MRMD.CN      # MariMed Inc.
+NCI.V        # NTG Clarity Networks Inc.
+IDEX.V       # IDEX Metals Corp.
+CUPR.CN      # Super Copper Corp
+INX.V        # Intouch Insight Ltd.
+RYO.V        # Rio Silver Inc.
+AGRI.CN      # Agrion International Ltd.
+GIII.V       # ReGen III Corp.
+ELEC.V       # Electric Royalties Ltd.
+NICN.V       # NiCAN Limited
+USCU.V       # US Copper Corp.
+MLCO.CN      # The More Life Company Corp.
+LOBE.CN      # Lobe Sciences Ltd.
+GRG.V        # GRG Resources Corp.
+GMV.V        # GMV Minerals Inc.
+LMG.V        # Lincoln Gold Mining Inc.
+LQWD.V       # LQWD Technologies Corp.
+PRNC.CN      # Prince Silver Corp.
+RBZ.V        # Arya Resources Ltd.
+RAGE.V       # Renegade Gold Inc.
+SF.V         # Safi Silver Corp.
+GUF.V        # Gulf & Pacific Equities Corp.
+OC.V         # Olive Resource Capital Inc.
+TLA.V        # Titan Logix Corp.
+NOB.V        # Noble Mineral Exploration Inc.
+XTAO-U.V     # xTAO Inc.
+ELC.V        # Elysee Development Corp.
+SLT-U.TO     # Saltire Capital Ltd.
+OMM.V        # Omineca Mining and Metals Ltd.
+MDX.V        # MedX Health Corp
+PEMC.V       # Pacific Empire Minerals Corp.
+UTWO.V       # U92 Energy Corp.
+GEC.TO       # Global Education Communities Corp.
+GRL.V        # GreenLight Metals Inc.
+ERKA.CN      # Eureka Metals Corp.
+PBIT.CN      # POSaBIT Systems Corporation
+PSVA.V       # Prospectiva Resources Ltd.
+CN.V         # Condor Resources Inc.
+CLIP.V       # Clip Money Inc.
+LAB.V        # Labrador Gold Corp.
+BAG.V        # Blende Silver Corp.
+SBMI.V       # Silver Bullet Mines Corp.
+TN.CN        # Tartisan Nickel Corp.
+MOX.V        # Morien Resources Corp.
+HC.V         # Hypercharge Networks Corp.
+GCR.CN       # GoldCoast Resource Corp.
+LXM.V        # Lux Metals Corp.
+NTAR.CN      # Nextech3D.AI Corporation
+KDOZ.V       # Kidoz Inc.
+RLYG.V       # Riley Gold Corp.
+NSU.V        # North Shore Uranium Ltd.
+KIC.V        # Kichona Minerals Inc.
+HFC.V        # Hampton Financial Corporation
+AXE.V        # Acceleware Ltd.
+IQ.V         # AirIQ Inc.
+EAM.V        # East Africa Metals Inc.
+KRN.TO       # Karnalyte Resources Inc.
+MKT.V        # Prospect Prediction Markets Inc.
+KDSX.V       # Kadestone Capital Corp.
+TTZ.V        # Total Telcom Inc.
+SLA.CN       # Silver Acadia Exploration Inc.
+TBLL.V       # Tombill Mines Limited
+HYTN.CN      # HYTN Innovations Inc.
+NTH.V        # Nord Precious Metals Mining Inc.
+ALZI.V       # Alzai Health Corp.
+DFSC.V       # DEFSEC Technologies Inc.
+NOP.CN       # Nevada Organic Phosphate Inc.
+LTNG.V       # Lightning Resource Corp.
+TRO.V        # Taranis Resources Inc.
+DTR.CN       # DiagnosTear Technologies Inc.
+PNGC.CN      # Loyalist Exploration Limited
+RUU.CN       # Refined Energy Corp.
+GXLD.CN      # Hi-View Resources Inc
+MERG.V       # Metal Energy Corp.
+RGR.CN       # Rio Grande Resources Ltd.
+NACM.V       # North Atlantic Critical Metals Corp.
+NAR.V        # North Arrow Minerals Inc.
+AZR.V        # Azarga Metals Corp.
+HPM.V        # Halcones Precious Metals Corp.
+DME.V        # Desert Mountain Energy Corp.
+BAY.V        # Aston Bay Holdings Ltd.
+IBAT.V       # International Battery Metals Ltd.
+NAIA.V       # NAIA Relief Inc.
+XRI.CN       # Xcite Uranium Inc.
+SLV.CN       # Silver Dollar Resources Inc.
+OOR.V        # Opus One Gold Corporation
+NEXX.CN      # Nexcel Metals Corp.
+GDP.V        # Golden Pursuit Resources Ltd.
+GOH.CN       # GoldHaven Resources Corp.
+DWS.V        # Diamond Estates Wines & Spirits Inc.
+FYL.V        # Finlay Minerals Ltd.
+NWX.V        # Newport Exploration Ltd.
+QVT.CN       # Quantum Vault Holding Corp.
+PINN.V       # Pinnacle Silver and Gold Corp.
+BRS.CN       # BRS Resources Ltd.
+KIRO.V       # Kairos Gold Inc.
+FTUR.V       # Future Fuels Inc.
+LPS.V        # Legend Power Systems Inc.
+KRIT.CN      # Krait Critical Minerals Corp.
+BSK.V        # Blue Sky Uranium Corp.
+GRBM.CN      # Green Bridge Metals Corporation
+DUNE.CN      # Dune Oil Corp.
+CEXY.CN      # Copper One Resources Corp.
+AZCU.CN      # BladeResInc
+ICG.CN       # ICG Silver & Gold Ltd.
+KEON.V       # Keon Capital Inc.
+CTTT.CN      # Critical Infrastructure Technologies Ltd.
+SHRC.CN      # Sharc International Systems Inc.
+GWAY.CN      # Greenway Greenhouse Cannabis Corporation
+SNA.CN       # Star Navigation Systems Group Ltd.
+MEK.V        # Metals Creek Resources Corp.
+VPT.V        # Ventripoint Diagnostics Ltd.
+REC.V        # Record Resources Inc.
+FLM.CN       # First Lithium Minerals Corp.
+MOC.CN       # Mosaic Minerals Corp.
+CPAU.V       # CopAur Minerals Inc.
+BARU.V       # Baru Gold Corporation
+IB.V         # IBC Advanced Alloys Corp.
+MRM.CN       # Micromem Technologies Inc.
+GGR.CN       # Golden Goose Resources Corp.
+EPG.CN       # Epic Gold Corp.
+AVCN.TO      # Avicanna Inc.
+NOR.CN       # Northern Discovery Metals Inc.
+TCEC.CN      # Terra Clean Energy Corp.
+SXTY.CN      # Sixty North Gold Mining Ltd.
+GFT.CN       # Grafton Resources Inc.
+TONY.CN      # Tony G Corp.
+SVB.TO       # Silver Bull Resources, Inc.
+CACR.CN      # The Canadian Chrome Company Inc.
+PMC.CN       # Peloton Minerals Corporation
+MANU.V       # Manhattan Uranium Discovery Corp.
+LXE.V        # Latin Explore Inc.
+CHS.V        # Comprehensive Healthcare Systems, Inc.
+CYM.V        # Cymat Technologies Ltd.
+NIO.V        # Nio Strategic Metals Inc.
+EMM.V        # Giyani Metals Corp.
+NBRK.CN      # New Break Resources Ltd.
+STE.V        # Starr Peak Mining Ltd.
+ASHL.CN      # Ashley Gold Corp.
+NBVA.V       # Nubeva Technologies Ltd.
+VRY.V        # Petro-Victory Energy Corp.
+MOGL.V       # MOGUL MOUNTAIN VENTURES CORPORA
+RE.V         # RE Royalties Ltd.
+BIDS.CN      # Aitenders Technologies Inc.
+WRR.V        # Walker River Resources Corp.
+CFE.CN       # Cartier Silver Corporation
+CNVI.V       # Conavi Medical Corp.
+GX.V         # Guardian Exploration Inc.
+GPM.V        # GPM Metals Inc.
+DOSE.CN      # Rapid Dose Therapeutics Corp.
+TBK.V        # Trailbreaker Resources Ltd.
+CUPA.CN      # Cupani Metals Corp.
+RISE.CN      # Rise Gold Corp.
+FBF.V        # Fab-Form Industries Ltd.
+IZO.CN       # Izotropic Corporation
+HML.CN       # Heritage Mining Ltd.
+NASA.CN      # PowerLeaves
+ESKR.V       # Esker Infrastructure Corp.
+ENCR.CN      # Encore Technologies Corp.
+GXP.CN       # Greenridge Exploration Inc.
+KALO.V       # Kalo Gold Corp.
+RWB.CN       # Red White & Bloom Brands Inc.
+KAPA.V       # Kapa Gold Inc.
+SAO.V        # South Atlantic Gold Inc.
+GGI.V        # Garibaldi Resources Corp.
+MILI.CN      # Military Metals Corp.
+VAND.V       # Largo Physical Vanadium Corp.
+TAUR.CN      # Taurus Gold Corp.
+PEX.V        # Pacific Ridge Exploration Ltd.
+CRG.V        # Crossroads Gold Corp.
+ROOF.V       # Northstar Clean Technologies Inc.
+ONCO.NE      # Onco-Innovations Limited
+ATHA.CN      # Athena Gold Corporation
+DDD.V        # Metavista3D Inc.
+VUX.V        # Vital Energy Inc.
+LELV.CN      # Level 1 Metals Corp.
+VTT.V        # Vendetta Mining Corp.
+AMY.V        # RecycLiCo Battery Materials Inc.
+IMR.V        # iMetal Resources Inc.
+STUD.V       # Stallion Uranium Corp.
+WERX.CN      # Fintechwerx International Software Services Inc.
+OTMC.V       # Oreterra Metals Corp.
+RSMX.V       # Regency Silver Corp.
+BONE.V       # Boron One Holdings Inc.
+SRAN.CN      # Sranan Gold Corp.
+ZAC.V        # Zacatecas Silver Corp.
+SNG.V        # Silver Range Resources Ltd.
+SMY.V        # Search Minerals Inc.
+MRVL.V       # Marvel Biosciences Corp.
+TRBE.V       # Tribe Property Technologies Inc.
+BGD.V        # Bullion Gold Discoveries Corp.
+BEEP.V       # Geiger Energy Corporation
+BLST.CN      # Blast Resources Inc.
+BU.TO        # Burcon NutraScience Corporation
+LGHT.CN      # Lighthouse Gold Inc.
+TMIN.CN      # Teako Minerals Corp.
+MERC.CN      # Mercado Minerals Ltd.
+MSC.V        # Millennium Silver Corp.
+TAG.V        # Trusilver Metals Corp.
+EVNI.V       # EV Nickel Inc.
+NEXU.CN      # Nexus Uranium Corp.
+BPC.CN       # The Precision Peptide Company Inc.
+SPN.V        # Snipp Interactive Inc.
+VTEN.V       # V Ten Metals Corp.
+NIOX.CN      # NiobiumX Mining Inc.
+SAGE.V       # Sage Potash Corp.
+ALFA-UN.V    # Margaux Real Estate Investment Trust
+CSX.V        # Clean Seed Capital Group Ltd.
+GRC.TO       # Gold Springs Resource Corp.
+NBY.V        # Niobay Metals Inc.
+NWI.CN       # Nuinsco Resources Limited
+NRDX.CN      # NordX Metals Corp.
+AUMN.TO      # Golden Minerals Company
+CCMI.V       # Canadian Critical Minerals Inc.
+PONY.CN      # Silver Pony Resources Corp.
+SAE.V        # Sable Resources Ltd.
+BRED.V       # Purebread Brands Inc.
+INVR.CN      # Inverite Insights Inc.
+DEMC.CN      # Discovery Energy Metals Corp.
+LECR.CN      # Leocor Mining Inc.
+FNQ.CN       # Fineqia International Inc.
+MAXM.CN      # Maxus Mining Inc.
+GPO.CN       # Gold Port Corporation
+HYPE.CN      # Hyperscale Technologies Ltd.
+RAMP.V       # Ramp Metals Inc.
+APPT.CN      # Apptly Health Technologies Corp.
+NMRK.V       # Northmark Metals Corp.
+ROVA.CN      # Altrova Health Inc.
+BIRD.V       # Thunderbird Minerals Corp.
+LUXX.CN      # Luxxfolio Holdings Inc.
+URAI.CN      # Inturai Ventures Corp.
+AVNT.TO      # Avant Brands Inc.
+EDY.V        # Eddy Smart Home Solutions Ltd.
+TMET.V       # Torr Metals Inc.
+GGM.V        # Granada Gold Mine Inc.
+GCC.CN       # Golden Cariboo Resources Ltd.
+FDI.V        # Findev Inc.
+PTEC.V       # Principal Technologies Inc.
+KLS.TO       # Kelso Technologies Inc.
+ATHO.V       # Athos Metals Corp.
+RZL.V        # RZOLV Technologies Inc.
+GT.V         # GT Resources Inc.
+HPSS.CN      # Hybrid Power Solutions Inc.
+LPK.V        # Lupaka Gold Corp.
+TSLV.V       # Tier One Silver Inc.
+GPIN.CN      # Good Purpose Investments Inc.
+GLOW.CN      # Glow Lifetech Corp.
+HEM.V        # Hemostemix Inc.
+ADCO.TO      # Adcore Inc.
+WLF.V        # Wolfden Resources Corporation
+CSCI.TO      # COSCIENS Biopharma Inc.
+YFI.V        # Edgewater Wireless Systems Inc.
+IDK.CN       # ThreeD Capital Inc.
+CGII.CN      # CleanGo Innovations Inc.
+OPW.V        # Opawica Explorations Inc.
+JZR.V        # JZR Gold Inc.
+BAT.V        # Batero Gold Corp.
+INNO.CN      # InnoCan Pharma Corporation
+ALTU.V       # Altura Energy Corp.
+PXI.CN       # Planet Ventures Inc.
+KORE.V       # KORE Mining Ltd.
+AMCO.V       # Americore Resources Corp.
+PURR.CN      # Panther Minerals Inc.
+EVI.V        # Eastport Critical Metals Corp.
+CTV.V        # CleanTech Vanadium Mining Corp.
+PDV.TO       # Prime Dividend Corp.
+KOG.CN       # KO Gold Inc.
+ROAD.CN      # Mineral Road Discovery Inc.
+REDC.CN      # Red Canyon Resources Ltd.
+NAM.V        # New Age Metals Inc.
+BAC.CN       # BacTech Environmental Corporation
+EAGL.CN      # EagleOne Metals Corporation
+NGC.V        # Northern Graphite Corporation
+WBE.V        # WestBond Enterprises Corporation
+FAT.CN       # Foremost Clean Energy Ltd.
+GIGA.V       # Giga Metals Corporation
+CPI.V        # Carlton Precious Inc.
+TOM.V        # Trinity Silver Corp.
+RFR.CN       # Renforth Resources Inc.
+NSJ.CN       # NSJ Antimony Corp.
+BLAB.CN      # Britannia Life Sciences Inc.
+NUE.CN       # NU E Power Corp.
+BGLD.CN      # Boreal Gold Inc.
+LIT.V        # Argentina Lithium & Energy Corp.
+QAI.CN       # QScreen AI Inc.
+TAO.V        # TAG Oil Ltd.
+VIZ.V        # Visionary Metals Corp.
+AUQ.V        # AuQ Gold Mining Inc.
+NEXE.V       # NEXE Innovations Inc.
+GORD.CN      # Gordon Mining Group Inc.
+KAS.CN       # Dynamite Blockchain Corp.
+MTTA.CN      # Meta Critical Minerals Inc.
+OCEN.V       # Transoceanic Investments Inc.
+LUNX.V       # Lunex Metals Corp.
+STMP.V       # Stamper Oil & Gas Corp.
+KCLI.CN      # American Critical Minerals Corp.
+TRCG.V       # Thistle Resources Inc.
+JSPX.V       # JasperX Technologies Inc.
+DYG.V        # Dynasty Gold Corp.
+WGF.V        # Wescan Goldfields Inc.
+PCLO.V       # PharmaCielo Ltd.
+PVIS.V       # Parvis Invest Inc.
+SXL.V        # Slam Exploration Ltd.
+ACDX.CN      # American Copper Development Corporation
+PAI.CN       # Predictiv AI Inc.
+EXG.V        # ExGen Resources Inc.
+EMN.V        # Euro Manganese Inc.
+NVLH.V       # Nevada Lithium Resources Inc.
+ICM.V        # Iconic Minerals Ltd.
+SGU.V        # Signature Resources Ltd.
+SKEL.V       # Skeleton Coast Uranium Corp.
+IMI.V        # Ironman International Ltd.
+OWLI.CN      # One World Lithium Inc.
+BR.TO        # Big Rock Brewery Inc.
+CAPR.CN      # Caprock Mining Corp.
+EMET.CN      # Canamera Energy Metals Corp.
+RTH.V        # Rathdowney Resources Ltd.
+GCUC.V       # Green Canada Uranium Corp.
+BRY.TO       # Bri-Chem Corp.
+UCM.CN       # United Critical Minerals Corp.
+GRUN.CN      # Gold Runner Exploration Inc.
+BVCI.CN      # Blockchain Venture Capital Inc.
+LOT.V        # TomaGold Corporation
+ENDR.V       # Enduro Metals Corporation
+HHE.CN       # First Atlas Resources Corp.
+RMB.V        # Rumbu Holdings Ltd.
+RJX-A.V      # RJK Explorations Ltd.
+RHEL.CN      # Rhelion Life Sciences Corp.
+TES.V        # Tesoro Minerals Corp.
+RW.V         # RenoWorks Software Inc.
+GERA.V       # Goldera Exploration Ltd.
+VCT.V        # Volt Carbon Technologies Inc.
+PEI.V        # Prospera Energy Inc.
+SRGE.V       # Surge Digital Inc.
+FMN.V        # Fidelity Minerals Corp.
+PA.V         # Palamina Corp.
+MTS.V        # Metallis Resources Inc.
+AEMC.V       # Alaska Energy Metals Corporation
+SDR.V        # Stroud Resources Ltd.
+GIG.V        # XAU Resources Inc.
+TTG.V        # Trans Canada Gold Corp.
+NLR.CN       # Northern Lights Resources Corp.
+INEO.V       # INEO Tech Corp.
+WGLD.V       # Western Gold Exploration Ltd.
+ZFR.V        # Zephyr Minerals Ltd.
+CQX.CN       # Copper Quest Exploration Inc.
+GFTA.V       # Grafta Nanotech Corp.
+SGZ.V        # Sego Resources Inc.
+RKL.CN       # Rockland Resources Ltd.
+BMT.CN       # Bahia Metals Corp.
+FFU.V        # F4 Uranium Corp.
+NTX.V        # NeoTerrex Minerals Inc.
+ARM.CN       # Armada Mercantile Ltd.
+TORQ.V       # Torq Resources Inc.
+AUX.V        # Golden Cross Resources Inc.
+KARU.CN      # Karus Mining Inc.
+ROBO.CN      # Humanoid Global Holdings Corp.
+FAIR.V       # Fairchild Gold Corp.
+GURN.CN      # Global Uranium Corp.
+TGC.V        # Toogood Gold Corp.
+AVCR.V       # Avricore Health Inc.
+VSBY.CN      # VSBLTY Groupe Technologies Corp.
+UUU.CN       # Uranium One Mining Corp.
+ADZ.V        # Adamera Minerals Corp.
+MNRG.V       # Monumental Energy Corp.
+ASG.V        # Aurora Spine Corporation
+TG.V         # Trifecta Gold Ltd.
+MEO.CN       # Cameo Resources Inc.
+BTCW.V       # Bitcoin Well Inc.
+IZN.V        # InZinc Mining Ltd.
+TKZ.V        # Terravik Metals Corp.
+CFY.V        # CF Energy Corp.
+HAMR.CN      # Silver Hammer Mining Corp.
+CRCL.CN      # Corcel Exploration Inc.
+CPS.V        # Canadian Premium Sand Inc.
+SMP.V        # Southern Empire Resources Corp.
+BOL.V        # Bold Ventures Inc.
+SASQ.CN      # Sasquatch Resources Corp.
+FP.V         # FP Newspapers Inc.
+GCOM.V       # Green Shift Commodities Ltd.
+THRM.V       # Therma Bright Inc.
+CASC.CN      # Cascade Copper Corp.
+GOAT.CN      # GOAT Industries Ltd.
+SMET.CN      # Scotia Metals Corp.
+MGMA.V       # Magma Silver Corp.
+DMCU.V       # Domestic Metals Corp.
+RFX.V        # Reeflex Solutions Inc.
+HVG.V        # Harvest Gold Corporation
+ORS.V        # Orestone Mining Corp.
+FHR.V        # Fiddlehead Resources Corp.
+VG.V         # Volcanic Gold Mines Inc.
+RKV.V        # Rakovina Therapeutics Inc.
+SR.V         # Strategic Resources Inc.
+MAX.V        # Max Resource Corp.
+TTGI.V       # Turnium Technology Group Inc.
+SATO.V       # SATO Technologies Corp.
+EAGR.TO      # East Side Games Group Inc.
+XIM.V        # Ximen Mining Corp.
+FUTR.CN      # Gold'n Futures Mineral Corp.
+UPPR.CN      # Union Power Metals Corporation
+HM.CN        # HM Exploration Corp.
+NP.CN        # NorthPalm Capital Corp
+KNE.V        # Kane Biotech Inc.
+ARQ.CN       # Argo Gold Inc.
+DFR.V        # DFR Gold Inc.
+PGC.V        # Plato Gold Corp.
+OBUL.V       # One Bullion Limited
+MINE.V       # Inomin Mines Inc.
+TEX.CN       # Targa Exploration Corp.
+FOBI.V       # Fobi AI Inc.
+NUCA.CN      # Americas Uranium Corp.
+NOVA.V       # EraNova Metals Inc.
+ROX.V        # Canstar Resources Inc.
+AWX.V        # ArcWest Exploration Inc.
+RUSH.V       # Carolina Rush Corporation
+RKR.V        # Rokmaster Resources Corp.
+TRU.V        # TRU Precious Metals Corp.
+CLC.CN       # Christina Lake Cannabis Corp.
+ATOI.V       # Asiatel Outsourcing Inc.
+VQS.V        # VIQ Solutions Inc.
+WINS.V       # Winshear Metals Corp.
+GEN.CN       # Generation Uranium Inc.
+POWB.NE      # PowerBank Corporation
+SCM.CN       # Steadright Critical Minerals Inc.
+HDRO.V       # Primary Hydrogen Corp.
+PRR.CN       # Prospect Ridge Resources Corp.
+STND.V       # Standard Uranium Ltd.
+TORC.V       # TinOne Resources Inc.
+ACD.TO       # Accord Financial Corp.
+MLO.V        # Metalero Mining Corp.
+CASA.V       # Casa Minerals Inc.
+CNT.TO       # Century Global Commodities Corporation
+NIX.CN       # NorthX Nickel Corp.
+ZC.V         # Zimtu Capital Corp.
+SRD.CN       # Secur3D Holdings Inc.
+MMM.V        # Minco Capital Corp.
+NNX.V        # Nickel North Exploration Corp.
+AEF.V        # AE Fuels Corporation
+NUKE.CN      # American Atomics Inc.
+PDO.CN       # PUDO Inc.
+NATO.CN      # North Atlantic Titanium Corp.
+RUC.CN       # Radiant Uranium Corp.
+NRN.V        # Northern Shield Resources Inc.
+INTG.CN      # Integral Metals Corp.
+REX.V        # Orex Minerals Inc.
+VGD.V        # Visible Gold Mines Inc.
+AWCM.CN      # Ameriwest Critical Metals Inc.
+TEMP.CN      # Tempus Capital Inc.
+LIVE.CN      # Live Energy Minerals Corp.
+TONE.CN      # Triple One Metals Inc.
+CBLU.V       # Clear Blue Technologies International Inc.
+ETR.CN       # Etruscus Resources Corp.
+GSPR.V       # GSP Resource Corp.
+MLKM.CN      # Mayo Lake Minerals Inc.
+NOBL.V       # Noble Plains Uranium Corp.
+YOO.V        # YANGAROO Inc.
+CISC.CN      # Ciscom Corp.
+CLIC.V       # Comet Lithium Corporation
+URZ.V        # URZ3 Energy Corp.
+RVV.CN       # Revive Therapeutics Ltd.
+VIRO.CN      # Viro Resources Ltd.
+GHL.V        # Goldhills Holding Ltd.
+LUX.CN       # Newlox Gold Ventures Corp.
+VRTX.CN      # Vortex Energy Corp.
+GGAU.V       # Galactic Gold Corp.
+TICO.CN      # Talent Infinity Resource Developments Inc.
+XTM.V        # Transition Metals Corp.
+SCLT.V       # Searchlight Resources Inc.
+NKW-H.V      # Oceanic Wind Energy Inc.
+CAI.V        # Capitan Investment Ltd.
+HUNT.CN      # Gold Hunter Resources Inc.
+USCM.CN      # US Critical Metals Corp.
+SQX.CN       # Squatex Energy and Resources Inc.
+TMAS.CN      # Temas Resources Corp.
+VRTS.TO      # Vertiqal Studios Corp.
+MUSL.CN      # Promino Nutritional Sciences Inc.
+CEO-H.V      # Clydesdale Resources Inc.
+GSS.V        # Gossan Resources Limited
+WCE.V        # WesCan Energy Corp.
+KENY.CN      # Makenita Resources Inc.
+BATX.CN      # Battery X Metals Inc.
+RMES.CN      # Red Metal Resources Ltd.
+HLU.V        # Homeland Uranium Corp.
+PURO.V       # Platauro Metals Corp.
+GREY.CN      # Grey Matters Health Inc.
+CBI.V        # Colibri Resource Corporation
+BP-H.V       # Backstageplay Inc.
+HZ.CN        # Hertz Energy Inc.
+QQQ.CN       # Questcorp Mining Inc.
+GR.V         # Great Atlantic Resources Corp.
+BPAI.CN      # BrandPilot AI Inc.
+BOOM.CN      # Galloper Gold Corp.
+MQM.V        # MetalQuest Mining Inc.
+MUR.V        # Murchison Minerals Ltd.
+MUSH.V       # Mercanto Holdings Inc.
+QCA.CN       # Quinsam Capital Corporation
+ANTL.V       # Antler Gold Inc.
+QNTA.V       # Quanta AI Inc.
+MCS.V        # McChip Resources Inc.
+ABR.V        # Arbor Metals Corp.
+MILE.V       # Twenty Mile Metals Inc.
+UIG.V        # Urban Infrastructure Group Inc.
+STMN.CN      # UraniumX Discovery Corp.
+NVI.V        # Novra Technologies Inc.
+TELO.V       # Telo Genomics Corp.
+ESPN.V       # Hispania Resources Inc.
+MET.V        # Metalore Resources Limited
+SCAI.V       # SalesCloser Technologies Ltd.
+KLN.CN       # Kleen HY-DRO-GEN Inc.
+GGC.CN       # Generic Gold Corp.
+TIE.V        # Coloured Ties Capital Inc.
+ALTN.V       # Aeonian Resources Corp.
+ETF.V        # Eastfield Resources Ltd.
+BWLK.V       # Boardwalktech Software Corp.
+GOR.CN       # Goldrea Resources Corp.
+CLZ.V        # Canadian Silver Corp.
+BTU.V        # BTU Metals Corp.
+CQR.V        # Conquest Resources Limited
+BFM.V        # Bedford Metals Corp.
+EXCL.V       # Excalibur Metals Corp.
+ZON.V        # Zonte Metals Inc.
+MTX.V        # Metalex Ventures Ltd.
+NSG.CN       # Northstar Gold Corp.
+VNTA.CN      # Vanta Holdings Inc.
+BGF.V        # Beauce Gold Fields Inc.
+PGOL.CN      # Patriot Gold Corp.
+TRAC.CN      # Traction Uranium Corp.
+OMGA.CN      # Omega Pacific Resources Inc.
+QST.V        # Questor Technology Inc.
+CFF.TO       # Conifex Timber Inc.
+VCV.V        # Vatic Ventures Corp.
+NDAT.CN      # nDatalyze Corp.
+ALGO.NE      # Light AI Inc.
+BLDS.V       # Badlands Resources Inc.
+OCAL.V       # OCAL Financial Inc.
+QMC.V        # QMC Quantum Minerals Corp.
+HAY.V        # Hayasa Metals Inc.
+OSM.V        # Osiris Copper Corp.
+CSG.V        # Cosigo Resources Ltd.
+GNG.V        # Golden Goliath Resources Ltd.
+SNV.V        # Sonoro Energy Ltd.
+LEAP.V       # Quantum Critical Metals Corp.
+ID.V         # Secure Blockchain Development Corp.
+BLOK-H.V     # BLOK Digital Ltd.
+VLX.V        # Velox Energy Materials Inc.
+AUEN.V       # Golden Sky Minerals Corp.
+AWE.V        # Thunderstruck Resources Ltd.
+IOT.V        # Innovotech Inc.
+ROI.V        # Route1 Inc.
+HAR.V        # Harfang Exploration Inc.
+GRAY.CN      # Graycliff Exploration Limited
+NRM.V        # Noram Lithium Corp.
+SVG.V        # Silver Grail Resources Ltd.
+ARGL.CN      # Argyle Resources Corp.
+IAI.CN       # infinitii ai inc.
+PNC-B.TO     # Postmedia Network Canada Corp.
+HASH.V       # Simply Solventless Concentrates Ltd.
+NCP.V        # Nickel Creek Platinum Corp.
+MKR.V        # Melkior Resources Inc.
+ILI.V        # Imagine Lithium Inc.
+CTG.CN       # Centenario Gold Corp.
+MATE.V       # Blockmate Ventures Inc.
+EFF.V        # 1844 Resources Inc.
+MON.V        # Montero Mining and Exploration Ltd.
+EMR.V        # Emergent Metals Corp.
+QPT.V        # Quest PharmaTech Inc.
+NXS.V        # Nexus Gold Corp.
+SUU.CN       # Strathmore Plus Uranium Corp.
+TSD.V        # Tsodilo Resources Limited
+FNR.V        # 49 North Resources Inc.
+MKZ-UN.TO    # Mackenzie Master Limited Partnership
+FINX.V       # Finex Metals Ltd.
+MCL.CN       # McLaren Resources Inc.
+STCQ.CN      # Stock Trend Capital Inc.
+ANON.CN      # Anonymous Intelligence Company Inc.
+HERB.CN      # Herbal Dispatch Inc.
+ZEUS.CN      # Zeus North America Mining Corp.
+KIB.V        # Kiboko Gold Inc.
+SPX.V        # Stellar AfricaGold Inc.
+HEAL.CN      # Restart Life Sciences Corp.
+LIBR.CN      # Libra Energy Materials Inc.
+ABM.V        # Aben Gold Corp.
+BAD.CN       # Naughty Ventures Corp.
+IVX.V        # Inventronics Limited
+CTN.V        # Centurion Minerals Ltd.
+BY.CN        # Beyond Minerals Inc.
+SX.CN        # St-Georges Eco-Mining Corp.
+PE.V         # Pure Energy Minerals Limited
+VLD.V        # Vinland Lithium Inc.
+DEAL.V       # Playgon Games Inc.
+GGL.V        # GGL Resources Corp.
+PUL.V        # Pulse Oil Corp.
+SWLF.V       # Silver Wolf Exploration Ltd.
+PLY.V        # Playfair Mining Ltd.
+VERT.V       # Vertical Exploration Inc.
+ORNG.CN      # Oregen Energy Corp.
+JDN.V        # Jayden Resources Inc.
+MINK.V       # Mink Ventures Corporation
+STIF.CN      # Plaid Technologies Inc.
+FAS.V        # First Andes Silver Ltd.
+FNI.CN       # Fathom Nickel Inc.
+VMS.V        # Vortex Metals Inc.
+CCD.V        # Cascadero Copper Corporation
+AIS.V        # A.I.S. Resources Limited
+GCN.V        # Goldcliff Resource Corporation
+HLND.CN      # Highland Critical Minerals Corp.
+UX.CN        # Puranium Energy Ltd.
+MTLO.V       # Martello Technologies Group Inc.
+IZZ.V        # International Prospect Ventures Ltd.
+ILC.V        # ILC Critical Minerals Ltd.
+SRS.CN       # Sorrento Resources Ltd.
+ALT.V        # Alturas Minerals Corp.
+ADDY.CN      # Adelayde Exploration Inc.
+ZLTO.V       # BULGOLD Inc.
+FA.V         # Fountain Asset Corp.
+BBM.CN       # Blueberries Medical Corp.
+ALMA.CN      # Alma Gold Inc.
+ZRO.CN       # Biosenta Inc.
+SPI.V        # Canadian Spirit Resources Inc.
+QBAT.CN      # Quantum Battery Metals Corp.
+PNRG.CN      # Pan American Energy Corp.
+DOS.V        # Dios Exploration Inc.
+GLDN.V       # Golden Ridge Resources Ltd.
+ORGN.CN      # Origen Resources Inc.
+GSRI.CN      # Golden Shield Resources Inc.
+GDN.CN       # Golden Age Exploration Ltd.
+INXS.V       # Goldinxs Mining Corp.
+ATI-H.V      # Altai Resources Inc.
+WMC.CN       # Wayfinder Metals Corp.
+ADPT.CN      # Adaptogenics Health Corp.
+GGF.CN       # Genesis Goldfields Corp.
+NATN.CN      # Nation Gold Corp.
+ATLA.CN      # Atlantico Energy Metals Corp.
+PMX.CN       # ProAm Explorations Corporation
+SIEN.V       # Sienna Resources Inc.
+GLD.V        # Gold Finder Resources Ltd.
+DHB.V        # Delivra Health Brands Inc.
+PHRM.CN      # PharmaTher Holdings Ltd.
+SUR.CN       # Surface Metals Inc.
+KGC.V        # Kestrel Gold Inc.
+AWM.V        # Angel Wing Metals Inc.
+SYG.V        # Sylla Gold Corp.
+GST.V        # Gold Strategy Inc.
+BPR.V        # Black Pine Resources Corp.
+BEAR.V       # Big Bear Gold Corp.
+JTWO.V       # J2 Metals Inc.
+RGN.CN       # Rush Gold Corp.
+TUK.V        # Tuktu Resources Ltd.
+ABND.CN      # Abound Energy Inc.
+EGM.V        # EnGold Mines Ltd.
+CBA.V        # Champion Bear Resources Ltd.
+DMED.CN      # Diagnamed Holdings Corp.
+MIA.V        # Mista Resources Inc.
+OAM.V        # OverActive Media Corp.
+TGIF.CN      # 1933 Industries Inc.
+WCU.V        # World Copper Ltd.
+OILS.CN      # Nextleaf Solutions Ltd.
+NEW-H.V      # New Target Mining Corp.
+TNX.V        # TenX Protocols Inc.
+DOCT.CN      # Republic Technologies Inc.
+CRD.V        # Copper Road Resources Inc.
+RGEN.CN      # Regenera Insights Inc.
+QURI.V       # Quri-Mayu Developments Ltd.
+CZZ.V        # Cleghorn Minerals Ltd.
+RRR-UN.V     # R&R Real Estate Investment Trust
+ADP.CN       # Adelphi Metals Inc.
+WGM.CN       # WestGold Metals Corp.
+SAY.V        # Sparta Capital Ltd.
+APP.CN       # Global Compliance Applications Corp.
+AAZ.V        # Azincourt Energy Corp.
+RNCH.V       # Ranchero Gold Corp.
+WATR.V       # Current Water Technologies Inc.
+KTRI.V       # Kootenay Resources Inc.
+GPUS.V       # Alset AI Ventures Inc.
+SONI.CN      # SonicStrategy Inc.
+JTC.V        # JEMTEC Inc.
+YNV.V        # Ynvisible Interactive Inc.
+NEV.V        # Nevada Sunrise Metals Corporation
+KNR.NE       # Kontrol Technologies Corp.
+GSTR.CN      # Glenstar Minerals Inc.
+APX.V        # Apex Resources Inc.
+AIVC.V       # AI Artificial Intelligence Ventures Inc.
+WDGY.CN      # Wedgemount Resources Corp.
+PWER.V       # Global Power Solutions Corp.
+CMCG.V       # Chilean Metals Inc.
+PRIZ.CN      # Prismo Metals Inc.
+NERD.CN      # Nerds on Site Inc.
+AURR.CN      # Aurbis Resources Corp.
+CAN.V        # Canadian Gold Resources Ltd.
+BES.V        # Braille Energy Systems Inc.
+SILV.V       # Silver Valley Metals Corp.
+CSTR.V       # CryptoStar Corp.
+PERU.V       # Chakana Copper Corp.
+EVER.V       # Evergold Corp.
+MATA.V       # Matador Technologies Inc.
+SRQ.V        # SRQ Resources Inc.
+GRUV.CN      # Protium Clean Energy Corp.
+NVR.CN       # North Valley Resources Ltd.
+COO.V        # Ostrom Climate Solutions Inc.
+FMR.TO       # Future Mineral Resources Inc.
+SSA.V        # Spectra Products Inc.
+FWTC.V       # Forward Water Technologies Corp.
+DCSI.CN      # Direct Communication Solutions, Inc.
+CAND-H.V     # Candelaria Mining Corp.
+NL.V         # Northern Lion Gold Corp.
+XMF-A.TO     # M Split Corp.
+WEST.CN      # West Mining Corp.
+MMX.V        # Mustang Minerals Limited
+SUN.V        # Stardust Solar Energy Inc.
+MT.V         # M3 Metals Corp.
+WISH.V       # Wishpond Technologies Ltd.
+SAF-H.V      # Seasif Exploration Inc.
+CRB.V        # Cariboo Rose Resources Ltd.
+TCO.V        # Transatlantic Mining Corp.
+SSE.V        # Silver Spruce Resources Inc.
+MTH.V        # Mammoth Resources Corp.
+EOM.CN       # Eco Oro Minerals Corp.
+SLZ.CN       # Taltson Critical Minerals Corp.
+EDDY.V       # Edison Lithium Corp.
+TGLD.CN      # Torrent Gold Inc.
+GMC.CN       # Germanium Mining Corp.
+ELEM.CN      # Element79 Gold Corp.
+ASEP.CN      # ASEP Medical Holdings Inc.
+SPAR.V       # Spartacus Metals Inc.
+OLV.V        # Olivut Resources Ltd.
+VLI.V        # Vision Lithium Inc.
+NIC.CN       # Delota Corp.
+PSYC.CN      # Psyched Wellness Ltd.
+MEDA.CN      # Medaro Mining Corp.
+IMPR.CN      # Impauer Technologies Inc.
+RXM.CN       # Rockex Mining Corporation
+FTEC.V       # Fintech Select Ltd.
+OPHR.V       # Ophir Metals Corp.
+GKO.V        # Geekco Technologies Corporation
+KNOX.V       # Vault Strategic Mining Corp.
+ODX-H.V      # Odyssey Resources Limited
+LITT.V       # FutureGen Industries Corp.
+GNT-H.V      # Gentor Resources Inc.
+SKYG.V       # Sky Gold Corp.
+CVGR.CN      # City View Green Holdings Inc.
+CELL.V       # Grid Battery Metals Inc.
+GBML.V       # Global Battery Metals Ltd.
+GAMA.V       # Gamma Resources Ltd.
+BEAU.CN      # Beaumont Exploration Corp.
+CLTE.CN      # Clara Technologies Corp.
+IMC.V        # Ibero Mining Corp.
+AXN.CN       # AxionMrl
+AVE.CN       # Aventis Energy Inc.
+ISP.CN       # Inspiration Mining Corp.
+AME.V        # Abacus Mining & Exploration Corporation
+KIP.V        # Kiplin Metals Inc.
+EONE.CN      # Element One Hydrogen And Critical Minerals Corp.
+CSQ.CN       # Canamex Gold Corp.
+USHA.V       # Usha Resources Ltd.
+AUTO.V       # Agereh Technologies Inc.
+ARMY.CN      # Armory Mining Corp.
+CONE.V       # Canada One Mining Corp.
+BKTS.CN      # Beckett's Inc.
+NVT.V        # Nortec Minerals Corp.
+DCOP.V       # District Copper Corp.
+RAMM.CN      # RAMM Pharma Corp.
+AUMC.CN      # Auric Minerals Corp.
+APN.V        # Altiplano Metals Inc.
+GRI.V        # Galore Resources Inc.
+PHD.V        # Providence Gold Mines Inc.
+MANN.CN      # Manning Ventures Inc.
+TRAN.V       # Clean Energy Transition Inc.
+BMV.V        # Bathurst Metals Corp.
+LUXR.V       # Luxor Metals Ltd.
+AVU.V        # Avrupa Minerals Ltd.
+TERA.CN      # Terra Balcanica Resources Corp.
+KVM.CN       # Kingsview Minerals Ltd.
+ENEV.V       # Enerev5 Metals Inc.
+BHCC.CN      # Blue Horizon Global Capital Corp.
+HCM-H.V      # Highcliff Metals Corp.
+SPRK.CN      # Spark Energy Minerals Inc.
+WEC.V        # Winchester Equity Corporation
+DIGI.CN      # Digital Commodities Inc.
+SKUL.CN      # Skull Ridge Gold Corp.
+PATH.CN      # Newpath Resources Inc.
+BRON.V       # Bronco Resources Corp.
+CDN.CN       # CDN Maverick Capital Corp.
+NIOB.CN      # North American Niobium and Critical Minerals Corp.
+RFLX.CN      # Reflex Advanced Materials Corp.
+STNG.CN      # Stinger Resources Inc.
+LCR.CN       # Lancaster Resources Inc.
+GEL.V        # Graphano Energy Ltd.
+CRI.V        # Churchill Resources Inc.
+REE.V        # ReeXploration Inc.
+GRD.V        # Grounded Lithium Corp.
+WIN.CN       # Windfall Geotek Inc
+AAB.TO       # Aberdeen International Inc.
+LTV.V        # Leonovus Inc.
+GBU.V        # Gabriel Resources Ltd.
+PTC.V        # Petrox Resources Corp.
+EW.V         # East West Minerals Ltd.
+CTA.V        # Centaurus Energy Inc.
+WPR.V        # CANPR Technology Ltd.
+MML-H.V      # MML Acquisition Corp.
+OROG.CN      # Gold Orogen Resources Corp.
+CPER.V       # CopperCorp Resources Inc.
+PMAX.CN      # Powermax Minerals Inc.
+CMIL.V       # Capella Minerals Limited
+IP.CN        # ImagineAR Inc.
+TNO-H.V      # Terreno Resources Corp.
+SURE.CN      # SureNano Science Ltd.
+LORD.CN      # St. James Gold Corp.
+RESO.CN      # ReSolve Energie Inc.
+WISR.CN      # Wisr AI Systems Inc.
+AFF.CN       # Affinity Metals Corp.
+BYRG.CN      # Bayridge Resources Corp.
+SBIO.V       # Sabio Holdings Inc.
+EATH.CN      # New Earth Resources Corp.
+BG.CN        # Big Gold Inc.
+EAU.V        # Engineer Gold Mines Ltd.
+QQ.CN        # Quizam Media Corporation
+STW.V        # Stockworks Gold Inc.
+LFST.V       # Lifeist Wellness Inc.
+FIN.V        # Grit Metals Corp.
+RMI.V        # Ridgestone Mining Inc.
+GSMI.CN      # General Strategic Metals Inc.
+ACDC.V       # AC/DC Battery Metals Inc.
+LTX.V        # Labrador Resources Inc.
+AUEX.CN      # Advanced Gold Exploration Inc.
+UBTX.CN      # Ultrobotix Ltd.
+PBM.V        # Pacific Bay Minerals Ltd.
+QTX.V        # Quantex Digital Corp.
+EPR.CN       # E-Power Resources Inc
+AA.CN        # Avventura Resources Ltd.
+PINE-UN.V    # Pine Trail Real Estate Investment Trust
+PGX.V        # Prosper Gold Corp.
+RES.V        # Auric Resources Corp.
+FG.V         # Falcon Gold Corp.
+MRLH.CN      # Marlin Health Inc.
+SKNY.CN      # LIR Life Sciences Corp.
+BIGT.V       # Big Tree Carbon Inc.
+CSL-H.V      # Comstock Metals Ltd.
+FWM.CN       # Flow Metals Corp.
+NVRS.CN      # Noveris Health Sciences Inc.
+ANT.CN       # Anteros Metals Inc.
+ATOM.V       # Atomic Minerals Corporation
+MAV.CN       # Maverick Gold and Silver Corporation
+XIGM.CN      # Xigem Technologies Corporation
+CAMP.CN      # Canadian GoldCamps Corp.
+BNZ.V        # Bonanza Mining Corporation
+BWR.V        # BWR Exploration Inc.
+CAG.V        # Composite Alliance Group Inc.
+BLGV.CN      # Belgravia Hartford Capital Inc.
+CDVA.CN      # CordovaCann Corp.
+KASH.CN      # Intellabridge Technology Corp.
+DTWO.V       # D2 Lithium Corp.
+SHOW.CN      # Showcase Minerals Inc.
+GLDR.CN      # Golden Rapture Mining Corporation
+CRUZ.CN      # Cruz Mining Corp.
+USLI.CN      # American Salars Lithium Inc.
+VRB.V        # Vanadiumcorp Resource Inc.
+NBLC.V       # Nobel Resources Corp.
+CCCU.CN      # Critical Copper Mining Corp.
+COS.V        # Coniagas Battery Metals Inc.
+LSTR.V       # Lodestar Metals Corp.
+DARK.CN      # Dark Minerals Corp.
+SA-H.V       # Southern Arc Minerals Inc.
+BITK.V       # BlockchainK2 Corp.
+QREE.CN      # Quebec Rare Earth Elements Corp.
+GEMC.V       # Global Energy Metals Corporation
+FUSE.V       # Fuse Battery Metals Inc.
+CAT.CN       # CAT Strategic Metals Corporation
+QRO.V        # Quadro Resources Ltd.
+AWR.CN       # Aurwest Resources Corporation
+SKK.V        # Strikewell Energy Corp.
+ALLG.CN      # Allegiance Resources Corp.
+EKG.V        # CardioComm Solutions, Inc.
+TCCM.V       # Three Crowns Critical Metals Inc.
+ABC.V        # Absolutely Critical Resources Corp.
+SAT.V        # Asian Television Network International Limited
+TAI.CN       # Talmora Diamond Inc.
+PLLR.CN      # Forty Pillars Mining Corp.
+BKMT.V       # Blockmint Technologies Inc.
+BECN.V       # Beacn Wizardry and Magic Inc.
+SEGN.V       # Seegnal Inc.
+AREE.CN      # Automata Rare Earth Corp.
+BEM.V        # Brasnova Energy Materials Inc.
+RTE.V        # Route 109 Resources Inc.
+MAH.V        # Marksmen Energy Inc.
+CUCU.V       # Global Copper Corp.
+ENRG.V       # New Energy Metals Corp.
+CRC.CN       # Canter Resources Corp.
+AGH-H.V      # Canadian Silver Hunter Inc.
+EPO-H.V      # Encanto Potash Corp.
+GOGO.CN      # GoGo AI Network Inc.
+FRNT.V       # FRNT Financial Inc.
+NURL.CN      # Neural Therapeutics Inc.
+CLUS.V       # Colossus Resources Corp.
+EGR.V        # EGR Exploration Ltd.
+ENBI-X.CN    # Entheon Biomedical Corp.
+PWRO.V       # Power One Resources Corp.
+SN-H.V       # Sennen Potash Corporation
+FRDM.CN      # Freedom Gold Corp.
+DWTZ.CN      # Data Watts Partners Inc.
+PDQ.V        # Paradigm Gold Corporation
+HANS.V       # Hanstone Gold Corp.
+POOL.V       # Pool Safe Inc.
+OVAT.CN      # Ovation Science Inc.
+YAK-H.V      # Mongolia Growth Group Ltd.
+CULT.CN      # Cult Food Science Corp.
+SC-H.V       # Serrano Resources Ltd.
+ERXY.V       # Eryxion Resources Corp.
+EWK.V        # Earthworks Industries Inc.
+PAT.V        # Patterson Metals Corp.
+NPT.CN       # Plaintree Systems Inc.
+BULL.CN      # Quest Critical Metals Inc.
+MOOD.CN      # Doseology Sciences Inc.
+MEGA.CN      # MegaWatt Lithium and Battery Metals Corp.
+PHRX.CN      # Pharmadrug Inc.
+SI.CN        # Silicon Metals Corp.
+SCV.CN       # Scotch Creek Ventures Inc.
+APLI-H.V     # Appili Therapeutics Inc.
+WISE.CN      # Earthwise Minerals Corp.
+FTJ.V        # Fort St. James Nickel Corp.
+KGS.V        # Kingman Minerals Ltd.
+LINE.CN      # Linear Minerals Corp.
+HARD.CN      # Hardcore Discoveries Ltd.
+FTU.TO       # US Financial 15 Split Corp
+CRPC.CN      # Critical Reagent Processing Corp.
+ANVL.V       # Anvil Gold & Copper Inc.
+ENRT.CN      # Enertopia Corp.
+RGLD.CN      # Red Lake Gold Inc.
+AIG.CN       # Genesis AI Corp.
+NEVI.CN      # Nevis Brands Inc.
+FMM.V        # Full Metal Minerals Ltd.
+SYAI.CN      # Syntheia Corp.
+SIQ-H.V      # SiQ Mountain Industries Inc.
+NUG.V        # NuLegacy Gold Corporation
+AORO.V       # Aloro Mining Corp.
+VGN.V        # Greencastle Resources Ltd.
+AKH-H.V      # Alaska Hydro Corporation
+VIK.CN       # Avila Energy Corporation
+MYR.CN       # Meryllion Resources Corp.
+PTE.V        # Pioneering Technology Corp.
+NPV.V        # Next Phase Ventures Ltd.
+GCP.CN       # Golcap Resources Corp.
+ALTH.CN      # Althea Copper Corp.
+MIRA.CN      # Miravalles Gold Corp.
+LITS.CN      # Lithos Group Ltd.
+GAR-H.V      # Green Arrow Resources Inc.
+PDFI.CN      # Prophecy DeFi Inc.
+LALI.V       # Latam Lithium Corp.
+CYF.V        # Canyon Creek Food Company Ltd.
+LION.CN      # Lion Critical Minerals Corp.
+TR.V         # Troubadour Resources Inc.
+LEXT.CN      # Lexston Mining Corporation
+BGX.CN       # BGX - Black Gold Exploration Corp.
+LWR.V        # Lake Winn Resources Corp.
+NARA.CN      # Pangenomic Health Inc.
+NVPC.CN      # Nova Pacific Metals Corp.
+WBG-X.CN     # World Blockchain Corp.
+NTE.V        # Network Media Group Inc.
+NED.V        # New Destiny Mining Corp.
+MOLT.CN      # Molten Metals Corp.
+VER-H.V      # Verisante Technology Inc.
+PGR.CN       # Planet Green Metals Inc.
+GOOD.V       # Good Gamer Entertainment Inc.
+HERC.CN      # Hercules Resources Corp.
+INFM.V       # Infinico Metals Corp.
+WAV-H.V      # Pepcap Resources, Inc.
+BARK.V       # Black Spruce Exploration Inc.
+ASTI.CN      # Aquarius Surgical Technologies Inc.
+RRM-H.V      # Ross River Minerals Inc.
+SBTC.CN      # Standard Strategies Inc.
+TMED-X.CN    # EGF Theramed Health Corp.
+COMT.CN      # Collective Metals Inc.
+TWEL.CN      # Tokenwell Platforms Inc.
+POWR.CN      # POWR Lithium Corp.
+WMS.V        # Western Metallica Resources Corp.
+FEX.V        # Fjordland Exploration Inc.
+CMO-H.V      # Cliffmont Resources Ltd.
+VDO-H.V      # Nevado Resources Corporation
+ICRS.V       # Icarus Capital Corp.
+MBIO.CN      # MindBio Therapeutics Corp.
+OTGO-H.V     # O2Gold Inc.
+MEC.CN       # Mustang Energy Corp.
+MONI.CN      # Global Tactical Metals Corp.
+TYUM.CN      # The Yumy Candy Company Inc.
+TEST-H.V     # FluroTech Ltd.
+SPFY-X.CN    # Spacefy Inc.
+VIBE.CN      # Vibe Growth Corporation
+PLTO.CN      # Pluto Ventures Inc.
+VTI.CN       # Valdor Technology International Inc.
+MEAT.CN      # Modern Plant Based Foods Inc.
+VC-X.CN      # Volatus Capital Corp.
+Z-H.V        # Zinc One Resources Inc.
+AEON.CN      # Aeon Strategies Ltd.
+PBF.CN       # Planet Based Foods Global Inc.
+MBI-H.V      # Many Bright Ideas Technologies Inc.
+RTM.V        # RT Minerals Corp
+BABY.CN      # Else Nutrition Holdings Inc.
+CORS.TO      # Corus Entertainment Holdings Inc.
+ULTA-X.CN    # Ultra Brands Ltd.
+PLO-H.V      # Paloma Resources Inc.

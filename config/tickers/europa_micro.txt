@@ -1,0 +1,3308 @@
+# Europa. Micro caps: menos de 300 M€. 3304 empresas, de mayor a menor capitalización.
+# Bolsas de la UE, Reino Unido, Suiza, Noruega e Islandia, mercados alternativos incluidos.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+RIEN.SW      # Rieter Holding AG
+OPN.WA       # Oponeo.pl S.A.
+FUTR.L       # Future plc
+TLGO.MC      # Talgo, S.A.
+LMGAB.ST     # Linjemontage i Grästorp AB
+DIA.L        # Dialight plc
+MSI.L        # MS INTERNATIONAL plc
+DFS.L        # DFS Furniture plc
+PRT.MI       # Esprinet S.p.A.
+TELL.AT      # Bank of Greece
+LIME.ST      # Lime Technologies AB (publ)
+NET.L        # Netcall plc
+XK4.VI       # Gabler Group AG
+LTHM.L       # James Latham plc
+GAM.PA       # Gaumont SA
+REJL-B.ST    # Rejlers AB (publ)
+KREATE.HE    # Kreate Group Oyj
+ALBFR.PA     # Sidetrade SA
+BETCO.ST     # Better Collective A/S
+FYB.DE       # Formycon AG
+TRIFOR.CO    # Trifork Group AG
+O4B.DE       # OVB Holding AG
+KEYS.L       # Keystone Law Group plc
+IWS.OL       # Integrated Wind Solutions ASA
+XTP.DE       # Sino AG
+MLHL.L       # Malibu Life Holdings Limited
+TEQ.ST       # Teqnion AB (publ)
+ARBN.SW      # Arbonia AG
+POL.OL       # Polaris Media ASA
+PARRO.PA     # Parrot S.A.
+CAPMAN.HE    # CapMan Oyj
+KMR.L        # Kenmare Resources plc
+IMDA.PA      # Immobiliere Dassault SA
+BESQAB.ST    # Besqab AB (publ)
+ICP1V.HE     # Incap Oyj
+BPM.L        # B.P. Marsh & Partners PLC
+PEAN.SW      # Peach Property Group AG
+ECO.L        # Eco (Atlantic) Oil & Gas Ltd.
+VZUG.SW      # V-ZUG Holding AG
+SGF.MI       # Sogefi S.p.A.
+TES.MI       # Tesmec S.p.A.
+EKT.DE       # Energiekontor AG
+VRG.WA       # VRG S.A.
+BERA.IC      # Bera hf.
+SEL.WA       # Selena FM S.A.
+PRS.MC       # Promotora de Informaciones, S.A.
+STB.L        # Secure Trust Bank PLC
+NXI.PA       # Nexity SA
+SCF.L        # Schroder Income Growth Ord
+ATTICA.AT    # Attica Holdings S.A.
+BXP.L        # Beximco Pharmaceuticals PLC.
+ILM1.DE      # Medios AG
+ARM.MC       # Árima Real Estate SOCIMI, S.A.
+ZEP.WA       # ZE PAK SA
+AKAST.OL     # Akastor ASA
+KEMPOWR.HE   # Kempower Oyj
+STP.WA       # Stalprodukt S.A.
+WISA.HE      # WISA Group Oyj
+DIMAND.AT    # Dimand S.A.
+INTEK.AT     # Ideal Holdings S.A.
+HABA.DE      # Hamborner REIT AG
+NIOX.L       # NIOX Group Plc
+IDHC.L       # Integrated Diagnostics Holdings plc
+PCR.WA       # PCC Rokita SA
+AKO1L.VS     # AB Akola Group
+MIKN.SW      # Mikron Holding AG
+DBC.WA       # Tire Company Debica S.A.
+SVED-B.ST    # Svedbergs Group AB (publ)
+PLT.OL       # poLight ASA
+SBO.OL       # Selvaag Bolig ASA
+BSD.PA       # Bourse Direct SA
+CVX.PA       # Carvolix SA
+MCB.L        # McBride plc
+CAI.MI       # Cairo Communication S.p.A.
+CLAV.ST      # Clavister Holding AB (publ.)
+VIB3.DE      # Villeroy & Boch AG
+SMCRT.ST     # SmartCraft Group AB (publ)
+CER.L        # Cerillion Plc
+CABP.L       # CAB Payments Holdings plc
+RECI.L       # Real Estate Credit Investments Limited
+TTS.RO       # TTS (Transport Trade Services) S.A.
+GMS.L        # Gulf Marine Services PLC
+ZTF.L        # Zotefoams plc
+BIG.L        # Big Technologies PLC
+ARVEN.PA     # Arverne Group S.A.
+CBRAIN.CO    # cBrain A/S
+JDG.L        # Judges Scientific plc
+MEKO.ST      # Meko AB (publ)
+PAMPALO.HE   # Endomines Finland Oyj
+HLCL.L       # Helical plc
+DUNI.ST      # Duni AB (publ)
+SECARE.ST    # Swedencare AB (publ)
+XANO-B.ST    # XANO Industri AB (publ)
+GURN.SW      # Gurit Holding AG
+SAG.L        # Science Group plc
+WAS.WA       # Wasko S.A.
+KIST.L       # Kistos Holdings Plc
+ALN4.PA      # N4 Group S.A.
+GENO.OL      # General Oceans ASA
+NOL.OL       # Northern Ocean Ltd.
+ENRG.L       # VH Global Energy Infrastructure Ord
+HUMBLE.ST    # Humble Group AB (publ)
+ABSO.ST      # Absolent Air Care Group AB (publ)
+MBWS.PA      # Marie Brizard Wine & Spirits SA
+BCJ.SW       # Banque Cantonale du Jura SA
+TDRILL.HE    # T-Drill Oyj
+SCT.LS       # Toyota Caetano Portugal, S.A.
+OTB.L        # On the Beach Group plc
+SUS.L        # S&U plc
+BON.PA       # Bonduelle SCA
+TFF.PA       # TFF Group
+CAPD.L       # Capital Limited
+MAB1.L       # Mortgage Advice Bureau (Holdings) plc
+CPA1T.TL     # Coop Pank AS
+MOUR.BR      # Moury Construct SA
+ORS.MI       # Orsero S.p.A.
+HNSA.ST      # Hansa Biopharma AB (publ)
+TXT.WA       # Text S.A.
+LASTIK.HE    # Lassila & Tikanoja Plc
+MWY.L        # Mid Wynd International Inv Tr Ord
+CED.MI       # Caltagirone Editore SpA
+BRK.L        # Brooks Macdonald Group plc
+OMC.OL       # OMC Tankers Ltd.
+COG.WA       # Cognor Holding S.A.
+ASY.L        # Andrews Sykes Group plc
+GTC.WA       # Globe Trade Centre S.A.
+CFEB.BR      # Compagnie d'Entreprises CFE SA
+OLG.PA       # Olympique Lyonnais Groupe Société Anonyme
+WEW.DE       # Westwing Group SE
+BHD.VI       # Burgenland Holding Aktiengesellschaft
+AZK.MC       # Azkoyen, S.A.
+CRNA.OL      # Circio Holding ASA
+ADVT.L       # AdvancedAdvT Limited
+CORE-B.ST    # Corem Property Group AB (publ)
+SKA.WA       # Fabryka Farb i Lakierów Sniezka SA
+TIN.L        # Cornish Metals plc
+FSJ.L        # James Fisher and Sons plc
+NBA.LS       # Novabase S.G.P.S., S.A.
+SLEEP.ST     # Sleep Cycle AB (publ)
+LIN.PA       # Linedata Services S.A.
+ELTEL.ST     # Eltel AB (publ)
+HYDRA.AS     # Hydratec Industries NV
+VP.L         # Vp plc
+SEC.MC       # Secuoya, Grupo de Comunicación, S.A.
+INDXA.MC     # Indexa Capital Group, S.A.
+RFX.L        # Ramsdens Holdings PLC
+OTL.OL       # Odfjell Technology Ltd.
+VERT-B.ST    # Vertiseit AB (publ)
+IZER.MC      # izertis, S.A.
+GF.MI        # Generalfinance S.p.A.
+NOEJ.DE      # NORMA Group SE
+LAVI.AT      # Lavipharm S.A.
+INTRK.AT     # Intracom Holdings S.A.
+EVOK.L       # Evoke plc
+FSDV.PA      # FSDV Société anonyme
+ABDP.L       # AB Dynamics plc
+JSE.L        # Jadestone Energy plc
+TRANSI.RO    # Transilvania Investments Alliance S.A.
+ESUN.SW      # Edisun Power Europe AG
+CAMB.BR      # Campine NV
+ALLIX.PA     # WALLIX GROUP SA
+ANY.BD       # ANY Biztonsági Nyomda Nyrt.
+BRIN-B.ST    # Brinova Fastigheter AB (publ)
+MGCI.L       # M&G Credit Income Investment Ord
+ORRON.ST     # Orrön Energy AB (publ)
+SNWS.L       # Smiths News plc
+SFG.RO       # Sphera Franchise Group S.A.
+CRC.RO       # Chimcomplex S.A.
+TAR.WA       # Tarczynski S.A.
+ETG.DE       # EnviTec Biogas AG
+BOOK.L       # Literacy Capital PLC
+ARENIT-SDB.ST # Arenit Industrie SE
+UNITED.HE    # United Bankers Oyj
+TRESTATES.AT # Trade Estates REIC
+NKR.OL       # Nekkar ASA
+KFAST-B.ST   # K-Fast Holding AB (publ)
+ALM-PREF.ST  # ALM Equity AB (publ)
+SYS.MI       # SYS-DAT S.p.A.
+UTL.L        # UIL Limited
+ALTN.L       # AltynGold plc
+FNTL.L       # Fintel Plc
+WSG.ST       # WS WeSports Group AB (publ)
+JDC.DE       # JDC Group AG
+MTE.L        # Montanaro European Smaller Ord
+LWB.WA       # Lubelski Wegiel Bogdanka S.A.
+PROF.AT      # Profile Systems & Software SA
+BONAV-B.ST   # Bonava AB (publ)
+NEOBO.ST     # Neobo Fastigheter AB (publ)
+MLCMB.PA     # Compagnie Du Mont-Blanc
+DAD.WA       # Dadelo S.A.
+AET.L        # Afentra plc
+BTG.L        # BTG Consulting plc
+BRS.WA       # Boryszew S.A.
+ENVIP.OL     # Envipco Holding N.V.
+ARAMI.PA     # Aramis Group SAS
+INS.DE       # Instone Real Estate Group SE
+PLAT.AT      # Thrace Plastics Holding Company S.A.
+GOFORE.HE    # Gofore Oyj
+GSF.OL       # Grieg Seafood ASA
+SKEL.IC      # Skel fjárfestingafélag hf.
+APG1L.VS     # APB Apranga
+SOLAR-B.CO   # Solar A/S
+2HRA.DE      # H&R GmbH & Co. KGaA
+LPK.DE       # LPKF Laser & Electronics SE
+BOS.WA       # Bank Ochrony Srodowiska S.A.
+BET.BD       # Budapesti Értéktozsde Nyilvánosan Muködo Részvénytársaság
+KRE.CO       # Kreditbanken A/S
+MAR.LS       # Martifer SGPS, S.A.
+WWL.WA       # Wawel S.A.
+ATB.RO       # Antibiotice S.A.
+SANN.SW      # Santhera Pharmaceuticals Holding AG
+MCHN.SW      # MCH Group AG
+SYNT.L       # Synthomer plc
+REALCONS.AT  # Real Consulting S.A.
+ASPO.HE      # Aspo Oyj
+TVE1T.TL     # AS Tallinna Vesi
+DOTD.L       # dotdigital Group Plc
+JCGI.L       # JPMorgan China Growth & Income Ord
+SOCP.RO      # SOCEP S.A.
+IEM.L        # Impax Environmental Markets Ord
+ALDLT.PA     # Delta Plus Group
+AMG1L.VS     # AB Amber Grid
+MIDW.L       # Midwich Group plc
+SLP.L        # Sylvania Platinum Limited
+VOLO.ST      # Volati AB (publ)
+ALFEN.AS     # Alfen N.V.
+ELAN-B.ST    # Elanders AB (publ)
+MSAB-B.ST    # Micro Systemation AB (publ)
+SRT.L        # SRT Marine Systems plc
+TSTL.L       # Tristel plc
+FNX.L        # Fonix Plc
+KALD.IC      # Kaldalón hf.
+CCP.L        # Celtic plc
+MAJE.L       # Majedie Investments Ord
+BO.CO        # Bang & Olufsen A/S
+FAA.DE       # Fabasoft AG
+REX.WA       # Rex Concepts S.A.
+SOL.MC       # Soltec Power Holdings, S.A.
+CEV.MC       # Compañía Española de Viviendas en Alquiler S.A.
+AOTI.L       # AOTI, Inc.
+RELAIS.HE    # Relais Group Oyj
+YAI1.MC      # All Iron Re I Socimi, S.A.
+TOA.WA       # TOYA S.A.
+EVS.BR       # EVS SA
+TEKNA.OL     # Tekna Holding ASA
+KABE-B.ST    # KABE Group AB (publ.)
+VTA.AS       # Volta Finance Limited
+FDEV.L       # Frontier Developments plc
+RKW.L        # Rockwood Strategic Ord
+RJF.MC       # Laboratorio Reig Jofre, S.A.
+BST.WA       # BEST S.A.
+PIHLIS.HE    # Pihlajalinna Oyj
+ORY.MC       # Oryzon Genomics S.A.
+YOUNI.PA     # Younited Financial S.A.
+GPE.PA       # Groupe Pizzorno Environnement
+PRE.L        # Pensana Plc
+GENL.L       # Genel Energy plc
+STIL.ST      # Stille AB (publ)
+TTR1.DE      # technotrans SE
+PRM.MC       # Prim, S.A.
+STGN.SW      # StarragTornos Group AG
+FYNBK.CO     # Fynske Bank A/S
+ENT.WA       # Enter Air S.A.
+ELEVR.RG     # Eleving Group S.A.
+AGROUP.ST    # Arlandastad Group AB (publ)
+FKA.VI       # Frauenthal Holding AG
+SFAB.ST      # Solid Försäkringsaktiebolag (publ)
+PWS.MI       # Powersoft S.p.A.
+GOMX.ST      # GomSpace Group AB (publ)
+VNV.ST       # VNV Global AB (publ)
+Z29.DE       # 029 Group SE
+ACT.WA       # Action S.A.
+CLI.L        # CLS Holdings plc
+BAN.MI       # BasicNet S.p.A.
+KUD.SW       # Kudelski SA
+ECONB.BR     # Econocom Group SE
+BIOV.SW      # BioVersys AG
+NAT.MC       # Natac Natural Ingredients, S.A.
+SFPI.PA      # GROUPE SFPI SA
+BYW6.DE      # BayWa Aktiengesellschaft
+HH.CO        # H+H International A/S
+TLW.L        # Tullow Oil plc
+REMEDY.HE    # Remedy Entertainment Oyj
+CMCOM.AS     # CM.com N.V.
+TAALA.HE     # Taaleri Oyj
+NOAP.OL      # Nordic Aqua Partners A/S
+SRAD.L       # Stelrad Group PLC
+MAN.VI       # Josef Manner & Comp. AG
+ATM.L        # Andrada Mining Limited
+BOOT.L       # Henry Boot PLC
+SCP.L        # Schroder UK Mid Cap Ord
+EUV.WA       # EUV C.XNCO PLN
+SKUE.OL      # Skue Sparebank
+VTY.L        # Vistry Group PLC
+BERI.L       # BlackRock Energy and Resources Income
+BINT.OL      # Bevest ASA
+ICEAIR.IC    # Icelandair Group hf.
+BLEKEDROS.AT # Ble Kedros REIC
+ZUBN.SW      # Züblin Immobilien Holding AG
+CLN.WA       # Celon Pharma S.A.
+TNG.PA       # Transgene SA
+HUW.L        # Helios Underwriting plc
+SFR.L        # Severfield plc
+NORAM.OL     # NorAm Drilling AS
+INSTA.OL     # Instabank ASA
+NANEXA.ST    # Nanexa AB (publ)
+NF4.DE       # Netfonds AG
+KOA.OL       # Kongsberg Automotive ASA
+ALR.RO       # Alro S.A.
+FOYRK.AT     # Fourlis Holdings S.A.
+SJJ.DE       # Serviceware SE
+BGO.PA       # Belgrano
+TRP.RO       # Teraplast S.A.
+RCH.L        # Reach plc
+TMI.L        # Taylor Maritime Limited
+FNM.MI       # FNM S.p.A.
+ST5.DE       # STEICO SE
+4X0.DE       # Steyr Motors AG
+CTT.ST       # CTT Systems AB (publ)
+DUST.ST      # Dustin Group AB (publ)
+SML.L        # Strategic Minerals Plc
+AEWU.L       # AEW UK REIT Ord
+LIKE.L       # Likewise Group Plc
+ALRIB.PA     # Riber S.A.
+VLP1L.VS     # AB Vilkyskiu pienine
+DFENS.OL     # Fjord Defence Group ASA
+SCP.LS       # Sporting Clube de Portugal - Futebol, SAD
+ALMDT.PA     # Median Technologies SA
+IMC.WA       # IMC S.A.
+FNM.ST       # Ferronordic AB (publ)
+KNE1L.VS     # AB KN Energies
+ATEME.PA     # ATEME SA
+IMS.MI       # Immsi S.p.A.
+SOM.L        # Somero Enterprises, Inc.
+ENER.MC      # Ecoener, S.A.
+KOSKI.HE     # Koskisen Oyj
+MPCG.DE      # MPC Oceanic Group AG
+ECEL.L       # Eurocell plc
+CYN.L        # City Natural Resources Grow & Inc PLC
+TDSA.LS      # Teixeira Duarte, S.A.
+NORDH.OL     # Nordhealth AS
+ALMY.AT      # Alumil Aluminium Industry S.A.
+ASCN.SW      # Ascom Holding AG
+ADPS.AT      # Attica Department Stores S.A.
+TIBN.SW      # Bergbahnen Engelberg-Trübsee-Titlis AG
+SSL.MI       # S.S. Lazio S.p.A.
+MCON.L       # Mincon Group plc
+VSSAB-B.ST   # Viking Supply Ships AB (publ)
+KBC.ST       # KB Components AB (publ)
+BULTEN.ST    # Bulten AB (publ)
+ARBB.L       # Arbuthnot Banking Group PLC
+DCR.WA       # Decora S.A.
+SAA.L        # M&C Saatchi plc
+SOM.MI       # Somec S.p.A.
+AAG.DE       # Aumann AG
+BMA.OL       # Byggma ASA
+FAG.ST       # Fagerhult Group AB (publ.)
+EUR.WA       # Eurocash S.A.
+IBG.MC       # Iberpapel Gestión, S.A.
+ALVIO.PA     # Valerio Therapeutics Société anonyme
+BFF.MI       # BFF Bank S.p.A.
+GREEN.RO     # Green Tech International S.A.
+DXRX.L       # Diaceutics PLC
+VVV3.DE      # Ökoworld AG
+ALLHB.PA     # Les Hôtels Baverez S.A.
+ATSI.MC      # Aplicaciones y Tratamiento de Sistemas, S.A.
+HKFOODS.HE   # HKFoods Oyj
+KGH.L        # Knights Group Holdings plc
+SEE.L        # Seeing Machines Limited
+JAREN.OL     # Jæren Sparebank
+PRS.OL       # Prosafe SE
+LYKO-A.ST    # Lyko Group AB (publ)
+NRC.OL       # NRC Group ASA
+NWRN.SW      # Newron Pharmaceuticals S.p.A.
+TMR.PR       # Tatry mountain resorts, a.s.
+BYGGP.ST     # ByggPartner Gruppen AB (publ)
+INISS-B.ST   # Inission AB (publ)
+FTON.SW      # Feintool International Holding AG
+SRAG.DE      # Samara Asset Group plc
+EVISO.MI     # eVISO S.p.A.
+EXAI.MI      # Expert.ai S.p.A.
+GE.MI        # Gefran S.p.A.
+PCE.WA       # Grupa Azoty Zaklady Chemiczne Police S.A.
+CRQ.WA       # Creotech Quantum S.A.
+YLFG.MC      # Lafinca Global Assets SOCIMI, S.A.
+ALVU.PA      # Vente-Unique.com SA
+EYE.L        # Eagle Eye Solutions Group PLC
+SUP.L        # Supreme Plc
+BST.MI       # Banca Sistema S.p.A.
+NOBI.ST      # Nobia AB (publ)
+APT.WA       # Apator S.A.
+TUNE.L       # Focusrite plc
+ABP.MI       # Azienda Bresciana Petroli Nocivelli S.p.A.
+REACH.OL     # Reach Subsea ASA
+JEL.L        # Jersey Electricity plc
+BYTE.MC      # ByteTravel, S.A.
+AKW.PA       # Akwel SA
+PNOR.OL      # PetroNor E&P ASA
+CHI.L        # CT UK High Income Ord
+WINE.RO      # Purcari Wineries Public Company Limited
+IMMO.BR      # Immobel SA
+PREMIA.AT    # Premia Real Estate Investment Company Societe Anonyme
+ATRY.MC      # Atrys Health, S.A.
+MACF.L       # Macfarlane Group PLC
+NXFIL.AS     # NX Filtration N.V.
+REAKTOR.HE   # Reaktor Group Plc
+SNOR.OL      # SpareBank 1 Nordmøre
+FDM.L        # FDM Group (Holdings) plc
+HTG.DE       # HomeToGo SE
+YDOA.MC      # Inversiones Doalca SOCIMI, S.A.
+LIO.L        # Liontrust Asset Management PLC
+GLE.L        # MJ Gleeson plc
+YORE.MC      # Olimpo Real Estate SOCIMI, S.A.
+ELLOS.ST     # Ellos Holding AB (publ)
+EXS.ST       # Exsitec Holding AB (publ)
+ROCK.BR      # Whitestone Group SA
+AGLX.OL      # Agilyx ASA
+RAM.LS       # Ramada Investimentos e Industria, S.A.
+ALLAN.PA     # Lanson-BCC
+ENSI.L       # EnSilica plc
+ARCH.OL      # Archer Limited
+DAT.WA       # DataWalk S.A.
+HIK.MI       # Haiki+ S.p.a
+CHIB.L       # CT UK High Income B Share Ord
+ZAP.WA       # Zaklady Azotowe Pulawy S.A.
+KJELL.ST     # Kjell Group AB (publ)
+BPOST.BR     # bpost NV/SA
+BRIQ.AT      # BriQ Properties Real Estate Investment Company
+ZWACK.BD     # Zwack Unicum Likoripari és Kereskedelmi Nyilvánosan Muködo Részvénytársaság
+M7U.DE       # Nynomic AG
+CIG.WA       # CI Games SE
+ALEXA.PA     # Exacompta Clairefontaine S.A.
+PARP.PA      # Groupe Partouche SA
+RUG.ST       # RugVista Group AB (publ)
+CARA.ST      # Carasent AB (publ)
+CAM.L        # Camellia Plc
+RGL.L        # Regional REIT Limited
+APR.OL       # Appear ASA
+MUL.L        # Mulberry Group plc
+XAR.L        # Xaar plc
+HDD.L        # Hardide plc
+BVB.RO       # Bursa de Valori Bucuresti SA
+PGH.L        # Personal Group Holdings Plc
+AXS.AS       # Accsys Technologies PLC
+PEHN.SW      # Private Equity Holding AG
+ONWD.BR      # Onward Medical N.V.
+LIK.DE       # LIMES Schlosskliniken AG
+ALSTW.PA     # Streamwide S.A.
+QRS.WA       # Quercus TFI S.A.
+ZAG.VI       # Zumtobel Group AG
+ALNSE.PA     # NSE S.A.
+SEYE.ST      # Smart Eye AB (publ)
+SOLI.L       # Solid State plc
+ALUAV.PA     # Embention Sistemas Inteligentes, S.A.
+ALESE.PA     # Entech SA
+AROBS.RO     # AROBS Transilvania Software S.A.
+RBO.PA       # Roche Bobois S.A.
+MERC.L       # Mercia Asset Management PLC
+93M1.DE      # MPH Health Care AG
+HUG.WA       # Huuuge, Inc.
+GENO.ST      # Genovis AB (publ.)
+FLUG-B.CO    # Flügger group A/S
+SIVI.ST      # Siljansvik AB (publ)
+ITD.MI       # Intred S.p.A.
+AST.WA       # Astarta Holding PLC
+ALHEX.PA     # Hexaom S.A.
+CANATU.HE    # Canatu Oyj
+ALFRE.PA     # Freelance.com SA
+OBL.WA       # Orzel Bialy S.A.
+NOHO.HE      # NoHo Partners Oyj
+ALCIS.PA     # Catering International & Services Société Anonyme
+PAX.ST       # Paxman AB (publ)
+NCOD.OL      # Norcod AS
+MDATA.OL     # Magnora Data Center ASA
+EYAPS.AT     # Thessaloniki Water Supply & Sewerage Co S.A.
+ALTEO.BD     # ALTEO Energy Services Public Limited Company
+MSON-B.ST    # Midsona AB (publ)
+IGP.L        # Intercede Group plc
+COBH.BR      # Brouwerij Handelsmaatschappij NV
+ALMS.MI      # Alia Mentis Spa
+VEFAB.ST     # VEF AB (publ)
+NOHAL.OL     # Nordic Halibut AS
+W7L.L        # Warpaint London PLC
+PERF.AT      # Performance Technologies S.A.
+SFOODS.HE    # Solar Foods Oyj
+FRO.WA       # FERRO S.A.
+SLBEN.LS     # Sport Lisboa e Benfica - Futebol, SAD
+ETTE.HE      # Etteplan Oyj
+INLIF.AT     # Interlife General Insurance Company S.A.
+QRF.BR       # Qrf Comm. VA
+MTU.L        # Montanaro UK Smaller Companies Ord
+TAPH.L       # Tapir Holdings Ltd.
+D77.DE       # DN Group AG
+MKA.L        # Mkango Magnetic Materials Limited
+KEOC.ST      # Keo Capital AB (publ)
+SPR.L        # Springfield Properties Plc
+VERK.HE      # Verkkokauppa.com Oyj
+VER.ST       # Verve Group Media SE
+ADMCM.HE     # Admicom Oyj
+EPIS-B.ST    # Episurf Medical AB (publ)
+LOCAL.PA     # Solocal Group S.A.
+BIF.BD       # Budapesti Ingatlan Hasznosítási és Fejlesztési Nyrt.
+MARE.MI      # Mare Group S.p.A.
+IWB.MI       # Italian Wine Brands S.p.A.
+DEEZR.PA     # Deezer S.A.
+SVIK.ST      # Studsvik AB (publ)
+SPOG.OL      # Sparebanken Øst
+SSH1V.HE     # SSH Communications Security Oyj
+TPX.L        # TPXimpact Holdings plc
+SQRL.MC      # Squirrel Media, S.A.
+OLE.MC       # Deoleo, S.A.
+SABFG.PR     # SAB Finance a.s.
+BKS.L        # Beeks Financial Cloud Group plc
+IPX.L        # Impax Asset Management Group Plc
+DIGIA.HE     # Digia Oyj
+COLUM.CO     # Columbus A/S
+UBK.DE       # UmweltBank AG
+SCLP.L       # Scancell Holdings plc
+SRV1V.HE     # SRV Yhtiöt Oyj
+ALCGM.PA     # Cegedim SA
+MASI.MI      # Masi Agricola S.p.A.
+NTI.OL       # Norsk Titanium AS
+MGN.OL       # Magnora ASA
+VARJO.HE     # Varjo Technologies Oyj
+RBW.L        # Rainbow Rare Earths Limited
+MDM.PA       # Maisons du Monde S.A.
+RFG.MI       # Racing Force S.P.A.
+BLC.PA       # Bastide Le Confort Médical SA
+GPG.ST       # Genova Property Group AB (publ)
+ELT.WA       # Elektrotim S.A.
+ORIOLA.HE    # Oriola Oyj
+AGO.WA       # Agora S.A.
+YGOP.MC      # Gop Properties Socimi, S.A.
+AEIN.DE      # Allgeier SE
+CYNCA.ST     # Cynca Nordic AB (publ)
+RSU1L.VS     # Rokiskio Suris AB
+SCW.WA       # Scanway S.A.
+TRMED.OL     # Thor Medical ASA
+CGS.L        # Castings P.L.C.
+GSC1.DE      # Gesco SE
+TEXF.BR      # Texaf S.A.
+ALGEV.PA     # Gévelot SA
+HMU.DE       # HMS Bergbau AG
+AFL.L        # Artemis UK Future Leaders Ord
+DKG.DE       # Deutsche Konsum Real Estate AG
+ALKEY.PA     # Keyrus S.A.
+DFCH.L       # Distribution Finance Capital Holdings plc
+SEC.L        # Strategic Equity Capital Ord
+ALEX.HE      # Alexandria Group Oyj
+STCM.L       # Steppe Cement Ltd.
+LUC.ST       # Lucara Diamond Corp.
+TTK.DE       # TAKKT AG
+ROU.BR       # Roularta Media Group NV
+ORILINA.AT   # Orilina Properties REIC S.A.
+WEB.BR       # Warehouses Estates Belgium S.C.A.
+FOXT.L       # Foxtons Group plc
+SKB.DE       # Koenig & Bauer AG
+DHH.MI       # Dominion Hosting Holding S.p.A.
+SAB.MI       # Sabaf S.p.A.
+TEN.WA       # Ten Square Games S.A.
+CLD.WA       # Cloud Technologies S.A.
+PHAR.L       # Pharos Energy plc
+LTI.L        # Lindsell Train Ord
+4DS.DE       # Daldrup & Söhne Aktiengesellschaft
+LOLB.CO      # Lollands Bank A/S
+PAY.BR       # Payton Planar Magnetics Ltd.
+ISLAX.OL     # Icelandic Salmon AS
+ACSO.L       # accesso Technology Group plc
+EIOF.OL      # Eidesvik Offshore ASA
+MOTR.L       # Motorpoint Group Plc
+CBOT.PA      # CBo Territoria SA
+DIB.MI       # Digital Bros S.p.A.
+JZCP.L       # JZ Capital Partners Limited
+SAV.L        # Savannah Resources Plc
+ATLD.PA      # Atland SAS
+HRPK.DE      # 7C Solarparken AG
+INAC.L       # InvestAcc Group Limited
+BORG.ST      # Björn Borg AB (publ)
+MZX.DE       # Masterflex SE
+FAIS.AT      # Fais Holding Societe Anonyme
+SRB.L        # Serabi Gold plc
+AJAX.AS      # AFC Ajax NV
+GAM.MC       # General de Alquiler de Maquinaria, S.A.
+VGO.WA       # VIGO Photonics S.A.
+ROAD.L       # Roadside Real Estate plc
+NNIT.CO      # NNIT A/S
+INCLU.BR     # Inclusio SA
+FDE.PA       # La Française de l'Energie S.A.
+RES.MI       # Recupero Etico Sostenibile S.p.A.
+PEEL.L       # Peel Hunt Limited
+PSDL.L       # Phoenix Spree Deutschland Limited
+CNS.L        # Corero Network Security plc
+MVIR.ST      # Medivir AB (publ)
+DHGS.BD      # DH Group Nyilvánosan Muködo Részvénytársaság
+ICE.WA       # Medinice S.A.
+HSW.L        # Hostelworld Group plc
+BRCK.L       # BRCK Group plc
+MULT.DE      # Multitude AG
+RGG.L        # RentGuarantor Holdings PLC
+ENE.WA       # Centrum Medyczne ENEL-MED S.A.
+SAVE.L       # Savannah Energy PLC
+HYSG.BR      # Hybrid Software Group PLC
+SALME.OL     # Salmon Evolution ASA
+BICO.ST      # BICO Group AB (publ)
+NTH.MC       # Naturhouse Health, S.A.
+ALUNI.PA     # Unify Group SA
+GAV.SW       # Carlo Gavazzi Holding AG
+CBSM.PA      # Franklin ClearBridge US Smaller Companies UCITS ETF USD Acc
+MLCHE.PA     # Cheops Technology France Société anonyme
+ALCAF.PA     # Centrale d'Achat Française pour l'Outre-Mer Société Anonyme
+COTE.RO      # Conpet S.A.
+CAT31.PA     # Caisse Regionale de Credit Agricole Mutuel Toulouse 31
+SANION.ST    # Saniona AB (publ)
+TRCS.L       # Tracsis plc
+CCC.ST       # Cavotec Group AB (publ)
+TEM1V.HE     # Tecnotree Oyj
+VARN.SW      # Varia US Properties AG
+ALFPC.PA     # Fountaine Pajot SA
+HYL.BR       # Hyloris Pharmaceuticals SA
+DEX.MI       # Dexelance S.p.A.
+YTRM.MC      # Torimbia Socimi, S.A.
+AMCO.L       # Amcomri Group plc
+DDRIL.OL     # Dolphin Drilling AS
+BVXP.L       # Bioventix PLC
+EKF.L        # EKF Diagnostics Holdings plc
+AJA-B.ST     # Byggmästare Anders J Ahlström Holding AB (publ)
+BNB.BR       # Banque nationale de Belgique SA
+EGLA.MI      # EuroGroup Laminations S.p.A.
+RCN.L        # Redcentric plc
+FG.ST        # Fasadgruppen Group AB (publ)
+AURR.L       # Aurrigo International plc
+GRG1L.VS     # Grigeo Group AB
+ALU.L        # The Alumasc Group plc
+MRC.WA       # Mercator Medical S.A.
+HAW.DE       # Hawesko Holding SE
+NEA.MC       # Nicolás Correa, S.A.
+IATR.AT      # Athens Medical C.S.A.
+LAT.PA       # Latécoère S.A.
+AZT.OL       # ArcticZymes Technologies ASA
+BSS.MI       # Biesse S.p.A.
+RM.L         # RM plc
+QTX.L        # Quartix Technologies plc
+EXE.PA       # EXEL Industries SA
+XPLRA.OL     # Xplora Technologies AS
+PANR.L       # Pantheon Resources Plc
+FF.MI        # Fine Foods & Pharmaceuticals N.T.M. S.p.A.
+RDF.MI       # Redelfi S.p.A.
+KLIN.SW      # Klingelnberg AG
+SBC.MI       # Sicily by Car S.p.A.
+ROMER.OL     # Romerike Sparebank
+GTLY.L       # Gateley (Holdings) Plc
+PRIMOF.CO    # Prime Office A/S
+LDB.MI       # Lindbergh S.p.A.
+BERNER-B.ST  # Berner Industrier AB (publ)
+4BB.L        # 4basebio PLC
+AURG.OL      # Aurskog Sparebank
+PHO.OL       # Photocure ASA
+EXEL.HE      # Exel Composites Oyj
+VANQ.L       # Vanquis Banking Group plc
+KME.MI       # KME Group S.p.A.
+VID.L        # Videndum Plc
+ANNE-B.ST    # Annehem Fastigheter AB (publ)
+B.MI         # Bastogi S.p.A.
+LEA.ST       # Lea Bank AB (publ)
+STX.WA       # Stalexport Autostrady S.A.
+ALCPB.PA     # Capital B
+S2B.WA       # Syn2bio S.A.
+VLS.MI       # Valsoia S.p.A.
+ALTPC.PA     # Société Marseillaise du Tunnel Prado Carénage
+APTD.L       # Aptitude Software Group plc
+BEC.MI       # B&C Speakers S.p.A.
+BOKUS.ST     # Bokusgruppen AB (publ)
+ALHAF.PA     # Haffner Energy S.A.
+GEV.PR       # GEVORKYAN, a.s.
+PCELL.ST     # PowerCell Sweden AB (publ)
+BEMO.L       # Barings Emerging EMEA Opportunities Ord
+ECNL.MI      # Aquafil S.p.A.
+GOB.WA       # Gobarto S.A.
+GEO.MI       # Geox S.p.A.
+BKHT.DE      # Brockhaus Technologies AG
+HPOW.L       # H-Power plc
+JEMA.L       # JPMorgan Emerg EMEA Sec Plc
+DAIOS.AT     # Daios Plastics S.A.
+EKTER.AT     # Ekter SA
+ANR.WA       # Answear.com S.A.
+ZMP1L.VS     # AB Zemaitijos pienas
+CITYVA.HE    # Cityvarasto Oyj
+LDG.L        # Logistics Development Group plc
+VOT.WA       # Votum S.A.
+BLEE.PA      # Bleecker Société Anonyme
+ADVE.ST      # Advenica AB (publ)
+QB7.DE       # Quirin Privatbank AG
+MLATR.LS     # Atrium Bire, SIGI, S.A.
+OTEC.OL      # Otello Corporation ASA
+EOLU-B.ST    # Eolus Aktiebolag (publ)
+ATR.WA       # Atrem S.A.
+MERKO.AT     # Mermeren Kombinat AD
+DETEC.HE     # Detection Technology Oyj
+MODU.HE      # Modulight Oyj
+NORTHM.CO    # North Media A/S
+BOR.L        # Borders & Southern Petroleum plc
+CAT-B.ST     # Catella AB (publ)
+AXVIK.ST     # Axvik Group AB (publ)
+EM.MI        # Emak S.p.A.
+EDL.DE       # Edel SE & Co. KGaA
+NWF.L        # NWF Group plc
+OND.WA       # Onde S.A.
+PQ.MI        # Piquadro S.p.A.
+IDX1R.RG     # IPAS Indexo AS
+RWA.L        # Robert Walters plc
+TIG.L        # Team Internet Group plc
+CTEK.ST      # CTEK AB (publ)
+ALBON.PA     # Compagnie Lebon
+VIP.L        # Value and Indexed Property Income Ord
+KOMPL.OL     # Komplett ASA
+IOF.L        # Iofina plc
+MNBA.CO      # Møns Bank A/S
+ARL.WA       # Arlen S.A.
+PYR.DE       # Pyrum Innovations AG
+TRI.L        # Trifast plc
+UNI.WA       # UNIBEP S.A.
+BBN.SW       # Bellevue Group AG
+SHI.L        # SIG plc
+FNOVA-B.ST   # Fortinova Fastigheter AB (Publ)
+PRO.MI       # Banca Profilo S.p.A.
+SWA.DE       # Schloss Wachenheim AG
+SB1.DE       # Smartbroker Holding AG
+EG7.ST       # Enad Global 7 AB (publ)
+SPEC.L       # INSPECS Group plc
+LKD.WA       # Lokum Deweloper S.A.
+1SMA.DE      # SMAG Mobile Antenna Masts AG
+NYKD.OL      # Nykode Therapeutics AS
+EQU.WA       # Equnico SE
+FLERIE.ST    # Flerie AB (publ)
+MTRK.AS      # MotorK plc
+IGR.L        # IG Design Group plc
+PRIUA.PR     # Primoco UAV SE
+1SN.L        # First Tin Plc
+NVM.DE       # Novem Group S.A.
+DEK.WA       # Dekpol S.A.
+AVAP.L       # Avation PLC
+NTG.DE       # Nabaltec AG
+YIBI.MC      # Ibi Lion Socimi, S.A.
+WYN.L        # Wynnstay Group Plc
+CDGP.L       # Chapel Down Group Plc
+SIFG.AS      # Sif Holding N.V.
+OMER.MI      # OMER S.p.A.
+SPSY.L       # Spectra Systems Corporation
+LMN.SW       # lastminute.com N.V.
+PHN.WA       # Polski Holding Nieruchomosci S.A.
+RWL.WA       # Rawlplug S.A.
+ILKKA.HE     # Ilkka Oyj
+FFARMS.CO    # FirstFarms A/S
+CROS.PA      # Crosswood SA
+BRLA.L       # BlackRock Latin American Ord
+RTX.CO       # RTX A/S
+AEX.L        # Aminex PLC
+LQAG.DE      # Laiqon AG
+GBT.PA       # Guerbet SA
+GLINT.LS     # Glintt Global, S.A.
+VYT.MC       # Vytrus Biotech, S.A.
+TENG.L       # Ten Technologies Group plc
+CALN.SW      # CALIDA Holding AG
+REC.L        # Record plc
+MVI.L        # Marwyn Value Investors Ord
+AQUA.OL      # Aqualis ASA
+D.MI         # Directa Sim S.p.A.
+GMM.DE       # Grammer AG
+ALPM.PA      # Precia S.A.
+KSL.HE       # Keskisuomalainen Oyj
+KEFI.L       # KEFI Gold and Copper Plc
+ALRIS.PA     # Rising Stone S.A.
+JNEO.L       # Journeo plc
+HEALTH.HE    # Nightingale Health Oyj
+VVL.OL       # Voss Veksel- og Landmandsbank ASA
+BOOM.L       # Audioboom Group plc
+SRP.PA       # SRP Groupe S.A.
+ALHYF.PA     # LHYFE S.A.
+AAD.DE       # Amadeus FiRe AG
+ILP.MI       # ILPRA S.p.A.
+IDEX.OL      # IDEX Biometrics ASA
+HPHA.DE      # Heidelberg Pharma AG
+AMB.WA       # Ambra S.A.
+ALSTI.PA     # STIF Société anonyme
+YADV.MC      # Advero Properties SOCIMI, S.A.
+SNK.WA       # Sanok Rubber Company Spólka Akcyjna
+YHSP.MC      # Hispanotels Inversiones Socimi S.A.
+SUR.DE       # Surteco Group SE
+AFISH.OL     # Arctic Fish Holding AS
+TVRB.PA      # Téléverbier SA
+DVYSR.ST     # Devyser Diagnostics AB (publ)
+ONYX.AT      # Onyx Touristiki Societe Anonyme
+ONTEX.BR     # Ontex Group NV
+KOO.L        # Kooth plc
+ED4.DE       # EDAG Engineering Group AG
+INDB.MI      # Indel B S.p.A.
+PZV1L.VS     # AB Pieno Zvaigzdes
+ALFLE.PA     # Fleury Michon SA
+CTH1V.HE     # Componenta Corporation
+BDT.DE       # Bertrandt Aktiengesellschaft
+ASTAK.AT     # Alpha Real Estate Services S.A.
+CHEF.ST      # Cheffelo AB (publ)
+MDF.MC       # Duro Felguera, S.A.
+MPAC.L       # Mpac Group plc
+LUS1.DE      # Lang & Schwarz Aktiengesellschaft
+BLO.WA       # Bloober Team SA
+ALDEL.PA     # Delfingen Société Anonyme
+BBSN.L       # Brave Bison Group plc
+CRST.L       # Crest Nicholson Holdings plc
+HAE1T.TL     # AS Harju Elekter Group
+SDI.L        # SDI Group plc
+AI.MC        # Airtificial Intelligence Structures, S.A.
+IES.L        # Invinity Energy Systems plc
+MODA.AT      # N. Varveris-Moda Bagno S.A.
+PINF.MI      # Pininfarina S.p.A.
+HSD.L        # Hansard Global plc
+FC9.DE       # FCR Immobilien AG
+NELLY.ST     # Nelly Group AB (publ)
+DORMY.ST     # Dormy Corporation AB (publ)
+WRKS.L       # TheWorks plc
+UD.MI        # Unidata S.p.A.
+PEBB.L       # The Pebble Group plc
+SAGA.OL      # Saga Pure ASA
+FLEXO.AT     # Flexopack Société Anonyme Commercial and Industrial Plastics Company
+SWC.L        # The Smarter Web Company Plc
+MGT.WA       # Mangata Holding S.A.
+FVA.L        # Fevara plc
+PYT.VI       # Polytec Holding AG
+DUKE.L       # Duke Capital Limited
+MIKO.BR      # Miko NV
+PAP.AT       # Papoutsanis S.A.
+EKI.PA       # EKINOPS S.A.
+MSZ.WA       # Mostostal Zabrze S.A.
+MTEC.L       # Made Tech Group Plc
+EVROF.AT     # Evrofarma SA
+PREV-B.ST    # Prevas AB (publ)
+CRPR.L       # James Cropper PLC
+UBS.VI       # UBM Development AG
+APG.MC       # Axon Partners Group, S.A.
+SOF-B.ST     # Softronic AB (publ)
+LOIHDE.HE    # Loihde Oyj
+GMR.L        # Gaming Realms plc
+ALSOG.PA     # Sogeclair SA
+SLV.WA       # Selvita S.A.
+KWG.DE       # KHD Humboldt Wedag International AG
+UNIBAP.ST    # Unibap Space Solutions AB (publ)
+DURC-B.ST    # Duroc AB (publ)
+EJFI.L       # EJF Investments Limited
+ALAFY.PA     # AFYREN SAS
+ENEA.ST      # Enea AB (publ)
+SCP.WA       # Scope Fluidics S.A.
+SBI.HE       # Sunborn International Oyj
+IGV.MI       # I Grandi Viaggi S.p.A.
+CAIROMEZ.AT  # Cairo Mezz Plc
+SPEL.PA      # Foncière Volta
+RVU.WA       # Ryvu Therapeutics S.A.
+ADE.DE       # Bitcoin Group SE
+IPH.PA       # Innate Pharma S.A.
+VOC.MC       # Vocento, S.A.
+GYL.OL       # Gyldendal ASA
+SDSD.OL      # S.D. Standard ETC Plc
+RABA.BD      # RÁBA Jármuipari Holding Nyrt.
+PKP.WA       # Pkp Cargo S.A.
+ACCON.ST     # Acconeer AB (publ)
+CIRC.MI      # Circle S.p.A.
+BCX.WA       # Bioceltix S.A.
+HP3A.DE      # Ringmetall SE
+KETL.L       # Strix Group Plc
+SERE.L       # Schroder European Real Estate Inv Trust
+ABO.DE       # clearvise AG
+TEK4.L       # TEK4 Group Plc
+DKUPL.PA     # ADLPartner SA
+PBK.RO       # Patria Bank SA
+FUM.MI       # Franchi Umberto Marmi S.p.A.
+SEDANA.ST    # Sedana Medical AB (publ)
+RAF.WA       # Fabryka Obrabiarek RAFAMET S.A.
+VIH1.DE      # VIB Vermögen AG
+BIKE.DE      # Bike24 Holding AG
+GGR.MC       # Greening Group Global S.A.
+OLYMP.AT     # Technical Olympic S.A.
+DGR1R.RG     # DelfinGroup AS
+WOLF.DE      # Meta Wolf AG
+PARKST-A.CO  # Park Street A/S
+MWB0.DE      # mwb fairtrade Wertpapierhandelsbank AG
+DEF.DE       # DEFAMA Deutsche Fachmarkt AG
+ALPDX.PA     # Piscines Desjoyaux SA
+LACR.PA      # LACROIX Group SA
+ANP.L        # Anpario plc
+BMS.L        # Braemar Plc
+CURN.SW      # Curatis Holding AG
+MIG.AT       # MIG Holdings S.A.
+EAPI.PA      # Euroapi S.A.
+GFG.DE       # Global Fashion Group S.A.
+OMDA.OL      # Omda AS
+PRIC-B.ST    # Pricer AB (publ)
+FIRE.ST      # Firefly AB (publ)
+ALCJ.PA      # Crossject Société Anonyme
+LUMI.OL      # Lumi Education Group AS
+MXHN.DE      # MAX Automation SE
+DOTSOFT.AT   # DOTSOFT SA
+ALPN.SW      # Alpine Select AG
+LUOTEA.HE    # Luotea Oyj
+MOLN.SW      # Molecular Partners AG
+LUXOR-B.CO   # Investeringsselskabet Luxor A/S
+SPR.WA       # Spyrosoft Spólka Akcyjna
+CEK.DE       # CeoTronics AG
+ESF.MI       # Edil San Felice S.p.A.
+SERI.MI      # Seri Industrial S.p.A.
+BKH.L        # Bk Holding Group Plc
+CML.L        # CML Microsystems plc
+KNR1L.VS     # AB Kauno Energija
+SINT.ST      # SinterCast AB (publ)
+CORA.L       # Cora Gold Limited
+CTX.WA       # Captor Therapeutics Spolka Akcyjna
+IBT-B.ST     # Infant Bacterial Therapeutics AB (publ)
+STECH.OL     # Soiltech ASA
+AVE.AT       # AVE S.A.
+ATC.WA       # Arctic Paper S.A.
+SNG.MC       # Singular People, S.A.
+CBOX.L       # Cake Box Holdings Plc
+BGO.L        # Bango PLC
+PCIP.L       # PCI-PAL PLC
+BEAMMW-B.ST  # BeammWave AB (publ)
+LEMON.HE     # Lemonsoft Oyj
+ALZCUR.ST    # AlzeCure Pharma AB (publ)
+GMI.SW       # Groupe Minoteries SA
+GEA.PA       # Grenobloise d'Electronique et d'Automatismes Société Anonyme
+SOSI1.HE     # Sotkamo Silver AB (publ)
+ALQ.MC       # Alquiber Quality, S.A.
+ABNX.PA      # ABIONYX Pharma SA
+ALCLS.PA     # Cellectis S.A.
+SABE.PA      # Saint Jean Groupe Société anonyme
+ALVAZ.PA     # Vaziva Société anonyme
+AMIF.L       # Amicorp FS (UK) plc
+KPYOSK.HE    # KPY osk
+CDG.MI       # Casta Diva Group S.p.A.
+FED.CO       # Fast Ejendom Danmark A/S
+G2M.ST       # Gentoo Media Inc.
+NOVA.IC      # Nova Klúbburinn hf.
+DAM.DE       # DATA MODUL Aktiengesellschaft Produktion und Vertrieb von elektronischen Systemen
+VISTN.OL     # Vistin Pharma ASA
+TMT.L        # TMT Investments PLC
+DPAM.PA      # Les Docks des Pétroles d'Ambès -SA
+EWRK.ST      # Ework Group AB (publ)
+TCM.CO       # TCM Group A/S
+WEST.OL      # Western Bulk Chartering AS
+IMP.RO       # Impact Developer & Contractor S.A.
+HGSB.OL      # Haugesund Sparebank
+EUA.L        # Eurasia Mining Plc
+NYXH.BR      # Nyxoah SA
+FAE.MI       # FAE Technology S.p.A.
+TRU.L        # TruFin plc
+RAUTE.HE     # Raute Oyj
+ORTHEX.HE    # Orthex Oyj
+NETI-B.ST    # Net Insight AB (publ)
+SALT-B.ST    # SaltX Technology Holding AB (publ)
+OIL.RO       # Oil Terminal S.A.
+ICESEA.IC    # Iceland Seafood International hf.
+ALNG.OL      # ALNG ASA
+PHR.LS       # Pharol, S.A.
+ALICA.PA     # Icape Holding S.A.
+BIEN.OL      # Bien Sparebank ASA
+ALBKK.PA     # Baikowski SA
+PROF-B.ST    # ProfilGruppen AB (publ)
+CFX.L        # Colefax Group PLC
+VIAFIN.HE    # Viafin Service Oyj
+PCX.WA       # PCC Exol S.A.
+ALWEC.PA     # We.Connect SA
+AGP.MI       # Altea Green Power S.p.A.
+ENV.MI       # Enervit S.p.A.
+KPL.WA       # Kino Polska TV Spolka Akcyjna
+RN.MI        # Risanamento SpA
+BTLS.BR      # Biotalys NV
+LYTIX.OL     # Lytix Biopharma ASA
+ATH.VI       # Athos Immobilien AG
+WLT.WA       # Wielton S.A.
+ERB.WA       # Erbud S.A.
+CCT.L        # The Character Group plc
+IBU.DE       # IBU-tec advanced materials AG
+SFT.L        # Software Circle plc
+ITECH.ST     # I-Tech AB (publ)
+MVR2.L       # Marwyn Value Investors 2021 Realisation
+MLFMV.LS     # Farminveste, S.G.P.S., S.A.
+ZPHR.L       # Zephyr Energy plc
+TRD.L        # Triad Group plc
+ADOC.PA      # Adocia SA
+ALBI.PA      # Gascogne SA
+HEX.L        # Helix Exploration PLC
+KTA.DE       # Knaus Tabbert AG
+TERNOR.ST    # Terranor Group AB (publ)
+DEDI.ST      # Dedicare AB (publ)
+CAV.WA       # Cavatina Holding Spólka Akcyjna
+CFI.WA       # CFI Holding S.A.
+GREEN.ST     # Green Landscaping Group AB (publ)
+CHAR.L       # Chariot Limited
+LBG.L        # LBG Media plc
+HOME.L       # Home REIT Ord
+CONSTI.HE    # Consti Oyj
+BOREO.HE     # Boreo Oyj
+NXTMH.HE     # Nexstim Plc
+AOM.L        # ActiveOps Plc
+ALATI.PA     # ACTIA Group S.A.
+RAIL.ST      # Railcare Group AB (publ)
+LAPWALL.HE   # LapWall Oyj
+EAH.L        # ECO Animal Health Group plc
+AMC.WA       # Amica S.A.
+MFT.MI       # Matica Fintec S.p.A.
+MLHBP.PA     # Hoteles BESTPRICE, S.A.
+DELIA.OL     # Dellia Group ASA
+MOTO.AT      # Emporiki Eisagogiki Aftokiniton Ditrohon kai Mihanon Thalassis Societe Anonyme
+ODL.WA       # Odlewnie Polskie S.A.
+ALKAL.PA     # Kalray S.A.
+BST.DE       # Bastei Lübbe AG
+APETIT.HE    # Apetit Oyj
+STUDBO.ST    # Studentbostäder i Norden AB (publ)
+ETH.MI       # Eurotech S.p.A.
+SAAS.L       # Microlise Group plc
+HKY.OL       # Havila Kystruten AS
+POMRY.PA     # Maison Pommery & Associés
+CSH.DE       # CENIT Aktiengesellschaft
+CYB.MI       # Cyberoo S.p.A.
+ELON.ST      # Elon AB (publ)
+QLIRO.ST     # Qliro AB (publ)
+LSAA.L       # Life Settlement Assets A Ord
+JIN.OL       # Jinhui Shipping and Transportation Limited
+CPI.L        # Capita plc
+V6C.DE       # Viscom SE
+HLEE.SW      # Highlight Event and Entertainment AG
+REFL.OL      # ReFuels N.V.
+EST.L        # East Star Resources Plc
+BIO.WA       # BIOTON S.A.
+EMBELL.ST    # Embellence Group AB (publ)
+GENT.OL      # Gentian Diagnostics ASA
+HUSCO.CO     # HusCompagniet A/S
+LIV.L        # Livermore Investments Group Limited
+FTE.WA       # Fabryki Mebli FORTE S.A.
+MTB.MC       # Montebalito, S.A.
+RET.DE       # RealUnit Schweiz AG
+PZS.DE       # Scherzer & Co. AG
+ALG.DE       # ALBIS Leasing AG
+MVP.WA       # Marvipol Development S.A.
+ALAVI.PA     # AdVini S.A.
+CPHCAP-ST.CO # Copenhagen Capital A/S
+ALCA.ST      # Alcadon Group AB (publ)
+ARVOSK.HE    # Pohjanmaan Arvo Sijoitusosuuskunta
+SWM.WA       # Software Mansion S.A.
+ALHGR.PA     # Hoffmann Green Cement Technologies Societe anonyme
+ARPL.ST      # Arla Plast AB (publ)
+AGF-B.CO     # AGF A/S
+AZRN.AS      # Azerion Group N.V.
+AIRE.L       # Alternative Income REIT Ord
+CARE.ST      # Careium AB (Publ)
+GATC.L       # Gattaca plc
+HCO.PA       # High Co. SA
+ATG.WA       # ATM Grupa S.A.
+EQL.ST       # EQL Pharma AB (publ)
+CEDER.ST     # Cedergrenska AB (publ)
+GKI.WA       # Grupa Kapitalowa IMMOBILE S.A.
+MANG.ST      # Mangold Fondkommission AB
+DPT.PA       # S.T. Dupont S.A.
+AAC.ST       # AAC Clyde Space AB (publ)
+EGNETY.CO    # EgnsINVEST Ejendomme Tyskland A/S
+CRAD-B.ST    # C-Rad AB (publ)
+VIRSI.RG     # AS Virsi-A
+NTT.WA       # NTT System S.A.
+FREJA.ST     # Freja eID Group AB (publ)
+MBH.L        # Michelmersh Brick Holdings plc
+UPL.L        # Upland Resources Limited
+ALIEV.PA     # IEVA Group S.A.
+GAM.SW       # GAM Holding AG
+KAPIAB.ST    # Kallebäck Property Invest AB (publ)
+ASUNTO.HE    # Asuntosalkku Oyj
+YTCH.MC      # TECHO HOGAR SOCIMI Sociedad de Beneficio e Interés Común, SA
+PIERCE.ST    # Pierce Group AB (publ)
+GRONG.OL     # Grong Sparebank
+VILN.SW      # Villars Holding S.A.
+ALLDL.PA     # Groupe LDLC société anonyme
+AAA.PA       # Alan Allman Associates
+LIB.MC       # Libertas 7, S.A.
+PVT.PR       # RMS Mezzanine, a.s.
+RLE.L        # Real Estate Investors Plc
+ORON.SW      # ORIOR AG
+VAST.L       # Vast Resources PLC
+ALFER.PA     # SergeFerrari Group SA
+VME.DE       # Viromed Medical AG
+PIG.PA       # Haulotte Group SA
+S30.PA       # Solutions 30 SE
+FARON.HE     # Faron Pharmaceuticals Oy
+APM.DE       # ad pepper media International N.V.
+NANOFH.HE    # Nanoform Finland Oyj
+TCG.MI       # Tecno S.p.a.
+HRX5.VI      # Reploid Group AG
+B7E.DE       # Blue Cap AG
+7V0.DE       # Novogenia AG
+AVTX.AS      # Avantium N.V.
+RDUE.MI      # ErreDue S.p.A.
+SB68.OL      # Sparebank 68° Nord
+LEI.DE       # Leifheit Aktiengesellschaft
+ZUE.WA       # ZUE S.A.
+ALMOU.PA     # Moulinvest S.A.
+PTP.DE       # Pentixapharm Holding AG
+NTEK-B.ST    # Novotek AB (publ)
+KING.OL      # The Kingfish Company N.V.
+MBK.DE       # Merkur PrivatBank KgaA
+PLGC.OL      # Pelagic Credit Plc
+INC1L.VS     # INVL Technology UTIB
+TRN.WA       # Trans Polonia S.A.
+GEM.L        # Gemfields Group Limited
+CGX.DE       # CGRE AG
+GPSY.MI      # Giunti Psychometrics Holding S.p.A.
+TPT.L        # Topps Tiles Plc
+PMI.L        # Premier Miton Group plc
+YAN.WA       # Yanosik S.A.
+SCANA.OL     # Scana ASA
+WPB.VI       # Wiener Privatbank SE
+ESO.L        # EPE Special Opportunities Limited
+NBEN.SW      # nebag ag
+UBA.MI       # Ubaldi Costruzioni S.p.A.
+SEA.L        # Seascape Energy Asia plc
+RAP1V.HE     # Rapala VMC Corporation
+DICOT.ST     # Dicot Pharma AB (publ)
+SDG.L        # Sanderson Design Group plc
+DEA.MI       # Distribuzione Elettrica Adriatica S.p.a.
+NDT.MI       # Neodecortech S.p.A.
+BEZ.DE       # Berentzen-Gruppe Aktiengesellschaft
+VOW.OL       # Vow ASA
+VRL.DE       # Net-Digital AG
+ALPUL.PA     # Pullup Entertainment Société anonyme
+GCL.L        # Geiger Counter Limited
+HARB-B.CO    # Harboes Bryggeri A/S
+MEVA.AT      # Mevaco S.A.
+CRTM.L       # Critical Metals Plc
+SITOWS.HE    # Sitowise Group Oyj
+ABC.MI       # ABC Company S.p.A.
+ESPE.MI      # Espe S.p.A.
+AFAGR.HE     # Afarak Group SE
+KOD.L        # Kodal Minerals Plc
+VNH.L        # VietNam Holding Limited
+ADZ.MC       # Adolfo Domínguez, S.A.
+MQR.WA       # MultiQure S.A.
+BILN.L       # Billington Holdings Plc
+WINE.L       # Naked Wines plc
+SEZI.ST      # Senzime AB (publ)
+ADTR.ST      # Adtraction Group AB (publ)
+GABR.CO      # Gabriel Holding A/S
+PNS.L        # Panther Securities PLC
+PJ.ST        # Prisjakt AB (publ)
+TLT1V.HE     # Teleste Oyj
+TINGS-B.ST   # Tingsvalvet Fastighets AB (publ)
+11B.WA       # 11 bit studios S.A.
+KAMUX.HE     # Kamux Oyj
+QBY0.DE      # q.beyond AG
+MRK.L        # Marks Electrical Group PLC
+ASCO.AT      # AS Commercial Industrial Company of Computers and Toys S.A.
+RROS.ST      # Rottneros AB (publ)
+VALUE.AS     # Value8 N.V.
+FCP.LS       # Futebol Clube do Porto - Futebol, S.A.D.
+GARO.ST      # Garo Aktiebolag (publ)
+MONNI.BR     # Monni NV
+TOWN.L       # Town Centre Securities Plc
+MWE.L        # M.T.I Wireless Edge Ltd.
+CREO.L       # Creo Medical Group PLC
+CDZ0.DE      # MHP Hotel AG
+CRJ.WA       # Creepy Jar S.A.
+SVE.DE       # Shareholder Value Beteiligungen AG
+CAG.ST       # CAG Group AB (publ)
+NVT.WA       # Novita S.A.
+JBOG.PA      # Jacques Bogart S.A.
+1947.L       # 1947 Oil & Gas plc
+BRIG.L       # BlackRock Income and Growth Ord
+ICFG.L       # ICFG Limited
+IPE.WA       # IPOPEMA Securities S.A.
+CASE.ST      # Case Group AB (publ)
+ALL.WA       # Ailleron S.A.
+SKH.WA       # Skarbiec Holding S.A.
+SKOLON.ST    # Skolon AB (publ)
+ONCO.ST      # Oncopeptides AB (publ)
+STST.OL      # Stainless Tankers ASA
+PWO.DE       # PWO AG
+ART.WA       # Artifex Mundi S.A.
+PAS.WA       # Passus S.A.
+ALATA.PA     # Atari SA
+FIC.MI       # First Capital S.p.A.
+ALSEN.PA     # Sensorion SA
+AERI.L       # Aquila European Renewables Ord
+SQL.SW       # Matador Secondary Private Equity AG
+TINDE.OL     # Tinde Sparebank
+OHGR.L       # One Health Group Plc
+KK.MI        # Kruso Kapital S.p.A.
+KYLO.AT      # Loulis Food Ingredients S.A.
+RSL2.DE      # R. STAHL AG
+ULM.WA       # ULMA Construccion Polska S.A.
+HEDER.OL     # Heder Bank ASA
+INP.WA       # Inpro S.A.
+ONCIN.OL     # Oncoinvent ASA
+XLS.SW       # Xlife Sciences AG
+CLX.L        # Calnex Solutions plc
+LTX.WA       # Lentex S.A.
+GUI.PA       # Guillemot Corporation S.A.
+MIDS.ST      # Midsummer AB (publ)
+ELC.MI       # Elica S.p.A.
+GYLD-B.CO    # Gyldendal A/S
+ATC.L        # ATC Music Group plc
+DPP.L        # DP Poland Plc
+KLN.MI       # Kaleon S.p.A.
+STAF.L       # Staffline Group PLC
+BNN.DE       # BRAIN Biotech AG
+SUY1V.HE     # Suominen Oyj
+PAT.L        # Panthera Resources PLC
+BACTI-B.ST   # Bactiguard Holding AB (publ)
+CTG.L        # Christie Group plc
+INK.WA       # Instal Kraków S.A.
+SAGCV.HE     # Saga Furs Oyj
+SVEVIK.ST    # Svevik Industri AB
+OBI.L        # Ondine Biomedical Inc.
+ECK.MI       # Ecosuntek S.p.A.
+WATR.L       # Water Intelligence plc
+RE.L         # R.E.A. Holdings plc
+PVMEZZ.AT    # Phoenix Vega Mezz Plc
+PBX.WA       # Pekabex S.A.
+BIOPOR.CO    # BioPorto A/S
+ATD.WA       # Atende S.A.
+ATIC.ST      # Actic Group AB (publ)
+SYNACT.ST    # SynAct Pharma AB (publ)
+MOL.L        # Molecule Group plc
+W5.ST        # W5 Solutions AB (publ)
+ALDAT.PA     # DATE DEVEL APPLIC TECH ENERGIE
+FLEXQ.ST     # FlexQube AB (publ)
+JRH.WA       # JR Holding ASI S.A.
+MAK.WA       # Makarony Polskie S.A.
+ET.MI        # Energy Time S.P.A.
+ILYDA.AT     # Ilyda SA
+G5EN.ST      # G5 Entertainment AB (publ)
+ARFA.ST      # Arctic Falls AB (publ)
+PTW.WA       # Polskie Towarzystwo Wspierania Przedsiebiorczosci S.A.
+CALVIK.ST    # Calviks AB (publ)
+BIM.ST       # BIMobject AB (publ)
+SNO.RO       # Santierul Naval Orsova S.A.
+PWR.L        # Power Probe PLC
+MORE.AS      # Morefield Group N.V.
+ENVAR.ST     # Envar Holding AB (publ)
+BOR.OL       # Borgestad ASA
+PLCAN.OL     # Pelican Aqua Holding Plc
+STVG.L       # STV Group plc
+VOTR.DE      # Voltatron AG
+HOLCO.AS     # Holland Colours N.V.
+FCH.MI       # Franchetti S.p.A.
+IRC.MI       # IRCE S.p.A.
+VLE.L        # Volvere plc
+CRCL.L       # Corcel Plc
+CELL.MI      # Cellularline S.p.A.
+SWG.WA       # Seco/Warwick S.A.
+YKNOT.AT     # Y/Knot Invest S.A.
+OBAB.ST      # Online Brands Nordic AB (publ)
+OTOVO.OL     # Otovo ASA
+INIFY.OL     # Inify Laboratories AB (publ)
+MERUS.HE     # Merus Power Oyj
+CLI.MI       # Centrale del Latte d'Italia S.p.A.
+TPS.MI       # Technical Publications Service S.p.A.
+PEB.L        # Pebble Beach Systems Group plc
+OMI.L        # Orosur Mining Inc.
+ZENA.OL      # Zenith Energy Ltd.
+SMCAP.MI     # Smart Capital S.p.A.
+KMK.L        # Kromek Group plc
+TITA-B.ST    # Titania Holding AB (publ)
+MDG.WA       # Medicalgorithmics S.A.
+NINFRA.ST    # Netelinfra Holding AB (publ)
+GRI.MC       # Griñó Ecologic, S.A.
+CINPHA.ST    # Cinclus Pharma Holding AB (publ)
+DELTA.BD     # Delta Group Nyilvánosan Mukodo Részvénytársaság
+ALODC.PA     # Omer-Decugis & Cie SA
+OPTER.ST     # Opter AB (publ)
+CABKA.AS     # Cabka N.V.
+GOD.OL       # Goodtech ASA
+HAKI-B.ST    # HAKI Safety AB (publ)
+SMTL.RO      # SMTL Group S.A.
+INL.WA       # Introl S.A.
+LEOW.DE      # Leo International Precision Health AG
+SPRING.HE    # Springvest Oyj
+ABEO.PA      # Abéo SA
+GHC.VI       # Gallmetzer HealthCare S.p.A.
+CASP.L       # Caspian Sunrise plc
+ASLI.L       # abrdn European Logistics Income PLC
+DOTL.L       # Dotlines Global Limited
+IXI.L        # IXICO plc
+CYR.DE       # cyan AG
+SDY.L        # Speedy Hire Plc
+ONEF.ST      # Oneflow AB (publ)
+ALTHX.PA     # THX Pharma Société Anonyme
+CAR.L        # Carclo plc
+AB.PA        # AB Science S.A.
+MEDS.ST      # Meds Apotek AB (publ)
+MELG.OL      # Melhus Sparebank
+AURE.PA      # Aurea SA
+STRO.OL      # StrongPoint ASA
+LGT.MC       # Lingotes Especiales, S.A.
+ALMDG.PA     # MGI Digital Technology Société Anonyme
+GREENM.CO    # GreenMobility A/S
+TEKOVA.HE    # Tekova Oy
+SHR.L        # Shaires Holdings Ltd
+GIGA.OL      # Gigante Salmon AS
+CNCJO-B.ST   # Concejo AB (publ)
+AGFB.BR      # Agfa-Gevaert NV
+ALHRG.PA     # Herige
+AAU.L        # Ariana Resources plc
+TRSB.OL      # Trøndelag Sparebank
+ENZY.ST      # Enzymatica AB (publ)
+ENW.L        # Enwell Energy plc
+BOAT.ST      # Nimbus Group AB (Publ)
+ALPVL.PA     # Plastiques du Val de Loire
+APN.WA       # Aplisens S.A.
+XPL.WA       # Xplus S.A.
+PROC.L       # ProCook Group plc
+MGS.MI       # Magis S.p.A.
+ACG1V.HE     # Aspocomp Group Oyj
+KRAB.OL      # Kraft Bank ASA
+VLG.L        # Venture Life Group plc
+NORDVI.ST    # Nordvi Sverige AB (publ)
+ULTP.L       # Ultimate Products Plc
+NAI.AS       # New Amsterdam Invest N.V.
+NFN.DE       # NFON AG
+LAB.MC       # Labiana Health, S.A.
+TNOM.HE      # Talenom Oyj
+FARM.MI      # H-FARM S.p.A.
+SKMO.ST      # Skåne-möllan AB (publ)
+DONKEY.CO    # DonkeyRepublic Holding A/S
+HEMO.L       # Hemogenyx Pharmaceuticals Plc
+GEBKA.AT     # General Commercial & Industrial S.A.
+FACE.MC      # Facephi Biometria, S.A.
+ESENSE.HE    # Enersense International Oyj
+ALPJT.PA     # Poujoulat SA
+LINV.L       # LendInvest plc
+SAF1R.RG     # SAF Tehnika A/S
+H2O.DE       # Enapter AG
+ALMIB.PA     # Amoéba S.A.
+ELTON.AT     # Elton International Trading Company S.A.
+BRAIN.ST     # BrainCool AB (publ)
+GETB.L       # GetBusy plc
+IPR.LS       # Impresa - Sociedade Gestora de Participações Sociais, S.A.
+GENI.ST      # Generic Sweden AB (publ)
+ALHOP.PA     # Hopscotch Global PR Group
+GTY.DE       # Gateway Real Estate AG
+KTCG.VI      # Kapsch TrafficCom AG
+FLO.L        # Flowtech Fluidpower plc
+AJ91.DE      # DocCheck AG
+DBA.MI       # DBA Group S.p.A.
+SYS1.L       # System1 Group PLC
+COH.PA       # Coheris SA
+TOIVO.HE     # Toivo Group Oyj
+HNL.DE       # Hoenle AG
+BEGR.ST      # BE Group AB (publ)
+SCO.MC       # Seresco S.A.
+ANIC.L       # Agronomics Limited
+CTS.WA       # City Service SE
+TITAN.HE     # Titanium Oyj
+LUMEN.ST     # LumenRadio AB (publ)
+AEC.ST       # Africa Energy Corp.
+GRN.WA       # Grodno Spólka Akcyjna
+SEAF.ST      # Seafire AB (publ)
+PPL.RO       # S.C. Promateris S.A.
+TGAMES.CO    # TROPHY GAMES Development A/S
+ITERA.OL     # Itera ASA
+SIBEK.ST     # Sibek AB (publ)
+GEOS.OL      # Golden Energy Offshore Services ASA
+BRI.MI       # Brioschi Sviluppo Immobiliare S.p.A.
+SKL.L        # Skillcast Group plc
+ALWTR.PA     # Watera
+YKTS.MC      # Ktesios Real Estate Socimi, S.A.
+DCI.L        # DCI Advisors Limited
+OTS.WA       # OT Logistics S.A.
+REVB.L       # Revolution Beauty Group plc
+COBR.L       # Cobra Resources plc
+WTN.WA       # Wittchen S.A.
+ININ.OL      # Inin Group AS
+ALTHE.PA     # Theraclion SA
+ZLNA.OL      # Zelluna ASA
+ANG.L        # Angling Direct PLC
+NORB-B.ST    # Nordisk Bergteknik AB (publ)
+SIRM.DE      # Sirma Group JSC
+GLA1V.HE     # Glaston Oyj Abp
+SIT.MI       # SIT S.p.A.
+SVS.MI       # Svas Biosana S.p.A.
+480S.MC      # Soluciones Cuatroochenta S.A.
+ORT-B.ST     # Ortoma AB (publ)
+PMT.MI       # Promotica S.p.A.
+RENX.L       # Renalytix Plc
+ELSTR.AT     # Elastron S.A. - Steel Service Centers
+IB.MI        # Iniziative Bresciane S.p.A.
+ALKLH.PA     # Klea Holding SA
+DAR.DE       # DATRON AG
+ALCRB.PA     # Carbios SAS
+SPACE.AT     # Space Hellas S.A.
+SEV.WA       # Sevenet S.A.
+SON.WA       # Sonel S.A.
+SNX.ST       # Premium Snacks Nordic AB (publ)
+HVO.L        # hVIVO plc
+3ITN.DE      # audius SE
+ALGAE.PA     # Fermentalg SA
+XTP.WA       # XTPL S.A.
+SVE.WA       # Synthaverse S.A.
+WJG.L        # Watkin Jones Plc
+HVID.CO      # Hvidbjerg Bank A/S
+ABDX.L       # Abingdon Health Plc
+LTH.VI       # Linz Textil Holding AG
+GELN.L       # Gelion plc
+FRACTL.ST    # Fractal Gaming Group AB (publ)
+BONAS.ST     # Bonäsudden Holding AB (publ)
+HBC.OL       # Hofseth BioCare ASA
+ELIN.AT      # Elinoil Hellenic Petroleum Company S.A.
+GM.MI        # Gentili Mosconi S.p.A.
+CHH.L        # Churchill China plc
+SHLTN.SW     # SHL Telemedicine Ltd.
+CX.ST        # CombinedX AB (publ)
+MEX.L        # Tortilla Mexican Grill plc
+TAGM-B.ST    # TagMaster AB (publ)
+KHG.HE       # KH Group Oyj
+MFO.WA       # MFO S.A.
+LVN1T.TL     # Liven AS
+MNTC.ST      # Mentice AB (publ)
+BALT.OL      # Baltic Sea Properties AS
+OMG.L        # Oxford Metrics plc
+ALENO.PA     # Enogia SAS
+HST.VI       # Hutter & Schrantz Stahlbau AG
+MOB.ST       # Moberg Pharma AB (publ)
+ALCAT.PA     # SA Catana Group
+WPTG-B.ST    # White Pearl Technology Group AB (publ)
+H9W.DE       # HWA AG
+MDARA.RG     # AS MADARA Cosmetics
+DSNO.ST      # Desenio Group AB (publ)
+PFINV.CO     # Papirfabrikken Invest A/S
+FLSP.BR      # Flowsparks NV
+RTL.MI       # RT&L S.p.A.
+ENRO.ST      # Eniro Group AB (publ)
+M3V.DE       # MeVis Medical Solutions AG
+DOX.MI       # Doxee S.p.A.
+AMGO.L       # Amigo Resources PLC
+NVA.WA       # P.A. Nova S.A.
+FRIGO.AT     # Frigoglass S.A.I.C.
+80M.L        # 80 Mile Plc
+SOLNA.ST     # Solnaberg Property AB (publ)
+BOHO.ST      # Boho Group AB (publ)
+ALDNX.PA     # DNXCorp SE
+ABLD.PA      # ABL Texcell Diagnostics SA
+EGG.RG       # AS Agrova Baltics
+ENSU.OL      # Ensurge Micropower ASA
+GDP.L        # Goldplat PLC
+CO.PA        # Casino, Guichard-Perrachon S.A.
+DONE.ST      # Done.ai Group AB (publ)
+AREC.L       # Arecor Therapeutics plc
+ZAM.L        # Zambeef Products PLC
+SHOE.L       # Shoe Zone plc
+OBS.DE       # ORBIS AG
+TBLD.L       # tinyBuild, Inc.
+AMUND.AS     # Almunda Professionals N.V.
+N4G0.DE      # The NAGA Group AG
+WIK.WA       # Wikana S.A.
+REVOIL.AT    # Revoil S.A.
+YIPS.MC      # Inversa Prime SOCIMI, S.A.
+BIF.CO       # Brøndbyernes IF Fodbold A/S
+CHA.L        # Chaleit Holdings PLC
+PREH.RO      # Prefab S.A.
+NCL.WA       # NOCTILUCA SPÓLKA AKCYJNA
+QBEN.ST      # Qben Infra AB (publ)
+PAR.MC       # Parlem Telecom Companyia de Telecomunicacions, S.A.
+ACG.WA       # AC Spólka Akcyjna
+EXJ0.DE      # Readcrest Capital AG
+HEL.WA       # Helio S.A.
+CLE.MI       # Class Editori Spa
+UPSALE.ST    # Upsales Technology AB (publ)
+PETRO.AT     # Petros Petropoulos AEVE
+CMTL.MI      # Com.Tel S.p.A.
+DESA.MC      # Desarrollos Especiales de Sistemas de Anclaje, S.A.
+H2A.DE       # H2APEX Group SCA
+SAFETY-B.ST  # MySafety Group AB (publ)
+CDON.ST      # CDON AB (publ)
+TMG.L        # The Mission Group plc
+MEMS.PA      # MEMSCAP, S.A.
+TECH.OL      # Techstep ASA
+MSAG.DE      # MS Industrie AG
+NYOR.ST      # Nyorda AB (publ)
+KR1.L        # KR1 Plc
+HRTIS.HE     # Herantis Pharma Oyj
+SFG1T.TL     # AS Silvano Fashion Group
+STAR.L       # Star Energy Group Plc
+NAP.BD       # NAP Nyilvánosan Muködo Részvénytársaság
+SCGL.L       # Sealand Capital Galaxy Limited
+ITX.L        # Itaconix plc
+SNX.L        # Synectics plc
+BO.MI        # Borgosesia S.p.A.
+QUAL.AT      # Quality & Reliability A.B.E.E.
+KARIN.PR     # KARO Leather a.s.
+SGG.ST       # Sensys Gatso Group AB (publ)
+ARR.OL       # Arribatec Group ASA
+HAVI.OL      # Havila Shipping ASA
+OPTOMED.HE   # Optomed Oyj
+SYN.IC       # Sýn hf.
+MAKS.MC      # Making Science Group, S.A.
+OSSD.ST      # OssDsign AB (publ)
+STX.L        # Shield Therapeutics plc
+FEV.DE       # FORTEC Elektronik AG
+VSL.L        # VPC Specialty Lending Investments Ord
+IKA.L        # Ilika plc
+JLP.L        # Jubilee Metals Group PLC
+JOG.L        # Jersey Oil and Gas Plc
+SYS.L        # SysGroup plc
+HIGH.DE      # Cantourage Group SE
+POLB.L       # Poolbeg Pharma PLC
+NBI.MC       # NBI Bearings Europe, S.A.
+BIOKA.AT     # Biokarpet S.A.
+HAV.OL       # HAV Group ASA
+HUB.WA       # Hub.Tech SA
+SWISS.CO     # Swiss Properties Invest A/S
+PCF.WA       # PCF Group Spólka Akcyjna
+ALI.WA       # Altus S.A.
+NAXS.ST      # NAXS AB (publ)
+KVT.WA       # Krynica Vitamin S.A.
+VTR.PA       # Vitura SA
+ALBLD.PA     # Bilendi SA
+LLYC.MC      # Llorente & Cuenca, S.A.
+CLC.WA       # Columbus Energy S.A.
+PHX.WA       # Phoenix Systems Spolka Akcyjna
+VNC.RO       # Vrancart S.A.
+QSYS.ST      # Qualisys Holding AB (publ)
+FTSHP.PR     # Footshop a.s.
+NTG.OL       # Nordic Technology Group AS
+NLG1V.HE     # Nurminen Logistics Oyj
+HDLY.OL      # Huddly AS
+ACCB.BR      # Accentis N.V.
+VUXEN.ST     # Vuxen Group AB (publ)
+AKOBO.OL     # Akobo Minerals AB (publ)
+ADMIN.HE     # Administer Oyj
+PSE.OL       # Petrolia SE
+MTK.MI       # Metriks AI S.p.A. Società Benefit
+DPA.L        # DP Aircraft I Limited
+AQU.WA       # Aqua Spólka Akcyjna
+V3V.DE       # FamiCord AG
+DIE.DE       # Dierig Holding AG
+XSPRAY.ST    # Xspray Pharma AB (publ)
+IFRX.L       # iFOREX Financial Trading Holdings Ltd.
+SFD.WA       # SFD S.A.
+AALLON.HE    # Aallon Group Oyj
+VBL1L.VS     # Vilniaus Baldai AB
+ESAU.MI      # Esautomotion S.p.A.
+ICF.MI       # Industrie Chimiche Forestali S.p.A.
+VCP.L        # Victoria PLC
+VLRT.SW      # Valartis Group AG
+CTAC.AS      # Ctac N.V.
+BRNK.DE      # Branicks Group AG
+RSE.L        # Riverstone Energy Limited
+ADVN.SW      # Adval Tech Holding AG
+DEX.DE       # Delticom AG
+TXP.L        # Touchstone Exploration Inc.
+FLUO.ST      # FluoGuide A/S
+ALMRB.PA     # Mr.Bricolage S.A.
+TRAIN-B.ST   # Train Alliance AB (publ)
+ETS.MI       # E.T.S. S.P.A. Engineering and Technical Services
+BOG.DE       # Stock3 AG
+STF.WA       # Stalprofil S.A.
+G4M.L        # Gear4music (Holdings) plc
+HE1.L        # Helium One Global Limited
+FODELIA.HE   # Fodelia Oyj
+WOL.VI       # Wolford Aktiengesellschaft
+MLCFD.PA     # Compagnie de Chemins de Fer Départementaux Société Anonyme
+MLGAI.PA     # Grande Armee Investissement SA
+MAPS.MI      # Maps S.p.A.
+RFLTC.MI     # RedFish LongTerm Capital S.p.A.
+PION-B.ST    # PION Group AB (publ)
+INTEG-B.ST   # Integrum AB (publ)
+BIOSK.AT     # Unibios Holdings S.A.
+BMC.ST       # Brock Milton Capital AB
+ELMA.RO      # Electromagnetica S.A.
+ESON.LS      # Estoril Sol, SGPS, S.A.
+WSP.L        # Wynnstay Properties Plc
+IMS.WA       # IMS S.A.
+FERRO.ST     # Ferroamp AB (publ)
+BOW.WA       # Bowim S.A.
+ALNTG.PA     # Netgem SA
+PMED.MI      # PiùMedical S.p.A.
+GOLDR.OL     # Gold Road International p.l.c.
+BTF.WA       # BTF C.XNCO PLN
+DOMIK.AT     # Domiki Kritis S.A.
+RNK.WA       # Rank Progress S.A.
+WAYS.ST      # Waystream Holding AB (publ)
+YQUO.MC      # Quonia Socimi, S.A.
+MOC.WA       # Molecure S.A.
+BANI.BR      # Banimmo SA
+OTM.WA       # Zaklady Przemyslu Cukierniczego Otmuchów S.A.
+BOTX.ST      # Botnia Gold AB (publ)
+GIG-SDB.ST   # GiG Software p.l.c.
+FOODL.AT     # Foodlink A.E.
+AIFORIA.HE   # Aiforia Technologies Oyj
+STRINV.CO    # Strategic Investments A/S
+MLL.DE       # Müller - Die lila Logistik SE
+CANTA.ST     # Cantargia AB (publ)
+CLBIO.ST     # Corline Biomedical AB (publ)
+ATEB.BR      # Atenor SA
+DMG.WA       # Dr. Miele Cosmed Group S.A.
+SFCA.PA      # Société Française de Casinos Société Anonyme
+QED.L        # Quadrise Plc
+EXL.DE       # Exasol AG
+ALPRG.PA     # Prologue S.A.
+COIL.L       # Coiled Therapeutics plc
+BRES.L       # Blencowe Resources Plc
+XPF.L        # XP Factory Plc
+MFX.L        # Manx Financial Group PLC
+FXT.DE       # Finexity AG
+ALCOX.PA     # Nicox S.A.
+GERHSP.CO    # German High Street Properties A/S
+MAB.WA       # Mabion S.A.
+PTR.MI       # Pattern S.p.A.
+WSTEP.OL     # Webstep ASA
+EFO.RO       # Turism, Hoteluri, Restaurante Marea Neagra S.A.
+KLEE-B.CO    # Brd. Klee A/S
+RIO.MC       # Bodegas Riojanas, S.A.
+BMC.WA       # Bumech S.A.
+CONTX.OL     # ContextVision AB (publ)
+TAMTRON.HE   # Tamtron Group Oyj
+VMX.PA       # Verimatrix SA
+KLE.WA       # Grupa Klepsydra S.A.
+GCM.L        # GCM Resources Plc
+ECMB.MI      # Ecomembrane S.p.A.
+SIDMA.AT     # Sidma Steel S.A.
+PCA.L        # Palace Capital Plc
+INDERES.HE   # Inderes Oyj
+EOG.L        # Europa Oil & Gas (Holdings) plc
+PKG1T.TL     # AS Pro Kapital Grupp
+ARCT.ST      # Arctic Minerals AB (publ)
+RMII.L       # RM Infrastructure Income Ord
+ALMER.PA     # Sapmer SA
+PTR.RO       # Rompetrol Well Services SA
+FOAMIT.HE    # Foamit Oyj
+TREK.AT      # Trek Development of Infrastructures and Services S.A.
+WTW-A.ST     # Wall to Wall Group AB (publ)
+ALNOV.PA     # Novacyt S.A.
+WUF1V.HE     # Wulff-Yhtiöt Oyj
+FPO.L        # First Property Group plc
+VIN.WA       # Gielda Praw Majatkowych Vindexus Spolka Akcyjna
+CEMAT.CO     # Cemat A/S
+RPC.WA       # Zaklady Magnezytowe ROPCZYCE S.A.
+SWG.L        # Shearwater Group plc
+ISHA.DE      # INTERSHOP Communications Aktiengesellschaft
+IFI.WA       # Ifirma SA
+EGT.L        # European Green Transition plc
+SBOK-B.ST    # ScandBook Holding AB (publ)
+CAPSL.OL     # Capsol Technologies ASA
+ATIN.ST      # Athanase Innovation AB
+ALCBI.PA     # Crypto Blockchain Industries
+ELQ.WA       # ELQ S.A.
+IMMU.ST      # Mendus AB (publ)
+IKTIN.AT     # Iktinos Hellas S.A. Greek Marble Industry Technical and Touristic Company
+K2A-B.ST     # K2A Knaust & Andersson Fastigheter AB (publ)
+ZRE.WA       # Zaklad Budowy Maszyn ZREMB - Chojnice S.A.
+ALCLA.PA     # Claranova SE
+YKY.MI       # Yakkyo S.p.A.
+AGES-B.ST    # AGES Industri AB (publ)
+SKAND.OL     # Skandia GreenPower AS
+ALRT.L       # Defence Holdings PLC
+MPAL.L       # MedPal AI PLC
+CMP.RO       # Compa S.A.
+MMTX.SW      # MindMaze Therapeutics Holding SA
+WINK.L       # M Winkworth PLC
+DWF.HE       # Digital Workforce Services Oyj
+ATP.WA       # Atlanta Poland S.A.
+ALMEX.PA     # Mexedia Società Per Azioni S.B.
+BDF.WA       # Bumech Defense Partners S.A.
+PAR.PA       # Paref SA
+CANDLE-B.ST  # Candles Scandinavia AB (publ)
+NAVIGO-STAM.ST # Navigo Invest AB (publ)
+RNC.WA       # REINO Capital S.A.
+ALODY.PA     # Odyssee Technologies
+HERC.L       # Hercules Plc
+CA1.DE       # Circus SE
+ISOFOL.ST    # Isofol Medical AB (publ)
+LSI.WA       # LSI Software S.A.
+SOFTX.OL     # SoftOx Solutions AS
+ALMIN.PA     # MINT Société anonyme
+ALITL.PA     # IT Link SA
+ACAN.PA      # Acanthe Développement
+EIS.AT       # European Innovation Solutions S.A.
+RHAI.L       # Roundhouse AI LTD.
+BALCO.ST     # Balco Group AB (publ)
+BIOBV.HE     # Biohit Oyj
+4MS.WA       # 4MASS Spólka Akcyjna
+ALDAR.PA     # Damartex
+ETL.WA       # Eurotel S.A.
+CCAP.DE      # CORESTATE Capital Holding S.A.
+SAR.L        # Sareum Holdings plc
+MAVEN.ST     # Maven Wireless Sweden AB (Publ)
+NEWT.BR      # Newtree S.A.
+BELL.MI      # Bellini Nautica S.p.A.
+NEWS.L       # Pathos Communications PLC
+AKKO.BD      # AKKO Invest Nyrt.
+KEKR.AT      # Kekrops S.A.
+LNDR.MI      # Landi Renzo S.p.A.
+PRA.WA       # Prime Alternatywna Spolka Inwestycyjna Spolka Akcyjna
+TULAV.HE     # Tulikivi Corporation
+PMG.L        # The Parkmead Group plc
+KLSO.L       # Kelso Group Holdings Plc
+IDNTT.MI     # IDNTT SA
+ZIOC.L       # Zanaga Iron Ore Company Limited
+VNET.L       # Vianet Group plc
+EDX.L        # EDX Medical Group Plc
+ALHGO.PA     # Hamilton Global Opportunities PLC
+VG80.DE      # Ascory Bank AG
+EMR.L        # Empresaria Group plc
+HLG.DE       # Highlight Communications AG
+PLN.MI       # Planetel S.p.A.
+IMPC.ST      # Impact Coatings AB (publ)
+AGTIRA-B.ST  # Agtira AB
+END.MC       # Endurance Motive, S.A.
+ALSMA.PA     # S.M.A.I.O S.A.
+SWUT.VI      # SW Umwelttechnik Stoiser & Wolschner AG
+P4O.DE       # Planoptik AG
+MRX.DE       # Mister Spex SE
+FEE.WA       # Feerum S.A.
+CTL.L        # CleanTech Lithium Plc
+ALAUD.PA     # Audacia SA
+APE.WA       # APS Energia SA
+ONDO.L       # Ondo InsurTech Plc
+OGUN-B.ST    # Ogunsen AB (publ)
+CENTR.AT     # Centric Holdings S.A.
+ALPCOT-B.ST  # Alpcot Holding AB (publ)
+WBGR-B.ST    # Wästbygg Gruppen AB (publ)
+NORTH.OL     # North Energy ASA
+OBSE.ST      # Observit AB (publ)
+OLI.MI       # Olidata S.p.A.
+ROC1.RO      # Roca Industry Holdingrock1 S.A.
+RAT.MI       # Ratti S.p.A.
+SPDE.L       # Spode Group PLC
+STRN.SW      # Schlatter Industries AG
+MEAB-B.ST    # Malmbergs Elektriska AB (publ)
+DLX.DE       # Delignit AG
+ALIKO.PA     # Ikonisys S.A.
+ESI.MI       # ESI S.p.A.
+TRX.WA       # TREX S.A.
+DGT.MI       # DigiTouch S.p.A.
+SPRINT.ST    # Sprint Bioscience AB (publ)
+EARN.L       # EARNZ plc
+PJP.WA       # PJP Makrum S.A.
+TRANS.ST     # Transtema Group AB (publ)
+MON.WA       # Monnari Trade S.A.
+EBUS.AS      # Ebusco Holding N.V.
+GAGV.VI      # Gurktaler Aktiengesellschaft
+COPC.L       # Coppa Collective plc
+BEER.HE      # Nokian Panimo Oyj
+EDEN.L       # Eden BioSolutions plc
+ACX.DE       # bet-at-home.com AG
+LOKO.OL      # Lokotech Group AS
+3330.DE      # Rostra AG
+ECF.DE       # Mountain Alliance AG
+ACRI-B.ST    # Acrinova AB (publ)
+NAH.L        # NAHL Group Plc
+CSR.WA       # Caspar Asset Management S.A.
+FINM.PA      # Financière Marjos SA
+CLIQ.DE      # Cliq Digital AG
+BRETEC.HE    # Bioretec Oy
+OSE.PA       # OSE Immunotherapeutics SA
+CAV.L        # Cavendish plc
+NAVA.OL      # Navamedic ASA
+RBN.L        # Robinson plc
+BZT.L        # Bezant Resources Plc
+ROBIT.HE     # Robit Oyj
+ALDMS.PA     # Diagnostic Medical Systems S.A.
+AGAT.CO      # Agat Ejendomme A/S
+RBLN-B.CO    # Roblon A/S
+SF3.DE       # STS Group AG
+CMET.L       # Capital Metals plc
+AAQ1.DE      # aap Implantate AG
+YMIB.MC      # Mistral Iberia Real Estate SOCIMI, S.A.
+KLAR.ST      # Klaria Pharma Holding AB (publ.)
+SUNMEZZ.AT   # SunriseMezz PLC
+SOS.L        # Sosandar Plc
+KZG.L        # Kazera Global plc
+DIAL.L       # Diales Group Plc
+CBC.RO       # Carbochim S.A.
+MCR.WA       # mcr Spolka Akcyjna
+IPOK.DE      # SQD.AI Strategies AG
+ALXIL.PA     # Xilam Animation
+AASB.OL      # Aasen Sparebank
+GAPW-B.ST    # Gapwaves AB (publ)
+LAMOR.HE     # Lamor Corporation Oyj
+PRFO.ST      # Profoto Holding AB (publ)
+KMP.WA       # Przedsiebiorstwo Produkcyjno - Handlowe KOMPAP S.A.
+SCE.DE       # Schweizer Electronic AG
+FIH.L        # FIH group plc
+RPH.RO       # S.C. Ropharma S.A.
+INR1L.VS     # Special Closed-Ended Type Real Estate Investment Company INVL BALTIC REAL ESTATE
+MAGI.ST      # MAG Interactive AB (publ)
+ROCE.RO      # S.C. Romcarbon S.A.
+PXEN.L       # Prospex Energy Plc
+4C.ST        # 4C Group AB (publ)
+NXQ.L        # Nexteq plc
+GROW.MI      # Growens S.p.A.
+RAINMKR.HE   # Rainmaker Oyj
+DVNO.L       # Develop North Ord
+INT.L        # IntelliAM AI Plc
+GRC.WA       # Grupa RECYKL S.A.
+UUU.DE       # 3U Holding AG
+HDF.PA       # Hydrogène de France Société anonyme
+NEXAM.ST     # Nexam Chemical Holding AB (publ)
+HOVE.CO      # Hove A/S
+CY1K.DE      # SBF AG
+HREE.L       # Harena Rare Earths Plc
+GRN.MI       # Green Oleo S.p.A.
+ZEST.MI      # Zest S.p.A.
+BMT.L        # Braime Group PLC
+ABO.BR       # ABO-Group Environment NV
+OVARO.HE     # Ovaro Kiinteistösijoitus Oyj
+INQ.ST       # INQ Group AB (publ)
+NAKAS.AT     # Philippos Nakas S.A.
+SIAV.MI      # Siav S.p.A.
+ALCOG.PA     # Cogra 48 Société Anonyme
+B8FK.DE      # Biofrontera AG
+REKA.HE      # Reka Industrial Oyj
+NNG.WA       # NanoGroup S.A.
+PRO.WA       # A.P.N. Promise S.A.
+INL1L.VS     # AB INVL Baltic Farmland
+BCS.OL       # Bergen Carbon Solutions AS
+SCB.LS       # Sporting Clube de Braga - Futebol, SAD
+GCMEZZ.AT    # Galaxy Cosmos Mezz Plc
+CDU.LS       # Conduril - Engenharia, S.A.
+VVY.AS       # Vivoryon Therapeutics N.V.
+POZ.MI       # Pozzi Milano S.p.A.
+ALDLS.PA     # DLSI
+HERMA.OL     # Hermana Holding ASA
+SFT.MI       # Softlab S.p.A.
+BANK.L       # Fiinu Plc
+R1B.DE       # Rubean AG
+IVACC.ST     # Intervacc AB (publ)
+ALGEN.PA     # genOway Société anonyme
+MVW.OL       # M Vest Water AS
+OPTS.MC      # Optare Solutions, S.A.
+GAB.MI       # Gabetti Property Solutions S.p.A.
+ALIMP.PA     # Implanet S.A.
+ALCWE.PA     # Charwood Energy SA
+SPINN.HE     # Spinnova Oyj
+GJ.CO        # Glunz & Jensen Holding A/S
+ELBE.AT      # Elve S.A.
+B3.ST        # B3 Consulting Group AB (publ)
+WITTED.HE    # Witted Megacorp Oyj
+INT.WA       # Internity S.A.
+ALECP.PA     # EuropaCorp
+NPI.MI       # Notorious Pictures S.p.A.
+ALHYP.PA     # HiPay Group SA
+OML.WA       # One More Level S.A.
+SIILI.HE     # Siili Solutions Oyj
+SPX.RO       # Sipex Company S.A.
+PRC.PA       # Artmarket.com
+DVD.OL       # 3030 DVD AS
+LFG.MI       # Leone Film Group S.p.A.
+RIAS-B.CO    # RIAS A/S
+ALVAL.PA     # Valbiotis SA
+CPEN.SW      # Castle Private Equity AG
+UTG.ST       # Unlimited Travel Group UTG AB (publ)
+GIGA.MC      # Gigas Hosting, S.A.
+SMWN.DE      # SM Wirtschaftsberatungs AG
+FREEM.ST     # Freemelt Holding AB (publ)
+IZS.WA       # Izostal S.A.
+PXS.L        # Provexis plc
+KAV.L        # Kavango Resources Plc
+ETC.MC       # Energy Solar Tech, S.A.
+CLBS.L       # Celebrus Technologies plc
+ALMKT.PA     # Mauna Kea Technologies SA
+PROXI.OL     # Proximar Seafood AS
+GDR.L        # genedrive plc
+CLIME-B.ST   # Climeon AB (publ)
+KGL.WA       # KGL SA
+ELABS.OL     # Elliptic Laboratories ASA
+TBM.RO       # Turbomecanica SA
+AVEN.ST      # Avensia AB (publ)
+SBAR.L       # Sundae Bar AI PLC
+LAMM-B.ST    # Lammhults Design Group AB (publ)
+DEL.WA       # Delko S.A.
+ALU10.PA     # U10 Corp
+TEAM.L       # TEAM plc
+CIC.L        # The Conygar Investment Company PLC
+FHB.WA       # FoodHub Spolka Akcyjna
+SIG.CO       # Scandinavian Investment Group A/S
+ALBPK.PA     # Broadpeak Société anonyme
+VETT.ST      # Vetted Assets AB (publ)
+KEBNI-B.ST   # KebNi AB (publ)
+BBROOM.ST    # New Bubbleroom Sweden AB (publ)
+XBRANE.ST    # Xbrane Biopharma AB (publ)
+QLINEA.ST    # Q-linea AB (publ)
+AMI.MI       # Friends S.p.A.
+RDG.MC       # Redegal S.A.
+URT.WA       # Urteste S.A.
+MINEST.ST    # Minesto AB (publ)
+WAH.DE       # Wolftank Group AG
+IMD.MI       # I.M.D. International Medical Devices S.p.A.
+WXF.VI       # Warimpex Finanz- und Beteiligungs AG
+PAG.MI       # Porto Aviation Group S.p.A.
+MLS.WA       # ML System S.A.
+ALLOG.PA     # Logic Instrument S.A.
+ARBS.MI      # Arterra Bioscience S.p.A.
+VIM.MI       # Vimi Fasteners S.p.A.
+PRO.L        # ProService Building Services Marketplace Plc
+TBSO.PA      # Societe de Tayninh SA
+ALVIR.PA     # Virtualware 2007 S.A.
+EGO.WA       # European Defence Group S.A.
+DATA.CO      # Dataproces Group A/S
+LMIA.DE      # LION E-Mobility AG
+ALPAS.PA     # Passat Société Anonyme
+RETI.MI      # Reti S.p.A.
+ALTOU.PA     # Touax SCA
+M2C.PR       # Mark2 Corporation Investment SE
+GRANGX.ST    # Grangex AB (publ)
+MATD.L       # Petro Matad Limited
+E4C.DE       # ecotel communication ag
+SYT.DE       # Softing AG
+FONDIA.HE    # Fondia Oyj
+PTRK.ST      # Physitrack PLC
+TGP.L        # Tekmar Group plc
+CMF.RO       # Comelf S.A.
+ECK.WA       # Eurosnack S.A.
+REN.MC       # Renta Corporación Real Estate, S.A.
+EQVA.OL      # Eqva ASA
+JPEL.L       # JPEL Private Equity Limited
+PNA1V.HE     # Panostaja Oyj
+SOFTWEB.AT   # SOFTWeb Adaptive I.T. Solutions SA
+ECOB.L       # Eco Buildings Group plc
+QAIR.ST      # QleanAir AB (publ)
+ALPWG.PA     # Prodways Group SA
+ALT.L        # Altitude Group plc
+SYM.L        # Symphony Environmental Technologies plc
+ALWIT.PA     # Witbe S.A.
+GRVO.PA      # Graines Voltz S.A.
+GEX.L        # Georgina Energy PLC
+PULS.L       # Pulsar Group plc
+BINERO.ST    # Binero Group AB (publ)
+ALVGO.PA     # Vogo SA
+KDNC.L       # Cadence Minerals Plc
+OXE.ST       # OXE Marine AB (publ)
+ARTE.PA      # Artea SA
+MAK.DE       # Maternus-Kliniken Aktiengesellschaft
+CEA.DE       # FRIWO AG
+MMCTE.PR     # mmcité a.s.
+BLOE.L       # Block Energy Plc
+ALHIT.PA     # HITECHPROS Société anonyme
+THS.WA       # THS C.XNCO PLN
+AGI.L        # Potentially AI PLC
+HOR.WA       # Hortico S.A.
+GVT.WA       # Grupa Virtus Spolka Akcyjna
+CORE.MI      # Allcore S.p.A.
+SNX.WA       # Sunex S.A.
+NABLA.MI     # NABLA
+ALJXR.PA     # Archos S.A.
+PBH.AS       # PB Holding N.V.
+ALTUV.PA     # BIO-UV Group S.A.
+PTG.WA       # Poltreg S.A.
+FAR.L        # Ferro-Alloy Resources Limited
+PRE.WA       # President Studio S.A.
+T3T1.DE      # Seven Principles AG
+EAGLE.HE     # Eagle Filters Group Oyj
+ALMCE.PA     # Mon Courtier Energie Groupe S.A.
+HERNO-B.ST   # Hernö Gin AB (publ)
+YOC.DE       # YOC AG
+WPAY.ST      # Westpay AB (publ)
+PAM.L        # Potter & Moore Plc
+FAB.WA       # Fabrity S.A.
+RND.WA       # Render Cube S.A.
+SOGN.OL      # Sogn Sparebank
+COM.MC       # Catenon, S.A.
+MTR.L        # Meantime Resources PLC
+GME.WA       # Gremi Media S.A.
+IHC.L        # Inspiration Healthcare Group plc
+ENY.MI       # Energy S.p.A.
+ORCH.L       # Orchard Funding Group plc
+S188.DE      # SMT Scharf AG
+HLX.MI       # Helyx Industries S.p.A.
+PALM.L       # Panther Metals PLC
+ALTRI.PA     # Trilogiq S.A.
+SNG.LS       # Sonagi, S.G.P.S., S.A.
+EEZY.HE      # Eezy Oyj
+ACUVI.ST     # Acuvi AB (publ)
+MLOTT.PA     # Courbet Héritage société anonyme
+ADS.OL       # ADS Maritime Holding Plc
+KLDVK.OL     # Kaldvik AS
+AUG1L.VS     # Auga Group AB
+ALGID.PA     # Egide S.A.
+CFV.MI       # Confinvest Oro S.p.A.
+ORG.WA       # ORGANIC Farma Zdrowia S.A.
+LSX.DE       # LS telcom AG
+TAND.L       # Tan Delta Systems plc
+NN6.DE       # NanoRepro AG
+NEWCAP.CO    # Newcap Holding A/S
+ADX.WA       # Adatex S.A.
+ATA.WA       # ATC CARGO S.A.
+CMX.L        # Catalyst Media Group plc
+NCN1T.TL     # Nordecon AS
+MS.MI        # Misitano & Stracuzzi S.p.A.
+NWT.L        # Newmark Security plc
+MOYZK.AT     # EL. D. Mouzakis S.A.
+ACWN.DE      # A.S. Création Tapeten AG
+MAFL.L       # Mineral & Financial Investments Limited
+LMG.MI       # Lucisano Media Group S.p.A.
+GULD.ST      # Guldbrev Holding AB (publ)
+K33.ST       # K33 AB (publ)
+BINV.ST      # BioInvent International AB (publ)
+KELAS.HE     # Kesla Oyj
+SEK.WA       # Seko S.A.
+BANQ.BR      # Banqup Group SA
+MLOCT.PA     # Octopus Biosafety SA
+DATA.MI      # Datrix S.p.A.
+CYVIZ.OL     # Cyviz AS
+CSSG.L       # Croma Security Solutions Group plc
+SODER.ST     # Söder Sportfiske AB (publ)
+VRCI.L       # Verici Dx plc
+FFSB.OL      # Flekkefjord Sparebank
+COSMO.MI     # Farmacosmo S.p.A.
+ZOO.L        # ZOO Digital Group plc
+LYGRD.ST     # Lyckegård Group AB (publ)
+SIGHT.PA     # GenSight Biologics S.A.
+KA8.DE       # Klassik Radio AG
+ARC1T.TL     # Arco Vara AS
+COG.L        # Cambridge Cognition Holdings Plc
+ANGS.L       # Angus Energy plc
+HPR1T.TL     # Hepsor AS
+TOBII.ST     # Tobii AB (publ)
+AAT.MI       # AATECH S.p.A. Società Benefit
+CMCM.RO      # S.C. Comcm S.A.
+EPP.L        # EnergyPathways plc
+KEN.L        # Kendrick Resources PLC
+OMIP.L       # One Media iP Group Plc
+AGT.WA       # Agroton Public Limited
+GSCU.L       # Great Southern Copper PLC
+EDI.WA       # ED Invest Spólka Akcyjna
+BETOLAR.HE   # Betolar Oyj
+APTA.L       # Aptamer Group PLC
+RMR.L        # Rome Resources Plc
+HAV-B.ST     # Havsfrun Investment AB (publ)
+ALX.AS       # Alumexx N.V.
+ASWN.SW      # Asmallworld AG
+FDA.MI       # Fidia S.p.A.
+BBT.WA       # BoomBit S.A.
+EBQ.L        # Ebiquity plc
+ALEMG.PA     # Laboratoires Euromedis Société anonyme
+QNA.WA       # QNA Technology S.A.
+ALISP.PA     # ISPD Network, S.A.
+CODE.OL      # CodeLab Capital AS
+TAVI.L       # Tavistock Investments Plc
+OBD.L        # Oxford BioDynamics Plc
+BIP.WA       # Bio Planet S.A.
+HUDL.OL      # Huddlestock Fintech AS
+TON.L        # Titon Holdings Plc
+ALGIR.PA     # Signaux Girod S.A.
+CKT.L        # Checkit plc
+EMB.ST       # EMB Mission Bound AB (publ)
+PRO.ST       # Promimic AB (publ)
+GEMD.L       # Gem Diamonds Limited
+DPG.MI       # Dipietro Group S.r.l.
+FIPP.PA      # FIPP S.A.
+IFLEX.MC     # Iflex Flexible Packaging, S.A.
+DRIL.ST      # Drillcon AB (publ)
+LBT.WA       # Libet S.A.
+EMVC.L       # EMV Capital plc
+ALU.RO       # Alumil Rom Industry S.A.
+CSC.L        # Chesterfield Special Cylinders Holdings Plc
+DMRE.DE      # DEMIRE Deutsche Mittelstand Real Estate AG
+MLPTZ.PA     # Reboost Blockchain Corp.
+ALCPA.PA     # Macompta.fr
+ALDRV.PA     # Drone Volt SA
+ALBIZ.PA     # Obiz S.A.
+MCC.BR       # Immo Mechelen City Center Naamloze vennootschap
+PEN.L        # Pennant International Group plc
+FLEXM.ST     # Flexion Mobile Plc
+SRVL.L       # Serval Resources Plc
+MODEL.ST     # Modelon AB (publ)
+M3B0.DE      # Pyramid AG
+ROCK.L       # Rockfire Resources plc
+HPE.WA       # hiPower Energy SA
+ALEMS.BR     # European Medical Solutions
+ART.L        # The Artisanal Spirits Company plc
+INVEST.HE    # Investors House Oyj
+ALMGI.PA     # MG International S.A.
+ACARIX.ST    # Acarix AB (publ)
+SENZA.ST     # SenzaGen AB (publ)
+LITI.ST      # Litium AB (publ)
+HUI.VI       # Hui Srl
+AVT-B.ST     # AVTECH Sweden AB (publ)
+OPTI.ST      # OptiCept Technologies AB (publ)
+DOOR.PR      # DOORNITE a.s.
+CAD.L        # Cadogan Energy Solutions PLC
+IOM.L        # iomart Group plc
+MANO.L       # Manolete Partners Plc
+POPR.MI      # Poligrafici Printing S.p.A.
+MEDIC.AT     # Medicon Hellas S.A.
+EAS2P.AS     # Ease2pay N.V.
+MDI.WA       # MDI Energia S.A.
+MSW.WA       # Mostostal Warszawa S.A.
+PPS.WA       # Pepees S.A.
+PRCO-B.ST    # Precio Fishbone AB (publ)
+ALHUN.PA     # Hunyvers SA
+PORF.AS      # B.V. Delftsch Aardewerkfabriek "De Porceleyne Fles Anno 1653"
+DFTK.DE      # DF Deutsche Forfait AG
+ZMT.WA       # Zamet S.A.
+5PG.OL       # 5th Planet Games A/S
+WBS.MI       # Websolute S.p.A.
+KONSOL.CO    # Konsolidator A/S
+ALBIO.PA     # Biosynex SA
+BPC.WA       # Black Pearl S.A.
+OUT.WA       # Outdoorzy S.A.
+SGC.MI       # SG Company S.p.A.
+CLE.WA       # Coal Energy S.A.
+RUA.L        # RUA Life Sciences plc
+SZ50.DE      # Lübke Kelber AG
+ALROC.PA     # RocTool S.A.
+ALLSF.PA     # Le Slip Francais, SA
+OMG.MI       # Orange Media Group S.p.A.
+RTC.L        # RTC Group plc
+ALISA.HE     # Alisa Pankki Oyj
+NAYP.AT      # Nafpaktos Textile Industry S.A.
+EAH.WA       # ESOTIQ & Henderson S.A.
+AEO.L        # Aeorema Communications plc
+XYLEK.AT     # Interwood-Xylemporia A.T.E.N.E.
+ALTD.PA      # Tonner Drones S.A.
+LST.L        # LSTH Plc
+NUS.MI       # Nusco S.p.A.
+NORRH.HE     # Norrhydro Group Oyj
+DDM.MI       # Dedem S.p.A.
+ELB.DE       # elumeo SE
+SBTX.L       # SkinBioTherapeutics plc
+GWMO.L       # Great Western Mining Corporation PLC
+ALGLD.PA     # Gold By Gold SA
+HLZ.MC       # Holaluz-Clidom, S.A.
+TLX.WA       # Talex S.A.
+FRS.DE       # FORIS AG
+ALSEC.PA     # Soditech SA
+ARCM.L       # Arc Minerals Limited
+CAVEN.OL     # Cavendish Hydrogen ASA
+POW.L        # Power Metal Resources plc
+TRR.WA       # Termo-Rex S.A.
+LPA.L        # LPA Group Plc
+KBJ.WA       # KBJ S.A.
+EML.L        # Emmerson PLC
+KOM.WA       # Komputronik S.A.
+BLT.WA       # Balticon S.A.
+HIGHCO-B.ST  # High Coast Distillery AB (Publ)
+SFTR.ST      # Safeture AB (publ)
+LLN.MC       # LleidaNetworks Serveis Telemàtics, S.A.
+C1V0.DE      # mVISE AG
+NBX.OL       # Norwegian Block Exchange AS
+ZEN.BR       # Immo-Zenobe Gramme SA
+HONBS.HE     # Honkarakenne Oyj
+SOLT.ST      # SolTech Energy Sweden AB (publ)
+RMAH.RO      # Farmaceutica REMEDIA S.A.
+ULG.WA       # Ultimate Games S.A.
+ECB.WA       # ECB S.A.
+LEX.L        # Lexington Gold Ltd
+RMK.WA       # Remak-Energomontaz S.A.
+WSBN.L       # Wishbone Gold Plc
+GOP.WA       # Games Operators S.A.
+UKO.VI       # Uko Microshops AG
+DIST.ST      # DistIT AB (publ)
+BUY.ST       # Sweden BuyersClub AB (publ)
+VO2.ST       # Vo2 Cap Holding AB (publ)
+TIA.L        # Tialis Essential IT PLC
+ORR.L        # Oriole Resources PLC
+CFYN.L       # Caffyns plc
+GRIO.L       # Ground Rents Income Fund Ord
+ALNRG.PA     # SA Energisme
+NRST.MI      # Neurosoft Software Production S.A.
+FMET.L       # Fulcrum Metals plc
+ALKKO.PA     # KKO International SA
+BUC.L        # Built Cybernetics plc
+FIPP.L       # Frontier IP Group Plc
+IMMOU.BR     # Immo Moury SCA
+XBS.WA       # XBS PRO-LOG S.A.
+OTO.MI       # Otofarma S.P.A.
+AMP.L        # AMPEAK ENERGY LIMITED
+KALVE.RG     # AS Kalve Coffee
+LGL.WA       # Luna Global S.A.
+MLSRP.PA     # Speed Rabbit Pizza SA
+TLS.WA       # Telestrada SA
+VNE.MI       # VNE S.p.A.
+INV.L        # Investment Company Ord
+CDMIL.ST     # CodeMill AB (publ)
+EEII.SW      # EEII AG
+TELLUS.ST    # Tellusgruppen AB (publ)
+VNT.MI       # Vantea SMART S.p.A.
+ALVIN.PA     # Vinpai SAS
+BST.MC       # Biotechnology Assets, S.A.
+STRT.BD      # STRT Holding Nyrt.
+QNT.WA       # Quantum software S.A.
+RDG.WA       # Read-Gene S.A.
+RLP.WA       # Relpol S.A.
+ARC.L        # Arcontech Group plc
+OREGE.PA     # Orege Société Anonyme
+DMYD-B.ST    # Diamyd Medical AB (publ)
+XSG.L        # Xeros Technology Group plc
+CTM.ST       # Catena Media plc
+INIT.ST      # Initiator Pharma A/S
+KLIMAT.ST    # Klimator AB (publ)
+PAT.WA       # Patentus S.A.
+RCMN.DE      # RCM Beteiligungs AG
+MARP.MI      # Marzocchi Pompe S.p.A.
+LOGISMOS.AT  # Logismos Information Systems S.A.
+VINO.L       # Virgin Wines UK PLC
+S4E.WA       # S4E S.A.
+SALT.L       # MicroSalt plc
+ALEMV.PA     # Emova Group SA
+NTBR.L       # Northern Bear PLC
+ALPET.PA     # Pet Service Holding N.V.
+FRB.WA       # Forbuild SA
+HAYD.L       # Haydale plc
+NYE.MC       # Nyesa Valores Corporación, S.A.
+ENP.WA       # Energoaparatura SA
+NC.RO        # Meta Estate Trust S.A.
+TOS.WA       # Tamex Obiekty Sportowe S.A.
+BIOEX.ST     # Bioextrax AB (publ)
+BBD.WA       # BBI Development S.A.
+EUK.MI       # EuKedos S.p.A.
+EEM.PA       # Electricité et Eaux de Madagascar Société Anonyme
+LMS.L        # LMS Capital Ord
+MOMENT.ST    # Moment Group AB (publ)
+WINV.L       # Worsley Investors Limited
+SIMRIS-B.ST  # Simris Group AB (PUBL)
+AXIC-A.ST    # aXichem AB (publ)
+AIEA.L       # AIREA plc
+NICA.ST      # Nanologica AB (publ)
+VINCIT.HE    # Vincit Oyj
+SYZ.DE       # SYZYGY AG
+QINTER.CO    # Q-Interline A/S
+TRT.L        # Transense Technologies plc
+CVG.MI       # Convergenze S.p.A. Società Benefit
+PEG.CO       # Pharma Equity Group A/S
+H68.DE       # Rigsave S.P.A.
+BACTIQ.CO    # BactiQuant A/S
+NEO.L        # Neo Energy Metals Plc
+K2G.VI       # K2g Holding AG
+CMRS.L       # Critical Mineral Resources PLC
+QUBE.L       # Quantum Base Holdings PLC
+SNDA.L       # Sunda Energy Plc
+ALECO.PA     # écomiam SA
+PWX.WA       # Polwax S.A.
+HAIDE.AT     # Haidemenos Integrated Printing Services S.A.
+RVRB.L       # River Global Plc
+MYX.L        # MYCELX Technologies Corporation
+ISC.MI       # Integrated System Credit Consulting Fintech S.p.A.
+KLIKY.PR     # M&T 1997, a.s.
+EARTH.AS     # Green Earth Group N.V.
+ALRGR.PA     # Rougier S.A.
+CPR.WA       # Compremum S.A.
+PGH.WA       # PGH C.XNCO PLN
+GROC.L       # GreenRoc Strategic Materials Plc
+LIFE.OL      # Lifecare ASA
+GTK.DE       # Tonkens Agrar AG
+BMX.WA       # BioMaxima S.A.
+CFS.WA       # Centrum Finansowe S.A.
+UOG.L        # United Oil & Gas Plc
+CPH2.L       # Clean Power Hydrogen plc
+GTN.WA       # Getin Holding S.A.
+TMO.L        # Time Out Group plc
+HDP.PA       # Les Hôtels de Paris SA
+MLODT.PA     # Odiot S.A.
+ARTE.RO      # S.C. Artego S.A.
+AUTME.MI     # Autostrade Meridionali S.p.A.
+ZIN.L        # Zinc Media Group plc
+FOR.WA       # Forever Entertainment S.A.
+LEADD.HE     # LeadDesk Oyj
+HRS.WA       # Herkules S.A.
+OBSRV.OL     # Observe Medical ASA
+THAT.L       # Thalia Therapeutics Plc
+ALFOR.PA     # Forsee Power S.A.
+DUELL.HE     # Duell Oyj
+ALTXC.PA     # TXCOM Société Anonyme
+STAR-B.ST    # Starbreeze AB (publ)
+SEED.L       # Seed Innovations Limited
+CDL.WA       # CDRL S.A.
+ELIC.ST      # Elicera Therapeutics AB (publ)
+ALBPS.PA     # Biophytis S.A.
+TWL.MI       # TraWell Co S.p.A.
+SVRS.WA      # Silvair, Inc.
+NST.WA       # Nestmedic S.A.
+ERRIA.CO     # Erria A/S
+DSW.L        # DSW Capital plc
+ALCUR.PA     # Arcure S.A.
+ALMLB.PA     # Miliboo Société anonyme
+MARK.MI      # Markbass S.p.A.
+CRTA.L       # Cirata plc
+TND.L        # Tandem Group plc
+CEN.WA       # Centoro S.A.
+PRD.L        # Predator Oil & Gas Holdings Plc
+KCI.WA       # KCI Spolka Akcyjna
+CEPS.L       # CEPS PLC
+FCM.L        # First Class Metals PLC
+IRLAB-A.ST   # IRLAB Therapeutics AB (publ)
+ALHF.PA      # HF Company SA
+ELB.MI       # EdgeLab S.p.A.
+WFA.DE       # Weng Fine Art AG
+ALCOF.PA     # Cofidur S.A.
+NWA.WA       # NWAI Dom Maklerski S.A.
+ALNXT.PA     # Nextedia S.A.
+MAI.L        # Maintel Holdings Plc
+EXC.WA       # Excellence S.A.
+ALI2S.PA     # i2S SA
+3RG.WA       # 3R Games S.A.
+CFL.MI       # Cofle S.p.A.
+MAAT.PA      # MaaT Pharma SA
+MET.MI       # Met.Extra Group S.p.A.
+CGO.L        # Contango Holdings plc
+WMA.CO       # WindowMaster International A/S
+NISB.OL      # Nidaros Sparebank
+PEN.WA       # Photon Energy N.V.
+CHARGE.ST    # ChargePanel AB (publ)
+BUSER.ST     # Bambuser AB (publ)
+GME.DE       # Geratherm Medical AG
+CAOR.RO      # SIF Hoteluri S.A.
+ALFUM.PA     # Fill Up Media S.A.
+DTD2.DE      # B+S Banksysteme Aktiengesellschaft
+EDAC.MI      # EdiliziAcrobatica S.p.A.
+IDH.WA       # IDH Development S.A.
+GMT.WA       # Genomtec S.A.
+ALTME.PA     # TME Pharma N.V.
+REBL.HE      # Rebl Group Oyj
+CFISH.ST     # Crunchfish AB (publ)
+YRL.WA       # yarrl S.A.
+CLF.MI       # Caleffi S.p.A.
+DIMO.AT      # Dimokritos Private Diagnostic Laboratory S.A.
+PRS.WA       # Prymus S.A.
+INTET.AT     # Intertech S.A. Inter. Technologies
+XTR.L        # Xtract Resources Plc
+ERC.AS       # ER Capital N.V.
+PRAB.PR      # Prabos plus a.s.
+ALIBR.PA     # Calibre
+TPG0.DE      # The Platform Group SE & Co. KGaA
+OPTI.BR      # Option NV
+DIEG.BR      # Immolease Trust NV
+SEEN.L       # SEEEN plc
+STW.ST       # SeaTwirl AB (publ)
+DLAB.ST      # Dlaboratory Sweden AB (publ)
+FRE.MI       # Frendy Energy S.p.A.
+SCIB.ST      # SciBase Holding AB (publ)
+GEN.WA       # Genomed Spólka Akcyjna
+EBX.WA       # Ekobox S.A.
+DFH.WA       # DFH C.XNCO PLN
+AEDES.MI     # Aedes Spa
+GCOR.ST      # Gaming Corps AB (publ)
+BGD.WA       # Biogened S.A.
+VIDAVO.AT    # Vidavo S.A.
+BELYS.BR     # Belysse Group NV
+ALINS.PA     # Intrasense S.A.
+ADJ.DE       # Adler Group S.A.
+UNF.WA       # Unfold.vc ASI S.A.
+CSP.MI       # CSP International Fashion Group S.p.A.
+DROME.AT     # Dromeas SA
+KOR.WA       # Korbank S.A.
+ALSAS.PA     # Stradim Espace Finances SA
+ALDBT.PA     # DBT SA
+DMKER.BD     # DM-KER Nyilvánosan Muködo Részvénytársaság
+ART.MI       # Deodato.Gallery S.p.A.
+HPM.WA       # HiProMine S.A.
+LS.MI        # Lemon Sistemi S.p.A.
+ALG.WA       # All in! Games S.A.
+TALK.ST      # TalkPool AG
+ALGRO.PA     # Grolleau Société Anonyme
+LEN.WA       # Lena Lighting S.A.
+WETTERI.HE   # Wetteri Oyj
+HALO.L       # Halo Minerals PLC
+OPM.WA       # OPTeam Spólka Akcyjna
+CTA.L        # CT Automotive Group plc
+BLINC-B.ST   # BlincVision AB (publ)
+ING.L        # Ingenta plc
+IMM.L        # ImmuPharma plc
+ALBOA.PA     # BOA Concept SAS
+ARCOMA.ST    # Arcoma AB (publ)
+FSG.WA       # Fabryki Sprzetu i Narzedzi Górniczych Grupa Kapitalowa FASING S.A.
+AFP.L        # African Pioneer PLC
+ALPRI.PA     # Prismaflex International, S.A.
+KOM.MC       # Plásticos Compuestos, S.A.
+BRK.RO       # SSIF BRK Financial Group S.A.
+META.ST      # Metacon AB (publ)
+BONG.ST      # Bong AB (publ)
+MWB.VI       # MWB AG
+IPO.WA       # Intersport Polska S.A.
+EXEC.MI      # Execus S.p.A.
+MARAS.HE     # Martela Oyj
+CAS.L        # Candessa AI Plc
+AAB.CO       # Aalborg Boldspilklub A/S
+HUI.L        # Hydrogen Utopia International PLC
+ALCBX.PA     # Cibox Inter@ctive
+TSEC.ST      # Tempest Security AB (publ)
+SUN.L        # Surgical Innovations Group plc
+HEART.ST     # Scandinavian Real Heart AB (Publ)
+REAT.L       # REACT Group PLC
+ALBERT.ST    # eEducation Albert AB (publ)
+ELSA.MI      # ELSA Solutions S.p.A.
+ONO.WA       # onesano S.A.
+LEG.WA       # Legimi S.A.
+FHD.WA       # Fundusz Hipoteczny DOM S.A.
+XINT.ST      # Xintela AB (publ)
+AELIS.PA     # Aelis Farma SA
+DANT.CO      # Dantax A/S
+NOSA.ST      # Nosa Plugs AB (publ)
+MILA.L       # Mila Resources Plc
+SOGES.MI     # Soges Group S.p.A.
+TRAI.MI      # TradeLab S.p.A.
+BIOVIC-B.ST  # Biovica International AB (publ)
+ANNX.ST      # Annexin Pharmaceuticals AB (publ)
+SOK.WA       # SONKA S.A.
+ECOUP.HE     # EcoUp Oyj
+TAN.L        # Tanfield Group PLC
+SERT.ST      # Serstech AB (publ)
+ALHRS.PA     # Hydrogen-Refueling-Solutions SA
+ARK.L        # Arkle Resources PLC
+GGEO.ST      # Guideline Geo AB (publ)
+WPHO.L       # Windar Photonics PLC
+NEXS.L       # Nexus Infrastructure plc
+GANA.L       # Gana Media Group PLC
+SMSMED.CO    # Scandinavian Medical Solutions A/S
+ALZ.ST       # Alzinova AB (publ)
+MDH.L        # Mendell Helium plc
+CRM.WA       # PZ Cormay S.A.
+EIOS.VI      # Enry S Island Spa Sb
+EMH.DE       # pferdewetten.de AG
+7FT.WA       # 7FIT S.A.
+IRIS.ST      # Irisity AB (publ)
+SCS.WA       # Stem Cells Spin S.A.
+ADF.L        # Facilities by ADF plc
+NNH.ST       # New Nordic Healthbrands AB (publ)
+IVN.MI       # iVision Tech S.p.A.
+1GBS.DE      # GBS Software AG
+MLB.WA       # MakoLab Spólka Akcyjna
+MO2.WA       # Moliera2 S.A.
+CPX.L        # CAP-XX Limited
+123F.DE      # 123fahrschule SE
+MLFXO.PA     # Finaxo Environnement Societe Anonyme
+ICO.ST       # Iconovo AB (publ)
+ATOM.L       # Atome Plc
+HWK.AS       # Hawick Data N.V.
+GREAT.ST     # Greater Than AB (publ)
+RIFT.L       # Rift Helium plc
+MBO.L        # MobilityOne Limited
+AJAXR.OL     # Ajax Resources Plc
+GRL.L        # Goldstone Resources Limited
+LRND.DE      # AnchorCore SE
+MDT.WA       # MDT C.XNCO PLN
+ARS.L        # Asiamet Resources Limited
+TB.MI        # Triboo S.p.A.
+NOTEK.ST     # Norditek Group AB (publ)
+CAP.WA       # Capitea S.A.
+ULC.DE       # UNITEDLABELS Aktiengesellschaft
+B90.L        # B90 Holdings PLC
+RTV.DE       # Your Family Entertainment AG
+PRM.WA       # Prochem S.A.
+CYAD.BR      # Celyad Oncology SA
+ESGR-B.ST    # ES Group AB (publ)
+ERFO.MI      # Laboratorio Farmaceutico Erfo S.p.A.
+NEXCOM.CO    # Nexcom A/S
+ACRM.L       # Acuity RM Group Plc Ord
+WISE.ST      # Wise Group AB (publ)
+KSC.DE       # KPS AG
+ALTAI.PA     # LightOn SA
+MNS.WA       # Mennica Skarbowa S.A.
+GTC.L        # Getech Group plc
+SPIR.AT      # The House of Agriculture Spiroy S.A.
+LEVEL.ST     # Nordic LEVEL Group AB (publ.)
+ALNN6.PA     # ENENSYS Technologies SA
+API.L        # abrdn Property Income Trust Limited
+ALSGD.PA     # SpineGuard SA
+ACROUD.ST    # Acroud AB (publ)
+POXEL.PA     # Poxel S.A.
+ELEAV.HE     # Elecster Oyj
+RAKE.ST      # Raketech Group Holding PLC
+KORDE.AT     # Kordellos Ch. Bros S.A.
+ALWF.PA      # WINFARM Société anonyme
+IDLDX.ST     # IDL Diagnostics AB (publ)
+LON.MI       # Longino & Cardenal S.p.A.
+AGILC.CO     # Agillic A/S
+GENF.L       # Genflow Biosciences plc
+RHR.L        # Richmond Hill Resources Plc
+MLFTI.PA     # France Tourisme Immobilier SA
+TERA.L       # NeoTerra Group Plc
+BHX.WA       # Binary Helix Spólka Akcyjna
+SLSA.DE      # Solutiance AG
+NETUM.HE     # Netum Group Oyj
+ESG.CO       # Ennogie Solar Group A/S
+KRPZ.L       # Kropz plc
+GLR.L        # Galileo Resources Plc
+SOLWERS.HE   # Solwers Oyj
+TIDE.L       # Crimson Tide plc
+QPR1V.HE     # QPR Software Oyj
+ALEFA.PA     # Eduform'action Société Anonyme
+LEND.L       # Sancus Lending Group Limited
+CDL.L        # Cloudbreak Discovery Plc
+RSP.WA       # Remor Solar Polska S.A.
+LND.L        # Landore Resources Limited
+STWK.ST      # Stockwik AB (publ)
+HPUR.OL      # Hexagon Purus ASA
+PROAC.PA     # Proactis SA
+GRO.MI       # Groma S.p.A.
+AOL.WA       # Analizy Online S.A.
+LRQ.WA       # Larq S.A.
+ALERO.PA     # Euroland Corporate Société anonyme
+BOW.L        # Bow Street Group plc
+ALTAO.PA     # Aton
+COUR.PA      # Courtois S.A.
+ORCP.L       # Oracle Power PLC
+IZAFE-B.ST   # iZafe Group AB (publ)
+TAR.L        # Talon Resources plc
+ALINN.PA     # Innelec Multimédia SA
+MDA.WA       # MedApp S.A.
+NEDSE.AS     # MKB Nedsense N.V.
+LHD.WA       # Lichthund Spólka Akcyjna
+ZUC.MI       # Vincenzo Zucchi S.p.A.
+CLS-B.ST     # Clinical Laserthermia Systems AB (publ)
+DSG.L        # Dillistone Group Plc
+ERG.WA       # ERG Spólka Akcyjna
+MLARD.PA     # Les Motocycles Ardoin Saint Amand & Cie Société Anonyme
+AIX.OL       # Ayfie International AS
+RCGH.L       # RC365 Holding plc
+TSL.MI       # Tessellis S.p.A.
+ALQWA.PA     # Qwamplify
+PREC.ST      # Precise Biometrics AB (publ)
+HSPG.OL      # Høland og Setskog Sparebank
+DOPPLER.AT   # Doppler S.A.
+WOD.WA       # WODKAN Przedsiebiorstwo Wodociagów i Kanalizacji S.A.
+ALVAP.PA     # Kumulus Vape S.A.
+MAC.L        # Marechale Capital Plc
+BSH.WA       # Bridge Solutions Hub S.A.
+ITW.MI       # Itway S.p.A.
+AXV.L        # Axies Ventures Plc
+SAI.MC       # Substrate Artificial Inteligence, S.A.
+MNTL.L       # Mantle Resilience Plc
+ALUPG.PA     # UPERGY Société Anonyme
+SPH.MC       # Profithol, S.A.
+MLPHO.PA     # Photonike Capital SA
+LORD.L       # Lords Group Trading plc
+THRU.L       # Thruvision Group plc
+POLYG.ST     # Polygiene Group AB (publ)
+TCM.MI       # Tecma Solutions S.p.A.
+VEL.L        # Velocity Composites plc
+XHS.MI       # Xenia Hôtellerie Solution S.p.A. Società Benefit
+CHSS.L       # World Chess PLC
+MLK.WA       # MLK Foods Public Company LTD
+GRM.WA       # Grempco Spólka Akcyjna
+EAV.MI       # Emma Villas S.p.A.
+ITIM.L       # Itim Group Plc
+AMM.DE       # The Grounds Real Estate Development AG
+TRP.L        # Tower Resources plc
+TGTA.DE      # 11880 Solutions AG
+KSG.WA       # KSG Agro S.A.
+ALDBL.PA     # Bernard Loiseau S.A.
+CLEM.ST      # Clemondo Group AB (publ)
+RCW.WA       # Ruch Chorzów S.A.
+DEVP-B.ST    # DevPort AB (publ)
+MLAEM.PA     # Ashler et Manson SA
+SEIF.MI      # Società Editoriale Il Fatto S.p.A.
+IMC.L        # IMC Exploration Group Public Limited Company
+ZUK.WA       # Zaklady Urzadzen Kotlowych "Staporków" S.A.
+BAWAT.ST     # Bawat Water Technologies AB
+MLRZE.LS     # Raize - Instituição de Pagamentos, S.A.
+AIRA.ST      # AI Revenue Assistant Software Stockholm AB (publ)
+EFK.WA       # Korporacja Gospodarcza efekt S.A.
+EPH.MI       # EPH Invest S.p.A.
+TST.L        # Touchstar plc
+NBB.L        # Norman Broadbent plc
+ALEO2.PA     # Eo2 Société Anonyme
+MLSDN.PA     # La Savonnerie De Nyons
+HRP.WA       # Harper Hygienics S.A.
+PEG.L        # Petards Group plc
+BRM.RO       # S.C. Bermas S.A.
+AGL.WA       # Agroliga Group Plc
+RCA.WA       # Rocca S.A.
+VIVE.ST      # Vivesto AB (publ)
+OKEAC.CO     # Det Østasiatiske Kompagni A/S
+MPL.L        # Mercantile Ports & Logistics Limited
+ALAGR.PA     # AgroGeneration SA
+CHECK.ST     # Checkin.Com Group AB (publ)
+KPD.WA       # Koszalinskie Przedsiebiorstwo Przemyslu Drzewnego Spólka Akcyjna
+MPT.MI       # Impianti S.P.A.
+PINK.PR      # Pilulka Lékárny a.s.
+VIRO.CO      # ViroGates A/S
+PRE.MI       # Predict S.p.A.
+YIELD.ST     # SaveLend Group AB (publ)
+FIN.L        # Finseta Plc
+ACTI.ST      # Active Biotech AB (publ)
+NRDAMP.ST    # NordAmps AB (publ)
+GSH.RO       # GRUP SERBAN HOLDING SA
+HSM.L        # Samuel Heath & Sons plc
+MLACT.PA     # Activium Group SAS
+EFFH.ST      # Effnetplattformen Holding AB (publ)
+CPL.WA       # Comperia.pl S.A.
+NTVO.L       # Nativo Resources plc
+RAD.MI       # Radici Pietro Industries & Brands S.p.A.
+IS.ST        # Image Systems AB (publ)
+GAR.WA       # GARIN AI S.A.
+SNN.WA       # Sunway Network S.A.
+BEE.WA       # beeIN S.A.
+FASTPC.CO    # FastPassCorp A/S
+VIMAB.ST     # Vimab Group AB (publ)
+SUN.WA       # Suntech S.A.
+TRIBO-B.ST   # Tribox Group AB (publ)
+PRT.WA       # Protektor S.A.
+SNW.WA       # Sanwil Holding Spólka Akcyjna
+BARRA.OL     # Barramundi Group Ltd.
+MIR.WA       # Miraculum S.A.
+ALCOI.PA     # Coil S.A./N.V.
+MLCAC.PA     # Lombard & Medot SA
+PROFK.AT     # Pipe Works L. Girakian Profil S.A.
+AMIXA.BD     # Amixa Holding Nyilvánosan Muködo Részvénytársaság
+MONSO.CO     # Monsenso A/S
+ALTRA.PA     # Tractial S.A.
+SMN.MI       # Simone S.p.A.
+COM.L        # Comptoir Group PLC
+TEK.L        # Tekcapital plc
+PHR.WA       # Pharmena S.A.
+JAN.L        # Jangada Mines Plc
+ALKLK.PA     # Kerlink SA
+MLCMG.PA     # CMG Cleantech S.A.
+NACON.PA     # Nacon S.A.
+ENERG.OL     # Energeia AS
+ALNLF.PA     # Neolife SA
+KENH.ST      # Kentima Holding AB (publ)
+RBD.L        # Reabold Resources Plc
+BTC.L        # London BTC Company Limited
+KLN.WA       # KLON Spólka Akcyjna
+ALFLO.PA     # Florentaise S.A.
+FIRST-B.ST   # First Venture Sweden AB (publ)
+AEF.MI       # Aeffe S.p.A.
+RKT.MI       # Rocket Sharing Company S.p.A.
+SAXG.ST      # Saxlund Group AB (publ)
+ABTEC.OL     # Aqua Bio Technology ASA
+FOU.BR       # Fountain S.A.
+08N.WA       # NFI Octava S.A.
+MLLCB.PA     # Les Constructeurs du Bois S.A.
+CRTX.L       # CRISM Therapeutics Corporation
+VEE.WA       # Vee S.A.
+ORGC.ST      # OrganoClick AB (publ)
+ALBLU.PA     # Bluelinea Société Anonyme
+LUD.WA       # Ludus S.A.
+HPS.WA       # Hydrapres S.A.
+DBOX.L       # Digitalbox plc
+LOYAL.ST     # Loyal Solutions A/S
+MLEDR.PA     # Compagnie des Eaux de Royan
+ALAQU.PA     # Aquila SA
+MLFNP.PA     # FNP Technologies SA
+SKN1T.TL     # Nordic Fibreboard AS
+ONCOZ.ST     # OncoZenge AB (publ)
+SBE.WA       # SoftBlue SA
+ORTI-B.ST    # Ortivus AB (publ)
+NFGAB.ST     # Nordic Flanges Group AB (publ)
+AAT.WA       # Alta S.A.
+TGR.L        # Total Graphite plc
+TUF.DE       # LIBERO Football Finance AG
+MZA.WA       # Muza S.A.
+OPTI.L       # OptiBiotix Health Plc
+ALAGP.PA     # Agripower France Société Anonyme
+AUGR.PA      # Augros Cosmetic Packaging SA
+SKA.L        # Shuka Minerals Plc
+FRW.WA       # Frozen Way Spolka Akcyjna
+ECR.L        # ECR Minerals plc
+NEPA.ST      # Nepa AB (publ)
+BAC.WA       # B-act Spolka Akcyjna
+06N.WA       # Magna Polonia S.A.
+ICD.WA       # Intercapital Property Development ADSIC
+ALAMA.PA     # AMA Corporation Plc
+VXT.DE       # Vidinext AG
+OCEAN.OL     # Ocean GeoLoop AS
+CFC.DE       # aconnic AG
+NOV.WA       # NOVINA pozyczkihipoteczne.eu S.A.
+COMPDM.ST    # Compodium International AB (publ)
+PHE.L        # PowerHouse Energy Group Plc
+IGE.L        # Image Scan Holdings Plc
+AWM.WA       # Airway Medix S.A.
+VRLS.AT      # Verallis SA
+ALDVI.PA     # Advicenne S.A.
+DTR.WA       # Digitree Group S.A.
+HQF.MI       # High Quality Food S.p.A.
+NEWBRY.ST    # Newbury Pharmaceuticals AB (publ)
+ALAGO.PA     # E-Pango SA
+WRV.ST       # Webrock Ventures AB
+MLAZR.PA     # The Azur Selection S.A.
+AEG.L        # Active Energy Group Plc
+TRI.WA       # Triton Development S.A.
+ATN.L        # Aterian plc
+ALINV.PA     # Invibes Advertising N.V.
+ERW.DE       # ERWE Immobilien AG
+BAL1R.RG     # AS Amber Latvijas balzams
+ALUVI.PA     # UV Germi SA
+PILA.ST      # Pila Pharma AB (publ)
+MATHIO.AT    # Mathios Refractories S.A.
+AIQ.L        # AIQ Limited
+FPG.PA       # Union Technologies Informatique Group S.A.
+ALMET.PA     # Méthanor SCA
+DSRT.OL      # Desert Control AS
+TLM.L        # Talisman Metals PLC
+CNLCAP.AT    # Cnl Capital E.K.E.S. - AIFM
+GRAL.MI      # Grifal S.p.A.
+CGNR.L       # Conroy Gold and Natural Resources plc
+GMV.WA       # Gamivo S.A.
+GST.L        # GSTechnologies Ltd.
+CPI.AT       # CPI Computer Peripherals International
+SPEONE.ST    # SpectrumOne AB (publ)
+MPY.WA       # mPay S.A.
+AXOLOT.ST    # Axolot Solutions Holding AB (publ)
+TLM.MI       # Techno Electrical Management Equipment Solutions S.p.A.
+THR.L        # Thor Energy Plc
+ALNFL.PA     # NFL Biosciences SA
+MFD.WA       # M Food S.A.
+QDE.L        # Quantum Data Energy PLC
+ALDUB.PA     # Encres Dubuit
+GMZ.WA       # Grupa Modne Zakupy S.A.
+JWW.WA       # JWW Invest S.A.
+APS.WA       # Automatyka-Pomiary-Sterowanie S.A.
+EGB.MI       # E-Globe S.p.A.
+CBB.MI       # CleanBnB S.p.A.
+HWIO.PR      # HARDWARIO a.s.
+MECF.RO      # Mecanica Ceahlau S.A.
+SYG.WA       # Sygnis SA
+MDB.WA       # Medicofarma Biotech SA
+ORO.WA       # ORBITEO ASI S.A.
+ELZ.MC       # Asturiana de Laminados, S.A.
+FLOWS.ST     # Flowscape Technology AB (publ)
+LANAC.AT     # Lanakam S.A.
+ENT.MI       # Entera S.p.A.
+POLAR.OL     # Polar Resources AS
+ABS.OL       # Arctic Bioscience AS
+MBQ.DE       # Mobotix AG
+CIQ.L        # CIQ plc
+EEE.WA       # Beskidzkie Biuro Consultingowe S.A.
+OPTS.MI      # OPT S.p.A.
+TYM.L        # Tertiary Minerals plc
+NTU1L.VS     # Novaturas AB
+VLT.WA       # VOOLT Spólka Akcyjna
+DGA.WA       # DGA Spólka Akcyjna
+ALPAU.PA     # PAULIC Meunerie SA
+NUTEX.BD     # NUTEX Investments Public Limited Company
+MDP.WA       # Medcamp S.A.
+ALGTR.PA     # Groupe Tera SA
+HYP.WA       # HYPE Spolka Akcyjna
+MLM.WA       # Milisystem S.A.
+MEX.WA       # Mex Polska S.A.
+ENEFI.BD     # ENEFI Vagyonkezelo Nyrt.
+A6T.DE       # artec technologies AG
+TCF.L        # Theracryf Plc
+GIGA.ST      # Gigasun AB (publ)
+QIIWI.ST     # Qiiwi Games AB (publ)
+NAR.L        # Northamber plc
+ETI.MI       # ETI S.p.A.
+SHD.WA       # Soho Development S.A.
+RTC.DE       # RealTech AG
+BOUL.ST      # Boule Diagnostics AB (publ)
+SFL.ST       # Safello Group AB (publ)
+AB9.DE       # ABO Energy GmbH & Co. KGaA
+ICC.MI       # International Care Company S.p.A.
+TMP.MI       # TMP Group S.p.A.
+MLIDS.PA     # IDS France SAS
+ALDUX.PA     # AdUX SA
+INM.WA       # InventionMed S.A.
+URU.L        # URU Metals Limited
+DGR.DE       # Deutsche Grundstücksauktionen AG
+IBC.WA       # IBC POLSKA F & P spólka akcyjna
+SOLTEQ.HE    # Solteq Oyj
+MSP.WA       # Mostostal Plock S.A.
+CRNO-B.ST    # Cereno Scientific AB (publ)
+RESI.L       # Residential Secure Income Ord
+PVA.MC       # Pescanova, S.A.
+GEO.L        # Geo Exploration Limited
+GAMB.MI      # Gambero Rosso S.p.A.
+FORG.L       # Forgent plc
+MLLAB.PA     # Media Lab S.p.A.
+ITN.DE       # Intertainment AG
+ENI.WA       # Energoinstal S.A.
+C3R.DE       # Cherry SE
+CORO.L       # Coro Energy plc
+VNXT.MI      # Vinext S.p.A.
+MOVINN.CO    # Movinn A/S
+ORL.WA       # Orzel Spolka Akcyjna
+MA10.DE      # Binect AG
+ROV.CO       # Rovsing A/S
+FPT.MI       # First Point S.p.A.
+GENI.L       # GENinCode Plc
+SED.WA       # Sedivio S.A.
+FAB.L        # Fusion Antibodies plc
+IDM.WA       # IDM Spólka Akcyjna
+NSE.AS       # New Sources Energy N.V.
+NANO.L       # Nanoco Group plc
+BHL.L        # Bradda Head Lithium Limited
+FLK.L        # Fletcher King Plc
+ALESA.PA     # Ecoslops S.A.
+WYLD.ST      # Wyld Networks AB (publ)
+HUD.L        # Huddled Group Plc
+EDL.WA       # Editel S.A.
+MTN.WA       # Milton Essex Spólka Akcyjna
+FOX.WA       # Space Fox Games Spolka Akcyjna
+YOLO.MI      # Yolo Group S.p.A.
+ALOPM.PA     # Oncodesign Precision Medicine Société anonyme
+EXM.WA       # e-Xim IT S.A.
+ALEFRM.CO    # Alefarm Brewing A/S
+ARM.RO       # Armatura SA
+AYM.L        # Anglesey Mining plc
+GEMR.L       # Gem Resources Plc
+OPI.WA       # Optigis S.A.
+ALORA.PA     # Altheora SA
+SSTY.L       # Safestay plc
+SVNS.L       # Solvonis Therapeutics plc
+ALSPT.PA     # Spartoo SAS
+STZ.RO       # Sinteza S.A.
+MET.L        # Metir plc
+AAAK.AT      # Wool Industry Tria Alfa S.A.
+EKP.WA       # Elkop Estonia SE
+ACE.ST       # Ascelia Pharma AB (publ)
+DBE.WA       # DB Energy S.A.
+IUR.DE       # KAP AG
+PRM.L        # Proteome Sciences plc
+SZR.WA       # SZAR Spólka Akcyjna
+RCFX.L       # RC Fornax Plc
+NIO.ST       # Nordic Iron Ore AB (publ)
+ACOU.ST      # AcouSort AB (publ)
+WFI.WA       # WISE Finance S.A.
+MLPRX.PA     # Parx Materials N.V.
+DIT.MI       # Destination Italia S.p.A.
+PLT.WA       # Plot Twist SA
+BCM.WA       # Betacom S.A.
+GML.MI       # G.M. Leather S.p.A.
+XPC.ST       # XP Chemistries AB (publ)
+KPI.WA       # Kancelaria Prawna-Inkaso WEC Spólka Akcyjna
+PRIM.L       # Primorus Investments plc
+SWT.L        # Switch Metals Plc
+TRH1V.HE     # Trainers' House Oyj
+GJAJ.PA      # Groupe JAJ
+OSUN.OL      # Ocean Sun AS
+WTE.L        # Westmount Energy Limited
+NYR.BR       # Nyrstar NV
+TLO.WA       # Telesto S.A.
+ENA.MI       # ENA S.p.A.
+CIZ.L        # Cizzle Biotechnology Holdings Plc
+EGY.WA       # EGY C.XNCO PLN
+DKL.L        # Dekel Agri-Vision plc
+NOSN.OL      # NOS Nova AS
+VLC.MI       # Valica S.p.A.
+INC.WA       # INC S.A.
+GBK.ST       # Goodbye Kansas Group AB (publ)
+NEEMS-B.ST   # Neem's Hill AB (publ)
+QHE.L        # Quantum Helium Limited
+14D.DE       # tokentus investment AG
+CHSR.PA      # La Chausseria S.A.
+STG.L        # Strip Tinning Holdings plc
+ALAIR.PA     # Groupe Airwell Société anonyme
+PGM.WA       # PMPG Polskie Media SA
+LARK.ST      # Lärkberget AB (publ)
+BCE.L        # Beacon Energy plc
+HDR.WA       # Przedsiebiorstwo Hydrauliki Silowej HYDROTOR S.A.
+FRG.L        # Firering Strategic Minerals Plc
+NEO-B.ST     # Neovici Holding AB (publ)
+IMP.WA       # Imperio Alternatywna Spolka Inwestycyjna S.A.
+GTH.DE       # German Tech Holding GmbH & Co. KGaA
+CITY.MC      # Club De Futbol Intercity Sad
+KUB.WA       # Kubota Spolka Akcyjna
+FASTAT.ST    # Aktiebolaget Fastator (publ)
+USWE.ST      # Uswe Sports AB (publ)
+TAP.L        # Tap Global Group Plc
+ACED.OL      # Ace Digital AS
+BRILL.ST     # Brilliant Future AB (publ)
+QBT.L        # Quantum Blockchain Technologies Plc
+ALT.RO       # Altur S.A.
+GAL.WA       # Galvo S.A.
+LTX.MI       # Litix S.p.A.
+SUMMA.HE     # Summa Defence Oyj
+VVD.WA       # Vivid Games S.A.
+GIF.WA       # Gaming Factory S.A.
+CNSL.L       # Cambridge Nutritional Sciences plc
+DADC.CO      # Danish Aerospace and Defence Company A/S
+VVG.MI       # Vivenda Group S.p.A.
+MAD.WA       # Madkom SA
+ORX.ST       # Orexo AB (publ)
+ALMAR.PA     # Mare Nostrum SA
+GKS.WA       # GKS GieKSa Katowice S.A.
+AUTG.L       # Autins Group plc
+GGC.RO       # Glissando Garden Center S.a.
+RKB1R.RG     # AS Rigas kugu buvetava
+MLPAC.PA     # Pacte Novation
+DGE.WA       # DRAGO entertainment Spólka Akcyjna
+NEOLA.ST     # Neola Medical AB (publ)
+TSG.WA       # Tesgas S.A.
+VDS.WA       # ViDiS S.A.
+NOM.OL       # Nordic Mining ASA
+GPX.ST       # Gasporox AB (publ)
+INCOAX.ST    # InCoax Networks AB (publ)
+FUM.L        # Futura Medical plc
+ALVIA.PA     # Vialife SA
+ABK.WA       # Abak S.A.
+SAL.L        # SpaceandPeople plc
+WIRTEK.CO    # Wirtek A/S
+BRAVE.ST     # Kinda Brave Entertainment Group Ab (Publ)
+YOS.WA       # Yoshi Innovation S.A.
+AINO.ST      # Aino Health AB (publ)
+ALPAT.PA     # Plant Advanced Technologies SA
+STRAP.CO     # Strategic Partners A/S
+PAIR.AT      # E. Pairis S.A.
+NVG.WA       # Novavis Group S.A.
+U24.MI       # UCapital24 S.p.A.
+ABTG.MI      # Alfio Bardolla Training Group S.p.A.
+OODA.ST      # OODA AI AB (publ)
+SHG.WA       # Starhedge S.A.
+81D.DE       # Swissnet AG
+ETX.WA       # Euro-Tax.pl S.A.
+ITB.WA       # Interbud-Lublin S.A.
+EAM.OL       # EAM Solar AS
+ERMA.ST      # Enorama Pharma AB (publ)
+BMIN.L       # Botswana Minerals plc
+SCM1R.RG     # AS Siguldas Ciltslietu Un Maksligas Apseklosanas Stacija
+NARF.L       # Narf Industries Plc
+TOO.L        # Tooru Ord
+GRZ.WA       # GRZ C.XNCO PLN
+NICO.ST      # Nicoccino Holding AB (publ)
+NOB.WA       # Noobz from Poland S.A.
+DNS.WA       # Danks Spólka Akcyjna
+P2B.WA       # Planet B2B S.A.
+QLIFE.ST     # Qlife Holding AB (publ)
+UMR.L        # Unicorn Mineral Resources Public Limited Company
+YBS.WA       # YBS S.A.
+SFS.WA       # Sfinks Polska S.A.
+STENO.CO     # Stenocare A/S
+FTC.MI       # Finanza.tech S.p.A.
+MOV.WA       # Movie Games S.A.
+DPHA.ST      # Disruptive Pharma AB (publ)
+PRN.WA       # Partner-Nieruchomosci S.A.
+ALEXP.PA     # One Experience Société anonyme
+MLLOI.PA     # Locasystem International SA
+MIN.AT       # J. & B. Ladenis Bros S.A. - Minerva - Knitwear Manufacturing Company
+BIG.DE       # Bio-Gate AG
+MLVN.L       # Malvern International Plc
+ALWIN.PA     # Winamp Group SA
+EMAN.PR      # eMan a.s.
+VAR.WA       # VARSAV Game Studios S.A.
+DIGIGR.HE    # Digitalist Group Plc
+RPTN.MI      # Rino Petino S.p.A.
+MTS.MI       # MiT Sim S.p.A.
+MPCES.OL     # MPC Energy Solutions N.V.
+TENEO.ST     # Teneo AI AB (publ)
+SIM.WA       # SimFabric S.A.
+UTR1L.VS     # Utenos Trikotazas AB
+MLIMP.PA     # Imprimerie Chirat Société Anonyme
+BRIGHT.ST    # BrightBid Group AB (publ)
+AVT.PA       # Avenir Telecom S.A.
+PXC.L        # Phoenix Copper Limited
+MLGAL.PA     # Galeo Concept Société Anonyme
+MLSTR.PA     # Streit Mecanique SA
+RPLAN.ST     # Ranplan Group AB (publ)
+BOMILL.ST    # BoMill AB (publ)
+EPRB.MI      # Eprcomunicazione S.p.A.
+GTS.WA       # Geotrans S.A.
+EAAS.L       # eEnergy Group Plc
+GX1.WA       # genXone S.A.
+EGH.WA       # Ekopol Górnoslaski Holding S.A.
+VRB.WA       # Verbicom S.A.
+ATON.MI      # ATON Green Storage S.p.A.
+CI.ST        # Cell Impact AB (publ)
+EME.L        # Empyrean Energy Plc
+IBAI.L       # Imaging Biometrics Ltd.
+ALNMG.PA     # NetMedia Group société anonyme
+HGEA.DE      # hGears AG
+TLG.WA       # Przedsiebiorstwa Telekomunikacyjnego TELGAM S.A.
+EFF0.DE      # Deutsche Effecten- und Wechsel-Beteiligungsgesellschaft AG
+POR.MI       # Portobello S.p.A.
+IOX.OL       # Interoil Exploration and Production ASA
+NXTCL.ST     # NextCell Pharma AB (publ)
+POS.L        # Plexus Holdings plc
+FIXED.PR     # FIXED.zone a.s.
+PIT.WA       # Polaris IT Group S.A.
+JLT.ST       # JLT Mobile Computers AB (publ)
+VH.ST        # Västra Hamnen Corporate Finance AB (publ)
+MXC.WA       # Maxcom S.A.
+PREM.L       # Premier African Minerals Limited
+HEXI.ST      # Hexicon AB (publ)
+SDS.WA       # SDS Optic Spolka Akcyjna
+LET.WA       # Letus Capital S.A.
+HAMA.L       # Hamak Strategy Limited
+IZO.WA       # Izolacja Jarocin Spolka Akcyjna
+WEN.WA       # Wise Energy S.A.
+PNPL.L       # Pineapple Power Corporation plc
+STD.WA       # Standrew S.A.
+CBD.WA       # Cannabis Poland S.A.
+PLM.WA       # Polman S.A.
+ICG.WA       # Ice Code Games S.A.
+JRC.WA       # JRC Group S.A.
+ALOKW.PA     # Groupe OKwind Société anonyme
+WAI.DE       # Waydear AG
+PNT.WA       # Pointpack S.A.
+KAKEL.ST     # Kakel Max AB (publ)
+PRI.WA       # NPL Nova S.A.
+OKP.L        # Okopa plc
+MDUNDO.CO    # Mdundo.com A/S
+AXN.WA       # AXN C.XNCO PLN
+PDA0.DE      # PRO DV AG
+SOU.L        # Sound Energy plc
+XMR.ST       # XMReality AB (publ)
+ALSPW.PA     # Spineway SA
+STA.WA       # Starward Industries Spólka Akcyjna
+SIN.WA       # Solar Innovation S.A.
+ONC.WA       # ONICO S.A.
+DIVIO-B.ST   # Divio Technologies AB (publ)
+PR1.L        # Pri0r1ty Intelligence Group PLC
+UKR.L        # Ukrproduct Group Limited
+BUCE.L       # Buccaneer Energy plc.
+SONE.ST      # Sonetel AB (publ)
+ABX.DE       # Advanced Blockchain AG
+PLI.WA       # Platige Image S.A.
+PACS.L       # PACSCo Limited
+TPD1T.TL     # AS Trigon Property Development
+LGT.WA       # Logintrade S.A.
+EXPRS2.ST    # ExpreS2ion Biotech Holding AB (publ)
+NXG.WA       # Nexity Global S.A.
+TOURN.ST     # Tourn International AB (publ)
+NITRO.ST     # Nitro Games Oyj
+MER.WA       # Mera S.A.
+ALORD.PA     # Ordissimo SA
+FRAG.ST      # Fragbite Group AB (publ)
+ALLGO.PA     # Largo SA
+SOFT.BR      # Softimat S.A.
+EOS.PA       # Acteos SA
+THG.WA       # TenderHut S.A.
+WPR.WA       # Woodpecker.co S.A.
+BAF.L        # British & American Ord
+ALDEV.PA     # Devernois S.A.
+LTM.WA       # Longterm Games S.A.
+SKN.WA       # Sakana S.A.
+PET.L        # Petrel Resources Plc
+3SQ1.DE      # AHT Syngas Technology N.V.
+ALDOL.PA     # Dolfines SA
+AMOI.L       # Anemoi International Limited
+NFX.L        # Nuformix plc
+MSM.WA       # Massmedica S.A.
+SOS.MI       # Sostravel.com S.p.A.
+AIN.WA       # ABS Investment ASI SA
+PYC.L        # Physiomics Plc
+ALFO.MI      # Alfonsino S.p.A.
+UJO.L        # Union Jack Oil plc
+CTF.WA       # Centurion Finance ASI Spólka Akcyjna
+BIG.PA       # BigBen Interactive
+BCS.WA       # Big Cheese Studio Spolka Akcyjna
+EGR.PA       # Transition Evergreen SA
+ALIMR.PA     # Immersion SA
+CLCO.L       # CloudCoCo Group plc
+VER.WA       # MPL Verbum S.A.
+UNV.WA       # Universe Spólka Akcyjna
+BWZ.MI       # Beewize S.p.A.
+ESTM.MI      # Estrima S.p.A.
+WHH.WA       # Werth-Holz S.A.
+SDOS.ST      # ScandiDos AB (publ)
+NTV.WA       # New Tech Venture S.A.
+ALENT.PA     # Ethero
+COLLAX.ST    # Collaxio AB (publ)
+NC5A.DE      # NorCom Information Technology GmbH & Co. KGaA
+NOFIN.OL     # Nordic Financials ASA
+BLU.L        # Blue Star Capital plc
+CCS.WA       # Cyfrowe Centrum Serwisowe Spólka Akcyjna
+SNG.WA       # Synerga.Fund S.A.
+IVO.WA       # Incuvo S.A.
+MFAI.L       # Mindflair Plc
+DPG.WA       # DPG C.XNCO PLN
+FU0A.DE      # Cerdios SE
+LRES.L       # Lansdowne Resources Plc
+CAND.BR      # Candela Invest SA
+ASM.WA       # ASM Group S.A.
+MOBA.ST      # M.O.B.A. Network AB (publ)
+TOM.L        # TomCo Energy Plc
+MTC.L        # Mothercare plc
+TRUE.L       # Truetide plc
+NTS.WA       # Notoria S.A.
+IMMNOV.ST    # Immunovia AB (publ)
+ECT.RO       # SC Grupul Industrial Electrocontact SA
+CODE.L       # Northcoders Group PLC
+AMI0.DE      # medondo holding AG
+INDCT.OL     # Induct AS
+IPW.WA       # Image Power S.A.
+ATORX.ST     # Alligator Bioscience AB (publ)
+VAL.L        # ValiRx plc
+MLWEA.PA     # Weaccess Group, Société Anonyme
+PCOM-B.ST    # Precomp Solutions AB (publ)
+SRES.L       # Sunrise Resources plc
+UAM.RO       # S.C. UAMT S.A.
+CCE.WA       # Clean&Carbon Energy S.A.
+TME.WA       # Termoexpert Spólka Akcyjna
+UKEN.L       # UK Energy Group PLC
+IVE.WA       # Investeko S.A.
+PRF1T.TL     # AS PRFoods
+ALHPI.PA     # Hopium SA
+SPEC.ST      # SpectraCure AB (publ)
+CPAI.L       # capAI Plc
+FLUI.ST      # Fluicell AB (publ)
+CLA.WA       # Console Labs S.A.
+NANOC-B.ST   # NanoCap Group AB (publ)
+AERO.ST      # Svenska Aerogel Holding AB (publ)
+ARI.WA       # Agencja Rozwoju Innowacji Spólka Akcyjna
+PLZ.WA       # Plaza Centers N.V.
+MTI.ST       # MTI Investment AB (publ)
+EKS.WA       # e-Kiosk S.A.
+ALREE.PA     # REED
+CPD.WA       # CPD S.A.
+HILB-B.ST    # Hilbert Group AB (publ)
+FON.WA       # FON SE
+ALMUN.PA     # Munic S.A.
+BTC.WA       # BTC Studios S.A.
+HRC.WA       # Grupa HRC Spolka Akcyjna
+FPO.WA       # Forposta S.A.
+ATLA-DKK.CO  # P/F Atlantic Petroleum
+JIM.L        # Jarvis Securities plc
+CHP.L        # Caledonian Holdings PLC
+NTC.WA       # New Tech Capital S.A.
+HEGR.ST      # Hedera Group AB (publ)
+ALGEC.PA     # GECI International S.A.
+AGP.WA       # Agromep S.A.
+MHM.PA       # MHM Corporate
+FRM.WA       # Freemind Spolka Akcyjna
+RRR.L        # Red Rock Resources Plc
+VIV.WA       # Euroinvestment S.A.
+FDBK.L       # Feedback plc
+P2C.WA       # Play2Chill S.A.
+RRH.WA       # RRH Group S.A.
+AGIL.AS      # Agility Capital Holding Inc.
+SPAGO.ST     # Spago Nanomedical AB (publ)
+BUI.PA       # Barbara Bui SA
+QUB.WA       # QubicGames S.A.
+IGT.WA       # Igoria Trade S.A.
+MODTX.ST     # Modus Therapeutics Holding AB (publ)
+TERN.L       # Tern Plc
+ALPRE.PA     # Predilife S.A.
+OVI.WA       # Ovid Works S.A.
+GEM.OL       # Green Minerals AS
+ENET.L       # Ethernity Networks Ltd.
+VANA.MC      # Vanadi Coffee SA
+O2T.WA       # One2Tribe S.A.
+TMP.WA       # Telemedycyna Polska S.A.
+EXA.WA       # Examobile S.A.
+KME.WA       # Kancelaria Medius S.A.
+TNX.MI       # Tenax International S.p.A.
+PROGEN.ST    # Prostatype Genomics AB (publ)
+PBF.WA       # PBS Finanse S.A.
+BTK.WA       # BizTech Konsulting SA
+MXP.WA       # Maxipizza SA
+BRO.WA       # Browar Czarnków S.A.
+BSFA.L       # BSF Enterprise Plc
+ALKLA.PA     # Klarsen
+TGG.WA       # Triggo S.A.
+MLONE.PA     # Body One SA
+RST.WA       # Road Studio Spólka Akcyjna
+RSG.WA       # Red Square Games S.A.
+SMT.WA       # Simteract S.A.
+CRC.WA       # Carpathia Capital Alternatywna Spolka Inwestycyjna S.A.
+K2P.WA       # Kool2play S.A.
+ARG.WA       # Art Games Studio S.A.
+P24.WA       # Present24 S.A.
+ECL.WA       # easyCALL.pl S.A.
+FOM.CO       # FOM Technologies A/S
+BFM.WA       # Best Fashion Media S.A.
+SUBGEN.ST    # Subgen AI AB (publ)
+UNLGRP.CO    # Unlimit Group A/S
+CLON.L       # Clontarf Energy plc
+TRAC.L       # t42 IoT Tracking Solutions PLC
+AVE.WA       # Advertigo S.A.
+ECT.WA       # Eco5Tech S.A.
+SYN.L        # Synergia Energy Ltd
+RHD.WA       # Reinhold Europe AB (publ)
+ALSRS.PA     # Sirius Media
+MMC.WA       # MM Conferences S.A.
+AMG.L        # Atlas Metals Group plc
+ALDNE.PA     # Don't Nod Entertainment S.A.
+4MB.WA       # 4Mobility Spólka Akcyjna
+ATS.WA       # Atlantis SE
+MBF.WA       # MBF Group S.A.
+IRON.L       # Ironveld Plc
+BSN.WA       # BrainScan Sp. z o. o.
+ADV.WA       # Adiuvo Investments S.A.
+RBS.WA       # Robinson Europe S.A.
+KDR.L        # Karelian Diamond Resources Plc
+ZEN.WA       # Zeneris Projekty S.A.
+MWT.WA       # M.W. Trade SA
+ALTHO.PA     # Metavisio
+QBIM.ST      # Qbim AB (publ)
+CHF.L        # Chesterfield Resources plc
+DKR.WA       # Dektra SA
+IFR.WA       # Investment Friends SE
+SNT.L        # Sabien Technology Group Plc
+ALLPL.PA     # Lepermislibre Société anonyme
+HMI.L        # Harvest Minerals Limited
+FVE.WA       # Foto Volt Eko Energia S.A.
+CIRCHE.ST    # CirChem AB (publ)
+AST.L        # Ascent Resources Plc
+AUX.WA       # Auxilia S.A.
+AMB.MI       # Ambromobiliare S.p.A.
+PO1.DE       # POB AG
+GLIA.BD      # Glia Nova Zartkoruen Mukodo Reszvenytarsasag
+PADEL.ST     # Acenta Group AB (publ)
+AZC.WA       # Aztec International S.A.
+ONE.WA       # One Solution S.A.
+CYKL.L       # Cykel AI PLC
+QCORE.ST     # Qlucore AB (publ)
+MLBON.PA     # bonyf N.V.
+BMV.L        # Bluebird Mining Ventures Ltd
+MTV.MI       # Mondo TV S.p.A.
+BKD.WA       # Baked Games S.A.
+MLONL.PA     # SA Onlineformapro
+LCN.WA       # Labocanna S.A.
+AQA.WA       # Aqua S.A.
+G6P0.DE      # Going Public Media Aktiengesellschaft
+UZT.RO       # Uztel S.A.
+ECC.WA       # ECC Games S.A.
+CMI.WA       # CM International S.A.
+MRH.WA       # Mr Hamburger S.A.
+COR.L        # Corpus Resources Plc
+AKN.L        # Arkadian Strategic Metals Plc
+PERP-B.ST    # Perpetua Medical AB (publ)
+PDG.WA       # Pyramid Games S.A.
+PTN.WA       # Poltronic S.A.
+LUG.WA       # LUG S.A.
+WDL.DE       # Nakiki SE
+SBX.DE       # SynBiotic SE
+ARCTIC.ST    # Arctic Blue Beverages AB (publ)
+MLWEY.PA     # Weya SA
+MANTEX.ST    # Mantex AB (publ)
+ALMAS.PA     # Mastrad Société Anonyme
+FDR.L        # First Development Resources Plc
+COMI.RO      # S.C. Condmag S.A.
+VOIM.OL      # Voim ASA
+S2M.ST       # S2Medical AB (publ)
+ASR.WA       # Astro S.A.
+DRF.WA       # Dr.Finance S.A.
+OXUR.BR      # Oxurion NV
+WRL.WA       # Wierzyciel S.A.
+REALFI.ST    # Realfiction Holding AB (publ)
+GABA.ST      # Gabather AB (publ)
+CRB.WA       # Carbon Studio S.A.
+EMP.WA       # Emplocity Spolka Akcyjna
+CTAI.L       # Catenai PLC
+27N0.DE      # Cannovum Cannabis AG
+PHSC.L       # PHSC plc
+MIND.L       # Mind Gym plc
+BIOW.RO      # Vifrana S.A.
+BPN.WA       # Black Point S.A.
+TXN.WA       # Tax-Net S.A.
+M5S.DE       # H2 Core AG
+DTX.WA       # DITIX S.A.
+LXB.WA       # LexBono S.A.
+LIT.L        # Litigation Capital Management Limited
+MEV.MI       # Mevim S.p.A.
+THD.WA       # The Dust S.A.
+ADISS.RO     # Adiss S.A.
+APL.WA       # LC Spólka Akcyjna
+IMG.WA       # TrustBTC S.A.
+MND.WA       # Mineral Midrange S.A.
+MMS.WA       # Madmind Studio Spólka Akcyjna
+LXB.ST       # Luxbright AB (publ)
+STS.WA       # Satis Group S.A.
+MLT.WA       # Moonlit S.A.
+JJB.WA       # Jujubee S.A.
+CFG.WA       # CreativeForge Games S.A.
+CWA.WA       # Consoleway Spolka Akcyjna
+GUN.L        # Gunsynd Plc
+FOX.L        # Focus Xplore Plc
+FRAM-B.ST    # Fram Skandinavien AB (publ)
+GNIP.L       # GenIP plc
+IFA.WA       # Generationis.Ai S.A.
+CCR.WA       # Constance Care Spolka Akcyjna
+KPC.WA       # Kupiec S.A.
+AIT.WA       # Aiton Caldwell SA
+ALIMO.PA     # Groupimo S.A.
+TOW.WA       # Tower Investments S.A.
+OLY.WA       # Olymp S.A.
+PALLAS.HE    # Pallas Air Oyj
+TGS.WA       # True Games Syndicate S.A.
+7LV.WA       # 7Levels S.A.
+GDS.WA       # GDS C.XNCO PLN
+APA.WA       # Apanet S.A.
+IWS.WA       # Iron Wolf Studio Spolka Akcyjna
+PIP.L        # PipeHawk plc
+LEBL.PA      # Foncière 7 investissement Société Anonyme
+CHLL.L       # Chill Brands Group PLC
+ENERS.ST     # Enersize Oyj
+BONA.RO      # Bonas Import Export S.A.
+EZE.MC       # Grupo Ezentis, S.A.
+HRT.WA       # Hurtimex SA
+NRS.WA       # Neurone Studio S.A.
+ALUCI.PA     # Lucibel SA
+DRG.WA       # Drageus Games S.A.
+MAXENT-B.ST  # Maximum Entertainment AB (publ)
+DUA.WA       # Duality S.A.
+KCH.WA       # Krakchemia S.A.
+ICON.L       # Iconic Labs Plc
+TBL.WA       # T-Bull S.A.
+CMC.WA       # Comeco S.A.
+ZRX.WA       # Zortrax S.A.
+RDT.L        # Rosslyn Data Technologies plc
+LMG.WA       # Live Motion Games S.A.
+MLTV.BR      # Choice NV
+AFC.WA       # AKCEPT Finance S.A.
+FSPORT.ST    # FSport AB (publ)
+ALINT.PA     # IntegraGen SA
+UFC.WA       # Unified Factory S.A.
+ALEUP.PA     # Europlasma S.A.
+DDI.WA       # Draw Distance SA
+ALTOO.PA     # Toosla Société Anonyme
+MS1.DE       # Marley Spoon Group SE
+MER.VI       # Meridiana Capital Markets SE
+CHP.WA       # Cherrypick Games S.A.
+ALBOO.PA     # Boostheat SA
+MRK.WA       # Marka S.A.
+ALALO.PA     # Acheter-Louer.Fr SA
+MTVFR.MI     # Mondo TV France Société Anonyme
+ALADO.PA     # Adomos S.A.
+ALNEV.PA     # Neovacs S.A.
+UTLI.L       # UIL Finance Limited

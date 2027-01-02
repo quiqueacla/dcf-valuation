@@ -1,0 +1,1258 @@
+# Oceanía. Micro caps: menos de 300 M€. 1254 empresas, de mayor a menor capitalización.
+# Australia y Nueva Zelanda.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+UNI.AX       # Universal Store Holdings Limited
+AFT.NZ       # AFT Pharmaceuticals Limited
+GG8.AX       # Gorilla Gold Mines Ltd
+BLX.AX       # Beacon Lighting Group Limited
+HLS.AX       # Healius Limited
+JIN.AX       # Jumbo Interactive Limited
+SKT.NZ       # SKY Network Television Limited
+NZX.NZ       # NZX Limited
+KGN.AX       # Kogan.com Ltd
+CUP.AX       # Count Limited
+VYS.AX       # Vysarn Limited
+HCW.AX       # HealthCo Healthcare and Wellness REIT
+TYR.AX       # Tyro Payments Limited
+TRE.AX       # Toubani Resources Limited
+CDP.AX       # Carindale Property Trust
+DTR.AX       # Dateline Resources Limited
+KSC.AX       # K&S Corporation Limited
+CHN.AX       # Chalice Mining Limited
+PIC.AX       # Perpetual Equity Investment Company Limited
+PEB.NZ       # Pacific Edge Limited
+ACF.AX       # Acrow Limited
+STX.AX       # Strike Energy Limited
+BC8.AX       # Black Cat Syndicate Limited
+AX1.AX       # Accent Group Limited
+PFP.AX       # Propel Funeral Partners Limited
+LIC.AX       # Lifestyle Communities Limited
+MCK.NZ       # Millennium & Copthorne Hotels New Zealand Limited
+BFG.AX       # Bell Financial Group Limited
+OCA.NZ       # Oceania Healthcare Limited
+AYA.AX       # Artrya Limited
+SGQ.AX       # St George Mining Limited
+DXC.AX       # Dexus Convenience Retail REIT
+AGI.AX       # Ainsworth Game Technology Limited
+IGL.AX       # IVE Group Limited
+DGL.NZ       # Delegat Group Limited
+PLA.AX       # Pacific Lime and Cement Limited
+MM8.AX       # Medallion Metals Limited
+WC8.AX       # Wildcat Resources Limited
+TVN.AX       # Tivan Limited
+EGH.AX       # Eureka Group Holdings Limited
+HZN.AX       # Horizon Oil Limited
+COG.AX       # COG Financial Services Limited
+BKY.AX       # Berkeley Energia Limited
+RMC.AX       # Resimac Group Limited
+EWC.AX       # Energy World Corporation Ltd
+KFL.NZ       # Kingfish Limited
+KSL.AX       # Kina Securities Limited
+IPL.NZ       # Investore Property Limited
+EIQ.AX       # Echo IQ Limited
+XRF.AX       # XRF Scientific Limited
+GDI.AX       # GDI Property Group
+CBE.AX       # Cobre Limited
+SLS.AX       # Solstice Minerals Limited
+RAC.AX       # Racura Oncology Ltd
+USL.AX       # Unico Silver Limited
+WMI.AX       # WAM Microcap Limited
+MEK.AX       # Meeka Metals Limited
+MMI.AX       # Metro Mining Limited
+GL1.AX       # Global Lithium Resources Limited
+BTL.AX       # Beetaloo Energy Australia Limited
+WTM.AX       # Waratah Minerals Limited
+ELS.AX       # Elsight Limited
+PPS.AX       # Praemium Limited
+LRV.AX       # Larvotto Resources Limited
+PC2.AX       # PC Gold Limited
+AS1.AX       # Asara Resources Limited
+TTT.AX       # Titomic Limited
+BM1.AX       # Ballard Mining Limited
+WMC.AX       # Wiluna Mining Corporation Limited
+CUV.AX       # Clinuvel Pharmaceuticals Limited
+AMH.AX       # AMCIL Limited
+PAC.AX       # Pacific Current Group Limited
+ASL.AX       # Andean Silver Limited
+TOK.AX       # Tolu Minerals Limited
+SK1.AX       # Skinkandy Limited
+FID.AX       # Fiducian Group Ltd
+BCN.AX       # Beacon Minerals Limited
+TTX.AX       # Tetratherix Limited
+STN.AX       # Saturn Metals Limited
+TBR.AX       # Tribune Resources Limited
+GRX.AX       # GreenX Metals Limited
+SVR.AX       # Solvar Limited
+HUM.AX       # Humm Group Limited
+RHI.AX       # Red Hill Minerals Limited
+WIN.NZ       # Winton Land Limited
+AAR.AX       # Astral Resources NL
+HAV.AX       # Havilah Resources Limited
+SFC.AX       # Schaffer Corporation Limited
+A11.AX       # Atlantic Lithium Limited
+LAU.AX       # Lindsay Australia Limited
+MVF.AX       # Monash IVF Group Limited
+CEL.AX       # Challenger Gold Limited
+PGC.AX       # Paragon Care Limited
+GLN.AX       # Galan Lithium Limited
+SML.NZ       # Synlait Milk Limited
+SPZ.AX       # Smart Parking Limited
+WEC.AX       # White Energy Company Limited
+WAT.AX       # Waterco Limited
+KOV.AX       # Korvest Ltd
+DUG.AX       # DUG Technology Ltd
+CLV.AX       # Clover Corporation Limited
+AZY.AX       # Antipa Minerals Limited
+MMA.AX       # Maronan Metals Limited
+SVM.AX       # Sovereign Metals Limited
+MM1.AX       # Midas Minerals Limited
+AUE.AX       # Aurum Resources Limited
+WLC.AX       # WhiteRock Lithium Corp.
+CLX.AX       # CTI Logistics Limited
+HCH.AX       # Hot Chili Limited
+GXH.NZ       # Green Cross Health Limited
+HLO.AX       # Helloworld Travel Limited
+BRN.AX       # BrainChip Holdings Ltd
+TGN.AX       # Tungsten Mining NL
+ADH.AX       # Adairs Limited
+VFY.AX       # Vitrafy Life Sciences Limited
+MYE.AX       # Mastermyne Group Limited
+TGG.NZ       # T&G Global Limited
+SEK.NZ       # Seeka Limited
+MYG.AX       # Mayfield Group Holdings Limited
+TGM.AX       # Theta Gold Mines Limited
+PBH.AX       # PointsBet Holdings Limited
+ATR.AX       # Astron Limited
+GDF.AX       # Garda Property Group
+INR.AX       # ioneer Ltd
+AEU.AX       # Atomic Eagle Limited
+BIS.AX       # Bisalloy Steel Group Limited
+LGI.AX       # LGI Limited
+SPL.AX       # Starpharma Holdings Limited
+KAN.AX       # Kantra Copper Limited
+NTU.AX       # Northern Minerals Limited
+CAA.AX       # Capral Limited
+AMA.AX       # AMA Group Limited
+FHE.AX       # Frontier Energy Limited
+CDM.AX       # Cadence Capital Limited
+AD8.AX       # Audinate Group Limited
+MPW.AX       # Metal Powder Works Limited
+BET.AX       # Betmakers Technology Group Ltd
+FRI.AX       # Finbar Group Limited
+SPD.AX       # Southern Palladium Limited
+IMB.AX       # Intelligent Monitoring Group Limited
+WHS.NZ       # The Warehouse Group Limited
+HRN.AX       # Horizon Gold Limited
+WAR.AX       # WAM Strategic Value Limited
+BLS.AX       # BLS Pharmaceuticals Limited
+CDV.AX       # Charter Hall Deep Value Yield REIT
+ARX.AX       # Aroa Biosurgery Limited
+OCC.AX       # Orthocell Limited
+ALR.AX       # Altair Minerals Limited
+MPK.AX       # Many Peaks Minerals Limited
+CMO.NZ       # The Colonial Motor Company Limited
+WHI.AX       # Whitefield Income Limited
+PSC.AX       # Prospect Resources Limited
+WMA.AX       # Wam Alternative Assets Limited
+CVN.AX       # Carnarvon Energy Limited
+BML.AX       # Boab Metals Limited
+RIV.AX       # Rivco Australia Ltd
+6KA.AX       # 6K Additive, Inc.
+SPN.NZ       # South Port New Zealand Limited
+AEM.AX       # Advanced Engineered Materials Ltd
+CCV.AX       # Cash Converters International Limited
+RDY.AX       # ReadyTech Holdings Limited
+SGI.AX       # Stealth Group Holdings Ltd
+FWD.AX       # Fleetwood Limited
+SMG.AX       # Seven Media Group Limited
+MTO.AX       # MotorCycle Holdings Limited
+CYM.AX       # Cyprium Metals Limited
+TAM.AX       # Tanami Gold NL
+BGD.AX       # Barton Gold Holdings Limited
+AGE.AX       # Alligator Energy Limited
+APW.AX       # Aims Property Securities Fund
+NL8.AX       # NOL8 Ltd
+EBR.AX       # EBR Systems, Inc.
+SCT.NZ       # Scott Technology Limited
+ORN.AX       # Orion Minerals Limited
+AR1.AX       # Austral Resources Australia Ltd
+ACE.AX       # Acusensus Limited
+BBL.AX       # Brisbane Broncos Limited
+JYC.AX       # Joyce Corporation Ltd
+ASG.AX       # Autosports Group Limited
+ALC.AX       # Alcidion Group Limited
+KPGDA.AX     # Kelly Partners Group Holdings Limited
+CEH.AX       # Coast Entertainment Holdings Limited
+CTM.AX       # Centaurus Metals Limited
+TSO.AX       # Tesoro Gold Ltd
+EXR.AX       # Elixir Energy Limited
+MRT.AX       # Maritana Minerals Limited
+AIH.AX       # Advanced Innergy Holdings Limited
+KGL.AX       # KGL Resources Limited
+MSV.AX       # Mitchell Services Limited
+ELT.AX       # Elementos Limited
+WRK.AX       # Wrkr Ltd
+WWI.AX       # West Wits Mining Limited
+ERD.NZ       # EROAD Limited
+VLS.AX       # Vita Life Sciences Limited
+BRI.AX       # Big River Industries Limited
+NZM.NZ       # NZME Limited
+TTM.AX       # Titan Minerals Limited
+SKO.NZ       # Serko Limited
+TGF.AX       # Tribeca Global Natural Resources Limited
+IFN.AX       # Infragreen Group Limited
+WAX.AX       # WAM Research Limited
+BHM.AX       # Broken Hill Mines Limited
+PLT.AX       # Plenti Group Limited
+CRN.AX       # Coronado Global Resources Inc.
+AHL.AX       # Adrad Holdings Limited
+ARR.AX       # American Rare Earths Limited
+CDI.NZ       # CDL Investments New Zealand Limited
+SSG.AX       # Shaver Shop Group Limited
+POL.AX       # Polymetals Resources Ltd
+BBT.AX       # Betr Entertainment Limited
+IKE.NZ       # ikeGPS Group Limited
+IOV.AX       # Ion Video Ltd
+SYR.AX       # Syrah Resources Limited
+TM1.AX       # Terra Metals Limited
+FSA.AX       # FSA Group Limited
+ANG.AX       # Austin Engineering Limited
+GML.AX       # Gateway Mining Limited
+BRM.NZ       # Barramundi Limited
+BTI.AX       # Bailador Technology Investments Limited
+QGL.AX       # Quantum Graphite Limited
+SEC.AX       # Spheria Emerging Companies Limited
+VVA.AX       # Viva Leisure Limited
+PGW.NZ       # PGG Wrightson Limited
+LIC.NZ       # Livestock Improvement Corporation Limited
+JGH.AX       # Jade Gas Holdings Limited
+GHM.AX       # Golden Horse Minerals Limited
+NOL.AX       # NobleOak Life Limited
+SKY.AX       # Sky Metals Limited
+SND.AX       # Saunders International Limited
+LED.AX       # LDR Capital Property Fund
+STK.AX       # Strickland Metals Limited
+MTM.AX       # Metallium Limited
+EMV.AX       # EMVision Medical Devices Ltd
+ESK.AX       # Etherstack plc
+SS1.AX       # Sun Silver Limited
+VTM.AX       # Victory Metals Limited
+OMH.AX       # OM Materials Holdings Limited
+KMD.NZ       # KMD Brands Limited
+VAL.AX       # Valiant Gold Limited
+CML.AX       # Connected Minerals Limited
+MXI.AX       # MaxiPARTS Limited
+PGL.AX       # Pilbara Gold Limited
+MLN.NZ       # Marlin Global Limited
+ENR.AX       # Encounter Resources Limited
+FDV.AX       # Frontier Digital Ventures Limited
+EL8.AX       # Elevate Uranium Ltd
+SVL.AX       # Silver Mines Limited
+BCM.AX       # Brazilian Critical Minerals Limited
+NYR.AX       # Nyrada Inc.
+FEX.AX       # Fenix Resources Limited
+MHJ.AX       # Michael Hill International Limited
+PIA.AX       # Pengana International Equities Limited
+ILA.AX       # Island Pharmaceuticals Limited
+3PL.AX       # 3P Learning Limited
+EDU.AX       # EDU Holdings Limited
+MLG.AX       # MLG Oz Limited
+ZEO.AX       # Zeotech Limited
+FDR.AX       # Finder Energy Holdings Limited
+A1N.AX       # ARN Media Limited
+IXR.AX       # Ionic Rare Earths Limited
+GBR.AX       # Great Boulder Resources Limited
+RND.AX       # Rand Mining Limited
+DEV.AX       # DevEx Resources Limited
+SGC.AX       # Sinclair Gold Ltd
+DXB.AX       # Dimerix Limited
+OIL.AX       # Optiscan Imaging Limited
+IVR.AX       # Investigator Silver Limited
+CRD.AX       # Conrad Asia Energy Ltd.
+ONE.AX       # Oneview Healthcare PLC
+LSX.AX       # Lion Selection Group Limited
+GLB.AX       # Globe International Limited
+BBN.AX       # Baby Bunting Group Limited
+RNU.AX       # Renascor Resources Limited
+AKM.AX       # Aspire Mining Limited
+BWN.AX       # Bhagwan Marine Limited
+EGR.AX       # EcoGraf Limited
+CTT.AX       # Cettire Limited
+NZK.NZ       # New Zealand King Salmon Investments Limited
+CVV.AX       # Caravel Minerals Limited
+SNC.AX       # Sandon Capital Investments Limited
+RCE.AX       # Recce Pharmaceuticals Ltd
+CXU.AX       # Cauldron Energy Limited
+GOW.AX       # Gowing Bros. Limited
+NZL.NZ       # New Zealand Rural Land Company Limited
+TWD.AX       # Tamawood Limited
+WAA.AX       # WAM Active Limited
+GRR.AX       # Grange Resources Limited
+ION.AX       # Iondrive Limited
+HPG.AX       # hipages Group Holdings Limited
+OSM.AX       # Osmond Resources Limited
+SKK.AX       # Stakk Limited
+EML.AX       # EML Payments Limited
+CUF.AX       # CuFe Ltd
+PWR.AX       # Peter Warren Automotive Holdings Limited
+BB1.AX       # BlinkLab Limited
+SHJ.AX       # Shine Justice Ltd
+YOJ.AX       # Yojee Limited
+PEN.AX       # Peninsula Energy Limited
+TLG.AX       # Talga Group Ltd
+CMA.AX       # Carma Limited
+ATA.AX       # Atturra Limited
+NMR.AX       # Native Mineral Resources Holdings Limited
+LOT.AX       # Lotus Resources Limited
+PNC.AX       # Pioneer Credit Limited
+ART.AX       # Airtasker Limited
+DXN.AX       # DXN Limited
+AQZ.AX       # Alliance Aviation Services Limited
+TOT.AX       # 360 Capital REIT
+LNQ.AX       # LinQ Minerals Limited
+WCN.AX       # White Cliff Minerals Limited
+TCM.NZ       # Taiko Critical Minerals Limited
+FAL.AX       # Falcon Metals Limited
+GEM.AX       # G8 Education Limited
+MEU.AX       # Marmota Limited
+RAD.NZ       # Radius Residential Care Limited
+COI.AX       # Comet Ridge Limited
+WJL.AX       # Webjet Group Limited
+DLI.AX       # Delta Lithium Limited
+AHC.AX       # Austco Healthcare Limited
+EVO.AX       # Embark Early Education Limited
+LIS.AX       # Li-S Energy Limited
+WOT.AX       # WOTSO
+AT4.AX       # American Tungsten and Antimony Ltd
+SOM.AX       # SomnoMed Limited
+TOR.AX       # Torque Metals Limited
+ARA.AX       # Ariadne Australia Limited
+SRZ.AX       # Stellar Resources Limited
+MNV.AX       # Monvia Limited
+CAM.AX       # Clime Capital Limited
+CAF.AX       # Centrepoint Alliance Limited
+ATG.AX       # Articore Group Limited
+GPR.AX       # Geopacific Resources Limited
+TOP.AX       # Thorney Opportunities Ltd
+BIO.AX       # Biome Australia Limited
+ACS.AX       # Accent Resources NL
+OFX.AX       # OFX Group Limited
+LAC.AX       # Lac Gold Limited
+NNL.AX       # Nordic Resources Limited
+AEV.AX       # Avenira Limited
+EMP.AX       # Emperor Energy Limited
+ALU.AX       # Alurion Resources Limited
+EZL.AX       # Euroz Hartleys Group Limited
+PVE.AX       # Po Valley Energy Limited
+JNS.AX       # Janus Electric Holdings Limited
+MVP.AX       # Medical Developments International Limited
+KAU.AX       # Kaiser Reef Limited
+AAL.AX       # Alfabs Australia Limited
+SEG.AX       # Sports Entertainment Group Limited
+ETM.AX       # Energy Transition Minerals Ltd
+ATS.AX       # Australis Oil & Gas Limited
+SEA.AX       # Sea Forest Limited
+ID1.AX       # IDENTIFAI FPO [ID1]
+EQU.AX       # Equus Energy Limited
+MDX.AX       # Mindax Limited
+GHY.AX       # Gold Hydrogen Limited
+PCG.AX       # Pengana Capital Group Limited
+SBZ.AX       # Schoolblazer Limited
+AI1.AX       # Adisyn Ltd
+BOL.AX       # Boom Logistics Limited
+AEE.AX       # Aura Energy Limited
+VHM.AX       # VHM Limited
+SPG.AX       # SPC Global Holdings Ltd
+CVT.NZ       # Comvita Limited
+INN.AX       # INNOVAERO FPO [INN]
+CCE.AX       # Carnegie Clean Energy Limited
+E25.AX       # Element 25 Limited
+EXP.AX       # Experience Co Limited
+ARL.AX       # Ardea Resources Limited
+FRM.AX       # Farm Pride Foods Limited
+LRK.AX       # LARK Distilling Co. Ltd.
+VEE.AX       # VEEM Ltd
+KLI.AX       # Killi Resources Limited
+LDX.AX       # Lumos Diagnostics Holdings Limited
+BUB.AX       # Bubs Australia Limited
+B4P.AX       # Beforepay Group Limited
+PHO.AX       # PhosCo Ltd
+WZR.AX       # Wisr Limited
+DGL.AX       # DGL Group Limited
+HMY.AX       # Harmoney Corp Limited
+CUE.AX       # Cue Energy Resources Limited
+G50.AX       # G50 Corp Limited
+PNN.AX       # Power Minerals Limited
+ARN.AX       # Aldoro Resources Limited
+SEN.AX       # Senetas Corporation Limited
+ECH.AX       # Echelon Resources Limited
+FFI.AX       # FFI Holdings Limited
+HZR.AX       # Hazer Group Limited
+VNL.AX       # Vinyl Group Ltd
+RML.AX       # Resolution Minerals Ltd
+SHN.AX       # Sunshine Metals Limited
+RWL.AX       # Rubicon Water Limited
+CCR.AX       # Credit Clear Limited
+AVL.AX       # Australian Vanadium Limited
+AGD.AX       # Austral Gold Limited
+GGM.AX       # Global Gold Mining Limited
+HAS.AX       # Hastings Technology Metals Limited
+SKM.AX       # Skylark Minerals Limited
+FLC.AX       # Fluence Corporation Limited
+KRR.AX       # King River Resources Limited
+BH6.AX       # Broken Hill Gold Ltd.
+MFB.NZ       # My Food Bag Group Limited
+RDM.AX       # Red Metal Limited
+LM8.AX       # Lunnon Metals Limited
+VBC.AX       # Verbrec Limited
+NDO.AX       # Nido Education Limited
+BRL.AX       # Bathurst Resources Limited
+CP8.AX       # Canadian Phosphate Limited
+LBL.AX       # LaserBond Limited
+ALA.AX       # Arovella Therapeutics Limited
+ABV.AX       # Advanced Braking Technology Limited
+LTP.AX       # LTR Pharma Limited
+PTN.AX       # Patronus Resources Limited
+FSD.AX       # First Scandium Limited
+LKE.AX       # Lake Resources NL
+M7T.AX       # Mach7 Technologies Limited
+EPI.AX       # Epiminder Limited
+NH3.AX       # NH3 Clean Energy Limited
+SLD.AX       # Saluda Medical, Inc.
+CHW.AX       # Chilwa Minerals Limited
+DGR.AX       # DGR Global Limited
+DRE.AX       # Dreadnought Resources Limited
+NVX.AX       # NOVONIX Limited
+AQD.AX       # AusQuest Limited
+AEG.AX       # Aland Equity Group Limited
+AWJ.AX       # Auric Mining Limited
+URF.AX       # US Masters Residential Property Fund
+RTG.AX       # RTG Mining Inc.
+AUQ.AX       # Alara Resources Limited
+DRX.AX       # Diatreme Resources Limited
+CTS.AX       # Ceretas Limited
+LGP.AX       # Little Green Pharma Ltd
+KYP.AX       # Kinatico Ltd
+RMI.AX       # Resource Minerals International Ltd
+AXE.AX       # Archer Materials Limited
+GBM.AX       # GBM Resources Limited
+AL3.AX       # AML3D Limited
+OCN.AX       # Oceana Metals Limited
+APL.NZ       # Asset Plus Limited
+ORP.AX       # Orpheus Uranium Limited
+FAU.AX       # First Au Limited
+CYG.AX       # Coventry Group Ltd
+SMN.AX       # Structural Monitoring Systems Plc
+ADO.AX       # AnteoTech Limited
+TZN.AX       # Terramin Australia Limited
+EM3.AX       # EMC Gold Corporation
+KAO.AX       # Kaoko Metals Limited
+ESR.AX       # Estrella Resources Limited
+ASN.AX       # Anson Resources Limited
+KZR.AX       # Kalamazoo Resources Limited
+BOC.AX       # Bougainville Copper Limited
+BKB.AX       # Black Bear Minerals Limited
+AR9.AX       # archTIS Limited
+PCL.AX       # Pancontinental Energy NL
+WTL.AX       # WT Financial Group Limited
+TVL.AX       # Touch Ventures Limited
+RTH.AX       # RAS Technology Holdings Limited
+KLV.AX       # Klevo Group Limited
+TPC.AX       # TPC Consolidated Limited
+BOA.AX       # BOA Resources Limited
+SB2.AX       # Salter Brothers Emerging Companies Limited
+CYC.AX       # Cyclopharm Limited
+CRI.AX       # Critica Limited
+AON.AX       # Apollo Minerals Limited
+NUZ.AX       # Neurizon Therapeutics Limited
+LRM.AX       # Lion Rock Minerals Ltd
+RNT.AX       # Rent.com.au Limited
+MRD.AX       # Mount Ridley Mines Limited
+RFG.AX       # Retail Food Group Limited
+TER.AX       # TerraCom Limited
+SNX.AX       # Sierra Nevada Gold Inc.
+ANX.AX       # Anax Metals Limited
+FLG.AX       # Flagship Minerals Limited
+HN8.AX       # Hornet Minerals Ltd
+STM.AX       # Sunstone Metals Limited
+AKA.AX       # Aureka Limited
+HIT.AX       # HiTech Group Australia Limited
+FXG.AX       # Felix Gold Limited
+SOP.AX       # Synertec Corporation Limited
+UBN.AX       # Urbanise.com Limited
+NGY.AX       # NuEnergy Gas Limited
+FLN.AX       # Freelancer Limited
+ARI.AX       # Arika Resources Limited
+ENP.AX       # Entropy Neurodynamics Limited
+EYE.AX       # Nova Eye Medical Limited
+PHX.AX       # Pharmx Technologies Limited
+SHM.AX       # Shriro Holdings Limited
+AIM.AX       # Ai-Media Technologies Limited
+RKN.AX       # Reckon Limited
+RZI.AX       # Raiz Invest Limited
+IBC.AX       # Ironbark Balanced Income Limited
+DAI.AX       # Decidr AI Industries Ltd
+CNQ.AX       # Clean TeQ Water Limited
+GW1.AX       # Greenwing Resources Ltd
+AV1.AX       # Adveritas Limited
+SHO.AX       # SportsHero Limited
+PFG.AX       # Prime Financial Group Limited
+TRJ.AX       # Trajan Group Holdings Limited
+PPE.AX       # Peoplein Limited
+SIX.AX       # Sprintex Limited
+NVU.AX       # Nanoveu Limited
+ODY.AX       # Odyssey Gold Limited
+MME.AX       # MoneyMe Limited
+BVR.AX       # Bellavista Resources Limited
+ATX.AX       # Amplia Therapeutics Limited
+CX8.AX       # Capability X Limited
+CMP.AX       # Compumedics Limited
+KKO.AX       # Kinetiko Energy Limited
+EPM.AX       # Eclipse Metals Limited
+CCG.AX       # Comms Group Limited
+PLY.AX       # PlaySide Studios Limited
+ACW.AX       # Actinogen Medical Limited
+CZR.AX       # CZR Resources Ltd
+WWG.AX       # Wiseway Group Limited
+M24.AX       # Mamba Exploration Limited
+FMN.AX       # Famien Resources Limited
+QML.AX       # QMines Limited
+RHT.AX       # Resonance Health Limited
+KAT.AX       # Katana Capital Limited
+IOD.AX       # IODM Limited
+CSX.AX       # CleanSpace Holdings Limited
+HMD.AX       # HeraMED Limited
+AQN.AX       # Aquirian Limited
+EVZ.AX       # EVZ Limited
+CXL.AX       # Calix Limited
+CTO.AX       # Citigold Corporation Limited
+BSX.AX       # Blackstone Minerals Limited
+CG1.AX       # Carbonxt Group Limited
+DSK.AX       # Dusk Group Limited
+SHG.AX       # Singular Health Group Ltd
+NSC.AX       # NAOS Small Cap Opportunities Company Limited
+CC5.AX       # Clever Culture Systems Limited
+IRI.AX       # Integrated Research Limited
+ATH.AX       # Alterity Therapeutics Limited
+PPL.AX       # Pureprofile Ltd
+ASV.AX       # Asset Vision Co Limited
+DCC.AX       # DigitalX Limited
+LMG.AX       # Latrobe Magnesium Limited
+KPO.AX       # Kalina Power Limited
+MPG.NZ       # Metro Performance Glass Limited
+NGE.AX       # NGE Capital Limited
+AMX.AX       # Aerometrex Limited
+JAN.AX       # Janison Education Group Limited
+MAM.AX       # Microequities Asset Management Group Limited
+STU.NZ       # Steel & Tube Holdings Limited
+ITS.AX       # Infotrust Ltd
+STP.AX       # Step One Clothing Limited
+DES.AX       # DeSoto Resources Limited
+BCA.AX       # Black Canyon Limited
+TCF.AX       # 360 Capital Mortgage REIT
+EV8.AX       # Everlast Minerals Ltd
+DOC.AX       # Doctor Care Anywhere Group PLC
+YRL.AX       # Yandal Resources Limited
+ROC.AX       # RocketBoots Limited
+ANO.AX       # Advance ZincTek Limited
+SFM.AX       # Santa Fe Minerals Limited
+AWG.AX       # American West Gold Ltd
+LSA.AX       # Lachlan Star Limited
+COV.AX       # Cleo Diagnostics Ltd
+CRS.AX       # Caprice Resources Limited
+BBC.AX       # BNK Banking Corporation Limited
+DAL.AX       # Dalaroo Metals Ltd
+BLG.AX       # BluGlass Limited
+AGY.AX       # Argosy Minerals Limited
+TNC.AX       # True North Copper Limited
+A3D.AX       # Aurora Labs Limited
+CCA.AX       # Change Financial Limited
+VBX.AX       # VBX Limited
+SPA.AX       # Spacetalk Limited
+TIP.AX       # Teaminvest Private Group Limited
+MCA.AX       # Murray Cod Australia Limited
+GT3.AX       # Green360 Technologies LImited
+MNB.AX       # Minbos Resources Limited
+DEM.AX       # De.mem Limited
+PXX.AX       # PolarX Limited
+GA8.AX       # GoldArc Resources Limited
+ZGL.AX       # Zicom Group Limited
+SNM.AX       # Sentinel Metals Limited
+GTN.AX       # GTN Limited
+AGC.AX       # Australian Gold and Copper Limited
+KSN.AX       # Kingston Resources Limited
+FWL.NZ       # Foley Wines Limited
+CLG.AX       # Close the Loop Ltd
+ICE.AX       # icetana Limited
+FEG.AX       # Far East Gold Limited
+BMR.AX       # Ballymore Resources Limited
+ATP.AX       # Atlas Pearls Limited
+FGH.AX       # Foresta Group Holding Limited
+SCX.AX       # SCX.ai Holdings Limited
+HMG.AX       # Hamelin Gold Limited
+D3E.AX       # D3 Energy Limited
+NXM.AX       # Nexus Minerals Limited
+EMH.AX       # European Metals Holdings Limited
+NCC.AX       # NAOS Emerging Opportunities Company Limited
+CAY.AX       # Canyon Resources Limited
+JLL.AX       # Jindalee Lithium Limited
+EMB.AX       # Embelton Limited
+VHL.AX       # Vitasora Health Limited
+ZMI.AX       # Zinc of Ireland Limited
+CPN.AX       # Caspin Resources Limited
+COD.AX       # Coda Minerals Limited
+MAY.AX       # Melbana Energy Limited
+PL3.AX       # Patagonia Lithium Limited
+EGL.AX       # The Environmental Group Limited
+LCE.AX       # London City Equities Limited
+BYD.AX       # Beyond Discovery Limited
+G11.AX       # G11 Resources Limited
+BRK.AX       # Brookside Energy Limited
+MTH.AX       # Mithril Silver and Gold Limited
+SUH.AX       # Southern Hemisphere Mining Limited
+PTR.AX       # PTR Minerals Ltd
+S2R.AX       # S2 Resources Ltd
+FAR.AX       # FAR Limited
+RTR.AX       # Rumble Resources Limited
+TAH.NZ       # Third Age Health Services Limited
+DYM.AX       # Dynamic Metals Limited
+ILT.AX       # Iltani Resources Limited
+M4M.AX       # Macro Metals Limited
+ORT.AX       # Ortus Minerals Ltd
+AMD.AX       # Arrow Minerals Limited
+BRW.NZ       # Bremworth Limited
+ASH.AX       # Ashley Services Group Limited
+VMT.AX       # Vmoto Limited
+EMD.AX       # Empax Group Ltd.
+CKA.AX       # Cokal Limited
+IMM.AX       # Immutep Limited
+PIL.AX       # Peppermint Innovation Limited
+AVG.AX       # Australian Vintage Ltd
+BOT.AX       # Botanix Pharmaceuticals Limited
+IVZ.AX       # Invictus Energy Limited
+QFE.AX       # QuickFee Limited
+OR3.AX       # Ore Resources Limited
+COS.AX       # COSOL Limited
+PHL.NZ       # Promisia Healthcare Limited
+HVY.AX       # Heavy Minerals Limited
+AW1.AX       # American West Metals Limited
+AVE.AX       # Avecho Biotechnology Limited
+EDE.AX       # Eden Innovations Ltd
+CHL.AX       # Camplify Holdings Limited
+88E.AX       # 88 Energy Limited
+SDV.AX       # SciDev Limited
+SNS.AX       # SenSen Networks Limited
+ECT.AX       # Environmental Clean Technologies Limited
+AAU.AX       # Antilles Gold Limited
+NTI.AX       # Neurotech International Limited
+NXN.AX       # Nexsen Limited
+ZNC.AX       # Zenith Minerals Limited
+PWN.AX       # Parkway Corporate Limited
+LML.AX       # Lincoln Minerals Limited
+TMK.AX       # TMK Energy Limited
+VRS.AX       # Veris Limited
+PPK.AX       # PPK Group Limited
+JAV.AX       # Javelin Minerals Limited
+CAE.AX       # Cannindah Resources Limited
+VKA.AX       # Viking Mines Limited
+AR3.AX       # Australian Rare Earths Limited
+AMK.AX       # Almasar Minerals Limited
+COB.AX       # Cobalt Blue Holdings Limited
+RKT.AX       # RocketDNA Ltd.
+CAV.AX       # Carnavale Resources Limited
+BLT.NZ       # BLIS Technologies Limited
+ORD.AX       # Ordell Minerals Limited
+RIM.AX       # Rimfire Pacific Mining Limited
+VR1.AX       # Vection Technologies Limited
+FMR.AX       # FMR Resources Limited
+XPD.AX       # Xpedra Resources Limited
+NAC.AX       # NAOS Founders & Owners Company Limited
+BDX.AX       # BCAL Diagnostics Limited
+WGR.AX       # Western Gold Resources Limited
+AGR.AX       # Aguia Resources Limited
+LEL.AX       # LE Minerals Limited
+CPV.AX       # ClearVue Technologies Limited
+RHY.AX       # Rhythm Biosciences Limited
+CST.AX       # Castile Resources Limited
+AFA.AX       # ASF Group Limited
+SNT.AX       # Syntara Limited
+LEX.AX       # Lefroy Exploration Limited
+DVL.AX       # dorsaVi Ltd
+PRX.AX       # Prodigy Gold NL
+GSN.AX       # Great Southern Mining Limited
+ADN.AX       # Andromeda Metals Limited
+PL9.AX       # Prairie Lithium Limited
+GRS.AX       # Gwardar Resources Limited
+FGR.AX       # First Graphene Limited
+LPE.AX       # Locality Planning Energy Holdings Limited
+GAP.AX       # Gale Pacific Limited
+ODE.AX       # Odessa Minerals Limited
+VTX.AX       # Vertex Minerals Limited
+TR2.AX       # Tali Resources Ltd
+MGU.AX       # Magnum Mining and Exploration Limited
+SLB.AX       # Stelar Metals Limited
+IDT.AX       # IDT Australia Limited
+MCP.AX       # McPherson's Limited
+IMA.AX       # Image Resources NL
+BRU.AX       # Buru Energy Limited
+OSL.AX       # OncoSil Medical Limited
+CTP.AX       # Central Petroleum Limited
+NRL.AX       # Northstone Resources Limited
+LM1.AX       # Leeuwin Metals Ltd
+AXN.AX       # Alliance Nickel Limited
+EAU.AX       # EAU Lithium Limited
+SOR.AX       # Strategic Elements Ltd
+M79.AX       # Mammoth Minerals Limited
+HAW.AX       # Hawthorn Resources Limited
+MBH.AX       # Maggie Beer Holdings Limited
+SFX.AX       # Sheffield Resources Limited
+PSL.AX       # Paterson Resources Ltd
+ADA.AX       # Adaven Limited
+3DP.AX       # Pointerra Limited
+PUR.AX       # Pursuit Minerals Limited
+MSX.AX       # Miro Sciences Ltd
+1AI.AX       # Algorae Pharmaceuticals Limited
+ARB.NZ       # ArborGen Holdings Limited
+BSA.AX       # BSA Limited
+POD.AX       # Podium Minerals Limited
+PRB.AX       # PARBO RES FPO [PRB]
+EMC.AX       # Everest Metals Corporation Ltd
+ALV.AX       # Alvo Minerals Limited
+5GN.AX       # 5G Networks Limited
+ARD.AX       # Argent Minerals Limited
+MOV.NZ       # MOVE Logistics Group Limited
+BMT.AX       # Beamtree Holdings Limited
+GLM.AX       # Gilmore Metals Limited
+NC6.AX       # Nanollose Limited
+GWR.AX       # GWR Group Limited
+IXC.AX       # Invex Therapeutics Ltd
+CYB.AX       # AUCyber Limited
+NXD.AX       # NextEd Group Limited
+G1C.AX       # Group One Capital Limited
+ACU.AX       # Acumentis Group Limited
+DWG.AX       # DataWorks Group Limited
+CZN.AX       # Corazon Mining Limited
+NGS.AX       # Nutritional Growth Solutions Ltd.
+PYS.NZ       # PaySauce Limited
+ENV.AX       # Enova Mining Limited
+CXZ.AX       # Connexion Mobility Ltd
+OZM.AX       # OzAurum Resources Limited
+GAL.AX       # Galileo Mining Ltd
+ENL.AX       # Enlitic, Inc.
+PKO.AX       # Peako Limited
+MX1.AX       # Micro-X Limited
+RGL.AX       # Riversgold Limited
+RRR.AX       # Revolver Resources Holdings Ltd
+LKY.AX       # Locksley Resources Limited
+LUX.AX       # Lux Copper Corp. Ltd
+BAS.AX       # Bass Oil Limited
+CLA.AX       # Celsius Resources Limited
+WCE.AX       # West Coast Silver Limited
+EAX.AX       # Energy Action Limited
+TG6.AX       # TG Metals Limited
+DUB.AX       # Dubber Corporation Limited
+AZI.AX       # Altamin Limited
+VMC.AX       # Venus Metals Corporation Limited
+GEN.NZ       # General Capital Limited
+SWP.AX       # Swoop Holdings Limited
+OEC.AX       # Orbital Corporation Limited
+EZZ.AX       # EZZ Life Science Holdings Limited
+EDO.AX       # EL Dorado Goldfields Limited
+NMD.AX       # Normandy Minerals Limited
+TKM.AX       # Trek Metals Limited
+ZAG.AX       # Zuleika Gold Limited
+AKN.AX       # AuKing Mining Limited
+LGM.AX       # Legacy Minerals Holdings Limited
+IIQ.AX       # INOVIQ Ltd
+14D.AX       # 1414 Degrees Limited
+S66.AX       # Star Combo Pharma Limited
+DEL.AX       # Delorean Corporation Limited
+OEL.AX       # Otto Energy Limited
+TWL.NZ       # Trade Window Holdings Limited
+PKP.AX       # Peak Processing Limited
+EGG.AX       # Enero Group Limited
+BPM.AX       # BPM Minerals Limited
+CRR.AX       # Critical Resources Limited
+CR1.AX       # Constellation Resources Limited
+VML.AX       # Vital Metals Limited
+BKT.AX       # Black Rock Mining Limited
+MHK.AX       # Metal Hawk Limited
+AHK.AX       # Ark Mines Limited
+IMC.AX       # Immuron Limited
+NAG.AX       # Nagambie Resources Limited
+NMT.AX       # Neometals Ltd
+NGX.AX       # NGX Limited
+TAR.AX       # Taruga Minerals Limited
+ZNO.AX       # Zoono Group Limited
+TAS.AX       # Tasman Resources Ltd
+NOX.AX       # Noxopharm Limited
+BEZ.AX       # Besra Gold Inc.
+AKO.AX       # AKORA Resources Limited
+BSR.AX       # Bison Resources Limited
+POW.AX       # Powerhaus Uranium Limited
+TNM.AX       # Terranova Metals Ltd
+LPM.AX       # Lithium Plus Minerals Ltd
+PTX.AX       # Prescient Therapeutics Limited
+DSM.AX       # Desert Minerals Limited
+ELK.AX       # Elk Range Mining Limited
+PKY.AX       # Pathkey.AI Ltd
+LAT.AX       # Latitude 66 Limited
+BTE.AX       # Botala Energy Limited
+TLM.AX       # Talisman Mining Limited
+PCP.AX       # Powerhouse Capital Partners Ltd
+VPR.AX       # Volt Group Limited
+UM1.AX       # Unity Metals Limited
+IVG.AX       # InVert Graphite Ltd
+BHL.AX       # Black Horse Mining Limited
+IBR.AX       # Iron Bear Resources Ltd
+DUN.AX       # Dundas Minerals Limited
+JPR.AX       # Jupiter Energy Limited
+SGA.AX       # Sarytogan Graphite Limited
+IMU.AX       # Imugene Limited
+AVM.AX       # Advance Metals Limited
+RNV.AX       # ReNerve Limited
+CCX.AX       # City Chic Collective Limited
+SSH.AX       # SSH Group Limited
+ALF.NZ       # Allied Farmers Limited
+ADD.AX       # Adavale Resources Limited
+WIN.AX       # WIN Metals Ltd
+I88.AX       # Infini Resources Limited
+RR1.AX       # Reach Resources Limited
+ABY.AX       # Adore Beauty Group Limited
+KM1.AX       # Kali Metals Limited
+GRV.AX       # Greenvale Energy Ltd
+EPX.AX       # EPX Limited
+ARV.AX       # Artemis Resources Limited
+XEN.AX       # Xenitra Limited
+EQX.AX       # Equatorial Resources Limited
+RCM.AX       # Rapid Critical Metals Limited
+EME.AX       # Energy Metals Limited
+AOF.NZ       # AoFrio Limited
+TAL.AX       # Talius Group Limited
+CVR.AX       # Cavalier Resources Ltd
+VR8.AX       # Vanadium Resources Limited
+GMN.AX       # Gold Mountain Limited
+NOR.AX       # Norwood Systems Limited
+VIT.AX       # Vitura Health Limited
+PM1.AX       # Palisade Metals Ltd
+AGT.AX       # Arbitr Group Limited
+4DS.AX       # 4DS Memory Limited
+GEN.AX       # Genmin Limited
+CND.AX       # Condor Energy Limited
+PGM.AX       # Platina Resources Limited
+RDN.AX       # Raiden Resources Limited
+HIO.AX       # Hawsons Iron Limited
+GUL.AX       # Gullewa Limited
+CMD.AX       # Cassius Mining Limited
+FCT.AX       # FirstWave Cloud Technology Limited
+SPN.AX       # Sparc Technologies Limited
+FRB.AX       # Firebird Metals Limited
+ASP.AX       # Aspermont Limited
+ODA.AX       # Orcoda Limited
+RVT.AX       # Richmond Vanadium Technology Limited
+M96.AX       # Maverick Minerals Australia Ltd
+PGD.AX       # Peregrine Gold Limited
+GT1.AX       # Green Technology Metals Limited
+ALM.AX       # Alma Metals Limited
+AVA.AX       # AVA Risk Group Limited
+PEC.AX       # Perpetual Resources Limited
+ATW.AX       # Alvear Tungsten Limited
+ANT.AX       # Antimony Resources Limited
+EVG.AX       # Evion Group NL
+HCL.AX       # HighCom Limited
+WAU.AX       # WA Gold Limited
+TSL.AX       # Titanium Sands Limited
+LIT.AX       # Livium Ltd
+ERE.AX       # European Resources Limited
+SLA.AX       # Solara Minerals Ltd
+CPM.AX       # Cooper Metals Limited
+FUN.AX       # Fortuna Metals Limited
+XRA.AX       # Xenora Minerals Limited
+ERL.AX       # Empire Resources Limited
+PR1.AX       # Pure Resources Limited
+EXT.AX       # Excite Technology Services Limited
+MGL.AX       # Magontec Limited
+CDR.AX       # Codrus Minerals Limited
+CYV.AX       # Ceryvyn Therapeutics Limited
+ADX.AX       # ADX Energy Ltd
+MBG.AX       # MB Gold Limited
+LDR.AX       # Lode Resources Ltd
+P1E.AX       # Pure One Corporation Limited
+MFD.AX       # Mayfield Childcare Limited
+MGA.AX       # MetalsGrove Mining Limited
+KTK.AX       # KTEK Aerosystems Ltd
+BLU.AX       # Blue Energy Limited
+OWL.AX       # Overwatch Technologies Limited
+RMX.AX       # Red Mountain Mining Limited
+GDM.AX       # Great Divide Mining Ltd
+ECP.AX       # ECP Emerging Growth Limited
+MEM.AX       # Memphasys Limited
+NC1.AX       # NICO Resources Limited
+AMN.AX       # Agrimin Limited
+MLS.AX       # Metals Australia Ltd
+YUG.AX       # Yugo Metals Limited
+BWF.AX       # BlackWall Limited
+AUR.AX       # Auris Minerals Limited
+BPG.NZ       # Black Pearl Group Limited
+W2V.AX       # Way 2 Vat Ltd
+N1H.AX       # N1 Holdings Limited
+EGY.AX       # Energy Technologies Limited
+LOC.NZ       # Locate Technologies Limited
+GSS.AX       # Genetic Signatures Limited
+KRM.AX       # Kingsrose Mining Limited
+EGA.AX       # Eastern Gas Corporation Limited
+ABX.AX       # ABx Group Limited
+CC9.AX       # Chariot Resources Ltd
+WSI.AX       # WestStar Industrial Limited
+1MC.AX       # Morella Corporation Limited
+BUY.AX       # Bounty Oil & Gas NL
+PCK.AX       # PainChek Limited
+CTN.AX       # Catalina Resources Ltd
+FNR.AX       # Far Northern Resources Limited
+C29.AX       # C29 Metals Limited
+RRE.AX       # Right Resources Limited
+IDA.AX       # Indiana Resources Limited
+NYM.AX       # Narryer Metals Limited
+RON.AX       # Ronin Resources Ltd
+DLY.AX       # Daly Resources Ltd
+PIQ.AX       # Proteomics International Laboratories Ltd
+PAT.AX       # Patriot Resources Limited
+SCP.AX       # Scalare Partners Holdings Limited
+HYT.AX       # Hyterra Ltd
+SVR.NZ       # Savor Limited
+TGH.AX       # Terragen Holdings Limited
+MAN.AX       # Mandrake Resources Limited
+ROG.AX       # Red Sky Energy Limited
+BFG.NZ       # Burger Fuel Group Limited
+EPN.AX       # Epsilon Healthcare Limited
+LKO.AX       # Lakes Blue Energy NL
+AXL.AX       # Axel REE Limited
+RAD.AX       # Radiopharm Theranostics Limited
+CF1.AX       # Complii FinTech Solutions Ltd
+XF1.AX       # Xref Limited
+SVY.AX       # Stavely Minerals Limited
+FME.AX       # Future Metals NL
+UWC.AX       # Underwood Capital Limited
+BAK.AX       # Barkly Rare Earths Limited
+AM7.AX       # Arcadia Minerals Limited
+AMS.AX       # Atomos Limited
+AHF.AX       # Australian Dairy Nutritionals Limited
+RLF.AX       # RLF AgTech Ltd
+AXM.AX       # Altrica Advanced Materials Limited
+AT1.AX       # Atomo Diagnostics Limited
+IS3.AX       # I Synergy Group Limited
+AZ9.AX       # Azzuro Resources PLC
+REE.AX       # RareX Limited
+CMG.AX       # Critical Minerals Group Limited
+ML8.AX       # Moonlight Resources Limited
+RLG.AX       # RooLife Group Ltd
+ENS.NZ       # Enprise Group Limited
+LCL.AX       # LCL Resources Limited
+RAP.AX       # Raptor Metals Limited
+ECS.AX       # ECS Botanics Holdings Ltd
+AJL.AX       # AJ Lucas Group Limited
+SRR.AX       # Sarama Resources Ltd
+AHE.AX       # Adheris Health Limited
+ALY.AX       # Alchemy Resources Limited
+GRE.AX       # GreenTech Metals Limited
+VSR.AX       # Voltaic Strategic Resources Limited
+CBY.AX       # Canterbury Resources Limited
+AFL.AX       # AF Legal Group Limited
+UNT.AX       # Unith Ltd
+PVT.AX       # Pivotal Metals Limited
+SZH.AX       # Sozohealth Holdings Limited
+TMX.AX       # Terrain Minerals Limited
+GBL.AX       # Great Bear Exploration Ltd
+MEE.NZ       # Me Today Limited
+EV1.AX       # Evolution Energy Minerals Limited
+TNY.AX       # Tinybeans Group Limited
+HOR.AX       # Horseshoe Metals Limited
+AGN.AX       # Argenica Therapeutics Limited
+MCO.AX       # Myeco Group Ltd
+MDI.AX       # Middle Island Resources Limited
+TD1.AX       # TALi Digital Limited
+ALB.AX       # Albion Resources Limited
+CAZ.AX       # Cazaly Resources Limited
+WRX.AX       # Western Ridge Resources Limited
+NOV.AX       # Novatti Group Limited
+EG1.AX       # Evergold Minerals Limited
+KAL.AX       # Kalgoorlie Gold Mining Limited
+RC1.AX       # Redcastle Resources Limited
+MVL.AX       # Marvel Gold Limited
+SCN.AX       # Scorpion Minerals Limited
+TET.AX       # Tetragon Energy Limited
+RMY.AX       # RMA Global Limited
+EMA.AX       # Eminence Minerals Limited
+FG1.AX       # Flynn Gold Limited
+FOS.AX       # FOS Capital Limited
+E79.AX       # E79 Gold Mines Limited
+AXR.AX       # Axiant Resources Limited
+OMG.AX       # OMG Group Limited
+FRE.AX       # Firebrick Pharma Limited
+CAN.AX       # Cann Group Limited
+BNR.AX       # Bulletin Resources Limited
+TRI.AX       # TrivarX Limited
+AVD.AX       # AVADA Group Limited
+SNG.AX       # Siren Gold Limited
+BEO.AX       # Beonic Limited
+NWM.AX       # Norwest Minerals Limited
+USC.AX       # US1 Critical Minerals Limited
+KLR.AX       # Kaili Resources Limited
+MBK.AX       # Metal Bank Limited
+AHN.AX       # Athena Resources Limited
+AQ1.AX       # AQYR Ltd
+SP8.AX       # StreamPlay Studio Limited
+IND.AX       # Industrial Minerals Ltd
+CCC.NZ       # Cooks Coffee Company Limited
+TYX.AX       # Tyranna Resources Limited
+MRZ.AX       # Mont Royal Resources Limited
+IG6.AX       # IG6 Advanced Materials Limited
+MHC.AX       # Manhattan Gold Corporation Limited
+CCM.AX       # Cadoux Limited
+AUG.AX       # Augustus Minerals Ltd
+RUA.NZ       # Rua Bioscience Limited
+RLC.AX       # Reedy Lagoon Corporation Limited
+CVB.AX       # CurveBeam AI Limited
+RKB.AX       # Rokeby Resources Limited
+KNG.AX       # Kingsland Minerals Ltd
+XST.AX       # Xstate Resources Limited
+OBT.AX       # Orbit Resources Limited
+LMS.AX       # Litchfield Minerals Limited
+ID8.AX       # Identitii Limited
+SDL.NZ       # Solution Dynamics Limited
+SMS.AX       # Star Minerals Limited
+ATV.AX       # ActivePort Group Ltd
+HLX.AX       # Helix Resources Limited
+HRE.AX       # Heavy Rare Earths Limited
+AM3.AX       # Amara Minerals Limited
+TMS.AX       # Tennant Minerals Limited
+REZ.AX       # Resources & Energy Group Limited
+PAB.AX       # Patrys Limited
+PR2.AX       # Piche Resources Limited
+MEX.NZ       # Minerals Exploration Limited
+MRQ.AX       # MRG Metals Ltd
+MTL.AX       # Mantle Minerals Limited
+TMB.AX       # Tambourah Metals Limited
+GDR.AX       # Golden Dragon Mining Ltd
+ITM.AX       # iTech Minerals Ltd
+8CO.AX       # 8common Limited
+CPO.AX       # Culpeo Minerals Limited
+NIM.AX       # Nimy Resources Limited
+BM8.AX       # Battery Age Minerals Ltd
+SMM.AX       # Somerset Minerals Limited
+KTA.AX       # Krakatoa Resources Limited
+MAG.AX       # Magmatic Resources Limited
+TXR.AX       # TalonX Resources Limited
+PKD.AX       # PARKD Limited
+NFM.AX       # New Frontier Minerals Limited
+BUX.AX       # Buxton Resources Limited
+TRP.AX       # Tissue Repair Ltd
+GNM.AX       # Great Northern Minerals Limited
+AMO.AX       # Ambertech Limited
+SHE.AX       # Stonehorse Energy Limited
+RCR.AX       # Rincon Resources Limited
+GCM.AX       # GCM Corporation Limited
+NUC.AX       # Nuchev Limited
+KFM.AX       # Kingfisher Mining Limited
+NRX.AX       # Noronex Limited
+ICL.AX       # Iceni Gold Limited
+SEQ.AX       # Sequoia Financial Group Limited
+FBR.AX       # FBR Limited
+AGL.NZ       # Accordant Group Limited
+PIM.AX       # Pinnacle Minerals Limited
+DTZ.AX       # Dotz Nano Limited
+MIO.AX       # Macarthur Minerals Limited
+SER.AX       # Strategic Energy Resources Limited
+1AD.AX       # AdAlta Limited
+WHK.AX       # WhiteHawk Limited
+BNL.AX       # Blue Star Helium Limited
+TON.AX       # Triton Minerals Limited
+GTI.AX       # Gratifii Limited
+CR3.AX       # Core Energy Minerals Ltd
+RWD.AX       # Reward Minerals Ltd
+ACR.AX       # Acrux Limited
+X2M.AX       # X2M Connect Limited
+EM2.AX       # Eagle Mountain Mining Limited
+XPN.AX       # XPON Technologies Group Limited
+GG1.AX       # Green & Gold Minerals Limited
+PFE.AX       # Pantera Minerals Limited
+ADS.AX       # Adslot Limited
+TRU.NZ       # TruScreen Group Limited
+GIB.AX       # GIB Mining Limited
+49M.AX       # 49 Metals Limited
+AMU.AX       # American Uranium Limited
+LSR.AX       # Lodestar Minerals Limited
+WOA.AX       # Wide Open Agriculture Limited
+PER.AX       # Percheron Therapeutics Limited
+JRL.AX       # Jacaranda Natural Resources Limited
+ADR.AX       # Adherium Limited
+PBL.AX       # Parabellum Resources Limited
+WCO.NZ       # WasteCo Group Limited
+IRD.AX       # Iron Road Limited
+PV1.AX       # Provaris Energy Ltd
+M2R.AX       # Miramar Resources Limited
+ZEU.AX       # Zeus Resources Limited
+BIT.AX       # Biotron Limited
+VEN.AX       # Vintage Energy Limited
+DDT.AX       # DataDot Technology Limited
+ASQ.AX       # Australian Silica Quartz Group Ltd.
+GTE.AX       # Great Western Exploration Limited
+ABE.AX       # Australian Bond Exchange Holdings Limited
+H2G.AX       # H2G Limited
+PPY.AX       # Papyrus Australia Limited
+CCO.AX       # The Calmer Co International Limited
+VAN.AX       # Vantage Metals Limited
+C7A.AX       # Clara Resources Australia Ltd
+MNO.AX       # Mango Metals Limited
+SRJ.AX       # SRJ Technologies Group Plc
+CNJ.AX       # Conico Ltd
+HFY.AX       # Hubify Limited
+WYX.AX       # Western Yilgarn NL
+APC.AX       # APC Minerals Limited
+CTQ.AX       # Careteq Limited
+GSE.AX       # Gulf Stream Energy Ltd
+REM.AX       # RemSense Technologies Limited
+IFG.AX       # InFocus Group Holdings Limited
+GED.AX       # Golden Deeps Limited
+WC1.AX       # West Cobar Metals Limited
+AN1.AX       # Anagenics Limited
+SIS.AX       # Simble Solutions Limited
+FHS.AX       # Freehill Mining Limited
+TAT.AX       # Tartana Minerals Limited
+T3D.AX       # 333D Limited
+OM1.AX       # Omnia Metals Group Ltd
+AOK.AX       # Australian Oil Company Limited
+HT8.AX       # Harris Technology Group Limited
+SRK.AX       # Strike Resources Limited
+IBX.AX       # Imagion Biosystems Limited
+CDE.AX       # Codeifai Limited
+PLC.AX       # PLC Resources Limited
+5GG.AX       # Pentanet Limited
+CHR.AX       # Charger Metals NL
+GES.AX       # Genesis Resources Limited
+ABR.AX       # Albright Metals Ltd
+1AE.AX       # Aurora Energy Metals Limited
+ZMM.AX       # Zimi Limited
+AAJ.AX       # Aruma Resources Limited
+G88.AX       # Golden Mile Resources Limited
+CGR.AX       # CGN Resources Limited
+CQT.AX       # CONNEQT Health Limited
+T92.AX       # Terra Critical Minerals Limited
+LIO.AX       # Lion Energy Limited
+PRO.AX       # Prophecy International Holdings Limited
+DM1.AX       # Desert Metals Limited
+TEM.AX       # Tempest Minerals Limited
+TG1.AX       # TechGen Metals Ltd
+FEL.AX       # Forte Energy Limited
+QXR.AX       # QX Resources Limited
+KOB.AX       # Koba Resources Limited
+CYP.AX       # Cynata Therapeutics Limited
+INF.AX       # Infinity Metals Limited
+EVE.AX       # EVE Health Group Limited
+RAN.AX       # Range International Limited
+CMO.AX       # Cosmo Metals Limited
+AM5.AX       # Antares Metals Limited
+FUL.AX       # Fulcrum Lithium Ltd
+NES.AX       # Nelson Resources Limited
+BPH.AX       # BPH Energy Limited
+H3E.AX       # H3 Energy Limited
+BSN.AX       # Basin Energy Limited
+IMI.AX       # Infinity Mining Limited
+JNO.AX       # Juno Minerals Limited
+ADC.AX       # ACDC Metals Limited
+TSK.AX       # Tusker Minerals Ltd
+HE8.AX       # Helios Energy Limited
+SLM.AX       # Solis Minerals Ltd.
+IVX.AX       # Invion Limited
+SKN.AX       # Skin Elements Limited
+MMR.AX       # MEC Resources Limited
+HAL.AX       # Halo Technologies Holdings Limited
+LU7.AX       # Lithium Universe Limited
+PET.AX       # Phoslock Environmental Technologies Limited
+TSR.AX       # Turnstone Resources Ltd
+AUV.AX       # Auravelle Metals Limited
+AYM.AX       # Australia United Mining Limited
+SBR.AX       # Sabre Resources Limited
+MEG.AX       # Megado Minerals Limited
+RBR.AX       # RBR Group Limited
+PXR.AX       # Pacific Resources Limited
+RPM.AX       # RPM Automotive Group Limited
+OLY.AX       # Olympio Metals Limited
+SRN.AX       # Surefire Resources NL
+M3M.AX       # M3 Mining Limited
+ERG.AX       # Eneco Refresh Limited
+WNX.AX       # Wellnex Life Limited
+NSM.AX       # North Stawell Minerals Limited
+HIQ.AX       # HITIQ Limited
+VFX.AX       # Visionflex Group Limited
+BTN.AX       # Butn Limited
+RAS.AX       # Ragusa Minerals Limited
+BCC.AX       # Beam Communications Holdings Limited
+10X.AX       # Exultant Mining Limited
+OCT.AX       # Octava Minerals Limited
+KNI.AX       # Kuniko Limited
+KNO.AX       # Knosys Limited
+NAE.AX       # New Age Exploration Limited
+TR8.AX       # Tarrina Resources Limited
+EFE.AX       # Eastern Resources Limited
+ATT.AX       # Altitude Minerals Ltd
+SBK.AX       # Silverback Minerals Limited
+CT1.AX       # Constellation Technologies Limited
+AUA.AX       # Audeara Limited
+OB1.AX       # Orbminco Limited
+GLH.AX       # Global Health Limited
+VRL.AX       # Verity Resources Limited
+QEM.AX       # QEM Limited
+KYN.AX       # Kyron Capital Group
+USM.AX       # Union Star Metals Ltd
+L1M.AX       # Lightning Minerals Ltd
+OSX.AX       # Osteopore Limited
+PRM.AX       # Prominence Energy Ltd
+M2M.AX       # Mt Malcolm Mines NL
+DTM.AX       # Dart Mining NL
+ATC.AX       # Altech Batteries Limited
+COY.AX       # Coppermoly Limited
+VBS.AX       # Vectus Biosystems Limited
+RDS.AX       # Redstone Resources Limited
+HLM.AX       # Highland Metals Limited
+SPX.AX       # Spenda Limited
+XGL.AX       # Xamble Group Limited
+OSS.AX       # Ocean Sciences Ltd
+SP3.AX       # Spectur Limited
+MGT.AX       # Magnetite Mines Limited
+NTL.NZ       # New Talisman Gold Mines Limited
+EMU.AX       # Emu NL
+WSR.AX       # Westar Resources Limited
+GSM.AX       # Golden State Mining Limited
+EMT.AX       # eMetals Limited
+MQR.AX       # Marquee Resources Limited
+EXL.AX       # Elixinol Wellness Limited
+GAS.AX       # State Gas Limited
+HYD.AX       # Hydrix Limited
+OVT.AX       # Ovanti Limited
+ANR.AX       # Anatara Lifesciences Ltd
+AYT.AX       # Austin Metals Limited
+BRY.AX       # Barys Resources Limited
+RGT.AX       # Argent BioPharma Limited
+MOM.AX       # Moab Minerals Limited
+HWK.AX       # Hawk Resources Limited
+RNX.AX       # Renegade Exploration Limited
+LRD.AX       # Lord Resources Limited
+ACM.AX       # Australian Critical Minerals Limited
+PNT.AX       # Panther Metals Ltd
+MML.AX       # McLaren Minerals Limited
+FIN.AX       # Fin Resources Limited
+OAK.AX       # Oakridge International Limited
+NPM.AX       # NewPeak Metals Limited
+VTA.AX       # Vita Resources NL
+MEL.AX       # Metgasco Limited
+AOA.AX       # Ausmon Resources Limited
+AXP.AX       # AXP Energy Limited
+OEQ.AX       # Orion Equities Limited
+HPC.AX       # The Hydration Pharmaceuticals Company Limited
+EUZ.AX       # EUROPAMET FPO [EUZ]
+BEL.AX       # Bentley Capital Limited
+BAI.NZ       # Being AI Limited
+QUE.AX       # Queste Communications Ltd
+1TT.AX       # Thrive Tribe Technologies Limited

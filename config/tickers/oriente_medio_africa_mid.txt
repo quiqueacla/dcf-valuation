@@ -1,0 +1,162 @@
+# Oriente Medio y África. Mid caps: de 2.000 a 10.000 M€. 158 empresas, de mayor a menor capitalización.
+# Arabia Saudí, Dubái, Catar, Kuwait, Israel, Turquía y Sudáfrica. Yahoo no cubre Egipto.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+OPCE.TA      # OPC Energy Ltd.
+2280.SR      # Almarai Company
+ABG.JO       # Absa Group Limited
+BOUBYAN.KW   # Boubyan Bank K.S.C.P.
+IMP.JO       # Impala Platinum Holdings Limited
+SLM.JO       # Sanlam Limited
+BIMAS.IS     # BIM Birlesik Magazalar A.S.
+MMHD.TA      # Menora Mivtachim Holdings Ltd.
+BID.JO       # Bid Corporation Limited
+ENKAI.IS     # Enka Insaat ve Sanayi A.S.
+OUT.JO       # OUTsurance Group Limited
+KCHOL.IS     # Koç Holding A.S.
+THYAO.IS     # Türk Hava Yollari Anonim Ortakligi
+HAR.JO       # Harmony Gold Mining Company Limited
+ENPRA.IS     # Enpara Bank A.S.
+4030.SR      # The National Shipping Company of Saudi Arabia
+CBD.AE       # Commercial Bank of Dubai PSC
+ZAIN.KW      # Mobile Telecommunications Company K.S.C.P.
+1140.SR      # Bank Albilad
+TALABAT.AE   # Talabat Holding plc
+NED.JO       # Nedbank Group Limited
+2380.SR      # Rabigh Refining and Petrochemical Company
+SOL.JO       # Sasol Limited
+ISCTR.IS     # Türkiye Is Bankasi A.S.
+QGTS.QA      # Qatar Gas Transport Company Limited (Nakilat) (QPSC)
+CLIS.TA      # Clal Finance and Insurance Ltd
+AIRARABIA.AE # Air Arabia PJSC
+FIBI.TA      # First International Bank of Israel Ltd
+REM.JO       # Remgro Limited
+ERES.QA      # Ezdan Holding Group Q.P.S.C.
+MGDL.TA      # Migdal Insurance and Financial Holdings Ltd.
+SSW.JO       # Sibanye Stillwater Limited
+BIG.TA       # BIG Shopping Centers Ltd
+MGOR.TA      # Mega Or Holdings Ltd
+AKBNK.IS     # Akbank T.A.S.
+6015.SR      # Americana Restaurants International PLC
+BEZQ.TA      # Bezeq The Israel Telecommunication Corp. Ltd
+NWMD.TA      # NewMed Energy - Limited Partnership
+NRP.JO       # NEPI Rockcastle N.V.
+8210.SR      # Bupa Arabia for Cooperative Insurance Company
+NPH.JO       # Northam Platinum Holdings Limited
+7202.SR      # Arabian Internet and Communication Services Company
+4325.SR      # Umm Al Qura for Development and Construction Company
+MLSR.TA      # Melisron Ltd.
+4300.SR      # Dar Al Arkan Real Estate Development Company
+8010.SR      # The Company for Cooperative Insurance
+YKBNK.IS     # Yapi ve Kredi Bankasi A.S.
+PARKIN.AE    # Parkin Company P.J.S.C.
+HALKB.IS     # Türkiye Halk Bankasi A.S.
+MARK.QA      # AlRayan Bank Q.P.S.C.
+4250.SR      # Jabal Omar Development Company
+NXSN.TA      # NextVision Stabilized Systems, Ltd.
+VAKBN.IS     # Türkiye Vakiflar Bankasi Türk Anonim Ortakligi
+MABANEE.KW   # Mabanee Company K.P.S.C.
+DUBK.QA      # Dukhan Bank Q.P.S.C.
+TECOM.AE     # TECOM Group PJSC
+DIC.AE       # Dubai Investments PJSC
+CBQK.QA      # The Commercial Bank (P.S.Q.C.)
+BVT.JO       # The Bidvest Group Limited
+IGRD.QA      # Estithmar Holding Q.P.S.C.
+DUBAIRESI.AE # Dubai Residential REIT
+2382.SR      # ADES Holding Company
+4190.SR      # Jarir Marketing Company
+QIIK.QA      # Qatar International Islamic Bank (Q.P.S.C)
+2223.SR      # Saudi Aramco Base Oil Company - Luberef
+EMPOWER.AE   # Emirates Central Cooling Systems Corporation
+DORL.TA      # Doral Group Renewable Energy Resources Ltd
+RNI.JO       # Reinet Investments S.C.A.
+2290.SR      # Yanbu National Petrochemical Company
+NVPT.TA      # Navitas Petroleum, Limited Partnership
+APN.JO       # Aspen Pharmacare Holdings Limited
+DLEKG.TA     # Delek Group Ltd.
+QEWS.QA      # Nebras Energy Q.P.S.C.
+GBK.KW       # Gulf Bank K.S.C.P.
+SPEN.TA      # Shapir Engineering and Industry Ltd
+ENRG.TA      # Energix - Renewable Energies Ltd.
+FROTO.IS     # Ford Otomotiv Sanayi A.S.
+CCOLA.IS     # Coca-Cola Içecek Anonim Sirketi
+EREGL.IS     # Eregli Demir ve Çelik Fabrikalari T.A.S.
+1030.SR      # The Saudi Investment Bank
+QFLS.QA      # Qatar Fuel Company Q.P.S.C. ("WOQOD")
+ABQK.QA      # Ahli Bank Q.P.S.C.
+STRS.TA      # Strauss Group Ltd.
+PPH.JO       # Pepkor Holdings Limited
+WARBABANK.KW # Warba Bank K.S.C.P.
+KEN.TA       # Kenon Holdings Ltd.
+ELAL.TA      # El Al Israel Airlines Ltd.
+KIO.JO       # Kumba Iron Ore Limited
+4142.SR      # Riyadh Cables Group Company
+TASE.TA      # The Tel-Aviv Stock Exchange Ltd.
+OMU.JO       # Old Mutual Limited
+DFM.AE       # Dubai Financial Market P.J.S.C.
+TCELL.IS     # Turkcell Iletisim Hizmetleri A.S.
+1020.SR      # aljazira bank
+VFQS.QA      # Vodafone Qatar P.Q.S.C.
+MTRX.TA      # Matrix IT Ltd.
+1111.SR      # Saudi Tadawul Group Holding Company
+MPHC.QA      # Mesaieed Petrochemical Holding Company Q.P.S.C.
+QNNS.QA      # Qatar Navigation Q.P.S.C.
+4263.SR      # SAL Saudi Logistics Services Company
+FTAL.TA      # Fattal Holdings (1998) Ltd
+4100.SR      # Makkah Construction and Development Company
+CBK.KW       # Commercial Bank of Kuwait K.P.S.C.
+OOREDOO.KW   # National Mobile Telecommunications Company K.S.C.P.
+2083.SR      # Power and Water Utility Company for Jubail and Yanbu
+SAHOL.IS     # Haci Ömer Sabanci Holding A.S.
+SKBN.TA      # Shikun & Binui Ltd.
+SNT.JO       # Santam Ltd
+GRT.JO       # Growthpoint Properties Limited
+4164.SR      # Nahdi Medical Company
+ENERY.IS     # Enerya Enerji Anonim Sirketi
+8313.SR      # Rasan Information Technology Company
+MVNE.TA      # Mivne Real Estate (K.D) Ltd
+4002.SR      # Mouwasat Medical Services Company
+MTAV.TA      # Meitav Investment House Ltd
+FIBIH.TA     # F.I.B.I. Holdings Ltd
+TOASO.IS     # Tofas Türk Otomobil Fabrikasi Anonim Sirketi
+DIP.AE       # DIP Holding PLC
+4200.SR      # Aldrees Petroleum and Transport Services Company
+ISDMR.IS     # Iskenderun Demir ve Çelik A.S.
+ASTOR.IS     # Astor Enerji A.S.
+TTKOM.IS     # Türk Telekomünikasyon Anonim Sirketi
+CLS.JO       # Clicks Group Limited
+AMOT.TA      # Amot Investments Ltd.
+MTM.JO       # Momentum Group Limited
+ELTR.TA      # Electra Limited
+1303.SR      # Electrical Industries Company
+EXX.JO       # Exxaro Resources Limited
+PAZ.TA       # Paz Retail And Energy Ltd.
+BURG.KW      # Burgan Bank K.P.S.C.
+MSKE.TA      # Meshek Energy - Renewable Energies Ltd.
+ENJSA.IS     # Enerjisa Enerji A.S.
+TDHR.TA      # Tidhar Group Ltd.
+TBS.JO       # Tiger Brands Limited
+BRES.QA      # Barwa Real Estate Company Q.P.S.C.
+ISRO.TA      # Isrotel Ltd.
+VKE.JO       # Vukile Property Fund Limited
+AHGAZ.IS     # Ahlatci Dogal Gaz Dagitim Enerji ve Yatirim A.S.
+BSEN.TA      # Bet Shemesh Engines Holdings (1997) Ltd
+SOHOE.IS     # Soho Giyim Ve Enerji Anonim Sirketi
+ABK.KW       # Al Ahli Bank of Kuwait K.S.C.P.
+8230.SR      # Al Rajhi Company for Cooperative Insurance
+INVES.IS     # Investco Holding A.S.
+GVYM.TA      # Gav-Yam Lands Corp. Ltd
+DHBK.QA      # Doha Bank Q.P.S.C.
+MRP.JO       # Mr Price Group Limited
+AFPR.TA      # AFI Properties Ltd.
+DIMRI.TA     # Y.H. Dimri Construction & Development Ltd
+7200.SR      # Al Moammar Information Systems Company
+QATI.QA      # Qatar Insurance Company Q.S.P.C.
+RDF.JO       # Redefine Properties Limited
+SAE.TA       # Shufersal Ltd
+BOX.JO       # Boxer Retail Limited
+1212.SR      # Astra Industrial Group Company
+KST.JO       # PSG Financial Services Limited
+VRDS.TA      # Veridis Environment Ltd
+PTNR.TA      # Partner Communications Company Ltd.
+2381.SR      # Arabian Drilling Company

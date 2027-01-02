@@ -1,0 +1,38 @@
+# Oceanía. Big caps: 10.000 M€ o más. 34 empresas, de mayor a menor capitalización.
+# Australia y Nueva Zelanda.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+BHP.AX       # BHP Group Limited
+CBA.AX       # Commonwealth Bank of Australia
+WBC.AX       # Westpac Banking Corporation
+ANZ.AX       # ANZ Group Holdings Limited
+NAB.AX       # National Australia Bank Limited
+CSL.AX       # CSL Limited
+WES.AX       # Wesfarmers Limited
+WDS.AX       # Woodside Energy Group Ltd
+GMG.AX       # Goodman Group
+TLS.AX       # Telstra Group Limited
+TCL.AX       # Transurban Group
+WOW.AX       # Woolworths Group Limited
+QBE.AX       # QBE Insurance Group Limited
+FMG.AX       # Fortescue Ltd
+ALL.AX       # Aristocrat Leisure Limited
+SGH.AX       # SGH Limited
+NST.AX       # Northern Star Resources Limited
+COL.AX       # Coles Group Limited
+BXB.AX       # Brambles Limited
+SIG.AX       # Sigma Healthcare Limited
+STO.AX       # Santos Limited
+CPU.AX       # Computershare Limited
+PME.AX       # Pro Medicus Limited
+EVN.AX       # Evolution Mining Limited
+FPH.NZ       # Fisher & Paykel Healthcare Corporation Limited
+SUN.AX       # Suncorp Group Limited
+IAG.AX       # Insurance Australia Group Limited
+ORG.AX       # Origin Energy Limited
+S32.AX       # South32 Limited
+REA.AX       # REA Group Limited
+WTC.AX       # WiseTech Global Limited
+SOL.AX       # Washington H. Soul Pattinson and Company Limited
+SCG.AX       # Scentre Group
+LYC.AX       # Lynas Rare Earths Limited

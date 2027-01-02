@@ -1,0 +1,98 @@
+# Oceanía. Mid caps: de 2.000 a 10.000 M€. 94 empresas, de mayor a menor capitalización.
+# Australia y Nueva Zelanda.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+GMD.AX       # Genesis Minerals Limited
+BSL.AX       # BlueScope Steel Limited
+MPL.AX       # Medibank Private Limited
+XRO.AX       # Xero Limited
+QAN.AX       # Qantas Airways Limited
+APA.AX       # APA Group
+ASX.AX       # ASX Limited
+RHC.AX       # Ramsay Health Care Limited
+CDA.AX       # Codan Limited
+AIA.NZ       # Auckland International Airport Limited
+MEL.NZ       # Meridian Energy Limited
+TLC.AX       # The Lottery Corporation Limited
+IFT.NZ       # Infratil Limited
+3DA.AX       # Amaero Inc.
+VCX.AX       # Vicinity Centres
+SHL.AX       # Sonic Healthcare Limited
+FCG.NZ       # Fonterra Co-operative Group Limited
+TNE.AX       # Technology One Limited
+SGP.AX       # Stockland
+CAR.AX       # CAR Group Limited
+COH.AX       # Cochlear Limited
+ORI.AX       # Orica Limited
+REH.AX       # Reece Limited
+NXT.AX       # NEXTDC Limited
+CHC.AX       # Charter Hall Group
+SFR.AX       # Sandfire Resources Limited
+PLS.AX       # PLS Group Limited
+GPT.AX       # The GPT Group
+LNW.AX       # Light & Wonder, Inc.
+MIN.AX       # Mineral Resources Limited
+MCY.NZ       # Mercury NZ Limited
+AFI.AX       # Australian Foundation Investment Company Limited
+YAL.AX       # Yancoal Australia Ltd
+TPG.AX       # TPG Telecom Limited
+ALQ.AX       # ALS Limited
+ALD.AX       # Ampol Limited
+CEN.NZ       # Contact Energy Limited
+PRU.AX       # Perseus Mining Limited
+JBH.AX       # JB Hi-Fi Limited
+CGF.AX       # Challenger Limited
+MGR.AX       # Mirvac Group
+GGP.AX       # Greatland Resources Limited
+ARG.AX       # Argo Investments Limited
+RMS.AX       # Ramelius Resources Limited
+CMM.AX       # Capricorn Metals Ltd
+WHC.AX       # Whitehaven Coal Limited
+CWY.AX       # Cleanaway Waste Management Limited
+DXS.AX       # DEXUS
+ANN.AX       # Ansell Limited
+AZJ.AX       # Aurizon Holdings Limited
+AGL.AX       # AGL Energy Limited
+MFT.NZ       # Mainfreight Limited
+ALX.AX       # Atlas Arteria Limited
+DNL.AX       # Dyno Nobel Limited
+BEN.AX       # Bendigo and Adelaide Bank Limited
+HUB.AX       # HUB24 Limited
+L1G.AX       # L1 Group Limited
+EDV.AX       # Endeavour Group Limited
+WGX.AX       # Westgold Resources Limited
+TWE.AX       # Treasury Wine Estates Limited
+WOR.AX       # Worley Limited
+DOW.AX       # Downer EDI Limited
+AMP.AX       # AMP Limited
+HVN.AX       # Harvey Norman Holdings Limited
+RRL.AX       # Regis Resources Limited
+SEK.AX       # SEEK Limited
+PDI.AX       # PDI Gold Limited
+NHC.AX       # New Hope Corporation Limited
+EMR.AX       # Emerald Resources NL
+POT.NZ       # Port of Tauranga Limited
+WAF.AX       # West African Resources Limited
+BOQ.AX       # Bank of Queensland Limited
+TLX.AX       # Telix Pharmaceuticals Limited
+AUB.AX       # AUB Group Limited
+ATM.NZ       # The a2 Milk Company Limited
+VNT.AX       # Ventia Services Group Limited
+APE.AX       # Eagers Automotive Limited
+BRG.AX       # Breville Group Limited
+NWL.AX       # Netwealth Group Limited
+MP1.AX       # Megaport Limited
+BFL.AX       # BSP Financial Group Limited
+IGO.AX       # IGO Limited
+EBO.AX       # EBOS Group Limited
+VCT.NZ       # Vector Limited
+SGM.AX       # Sims Limited
+VEA.AX       # Viva Energy Group Limited
+SPK.NZ       # Spark New Zealand Limited
+PDN.AX       # Paladin Energy Ltd
+IMR.AX       # Imricor Medical Systems, Inc.
+NHF.AX       # nib holdings limited
+MND.AX       # Monadelphous Group Limited
+PNI.AX       # Pinnacle Investment Management Group Limited
+NWH.AX       # NRW Holdings Limited
+CNU.NZ       # Chorus Limited

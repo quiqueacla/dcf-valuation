@@ -1,0 +1,88 @@
+# Canadá. Mid caps: de 2.000 a 10.000 M€. 84 empresas, de mayor a menor capitalización.
+# Toronto (TSX y TSX Venture), CSE y Cboe Canada.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+ATRL.TO      # AtkinsRéalis Group Inc.
+CU.TO        # Canadian Utilities Limited
+STN.TO       # Stantec Inc.
+QBR-B.TO     # Quebecor Inc.
+CAE.TO       # CAE Inc.
+CPX.TO       # Capital Power Corporation
+GMIN.TO      # G Mining Ventures Corp.
+CHP-UN.TO    # Choice Properties Real Estate Investment Trust
+CTC-A.TO     # Canadian Tire Corporation, Limited
+TFII.TO      # TFI International Inc.
+FTT.TO       # Finning International Inc.
+SOBO.TO      # South Bow Corporation
+EMP-A.TO     # Empire Company Limited
+APTX.TO      # Apotex Health Corp.
+TPX-B.TO     # Molson Coors Canada Inc.
+DPM.TO       # DPM Metals Inc.
+ACO-X.TO     # ATCO Ltd.
+IVN.TO       # Ivanhoe Mines Ltd.
+GRGD.TO      # Groupe Dynamite Inc.
+TVE.TO       # Tamarack Valley Energy Ltd.
+DFY.TO       # Definity Financial Corporation
+EFN.TO       # Element Fleet Management Corp.
+ONEX.TO      # Onex Corporation
+PSK.TO       # PrairieSky Royalty Ltd.
+CSH-UN.TO    # Chartwell Retirement Residences
+ARTG.V       # Artemis Gold Inc.
+DSV.TO       # Discovery Mining Ltd.
+OGC.TO       # OceanaGold Corporation
+CS.TO        # Capstone Copper Corp.
+MDA.TO       # MDA Space Ltd.
+NXE.TO       # NexGen Energy Ltd.
+EIF.TO       # Exchange Income Corporation
+U-U.TO       # Sprott Physical Uranium Trust
+TA.TO        # TransAlta Corporation
+SCR.TO       # Strathcona Resources Ltd.
+KXS.TO       # Kinaxis Inc.
+WFG.TO       # West Fraser Timber Co. Ltd.
+LMN.V        # Lumine Group Inc.
+NPI.TO       # Northland Power Inc.
+REI-UN.TO    # RioCan Real Estate Investment Trust
+ELF.TO       # E-L Financial Corporation Limited
+MAU.TO       # Montage Gold Corp.
+GEI.TO       # Gibson Energy Inc.
+AC.TO        # Air Canada
+TXR.TO       # Torex Resources Inc.
+KNT.TO       # K92 Mining Inc.
+DOO.TO       # BRP Inc.
+GRT-UN.TO    # Granite Real Estate Investment Trust
+SRU-UN.TO    # SmartCentres Real Estate Investment Trust
+LNR.TO       # Linamar Corporation
+PEY.TO       # Peyto Exploration & Development Corp.
+SKE.TO       # Skeena Resources Limited
+BDT.TO       # Bird Construction Inc.
+CAR-UN.TO    # Canadian Apartment Properties Real Estate Investment Trust
+FCR-UN.TO    # First Capital Real Estate Investment Trust
+POU.TO       # Paramount Resources Ltd.
+CRT-UN.TO    # CT Real Estate Investment Trust
+TPZ.TO       # Topaz Energy Corp.
+AYA.TO       # Aya Gold & Silver Inc.
+EQB.TO       # EQB Inc.
+AAUC.TO      # Allied Gold Corporation
+PBH.TO       # Premium Brands Holdings Corporation
+CEU.TO       # CES Energy Solutions Corp.
+IPCO.TO      # International Petroleum Corporation
+ARE.TO       # Aecon Group Inc.
+EFX.TO       # Enerflex Ltd.
+TSAT.TO      # Telesat Corporation
+BTE.TO       # Baytex Energy Corp.
+PMZ-UN.TO    # Primaris Real Estate Investment Trust
+NGEX.TO      # NGEx Minerals Ltd.
+TKO.TO       # Trekor Metals Limited
+RUS.TO       # Russel Metals Inc.
+DIR-UN.TO    # Dream Industrial Real Estate Investment Trust
+SJ.TO        # Stella-Jones Inc.
+MFI.TO       # Maple Leaf Foods Inc.
+WDO.TO       # Wesdome Gold Mines Ltd.
+EIT-UN.TO    # Canoe EIT Income
+SEA.TO       # Seabridge Gold Inc.
+FIH-U.TO     # Fairfax India Holdings Corporation
+VNP.TO       # 5N Plus Inc.
+BYD.TO       # Boyd Group Services Inc.
+SDE.TO       # Spartan Delta Corp.
+RGSI.TO      # Rockpoint Gas Storage Inc.
+CRR-UN.TO    # Crombie Real Estate Investment Trust

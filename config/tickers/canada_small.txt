@@ -1,0 +1,195 @@
+# Canadá. Small caps: de 300 a 2.000 M€. 191 empresas, de mayor a menor capitalización.
+# Toronto (TSX y TSX Venture), CSE y Cboe Canada.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+BEI-UN.TO    # Boardwalk Real Estate Investment Trust
+NWC.TO       # The North West Company Inc.
+EXE.TO       # Extendicare Inc.
+NFI.TO       # NFI Group Inc.
+ALS.TO       # Altius Minerals Corporation
+KEL.TO       # Kelt Exploration Ltd.
+FRU.TO       # Freehold Royalties Ltd.
+WTE.TO       # Westshore Terminals Investment Corporation
+TVK.TO       # TerraVest Industries Inc.
+BDGI.TO      # Badger Infrastructure Solutions Ltd.
+GFR.TO       # Greenfire Resources Ltd.
+MTL.TO       # Mullen Group Ltd.
+DML.TO       # Denison Mines Corp.
+ATS.TO       # ATS Corporation
+CCA.TO       # Cogeco Communications Inc.
+SIA.TO       # Sienna Senior Living Inc.
+SXGC.TO      # Southern Cross Gold Consolidated Ltd.
+VET.TO       # Vermilion Energy Inc.
+SIS.TO       # Savaria Corporation
+AAV.TO       # Advantage Energy Ltd.
+KMP-UN.TO    # Killam Apartment REIT
+MSA.TO       # Mineros S.A.
+SGD.TO       # Snowline Gold Corp.
+TOY.TO       # Spin Master Corp.
+HPS-A.TO     # Hammond Power Solutions Inc.
+HR-UN.TO     # H&R Real Estate Investment Trust
+RCH.TO       # Richelieu Hardware Ltd.
+CJ.TO        # Cardinal Energy Ltd.
+PXT.TO       # Parex Resources Inc.
+LUNR.TO      # LunR Royalties Corp.
+CJT.TO       # Cargojet Inc.
+PD.TO        # Precision Drilling Corporation
+CHEM.TO      # Chemtrade Inc.
+BIR.TO       # Birchcliff Energy Ltd.
+LNF.TO       # Leon's Furniture Limited
+AIF.TO       # Altus Group Limited
+PET.TO       # Pet Valu Holdings Ltd.
+MEQ.TO       # Mainstreet Equity Corp.
+UNC.TO       # United Corporations Ord
+LAS-A.TO     # Lassonde Industries Inc.
+ORE.TO       # Orezone Gold Corporation
+ABRA.TO      # AbraSilver Resource Corp.
+AFM.V        # Alphamin Resources Corp.
+TNZ.TO       # Tenaz Energy Corp.
+CAS.TO       # Cascades Inc.
+SVI.TO       # StorageVault Canada Inc.
+FDY.TO       # Faraday Copper Corp.
+BZ.V         # Benz Mining Corp.
+CF.TO        # Canaccord Genuity Group Inc.
+HG.CN        # HydroGraph Clean Power Inc.
+VLE.TO       # Valeura Energy Inc.
+BDI.TO       # Black Diamond Group Limited
+TSU.TO       # Trisura Group Ltd.
+NEO.TO       # Neo Performance Materials Inc.
+LBS.TO       # Life & Banc Split Corp.
+TOT.TO       # Total Energy Services Inc.
+SOIL.TO      # Saturn Oil & Gas Inc.
+CURA.TO      # Curaleaf Holdings, Inc.
+RIO.TO       # Rio2 Limited
+GTII.CN      # Green Thumb Industries Inc.
+RAY.TO       # Stingray Group Inc.
+TCW.TO       # Trican Well Service Ltd.
+DFN.TO       # Dividend 15 Split Corp.
+GUD.TO       # Knight Therapeutics Inc.
+ARG.TO       # Amerigo Resources Ltd.
+MDI.TO       # Major Drilling Group International Inc.
+LIF.TO       # Labrador Iron Ore Royalty Corporation
+PNG.V        # Kraken Robotics Inc.
+GGD.TO       # GoGold Resources Inc.
+DXT.TO       # Dexterra Group Inc.
+HMMC.TO      # Hemlo Mining Corp.
+MRC.TO       # Morguard Corporation
+PRL.TO       # Propel Holdings Inc.
+SLS.TO       # Solaris Resources Inc.
+VITL-UN.TO   # Vital Infrastructure Property Trust
+HSLV.TO      # Highlander Silver Corp.
+SFC.TO       # Sagicor Financial Company Ltd.
+CVG.TO       # Clairvest Group Inc.
+DHT-UN.TO    # DRI Healthcare Trust
+MATR.TO      # Mattr Corp.
+AGTF.TO      # AGT Food and Ingredients Inc.
+LGD.TO       # Liberty Gold Corp.
+SGR-UN.TO    # Slate Grocery REIT
+SPB.TO       # Superior Plus Corp.
+PSI.TO       # Pason Systems Inc.
+CADY.TO      # Cadillac Mines Corporation
+LGN.V        # Logan Energy Corp.
+OM.TO        # Osisko Metals Incorporated
+RFA.TO       # RFA Financial Inc.
+MRG-UN.TO    # Morguard North American Residential Real Estate Investment Trust
+TLO.TO       # Talon Metals Corp.
+SGY.TO       # Surge Energy Inc.
+FDR.V        # Founders Metals Inc.
+FTG.TO       # Firan Technology Group Corporation
+NCX.V        # NorthIsle Copper and Gold Inc.
+ADEN.TO      # ADENTRA Inc.
+CGX.TO       # Cineplex Inc.
+GOOS.TO      # Canada Goose Holdings Inc.
+VRSA.TO      # Versa Bancorp
+MTY.TO       # MTY Food Group Inc.
+MKP.TO       # MCAN Mortgage Corporation
+FF.TO        # First Mining Gold Corp.
+CUP-U.TO     # Caribbean Utilities Company, Ltd.
+AGF-B.TO     # AGF Management Limited
+CIA.TO       # Champion Iron Limited
+CGY.TO       # Calian Group Ltd.
+TCS.TO       # Tecsys Inc.
+AW.TO        # A & W Food Services of Canada Inc.
+DBM.TO       # Doman Building Materials Group Ltd.
+DRM.TO       # Dream Unlimited Corp.
+RSI.TO       # Rogers Sugar Inc.
+MARI.TO      # Marimaca Copper Corp.
+IFP.TO       # Interfor Corporation
+OGG.V        # Osisko Gold Group Inc.
+OMG.V        # Omai Gold Mines Corp.
+WELL.TO      # WELL Health Technologies Corp.
+TALA.TO      # Talamore Mining Corp.
+TWM.TO       # Tidewater Midstream and Infrastructure Ltd.
+ARA.TO       # Aclara Resources Inc.
+WJX.TO       # Wajax Corporation
+OBE.TO       # Obsidian Energy Ltd.
+ET.TO        # Evertz Technologies Limited
+III.TO       # Imperial Metals Corporation
+NXR-UN.TO    # Nexus Industrial REIT
+ASTL.TO      # Algoma Steel Group Inc.
+ESI.TO       # Ensign Energy Services Inc.
+DLCG.TO      # Dominion Lending Centres Inc.
+AP-UN.TO     # Allied Properties Real Estate Investment Trust
+CHR.TO       # Chorus Aviation Inc.
+QRC.TO       # Queen's Road Capital Investment Ltd.
+HLF.TO       # High Liner Foods Incorporated
+HSTR.TO      # Heliostar Metals Ltd.
+FTN.TO       # Financial 15 Split Corp.
+MRE.TO       # Martinrea International Inc.
+MHC-U.TO     # Flagship Communities Real Estate Investment Trust
+MNO.TO       # Meridian Mining Plc
+ENGH.TO      # Enghouse Systems Limited
+NFGC.TO      # New Found Gold Corp.
+RML.V        # Rusoro Mining Ltd.
+APR-UN.TO    # Automotive Properties Real Estate Investment Trust
+TLG.TO       # Troilus Mining Corp.
+DTOL.TO      # D2L Inc.
+BK.TO        # Canadian Banc Corp Share A
+GSY.TO       # goeasy Ltd.
+DIV.TO       # Diversified Royalty Corp.
+GRZ.V        # Gold Reserve Ltd.
+SLG.V        # San Lorenzo Gold Corp.
+LMCU.TO      # Lumina Metals Corp.
+ZDC.V        # Zedcor Inc.
+PRV-UN.TO    # Pro Real Estate Investment Trust
+TWC.TO       # TWC Enterprises Limited
+APM.TO       # Andean Precious Metals Corp.
+BYN.V        # Banyan Gold Corp.
+ISO.TO       # IsoEnergy Ltd.
+FISH.V       # Sailfish Royalty Corp.
+PLZ-UN.TO    # Plaza Retail REIT
+ALDE.V       # Aldebaran Resources Inc.
+REG.V        # Regulus Resources Inc.
+CFW.TO       # Calfrac Well Services Ltd.
+ACQ.TO       # AutoCanada Inc.
+FEC.TO       # Frontera Energy Corporation
+KITS.TO      # Kits Eyecare Ltd.
+MRD.TO       # Melcor Developments Ltd.
+ATX.TO       # ATEX Resources Inc.
+AMX.V        # Amex Gold Mining Inc.
+TAU.V        # Thesis Gold & Silver Inc.
+KBL.TO       # K-Bro Linen Inc.
+FFN.TO       # North American Financial 15 Split Corp.
+AI.TO        # Atrium Mortgage Investment Corporation
+GSKR.V       # Goldsky Resources Corp.
+TTS.V        # Tintina Mines Limited
+ABXX.TO      # Abaxx Technologies Inc.
+NRR-UN.TO    # Northview Residential REIT
+CGO.TO       # Cogeco Inc.
+RDS.V        # Radisson Mining Resources Inc.
+PHX.TO       # PHX Energy Services Corp.
+TAL.TO       # PetroTal Corp.
+TCL-A.TO     # Transcontinental Inc.
+CVVY.TO      # Cavvy Energy Ltd.
+BGG.TO       # BG Gold Corporation
+IPO.TO       # InPlay Oil Corp.
+DRUG.CN      # Bright Minds Biosciences Inc.
+MRT-UN.TO    # Morguard Real Estate Investment Trust
+NICU.TO      # Magna Mining Inc.
+AVTC.V       # Aventus Capital Inc.
+ETG.TO       # Entrée Resources Ltd.
+GO-U.TO      # GO Residential Real Estate Investment Trust
+AUXX.V       # Gold X2 Mining Inc.
+BIG.V        # Hercules Metals Corp.
+AQM.V        # Aquitaine Metals Corp.
+VHI.TO       # Vitalhub Corp.

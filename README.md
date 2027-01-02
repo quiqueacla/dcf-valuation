@@ -145,6 +145,7 @@ dcf IDR.MC --vt vt_mult --set exit_multiple=10  # VT por múltiplo de salida (EV
 dcf IDR.MC --set ronic=12%                      # RONIC del value driver (por defecto, ROIC histórico limitado)
 dcf ITX.MC --from-cache data/cache/ITX.MC/20261118T103000Z   # repetir sin red
 dcf -f config/tickers/ibex35.txt --download --pause 30       # solo descargar, poco a poco (reanudable)
+dcf -f config/tickers/europa_big.txt --download --cache-hours 72  # listas por región y tamaño (manual §7.5)
 dcf ITX.MC --cache-hours 0                     # descargar de nuevo (por defecto reutiliza 24 h)
 ```
 

@@ -1,0 +1,59 @@
+# Canadá. Big caps: 10.000 M€ o más. 55 empresas, de mayor a menor capitalización.
+# Toronto (TSX y TSX Venture), CSE y Cboe Canada.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+RY.TO        # Royal Bank of Canada
+TD.TO        # The Toronto-Dominion Bank
+ENB.TO       # Enbridge Inc.
+BMO.TO       # Bank of Montreal
+BNS.TO       # The Bank of Nova Scotia
+CNQ.TO       # Canadian Natural Resources Limited
+CM.TO        # Canadian Imperial Bank of Commerce
+CP.TO        # Canadian Pacific Kansas City Limited
+SU.TO        # Suncor Energy Inc.
+CNR.TO       # Canadian National Railway Company
+TRP.TO       # TC Energy Corporation
+MFC.TO       # Manulife Financial Corporation
+GWO.TO       # Great-West Lifeco Inc.
+IMO.TO       # Imperial Oil Limited
+ATD.TO       # Alimentation Couche-Tard Inc.
+L.TO         # Loblaw Companies Limited
+NA.TO        # National Bank of Canada
+CVE.TO       # Cenovus Energy Inc.
+FFH.TO       # Fairfax Financial Holdings Limited
+POW.TO       # Power Corporation of Canada
+DOL.TO       # Dollarama Inc.
+CSU.TO       # Constellation Software Inc.
+SLF.TO       # Sun Life Financial Inc.
+IFC.TO       # Intact Financial Corporation
+PPL.TO       # Pembina Pipeline Corporation
+WN.TO        # George Weston Limited
+FTS.TO       # Fortis Inc.
+CCO.TO       # Cameco Corporation
+TECK-B.TO    # Teck Resources Limited
+H.TO         # Hydro One Limited
+BBD-B.TO     # Bombardier Inc.
+RCI-B.TO     # Rogers Communications Inc.
+BCE.TO       # BCE Inc.
+WSP.TO       # WSP Global Inc.
+GIB-A.TO     # CGI Inc.
+GFL.TO       # GFL Environmental Inc.
+TOU.TO       # Tourmaline Oil Corp.
+FM.TO        # First Quantum Minerals Ltd.
+LUG.TO       # Lundin Gold Inc.
+T.TO         # TELUS Corporation
+LUN.TO       # Lundin Mining Corporation
+EMA.TO       # Emera Incorporated
+MG.TO        # Magna International Inc.
+WCP.TO       # Whitecap Resources Inc.
+MRU.TO       # Metro Inc.
+IGM.TO       # IGM Financial Inc.
+TOI.V        # Topicus.com Inc.
+IAG.TO       # iA Financial Corporation Inc.
+ALA.TO       # AltaGas Ltd.
+X.TO         # TMX Group Limited
+CCL-B.TO     # CCL Industries Inc.
+ATZ.TO       # Aritzia Inc.
+SAP.TO       # Saputo Inc.
+KEY.TO       # Keyera Corp.
+TIH.TO       # Toromont Industries Ltd.

@@ -1,0 +1,57 @@
+# Oriente Medio y África. Big caps: 10.000 M€ o más. 53 empresas, de mayor a menor capitalización.
+# Arabia Saudí, Dubái, Catar, Kuwait, Israel, Turquía y Sudáfrica. Yahoo no cubre Egipto.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+2222.SR      # Saudi Arabian Oil Company
+1120.SR      # Al Rajhi Banking and Investment Corporation
+EMIRATESNBD.AE # Emirates NBD Bank PJSC
+1180.SR      # The Saudi National Bank
+1211.SR      # Saudi Arabian Mining Company (Maaden)
+7010.SR      # Saudi Telecom Company
+QNBK.QA      # Qatar National Bank (Q.P.S.C.)
+KFH.KW       # Kuwait Finance House K.S.C.P.
+DEWA.AE      # Dubai Electricity and Water Authority (PJSC)
+2010.SR      # Saudi Basic Industries Corporation
+EMAAR.AE     # Emaar Properties PJSC
+ASELS.IS     # ASELSAN Elektronik Sanayi ve Ticaret Anonim Sirketi
+2082.SR      # ACWA Power Company
+LUMI.TA      # Bank Leumi le-Israel B.M.
+POLI.TA      # Bank Hapoalim B.M.
+CPI.JO       # Capitec Limited
+NPN.JO       # Naspers Limited
+FSR.JO       # FirstRand Limited
+SBK.JO       # Standard Bank Group Limited
+NBK.KW       # National Bank of Kuwait S.A.K.P.
+MTN.JO       # MTN Group Limited
+DIB.AE       # Dubai Islamic Bank P.J.S.C.
+1010.SR      # Riyad Bank
+VOD.JO       # Vodacom Group Limited
+DU.AE        # Emirates Integrated Telecommunications Company PJSC
+4013.SR      # Dr. Sulaiman Al Habib Medical Services Group Company
+IQCD.QA      # Industries Qatar Q.P.S.C.
+5110.SR      # Saudi Energy Company
+1060.SR      # Saudi Awwal Bank
+VAL.JO       # Valterra Platinum Limited
+MZTF.TA      # Mizrahi Tefahot Bank Ltd.
+MASQ.AE      # Mashreqbank PSC
+1150.SR      # Alinma Bank
+EMAARDEV.AE  # Emaar Development PJSC
+QIBK.QA      # Qatar Islamic Bank (Q.P.S.C.)
+QNBTR.IS     # QNB Bank A.S.
+2020.SR      # SABIC Agri-Nutrients Company
+TUPRS.IS     # Türkiye Petrol Rafinerileri A.S.
+SALIK.AE     # Salik Company P.J.S.C.
+7203.SR      # Elm Company
+ORDS.QA      # Ooredoo Q.P.S.C.
+PHOE.TA      # Phoenix Financial Ltd.
+4280.SR      # Kingdom Holding Company
+7020.SR      # Etihad Etisalat Company
+AZRG.TA      # Azrieli Group Ltd.
+1050.SR      # Banque Saudi Fransi
+DSCT.TA      # Israel Discount Bank Limited
+GARAN.IS     # Turkiye Garanti Bankasi A.S.
+DSY.JO       # Discovery Limited
+1080.SR      # Arab National Bank
+HARL.TA      # Harel Insurance Investments & Financial Services Ltd
+SHP.JO       # Shoprite Holdings Ltd
+ENLT.TA      # Enlight Renewable Energy Ltd

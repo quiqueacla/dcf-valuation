@@ -1,0 +1,474 @@
+# Oriente Medio y África. Small caps: de 300 a 2.000 M€. 470 empresas, de mayor a menor capitalización.
+# Arabia Saudí, Dubái, Catar, Kuwait, Israel, Turquía y Sudáfrica. Yahoo no cubre Egipto.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+TRALT.IS     # Turk Altin Isletmeleri A.S.
+7030.SR      # Mobile Telecommunications Company Saudi Arabia
+4015.SR      # Jamjoom Pharmaceuticals Factory Company
+2250.SR      # Saudi Industrial Investment Group
+ETIHADENERGY.AE # Etihad Energy Holding PJSC
+2310.SR      # Sahara International Petrochemical Company
+4090.SR      # Taiba Investment Company
+TKG.JO       # Telkom SA SOC Ltd
+ALEC.AE      # ALEC Holdings PJSC
+QAMC.QA      # Qatar Aluminium Manufacturing Company Q.P.S.C.
+TABREED.AE   # National Central Cooling Company PJSC
+BOURSA.KW    # Boursa Kuwait Securities Company K.P.S.C.
+NYAX.TA      # Nayax Ltd.
+TAVHL.IS     # TAV Havalimanlari Holding A.S.
+ALANSARI.AE  # Al Ansari Financial Services PJSC
+DRD.JO       # DRDGOLD Limited
+PMR.JO       # Premier Group Limited
+SALAM_BAH.AE # Al Salam Bank B.S.C.
+2350.SR      # Saudi Kayan Petrochemical Company
+ARPT.TA      # Airport City Ltd.
+ILCO.TA      # Israel Corporation Ltd
+CEL.TA       # Cellcom Israel Ltd.
+KRO.JO       # Karooooo Ltd.
+FFB.JO       # Fortress Real Estate Investments Limited
+ADH.JO       # ADvTECH Limited
+FORTY.TA     # Formula Systems (1985) Ltd.
+SISE.IS      # Türkiye Sise Ve Cam Fabrikalari A.S.
+GFH.KW       # GFH Bank B.S.C.
+STC.KW       # Kuwait Telecommunications Company K.S.C.P.
+ECNR.TA      # Econergy Ltd
+ALHE.TA      # Alony-Hetz Properties & Investments Ltd
+DELG.TA      # Delta Galil Industries Ltd.
+WHL.JO       # Woolworths Holdings Limited
+GUBRF.IS     # Gübre Fabrikalari Türk Anonim Sirketi
+HLAN.TA      # Hilan Ltd.
+ONE.TA       # One Software Technologies Ltd
+RYGYO.IS     # Reysas Gayrimenkul Yatirim Ortakligi A.S.
+BRSAN.IS     # Borusan Birlesik Boru Fabrikalari Sanayi ve Ticaret A.S.
+NOFR.TA      # O.Y. Nofar Energy Ltd
+4310.SR      # Knowledge Economic City Company
+4004.SR      # Dallah Healthcare Company
+ISRA.TA      # Isramco Negev 2 Limited Partnership
+ORL.TA       # Oil Refineries Ltd.
+TRPZ.TA      # Turpaz Industries Ltd
+4264.SR      # Flynas Company
+DTC.AE       # Dubai Taxi Company P.J.S.C.
+4321.SR      # Arabian Centres Company
+AEFES.IS     # Anadolu Efes Biracilik ve Malt Sanayii Anonim Sirketi
+NIND.KW      # National Industries Group Holding - KPSC
+PKENT.IS     # Petrokent Turizm A.S.
+MPARK.IS     # MLP Saglik Hizmetleri A.S.
+4017.SR      # Dr. Soliman Abdel Kader Fakeeh Hospital Company
+2050.SR      # Savola Group Company
+TRGYO.IS     # Torunlar Gayrimenkul Yatirim Ortakligi A.S.
+ARI.JO       # African Rainbow Minerals Limited
+IBI.TA       # I.B.I. Investment House Ltd
+AVI.JO       # AVI Limited
+PGSUS.IS     # Pegasus Hava Tasimaciligi Anonim Sirketi
+RATI.TA      # Ratio Energies - Limited Partnership
+AKSEN.IS     # Aksa Enerji Üretim A.S.
+GNRS.TA      # Generation Capital Ltd
+2330.SR      # Advanced Petrochemical Company
+ASHG.TA      # Ashtrom Group Ltd.
+OYAKC.IS     # OYAK Çimento Fabrikalari A.S.
+YHNF.TA      # M.Yochananof and Sons (1988) Ltd
+KTLEV.IS     # Katilimevim Tasarruf Finansman Anonim Sirketi
+2270.SR      # Saudia Dairy & Foodstuff Company
+KSTN.TA      # Keystone Infra Ltd
+ZRGYO.IS     # Ziraat Gayrimenkul Yatirim Ortakligi A.S.
+KRE.KW       # Kuwait Real Estate Company K.P.S.C.
+MGROS.IS     # Migros Ticaret A.S.
+MAXO.TA      # Max Stock Ltd.
+4003.SR      # United Electronics Company
+KENT.IS      # Kent Gida Maddeleri Sanayii ve Ticaret A.S.
+DTC.JO       # Datatec Limited
+RES.JO       # Resilient REIT Limited
+RMLI.TA      # Rami Levi Chain Stores Hashikma Marketing 2006 Ltd
+4020.SR      # Saudi Real Estate Company
+4084.SR      # Derayah Financial Company
+4220.SR      # Emaar The Economic City
+KIB.KW       # Kuwait International Bank K.S.C.P.
+AHCS.QA      # Aamal Company Q.P.S.C.
+FOX.TA       # Fox-Wizel Ltd.
+LAPD.TA      # Lapidoth Capital Ltd
+SASA.IS      # Sasa Polyester Sanayi A.S.
+AURA.TA      # Aura Investments Ltd.
+SPINNEYS.AE  # Spinneys 1961 Holding plc
+HYP.JO       # Hyprop Investments Limited
+SELEC.IS     # Selçuk Ecza Deposu Ticaret ve Sanayi A.S.
+ISCN.TA      # Israel Canada (T.R.) Ltd.
+AMPA.TA      # Ampa Ltd
+2230.SR      # Saudi Chemical Holding Company
+1322.SR      # Al Masane Al Kobra Mining Company
+3040.SR      # Qassim Cement Company
+INRM.TA      # Inrom Construction Industries Ltd
+1810.SR      # Seera Holding Group
+4072.SR      # MBC Group
+BPCC.KW      # Boubyan Petrochemical Company K.S.C.P.
+RIT1.TA      # Reit 1 Ltd
+IDIN.TA      # I.D.I. Insurance Company Ltd.
+NTC.JO       # Netcare Limited
+TKFEN.IS     # Tekfen Holding Anonim Sirketi
+AYAL.TA      # Ayalon Insurance Company Ltd
+1321.SR      # East Pipes Integrated Company for Industry
+2080.SR      # National Gas and Industrialization Company
+QFBQ.QA      # Lesha Bank LLC
+NRE.KW       # National Real Estate Company - K.P.S.C.
+EQTL.TA      # Equital Ltd.
+GINS.KW      # Gulf Insurance Group K.S.C.P.
+4161.SR      # BinDawood Holding Company
+ALG.KW       # Ali Al-Ghanim Sons Automotive Company K.S.C.P.
+QNBFK.IS     # QNB Finansal Kiralama A.S.
+IES.TA       # I.E.S Holdings Ltd
+UNMI.TA      # Universal Motors Israel Ltd
+6004.SR      # CATRION Catering Holding Company
+SBEN.TA      # Shikun & Binui Energy Ltd
+AJMANBANK.AE # Ajman Bank PJSC
+AVSR.TA      # Avisror and Sons Building and Development Works Ltd
+ISCD.TA      # Isracard Ltd.
+MKHZN.KW     # Makhazen
+GND.JO       # Grindrod Limited
+AMANAT.AE    # Amanat Holdings PJSC
+2060.SR      # National Industrialization Company
+4018.SR      # Almoosa Health Company
+RMON.TA      # Rimon Consulting & Management Services Ltd.
+DCP.JO       # Dis-Chem Pharmacies Limited
+KPROJ.KW     # Kuwait Projects Company Holding K.S.C.P.
+LAHAV.TA     # Lahav LR Real Estate Ltd
+SANO1.TA     # Sano Bruno's Enterprises Ltd
+AYGAZ.IS     # Aygaz A.S.
+PIK.JO       # Pick n Pay Stores Limited
+DEYAAR.AE    # Deyaar Development PJSC
+AGHOL.IS     # AG Anadolu Grubu Holding A.S.
+OMN.JO       # Omnia Holdings Limited
+4291.SR      # National Company for Learning and Education
+DNYA.TA      # Danya Cebus Ltd.
+BLSR.TA      # Blue Square Real Estate Ltd
+8200.SR      # Saudi Reinsurance Company
+KLNMA.IS     # Türkiye Kalkinma ve Yatirim Bankasi A.S.
+EKGYO.IS     # Emlak Konut Gayrimenkul Yatirim Ortakligi A.S.
+ISRS.TA      # Isras Investment Company Ltd
+TGA.JO       # Thungela Resources Limited
+AFHL.TA      # Afcon Holdings Ltd
+MRIN.TA      # Y.D. More Investments Ltd
+URC.KW       # United Real Estate Company K.S.C.P.
+CABLE.KW     # Gulf Cables and Electrical Industries Group Company - KPSC
+BLDN.QA      # Baladna Q.P.S.C.
+SCOP.TA      # Scope Metals Group Ltd.
+TURSG.IS     # Türkiye Sigorta A.S.
+UNIONCOOP.AE # Union Coop
+BRZN.TA      # Y. D. Barzani Ltd.
+LHC.JO       # Life Healthcare Group Holdings Limited
+DLTI.TA      # Delta Israel Brands Ltd
+LTE.JO       # Lighthouse Properties p.l.c.
+AKFIS.IS     # Akfen Insaat Turizm ve Ticaret Anonim Sirketi
+MEZZAN.KW    # Mezzan Holding Company K.S.C.P.
+OPA.JO       # Optasia Limited
+MTH.JO       # Motus Holdings Limited
+1830.SR      # Leejam Sports Company
+MISH.TA      # Mivtach Shamir Holdings Ltd
+RGYAS.IS     # Ronesans Gayrimenkul Yatirim A.S.
+4005.SR      # National Medical Care Company
+TLSY.TA      # Telsys Ltd.
+GISS.QA      # Gulf International Services Q.P.S.C.
+NCC.AE       # National Cement Company (Public Shareholding Co.)
+JAZEERA.KW   # Jazeera Airways K.S.C.P.
+4031.SR      # Saudi Ground Services Company
+RYSAS.IS     # Reysas Tasimacilik ve Lojistik Ticaret A.S.
+3020.SR      # YAMAMA Cement Company
+ARZAN.KW     # Arzan Financial Group for Financing and Investment - KPSC
+DOHOL.IS     # Dogan Sirketler Grubu Holding A.S.
+HUMANSOFT.KW # Humansoft Holding Company K.S.C.P.
+ISMEN.IS     # Is Yatirim Menkul Degerler Anonim Sirketi
+ISHI.TA      # Israel Shipyards Industries Ltd
+VEYAS.IS     # Turker Vangolu Enerji Yatirim Anonim Sirketi
+3030.SR      # Saudi Cement Company
+FTB.JO       # Fairvest Limited
+ALTIJARIA.KW # Commercial Real Estate Company K.P.S.C.
+4322.SR      # Retal Urban Development Company
+ZHCD.QA      # Zad Holding Company Q.P.S.C.
+SUKOON.AE    # Sukoon Insurance PJSC
+TRU.JO       # Truworths International Limited
+ARGO.TA      # ARGO Properties N.V.
+4165.SR      # Al Majed for Oud Company
+6010.SR      # The National Agricultural Development Company
+TABGD.IS     # Tab Gida Sanayi ve Ticaret A.S.
+TAALEEM.AE   # Taaleem Holdings PJSC
+ANSGR.IS     # Anadolu Anonim Türk Sigorta Sirketi
+VILR.TA      # Villar International Ltd.
+ALARK.IS     # Alarko Holding A.S.
+KCEM.KW      # Kuwait Cement Company K.P.S.C.
+EQU.JO       # Equites Property Fund Limited
+AZRM.TA      # Azorim-Investment, Development & Construction Co. Ltd
+RPOL.TA      # RP Optical Lab Ltd
+MERS.QA      # Al Meera Consumer Goods Company Q.P.S.C.
+UPP.AE       # Union Properties Public Joint Stock Company
+TFG.JO       # The Foschini Group Limited
+2283.SR      # The First Milling Company
+2320.SR      # Al-Babtain Power and Telecommunications Company
+4210.SR      # Saudi Research and Media Group
+ELCO.TA      # Elco Ltd.
+DRAL.TA      # Dor Alon Energy In Israel (1988) Ltd
+SSU.JO       # Southern Sun Limited
+4150.SR      # Arriyadh Development Co.
+CVKMD.IS     # CVK Maden Isletmeleri Sanayi ve Ticaret Anonim Sirketi
+SMT.TA       # Summit Real Estate Holdings Ltd
+TAMINV.KW    # Tamdeen Investment Company - KSCP
+DANE.TA      # Danel (Adir Yeoshua) Ltd
+4163.SR      # Al-Dawaa Medical Services Company
+ARIN.TA      # Ari Real Estate (Arena) Investment Ltd
+DRC.AE       # Dubai Refreshment (P.J.S.C.)
+4001.SR      # Abdullah Al-Othaim Markets Company
+TRMET.IS     # TR Anadolu Metal Madencilik Isletmeleri A.S.
+RLRE.TA      # Rami Levy Hashikma Real Estate Ltd
+UDCD.QA      # United Development Company Q.P.S.C.
+GLRMK.IS     # Gulermak Aglr Sanayi Insaat ve Taahhut A.S.
+AGESA.IS     # AgeSA Hayat ve Emeklilik Anonim Sirketi
+DANH.TA      # Dan Hotels Ltd
+4162.SR      # Almunajem Foods Company
+YGGYO.IS     # Yeni Gimat Gayrimenkul Yatirim Ortakligi A.S.
+2190.SR      # Sustained Infrastructure Holding Company
+NOOR.KW      # Noor Financial Investment Company - KPSC
+SDO.JO       # Stadio Holdings Limited
+IFA.KW       # International Financial Advisors Holding - KPSC
+ARCLK.IS     # Arçelik Anonim Sirketi
+PETKM.IS     # Petkim Petrokimya Holding Anonim Sirketi
+VALMORE.KW   # Valmore Holding S.A.E.
+AKSA.IS      # Aksa Akrilik Kimya Sanayii A.S.
+4019.SR      # Specialized Medical Company
+ISHO.TA      # Isras Holdings Ltd
+EFOR.IS      # Efor Yatirim Sanayi Ticaret Anonim Sirketi
+MCCS.QA      # Mannai Corporation Q.P.S.C.
+ARMX.AE      # Aramex PJSC
+2081.SR      # Alkhorayef Water and Power Technologies Company
+MLTT.TA      # Malam-Team Technologies Ltd
+4007.SR      # Al Hammadi Holding Company
+KRDMD.IS     # Kardemir Karabük Demir Çelik Sanayi Ve Ticaret A.S.
+MSP.JO       # MAS P.L.C.
+AFRE.TA      # Africa Israel Residences Ltd
+BLDI.TA      # Baladi Ltd
+4260.SR      # United International Transportation Company
+2070.SR      # Saudi Pharmaceutical Industries and Medical Appliances Corporation
+ANHYT.IS     # Anadolu Hayat Emeklilik Anonim Sirketi
+HCI.JO       # Hosken Consolidated Investments Limited
+TMRP.TA      # Tamar Petroleum Ltd
+ZPRS.TA      # Zephyrus Wing Energies Ltd
+CIMSA.IS     # Çimsa Çimento Sanayi ve Ticaret A.S.
+ATT.JO       # Attacq Limited
+JSE.JO       # JSE Limited
+PRTC.TA      # Priortech Ltd
+DSTKF.IS     # Destek Finans Faktoring A.S.
+AINS.KW      # Al Ahleia Insurance and Reinsurance Company S.A.K.P.
+PRSK.TA      # Prashkovsky Investments and Construction Ltd.
+OTKAR.IS     # Otokar Otomotiv ve Savunma Sanayi A.S.
+NTML.TA      # Neto Malinda Trading Ltd.
+VERUS.IS     # Verusa Holding A.S.
+PPC.JO       # PPC Ltd
+SOLR.TA      # Solaer Renewable Energies Ltd
+9618.SR      # Al-Fakhera Men's Tailoring Company
+TTRAK.IS     # Türk Traktör ve Ziraat Makineleri A.S.
+4327.SR      # Al Ramz Real Estate Company
+AAYAN.KW     # A'ayan Leasing and Investment Company K.S.C.P.
+CRSM.TA      # Carasso Motors Ltd.
+TDRN.TA      # Tadiran Group Ltd
+OMCN.TA      # Omer Construction & Engineering (1986) Ltd.
+TBORG.IS     # Türk Tuborg Bira ve Malt Sanayii A.S.
+AMRM.TA      # Amram Avraham Construction Company Ltd
+7040.SR      # Etihad GO Telecom Co.
+SLARL.TA     # Sella Capital Real Estate Ltd.
+LUZN.TA      # Amos Luzon Development and Energy Group Ltd
+SRE.KW       # Salhia Real Estate Company K.S.C.P.
+AMAL.TA      # Amal Holdings A.D. Ltd.
+SPP.JO       # The SPAR Group Ltd
+MDTR.TA      # Mediterranean Towers Ltd.
+BSTG.TA      # BST GROUP E.A.W. LTD
+WBC.JO       # We Buy Cars Holdings Limited
+1320.SR      # Saudi Steel Pipes Company
+AEL.JO       # Altron Limited
+SUI.JO       # Sun International Limited
+4071.SR      # Arabian Contracting Services Company
+IFAHR.KW     # IFA Hotels and Resorts - KPSC
+PTBL.TA      # Property & Building Corp. Ltd.
+KARCL.IS     # Kardemir Celik Sanayi AS
+BRYAT.IS     # Borusan Yatirim ve Pazarlama A.S.
+AFH.JO       # Alexander Forbes Group Holdings Limited
+CLEBI.IS     # Çelebi Hava Servisi A.S.
+ECILC.IS     # EIS Eczacibasi Ilaç, Sinai ve Finansal Yatirimlar Sanayi ve Ticaret A.S.
+RPCE.TA      # Rapac Energy Ltd.
+AFE.JO       # AECI Ltd
+MIDAN.KW     # Al-Maidan Clinic for Oral Health Services Company K.S.C.P.
+ORON.TA      # Oron Group Investments & Holdings Ltd
+HIPR.TA      # Hiper Global Ltd.
+GLYHO.IS     # Global Yatirim Holding A.S.
+MEZA.QA      # MEEZA QSTP-LLC (Public)
+AMLAK.AE     # Amlak Finance PJSC
+4050.SR      # Saudi Automotive Services Company
+2284.SR      # Modern Mills Company
+6019.SR      # Almasar Alshamil Education Company JSC
+NINV.KW      # National Investments Company K.S.C.P.
+4016.SR      # Middle East Pharmaceutical Industries Company
+QUICK.IS     # Quick Sigorta A.S.
+DIGITUS.KW   # Digitus Group for Digital Infrastructure, Data Centers & Communications. (K.S.C.P)
+4146.SR      # Gas Arabian Services Company
+SAC.JO       # SA Corporate Real Estate Limited
+4192.SR      # Al-Saif Stores for Development & Investment Company
+ADGYO.IS     # Adra Gayrimenkul Yatirim Ortakligi Anonim Sirketi
+3092.SR      # Riyadh Cement Company
+RAFA.TA      # Rafa Laboratories Ltd.
+TAM.KW       # Tamdeen Real Estate Company - KPSC
+GRSEL.IS     # Gür-Sel Turizm Tasimacilik ve Servis Ticaret A.S.
+QIGD.QA      # Qatari Investors Group Q.P.S.C.
+DLEA.TA      # Delek Automotive Systems Ltd
+QLTU.TA      # Qualitau Ltd
+LURO.TA      # Luzon Ronson N.V.
+WESR.TA      # Wesure Global Tech Ltd
+2286.SR      # Fourth Milling Company
+3080.SR      # Eastern Province Cement Company
+AKCNS.IS     # Akçansa Çimento Sanayi ve Ticaret Anonim Sirketi
+KMDA.TA      # Kamada Ltd.
+BAT.JO       # Brait PLC
+MNRT.TA      # Menivim - The New Reit Ltd
+8030.SR      # The Mediterranean and Gulf Cooperative Insurance and Reinsurance Company
+ACICO.KW     # ACICO Industries Company - K.S.C. (Public)
+QNCD.QA      # Qatar National Cement Company (Q.P.S.C.)
+BASGZ.IS     # Baskent Dogalgaz Dagitim Gayrimenkul Yatirim Ortakligi A.S.
+NUHCM.IS     # Nuh Çimento Sanayi A.S.
+3050.SR      # Southern Province Cement Company
+2285.SR      # Arabian Mills for Food Products Company
+DIB.JO       # Dipula Properties Limited
+4009.SR      # Middle East Healthcare Company
+KLRHO.IS     # Kiler Holding Anonim Sirketi
+TPGM.TA      # TopGum Industries Ltd.
+ATC.KW       # Advanced Technology Company K.S.C.P.
+TSKB.IS      # Türkiye Sinai Kalkinma Bankasi A.S.
+2040.SR      # Saudi Ceramic Company
+NAPESCO.KW   # National Petroleum Services Company K.S.C.P.
+NAWI.TA      # Nawi Group Ltd
+PRIM.TA      # Prime Energy P.E. Ltd
+ITE.JO       # Italtile Limited
+CCD.JO       # Cell C Holdings Limited
+3060.SR      # Yanbu Cement Company
+ISTA.TA      # Issta Ltd
+BLU.JO       # Blu Label Unlimited Group Limited
+CGC.KW       # Combined Group Contracting Company - K.S.C. (Public)
+DIFI.TA      # Direct Finance of Direct Group (2006) Ltd
+LEVI.TA      # Meshulam Levinstein Contracting & Engineering Ltd.
+ECP.TA       # Electra Consumer Products (1970) Ltd
+SOFW.TA      # SofWave Medical Ltd.
+EXP.JO       # Exemplar REITail Limited
+DOHI.QA      # Doha Insurance Group Q.P.S.C.
+ARF.TA       # Ashdod Refinery Ltd
+IPG.KW       # Independent Petroleum Group K.S.C.P.
+ULKER.IS     # Ülker Bisküvi Sanayi A.S.
+ALFTAQA.KW   # Action Energy Company K.S.C (Public)
+SSS.JO       # Stor-Age Property REIT Limited
+AZNOULA.KW   # Shamal Az-Zour Al-Oula Power and Water Company KSC (Public)
+PLSN.TA      # Plasson Industries Ltd
+4340.SR      # Al Rajhi REIT Fund
+ILDC.TA      # Land Development of Nimrodi Group Ltd.
+1831.SR      # Maharah for Human Resources Company
+DIPL.TA      # Diplomat Holdings Ltd
+MCGS.QA      # Medicare Group Q.P.S.C.
+GWCS.QA      # Gulf Warehousing Company Q.P.S.C.
+FBRT.TA      # FMS Enterprises Migun Ltd
+7211.SR      # Saudi Azm for Communication and Information Technology Company
+OCE.JO       # Oceana Group Limited
+PRDM.TA      # Prodalim Investments Ltd
+ASHO.TA      # Ashot Ashkelon Industries Ltd.
+1304.SR      # Al Yamamah Steel Industries Company
+FACIL.KW     # Commercial Facilities Company S.A.K.P.
+9557.SR      # Edarat Communication and Information Technology Co.
+3010.SR      # Arabian Cement Company
+DOAS.IS      # Dogus Otomotiv Servis ve Ticaret A.S.
+WBO.JO       # Wilson Bayly Holmes-Ovcon Limited
+6017.SR      # Jahez International Company for Information Systems Technology
+8250.SR      # Gulf Insurance Group
+YEOTK.IS     # Yeo Teknoloji Enerji Ve Endustri Anonim Sirketi
+SOKM.IS      # Sok Marketler Ticaret A.S.
+MIATK.IS     # MIA Teknoloji Anonim Sirketi
+BKFR.TA      # Bait Bakfar Ltd
+1834.SR      # Saudi Manpower Solutions Company
+4083.SR      # United International Holding Company
+OULAFUEL.KW  # Oula Fuel Marketing Company - KSCP
+ACKR.TA      # Ackerstein Group Ltd
+CAST.TA      # Castro Model Ltd.
+BTN.JO       # Burstone Group Limited
+CMENT.IS     # Çimentas Izmir Çimento Fabrikasi Türk A.S.
+KCIN.KW      # Kuwait National Cinema Company (K.P.S.C)
+1833.SR      # Almawarid Manpower Company
+RLO.JO       # Reunert Limited
+QGRI.QA      # Qatar General Insurance & Reinsurance Company Q.P.S.C.
+ARL.JO       # Astral Foods Limited
+2300.SR      # Saudi Paper Manufacturing Company
+BRISA.IS     # Brisa Bridgestone Sabanci Lastik Sanayi ve Ticaret A.S.
+GIH.KW       # Gulf Investment House - KPSC
+ALRAMZ.AE    # Al Ramz Corporation Investment and Development P.J.S.C.
+KCAER.IS     # Kocaer Celik Sanayi ve Ticaret Anonim Sirketi
+4323.SR      # Sumou Real Estate Company
+GAD.TA       # Gad-Dairies (Marketing 1992) Ltd.
+KUWAITRE.KW  # Kuwait Reinsurance Company K.S.C.P.
+ELMR.TA      # El-Mor Electric Installation & Services (1986) Ltd.
+MAVI.IS      # Mavi Giyim Sanayi ve Ticaret A.S.
+LBRA.TA      # Libra Insurance Company Ltd
+RPAC.TA      # Rapac Group Ltd
+2170.SR      # Alujain Corporation
+GENIL.IS     # Gen Ilac Ve Saglik Urunleri Sanayi Ve Ticaret Anonim Sirketi
+EMI.JO       # Emira Property Fund Limited
+DISI.TA      # Discount Investment Corporation Ltd.
+ANLT.TA      # Analyst I.M.S. Investment Management Services Ltd
+4342.SR      # Jadwa Investment - Jadwa Reit Saudi Fund
+AKSGY.IS     # Akis Gayrimenkul Yatirim Ortakligi A.S.
+BETAE.IS     # Beta Enerji ve Teknoloji A.S.
+DLAS.TA      # Delek Asset Development Ltd
+EUPWR.IS     # Europower Enerji ve Otomasyon Teknolojileri Sanayi Ticaret Anonim Sirketi
+SEA.JO       # Spear Reit Limited
+TTAM.TA      # Tiv Taam Holdings 1 Ltd.
+RASIYAT.KW   # Rasiyat Holding Company K.P.S.C.
+CMDR.TA      # Computer Direct Group Ltd.
+9540.SR      # National Environmental Recycling Company
+RBX.JO       # Raubex Group Limited
+SALAMA.AE    # Islamic Arab Insurance Co. (Salama) PJSC
+KLYPV.IS     # Kalyon Günes Teknolojileri Üretim A.S.
+SARAE.IS     # Sa-Ra Enerji Insaat Ticaret Ve Sanayi A.S.
+AKFYE.IS     # Akfen Yenilenebilir Enerji A.S.
+JBNK.TA      # Bank of Jerusalem Ltd.
+DUNI.TA      # Duniec Bros. Ltd
+TCKRC.IS     # Kirac Galvaniz Telekominikasyon Metal Makine Insaat Elektrik Sanayi ve Ticaret Anonim Sirketi
+ALTF.TA      # Altshuler Shaham Finance Ltd
+KAP.JO       # KAP Limited
+AVPGY.IS     # Avrupakent Gayrimenkul Yatirim Ortakligi Anonim Sirketi
+8060.SR      # Walaa Cooperative Insurance Company
+TSG.JO       # Tsogo Sun Limited
+TRENJ.IS     # TR Dogal Enerji Kaynaklari Arastirma ve Üretim A.S.
+MNIF.TA      # Menif - Financial Services Ltd
+SHIP.KW      # Heavy Engineering Industries and Shipbuilding Company K.S.C.P.
+ARD.TA       # Arad Ltd.
+SBP.JO       # Sabvest Capital Limited
+3003.SR      # City Cement Company
+CITAS.IS     # Citlekci Magazacilik Gida Anonim Sirketi
+CAA.JO       # CA Sales Holdings Limited
+2110.SR      # Saudi Cable Company
+4326.SR      # Dar Al Majed Real Estate Company
+ENTRA.IS     # IC Enterra Yenilenebilir Enerji A.S.
+QISI.QA      # Qatar Islamic Insurance Group Q.P.S.C.
+SOOR.KW      # Al Soor Fuel Marketing Company K.S.C.P.
+MOGAN.IS     # Mogan Enerji Yatirim Holding Anonim Sirketi
+ARYT.TA      # Aryt Industries Ltd.
+2084.SR      # Miahona Company
+TANM.TA      # T&M Group Ltd
+HGG.TA       # Hagag Group Real Estate Entrepreneurship Ltd
+ICHO.TA      # Israel Canada Hotels Ltd
+9523.SR      # Group Five Pipe Saudi Company
+CRSR.TA      # Carasso Real Estate Ltd
+RCL.JO       # RCL Foods Limited
+CRFSA.IS     # CarrefourSA Carrefour Sabanci Ticaret Merkezi A.S.
+PCBT.TA      # P.C.B. Technologies Ltd
+4347.SR      # Bonyan REIT Fund
+ACS.JO       # Acsion Limited
+EGPRO.IS     # Ege Profil Ticaret ve Sanayi Anonim Sirketi
+7204.SR      # Perfect Presentation for Commercial Services Company
+CDEV.TA      # Cohen Development Gas & Oil Ltd.
+1302.SR      # Bawan Company
+ALBRK.IS     # Albaraka Türk Katilim Bankasi A.S.
+WILC.TA      # G. Willi-Food International Ltd.
+CWENE.IS     # CW Enerji Mühendislik Ticaret ve Sanayi Anonim Sirketi
+4012.SR      # Thob Al Aseel Company
+ISGYO.IS     # Is Gayrimenkul Yatirim Ortakligi A.S.
+GAGR.TA      # Gaon Group Ltd.
+TRLT.TA      # Tera Light Ltd
+4240.SR      # AFG International Company

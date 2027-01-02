@@ -1,0 +1,42 @@
+# Latinoamérica. Big caps: 10.000 M€ o más. 38 empresas, de mayor a menor capitalización.
+# Brasil, México, Chile, Argentina y Colombia. Yahoo no cubre Perú ni Venezuela.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+GFINBURO.MX  # Grupo Financiero Inbursa, S.A.B. de C.V.
+PETR4.SA     # Petróleo Brasileiro S.A. - Petrobras
+GMEXICOB.MX  # Grupo México, S.A.B. de C.V.
+ITUB4.SA     # Itaú Unibanco Holding S.A.
+AMXB.MX      # América Móvil, S.A.B. de C.V.
+FEMSAUBD.MX  # Fomento Económico Mexicano, S.A.B. de C.V.
+NUTRESA.CL   # Grupo Nutresa S. A.
+WALMEX.MX    # Wal-Mart de México, S.A.B. de C.V.
+ABEV3.SA     # Ambev S.A.
+VALE3.SA     # Vale S.A.
+WEGE3.SA     # WEG S.A.
+BPAC11.SA    # Banco BTG Pactual S.A.
+GFNORTEO.MX  # Grupo Financiero Banorte, S.A.B. de C.V.
+BBDC4.SA     # Banco Bradesco S.A.
+SANB11.SA    # Banco Santander (Brasil) S.A.
+ITSA4.SA     # Itaúsa S.A.
+ECOPETROL.CL # Ecopetrol S.A.
+KOFUBL.MX    # Coca-Cola FEMSA, S.A.B. de C.V.
+AC.MX        # Arca Continental, S.A.B. de C.V.
+AXIA3.SA     # AXIA Energia SA
+VIVT3.SA     # Telefônica Brasil S.A.
+PFCIBEST.CL  # Grupo Cibest S.A.
+GCARSOA1.MX  # Grupo Carso, S.A.B. de C.V.
+CHILE.SN     # Banco de Chile
+KLBN11.SA    # Klabin S.A.
+SBSP3.SA     # Companhia de Saneamento Básico do Estado de São Paulo - SABESP
+BIMBOA.MX    # Grupo Bimbo, S.A.B. de C.V.
+FALABELLA.SN # Falabella S.A.
+BBAS3.SA     # Banco do Brasil S.A.
+YPFD.BA      # YPF Sociedad Anónima
+BSANTANDER.SN # Banco Santander-Chile
+EMBJ3.SA     # Embraer S.A.
+RDOR3.SA     # Rede D'Or São Luiz S.A.
+PE&OLES.MX   # Industrias Peñoles, S.A.B. de C.V.
+B3SA3.SA     # B3 S.A. - Brasil, Bolsa, Balcão
+BCI.SN       # Banco de Crédito e Inversiones
+BBSE3.SA     # BB Seguridade Participações S.A.
+GAPB.MX      # Grupo Aeroportuario del Pacífico, S.A.B. de C.V.

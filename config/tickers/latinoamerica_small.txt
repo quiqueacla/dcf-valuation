@@ -1,0 +1,186 @@
+# Latinoamérica. Small caps: de 300 a 2.000 M€. 182 empresas, de mayor a menor capitalización.
+# Brasil, México, Chile, Argentina y Colombia. Yahoo no cubre Perú ni Venezuela.
+# Fuente: buscador de Yahoo Finance, 2027-01-01; todos responden en su servicio de cotizaciones.
+# Una línea por empresa en todas las listas: la de su bolsa principal. Sin fondos ni empresas cascarón (SPAC).
+FLRY3.SA     # Fleury S.A.
+CEEB3.SA     # Companhia de Eletricidade do Estado da Bahia - COELBA
+RA.MX        # Regional S.A.B. de C.V.
+ECL.SN       # Engie Energia Chile S.A.
+TLEVISACPO.MX # Grupo Televisa, S.A.B.
+BBAR.BA      # Banco BBVA Argentina S.A.
+BNBR3.SA     # Banco do Nordeste do Brasil S.A.
+AGUAS-A.SN   # Aguas Andinas S.A.
+PROMIGAS.CL  # Promigas S.A. E.S.P.
+BAFARB.MX    # Grupo Bafar, S.A.B. de C.V.
+FVIA16.MX    # Infraestructura Viable, S.A. de C.V.
+SAPR11.SA    # Companhia de Saneamento do Paraná - SANEPAR
+EXITO.CL     # Almacenes Éxito S.A.
+EQPA3.SA     # Equatorial Pará Distribuidora de Energia S.A.
+TXAR.BA      # Ternium Argentina S.A.
+ENTEL.SN     # Empresa Nacional de Telecomunicaciones S.A.
+GRUBOLIVAR.CL # Grupo Bolívar S.A.
+CORFICOLCF.CL # Corporación Financiera Colombiana S.A.
+FIBRAMQ12.MX # FIBRA Macquarie México
+ORVR3.SA     # Orizon Valorização de Resíduos S.A.
+GMAT3.SA     # Grupo Mateus S.A.
+MOLYMET.SN   # Molibdenos y Metales S.A.
+CCU.SN       # Compañía Cervecerías Unidas S.A.
+LASITE.MX    # Sitios Latinoamérica, S.A.B. de C.V.
+ORBIA.MX     # Orbia Advance Corporation, S.A.B. de C.V.
+GIGANTE.MX   # Grupo Gigante, S. A. B. de C. V.
+LACOMERUBC.MX # La Comer, S.A.B. de C.V.
+CEPU.BA      # Central Puerto S.A.
+PEHUENCHE.SN # Empresa Eléctrica Pehuenche S.A.
+GBMO.MX      # Corporativo GBM, S.A.B. de C.V.
+SK.SN        # Sigdo Koppers S.A.
+PROVIDA.SN   # Administradora de Fondos de Pensiones Provida S.A.
+SLCE3.SA     # SLC Agrícola S.A.
+ALPEKA.MX    # ALPEK, S.A.B. de C.V.
+NTGCLGAS.SN  # Naturgy Chile Gas Natural S.A.
+LAMOSA.MX    # Grupo Lamosa, S.A.B. de C.V.
+CURY3.SA     # Cury Construtora e Incorporadora S.A.
+LREN3.SA     # Lojas Renner S.A.
+GGPS3.SA     # GPS Participações e Empreendimentos S.A.
+ALUA.BA      # Aluar Aluminio Argentino S.A.I.C.
+MINERA.SN    # Minera Valparaiso S.A.
+CBAV3.SA     # Companhia Brasileira de Alumínio
+ESENTIAII.MX # Esentia Energy Development, S.A.B. de C.V.
+HABITAT.SN   # Administradora de Fondos de Pensiones Habitat S.A.
+KUOB.MX      # Kuo, S.A.B. de C.V.
+SMSAAM.SN    # Sociedad Matriz SAAM S.A.
+CYRE3.SA     # Cyrela Brazil Realty S.A. Empreendimentos e Participações
+CELSIA.CL    # CELSIA S.A. E.S.P.
+EKTR4.SA     # Elektro Redes S.A.
+LIPIGAS.SN   # Empresas Lipigas S.A.
+GNP.MX       # Grupo Nacional Provincial, S.A.B.
+ALPA4.SA     # Alpargatas S.A.
+BMEB4.SA     # Banco Mercantil do Brasil S.A.
+MGLU3.SA     # Magazine Luiza S.A.
+JHSF3.SA     # JHSF Participações S.A.
+CLSC4.SA     # Centrais Elétricas de Santa Catarina S.A.
+LOMA.BA      # Loma Negra Compañía Industrial Argentina Sociedad Anónima
+BOLSAA.MX    # Bolsa Mexicana de Valores, S.A.B. de C.V.
+BYMA.BA      # Bolsas y Mercados Argentinos S.A.
+CUPRUM.SN    # Administradora de Fondos de Pensiones Cuprum S.A.
+ABCB4.SA     # Banco ABC Brasil S.A.
+CASN3.SA     # Companhia Catarinense de Águas e Saneamento - CASAN
+BRAP4.SA     # Bradespar S.A.
+TTEN3.SA     # Três Tentos Agroindustrial S/A
+USIM5.SA     # Usinas Siderúrgicas de Minas Gerais S.A.
+TERPEL.CL    # Organización Terpel S.A.
+ENMT3.SA     # Energisa Mato Grosso - Distribuidora de Energia S/A
+FRAS3.SA     # Frasle Mobility S.A.
+IRSA.BA      # IRSA Inversiones y Representaciones Sociedad Anónima
+SMTO3.SA     # São Martinho S.A.
+AFPCAPITAL.SN # Administradora de Fondos de Pensiones Capital S.A.
+CVH.BA       # Cablevisión Holding S.A.
+EQMA3B.SA    # Equatorial Maranhão Distribuidora de Energia S.A.
+NATU3.SA     # Natura Cosméticos S.A.
+INTB3.SA     # Intelbras S.A. - Indústria de Telecomunicação Eletrônica Brasileira
+EMBONOR-B.SN # Coca-Cola Embonor S.A.
+MDIA3.SA     # M. Dias Branco S.A. Indústria e Comércio de Alimentos
+OCCIDENTE.CL # Banco de Occidente S.A.
+CIEB.MX      # Corporación Interamericana de Entretenimiento, S.A.B. de C.V.
+IAM.SN       # Inversiones Aguas Metropolitanas S.A.
+BRAV3.SA     # Brava Energia S.A.
+INVEXA.MX    # INVEX Controladora, S.A.B. de C.V.
+ECOR3.SA     # EcoRodovias Infraestrutura e Logística S.A.
+IRBR3.SA     # IRB-Brasil Resseguros S.A.
+HBSA3.SA     # Hidrovias do Brasil S.A.
+BRSR6.SA     # Banco do Estado do Rio Grande do Sul S.A.
+CELU.BA      # Celulosa Argentina S.A.
+HERDEZ.MX    # Grupo Herdez, S.A.B. de C.V.
+UNIP6.SA     # Unipar Carbocloro S.A.
+CYDSASAA.MX  # Cydsa, S.A.B. de C.V.
+DIRR3.SA     # Direcional Engenharia S.A.
+RIPLEY.SN    # Ripley Corp S.A.
+TRAN.BA      # Compañía de Transporte de Energía Eléctrica en Alta Tensión Transener S.A.
+ALMENDRAL.SN # Almendral S.A.
+LEVE3.SA     # MAHLE Metal Leve S.A.
+AZUL3.SA     # Azul S.A.
+CSNA3.SA     # Companhia Siderúrgica Nacional
+POSADASA.MX  # Grupo Posadas, S.A.B. de C.V.
+METR.BA      # MetroGAS S.A.
+FNOVA17.MX   # Fibra Nova
+AUAU3.SA     # Uniao Pet Participacoes S.A.
+DINEA.MX     # DINE, S.A.B. de C.V.
+CAROZZI.SN   # Carozzi S.A.
+WHRL4.SA     # Whirlpool S.A.
+TGNO4.BA     # Transportadora de Gas del Norte S.A.
+OPCT3.SA     # OceanPact Serviços Marítimos S.A.
+BESALCO.SN   # Besalco S.A.
+IGTI3.SA     # Iguatemi S.A.
+POMO4.SA     # Marcopolo S.A.
+MILS3.SA     # Mills Locação, Serviços e Logística S.A.
+NUAM.SN      # Nuam S.A.
+DXCO3.SA     # Dexco S.A.
+LIGT3.SA     # Light S.A.
+LABB.MX      # Genomma Lab Internacional, S.A.B. de C.V.
+BPAT.BA      # Banco Patagonia S.A.
+DASA3.SA     # Diagnósticos da América S.A.
+BLUMAR.SN    # Blumar S.A.
+CONCHATORO.SN # Viña Concha y Toro S.A.
+BAZA3.SA     # Banco da Amazônia S.A.
+BEEF3.SA     # Minerva S.A.
+EDN.BA       # Empresa Distribuidora y Comercializadora Norte Sociedad Anónima
+COGN3.SA     # Cogna Educação S.A.
+VAMO3.SA     # Vamos Locação de Caminhões, Máquinas e Equipamentos S.A.
+MOLA.BA      # Molinos Agro S.A.
+ACTINVRB.MX  # Corporación Actinver, S. A. B. de C. V.
+VIVA3.SA     # Vivara Participações S.A.
+BEES3.SA     # Banestes S.A - Banco do Estado do Espírito Santo
+SMU.SN       # SMU S.A.
+CRES.BA      # Cresud Sociedad Anónima, Comercial, Inmobiliaria, Financiera y Agropecuaria
+SALFACORP.SN # SalfaCorp S.A.
+CBEE3.SA     # Ampla Energia e Serviços S.A.
+GRND3.SA     # Grendene S.A.
+BMGB4.SA     # Banco BMG S.A.
+COCE5.SA     # Companhia Energética do Ceará - COELCE
+AAISA.SN     # Administradora Americana de Inversiones S.A.
+GEPA4.SA     # Rio Paranapanema Energia S.A.
+PLANVITAL.SN # Administradora de Fondos de Pensiones PlanVital S.A.
+SIMH3.SA     # SIMPAR S.A.
+RECV3.SA     # Petroreconcavo S.A.
+AZZA3.SA     # Azzas 2154 S.A.
+CTC.SN       # Telefónica Chile S.A.
+POTASIOS-A.SN # Potasios Investments S.A.
+PINE4.SA     # Banco Pine S.A.
+VINTE.MX     # Vinte Viviendas Integrales, S.A.B. de C.V.
+FIQE3.SA     # Unifique Telecomunicações S.A.
+LOGN3.SA     # Log-In Logística Intermodal S.A.
+PASUR.SN     # Forestal Constructora y Comercial del Pacifico Sur SA
+TUPY3.SA     # Tupy S.A.
+VULC3.SA     # Vulcabras S.A.
+EZTC3.SA     # EZTEC Empreendimentos e Participações S.A.
+SUPV.BA      # Grupo Supervielle S.A.
+MRVE3.SA     # MRV Engenharia e Participações S.A.
+RIAA3.SA     # Guararapes Confecções S.A.
+CAP.SN       # CAP S.A.
+CTIO.BA      # Consultatio S.A.
+NEMAKA.MX    # Nemak, S. A. B. de C. V.
+BLAU3.SA     # Blau Farmacêutica S.A.
+MULTI-X.SN   # Multiexport Foods S.A.
+FSHOP13.MX   # Fibra Shop
+EGGY3.SA     # Granja Faria S.A.
+YDUQ3.SA     # Yduqs Participações S.A.
+ECOG.BA      # Ecogas Inversiones S.A.
+HAPV3.SA     # Hapvida Participações e Investimentos S.A.
+DESK3.SA     # Desktop S.A.
+GAVA.MX      # Acosta Verde, S.A.B. de C.V.
+MOVI3.SA     # Movida Participações S.A.
+CAMANCHACA.SN # Camanchaca S.A.
+BMOB3.SA     # Bemobi Mobile Tech S.A.
+A3.BA        # A3 Mercados S.A.
+SAMI.BA      # S.A. San Miguel A.G.I.C.I. y F.
+TGMA3.SA     # Tegma Gestão Logística S.A.
+VTRU3.SA     # Vitru Educação S.A.
+PCAR3.SA     # Companhia Brasileira De Distribuicao
+FORUS.SN     # Forus S.A.
+CEAB3.SA     # C&A Modas S.A.
+TRAXIONA.MX  # Grupo Traxión, S.A.B. de C.V.
+INDISA.SN    # Instituto de Diagnóstico S.A.
+TEND3.SA     # Construtora Tenda S.A.
+SALMOCAM.SN  # Salmones Camanchaca S.A.
+VALO.BA      # Banco de Valores S.A.
+AGUA.MX      # Grupo Rotoplas S.A.B. de C.V.
+CULTIBAB.MX  # Organización Cultiba, S.A.B. de C.V.

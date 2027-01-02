@@ -480,6 +480,36 @@ la cabecera).
 dcf -f config\tickers\ibex35.txt -o informes\ibex
 ```
 
+**Listas por región y tamaño:** `config/tickers/<región>_<tamaño>.txt`, con el nombre de cada
+empresa al lado y ordenadas por capitalización.
+
+| Región | Bolsas |
+|---|---|
+| `europa` | UE, Reino Unido, Suiza, Noruega e Islandia |
+| `eeuu` | NYSE, Nasdaq, NYSE American y Cboe (sin OTC) |
+| `canada` | TSX, TSX Venture, CSE y Cboe Canada |
+| `latinoamerica` | Brasil, México, Chile, Argentina y Colombia |
+| `asia` | Japón, China, Hong Kong, Corea, Taiwán, India, Singapur, Malasia, Indonesia, Tailandia y Vietnam |
+| `oceania` | Australia y Nueva Zelanda |
+| `oriente_medio_africa` | Arabia Saudí, Dubái, Catar, Kuwait, Israel, Turquía y Sudáfrica |
+
+| Tamaño | Capitalización |
+|---|---|
+| `big` | 10.000 M€ o más |
+| `mid` | De 2.000 a 10.000 M€ |
+| `small` | De 300 a 2.000 M€ |
+| `micro` | Menos de 300 M€ |
+
+- Cada empresa está **una sola vez** entre todas, con el ticker de su bolsa principal: Toyota es
+  `7203.T` y no está en `eeuu`. No incluyen fondos, SPAC ni certificados de empresas de otro país.
+- Salen del buscador de Yahoo (2027-01-01). Las salidas a bolsa, fusiones y cambios de tamaño las
+  dejan anticuadas.
+- Faltan Filipinas, Pakistán, Sri Lanka, Egipto, Perú y Venezuela: el buscador no las cubre.
+- **Solo se puede valorar si `market_inputs.toml` tiene la rf de la moneda de las cuentas** y la
+  prima del país (§7.2). El repositorio trae la rf del euro y del dólar: con otra moneda, `dcf` da un
+  error que dice qué añadir.
+- Son listas muy largas: descárgalas por partes (§8.4).
+
 ---
 
 ## 8. Resultados: informe, resumen y caché
