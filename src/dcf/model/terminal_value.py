@@ -8,6 +8,30 @@ from __future__ import annotations
 import math
 
 
+# g en monedas con tipos bajos: como mucho, a la misma distancia de rf que en el euro.
+def capped_terminal_growth(
+    terminal_growth: float, euro_risk_free_rate: float, risk_free_rate: float
+) -> float:
+    """Limita el g terminal en las monedas cuya rf es demasiado baja para él.
+
+    Con rf más baja que la del euro se espera menos inflación, y un g en esa moneda también
+    debe ser menor: g = mín(g, rf − (rf del euro − g)). Puede salir negativo.
+
+    Args:
+        terminal_growth: g general, en decimal, pensado para el euro.
+        euro_risk_free_rate: rf del euro, en decimal.
+        risk_free_rate: rf de la moneda de las cuentas, en decimal.
+
+    Returns:
+        g en decimal. Sin cambios si rf es igual o mayor que la del euro, o si g no es menor
+        que la rf del euro (lo rechaza la validación de la valoración).
+    """
+    gap = euro_risk_free_rate - terminal_growth
+    if gap <= 0 or risk_free_rate >= euro_risk_free_rate:
+        return terminal_growth
+    return min(terminal_growth, risk_free_rate - gap)
+
+
 # Comprueba g < tasa de descuento (WACC o Ke) y g < rf; lanza ValueError si no se cumple.
 def validate_terminal_growth(
     terminal_growth: float, wacc: float, risk_free_rate: float, rate_name: str = "WACC"

@@ -279,8 +279,19 @@ Los pesos E/(D+E) y D/(D+E) deben sumar 1. Si D = 0, WACC = Ke y no se necesita 
 `[risk_free_rate]` para el euro y `[risk_free_rate_by_currency."USD"]` (value, source, date)
 para las demás; si falta la de esa moneda, error. Los flujos crecen con la inflación de su
 moneda, así que la tasa debe llevar la misma inflación. Convertirlos a EUR al cambio actual no
-la modifica: valor en EUR = valor en USD · cambio. La validación g < rf usa también esa rf: en
-monedas con tipos muy bajos (CHF, JPY) el g por defecto puede dar error y hay que bajarlo.
+la modifica: valor en EUR = valor en USD · cambio. La validación g < rf usa también esa rf.
+
+- **Fuente:** bono público a 10 años, en `market_inputs.toml` con su fecha: OCDE (FRED), Banco
+  Asiático de Desarrollo y banco central de Taiwán. Euro y dólar, a diario (BCE y Tesoro).
+- **Sin riesgo de impago:** al bono se le resta el diferencial de impago del Estado (Damodaran,
+  «Adj. Default Spread»): libra = 5,20 % − 0,51 % = 4,69 %. Ese riesgo ya está en la prima país, y
+  sin restarlo se contaría dos veces. Al dólar no se le resta (serían 0,23 puntos).
+- **g en monedas con tipos bajos:** el g de la configuración está pensado para el euro. Si la rf de
+  la moneda es menor, g = mín(g, rf − (rf del euro − g)), con aviso: se mantiene la distancia que hay
+  en el euro (0,84 puntos). Con g = 2,5 %, el yen usa 1,29 % y el franco suizo, −0,26 %. En las
+  demás monedas g no cambia, y un g pasado con `--g` o `--set` nunca se toca.
+- **Limitación:** una rf muy baja da tasas de descuento bajas y valores altos (Toyota, +181 %
+  sobre la cotización; TSMC, +114 %). El valor depende de que esos tipos duren.
 
 **Kd por rating sintético.** Kd = rf + diferencial, con el diferencial del tramo de la tabla
 `[synthetic_rating]` que corresponde a la cobertura de intereses = mediana de EBIT_i /
@@ -873,6 +884,7 @@ con ± 1 punto de tasa y ∓ 0,5 puntos de g; umbrales de los avisos (§12).
 |---|---|---|
 | rf del euro | 3,34 % | BCE, curva AAA a 10 años, 2026-12-29 |
 | rf del dólar | 5,07 % | FRED, DGS10, 2026-12-29 |
+| rf de otras 27 monedas | 0,58 % (franco suizo) a 11,38 % (peso colombiano) | OCDE, ADB y banco central de Taiwán, octubre a diciembre de 2026, menos el impago de Damodaran |
 | PRM de mercado maduro | 4,23 % | Damodaran, 2026-01-05 |
 | Betas sectoriales, Europa | 124 industrias, de 0,30 a 1,69 | Damodaran, enero de 2026 |
 | Betas sectoriales, EE. UU. (resto de países) | 124 industrias, de 0,15 a 1,59 | Damodaran, enero de 2026 |
@@ -925,6 +937,8 @@ con el NAV.
 | Beta de regresión de Yahoo donde no hay sectorial | La beta depende de una regresión ruidosa; el suelo de Ke lo amortigua | Tabaco, calzado y camiones en Europa |
 | Tabla de rating de empresas grandes de EE. UU. | Kd bajo en las pequeñas; tampoco se suma prima país al Kd | Empresas medianas |
 | Sin asociadas, preferentes ni pensiones en el puente | Infravalora a quien tiene participaciones importantes | Holdings |
+| rf muy baja en algunas monedas | Ke bajo y valores altos | Japón, China, Taiwán, Suiza, Tailandia |
+| Monedas sin rf | Error al valorar | Real brasileño, lira turca, leu rumano, corona islandesa y monedas del Golfo |
 | Último balance anual | No recoge deuda, caja ni acciones posteriores al cierre | Todas, a final de año |
 
 ### Pendiente

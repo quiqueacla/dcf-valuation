@@ -9,8 +9,10 @@ import pytest
 from dcf import cli
 from dcf.company import Company, TerminalMethod, ValuationModel
 from dcf.data.company_types import CompanyTypeRules
+from dcf.data.market_inputs import load_market_inputs
 from dcf.data.yahoo import build_company
-from dcf.model.cost_of_equity import MarketRate
+from dcf.model.cost_of_equity import MarketInputs, MarketRate
+from dcf.model.terminal_value import capped_terminal_growth
 from dcf.settings import AppSettings, apply_overrides, parse_rate
 from dcf.valuation.scenarios import ScenarioConfig, ScenarioMode
 from tests.test_report_cli import MARKET, SETTINGS, _files
@@ -249,3 +251,45 @@ def test_ctrl_c_guarda_el_resumen_parcial(
     assert "Interrumpido: 1 de 3" in err and "1 de 3 tickers valorados" in out
     md = (tmp_path / "out" / "resumen_20261118T120000Z.md").read_text(encoding="utf-8")
     assert "AAA" in md and "BANCO" not in md
+
+
+# Cuentas en yenes con rf del 2,13 %, frente al 3 % del euro.
+def _yen_company(company: Company) -> Company:
+    return dataclasses.replace(
+        company, info=dataclasses.replace(company.info, original_currency="JPY")
+    )
+
+
+@pytest.mark.parametrize(
+    ("rf", "g"),
+    [(0.0213, 0.0113), (0.005, -0.005), (0.03, 0.02), (0.05, 0.02)],
+)
+def test_g_limitado_solo_con_rf_baja(rf: float, g: float) -> None:
+    """Euro: rf 3 %, g 2 % → distancia de 1 punto; las rf más altas no cambian g."""
+    assert capped_terminal_growth(0.02, 0.03, rf) == pytest.approx(g)
+
+
+def test_g_no_menor_que_la_rf_del_euro_no_se_toca() -> None:
+    assert capped_terminal_growth(0.035, 0.03, 0.01) == 0.035
+
+
+def test_g_de_la_configuracion_se_limita_con_aviso_y_el_forzado_no(
+    market_inputs: MarketInputs,
+) -> None:
+    euro = market_inputs.risk_free_rate
+    market = dataclasses.replace(
+        market_inputs,
+        risk_free_rate_by_currency={"jpy": dataclasses.replace(euro, value=euro.value - 0.01)},
+    )
+    company = _yen_company(build_company(_raw()))
+    g = euro.value - 0.005
+    capped, value = cli._currency_growth(company, market, g, "config/settings.toml")
+    assert value == pytest.approx(g - 0.01)
+    assert "Crecimiento terminal" in capped.info.data_warnings[-1]
+    assert cli._currency_growth(company, market, g, "argumento --g") == (company, g)
+
+
+def test_rf_del_repositorio_cubren_las_monedas_europeas() -> None:
+    market = load_market_inputs(Path("config/data/market_inputs.toml"))
+    for currency in ("GBP", "SEK", "CHF", "NOK", "DKK", "PLN", "CZK", "HUF"):
+        assert 0 < market.for_currency(currency).risk_free_rate.value < 0.1

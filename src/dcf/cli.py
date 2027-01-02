@@ -10,6 +10,7 @@ descargas para no saturar Yahoo; con ``--download`` solo descarga.
 from __future__ import annotations
 
 import argparse
+import dataclasses
 import math
 import sys
 from collections.abc import Sequence
@@ -39,7 +40,9 @@ from dcf.defaults import CACHE_MAX_AGE_HOURS, DOWNLOAD_PAUSE_SECONDS
 from dcf.model.assumptions import Assumptions
 from dcf.model.checks import WarningThresholds
 from dcf.model.cost_of_equity import MarketInputs, MarketRate
+from dcf.model.terminal_value import capped_terminal_growth
 from dcf.reports.console import print_report
+from dcf.reports.format import pct
 from dcf.reports.markdown import render_report
 from dcf.reports.summary import (
     CSV_ENCODING,
@@ -280,6 +283,25 @@ def _download_all(tickers: list[str], downloader: Downloader) -> int:
     return 0 if ready == total else 1
 
 
+# g de la configuración, limitado en monedas con rf baja, con aviso; el de un argumento no cambia.
+def _currency_growth(
+    company: Company, market: MarketInputs, growth: float, source: str
+) -> tuple[Company, float]:
+    if source.startswith("argumento"):
+        return company, growth
+    currency = company.info.original_currency
+    rf = market.for_currency(currency).risk_free_rate.value
+    capped = capped_terminal_growth(growth, market.risk_free_rate.value, rf)
+    if capped == growth:
+        return company, growth
+    warning = (
+        f"Crecimiento terminal de {pct(capped)} en lugar de {pct(growth)}: la rf en {currency} "
+        f"({pct(rf)}) es menor que la del euro; para fijar otro, --g"
+    )
+    info = dataclasses.replace(company.info, data_warnings=(*company.info.data_warnings, warning))
+    return dataclasses.replace(company, info=info), capped
+
+
 # Valora un ticker y guarda su informe; devuelve compañía, resultado y ruta del informe.
 def _value_one(
     ticker: str,
@@ -303,6 +325,7 @@ def _value_one(
         model,
         terminal,
     )
+    company, growth = _currency_growth(company, market, growth, _growth_source(args))
     assumptions = Assumptions(terminal_growth=growth, projection_years=settings.projection_years)
     scenarios = None if args.no_extras else settings.scenarios
     argument_rate = (

@@ -367,7 +367,7 @@ Cada dato lleva `value`, `source` y `date`, que se muestran en el informe. Secci
 | Sección | Obligatoria | Para qué | Metodología |
 |---|---|---|---|
 | `[risk_free_rate]` | Sí | Rentabilidad libre de riesgo del euro (CAPM y límite de g) | §4 |
-| `[risk_free_rate_by_currency."USD"]` | Si la empresa presenta sus cuentas en esa moneda | Rentabilidad libre de riesgo de esa moneda | §4 |
+| `[risk_free_rate_by_currency."USD"]` | Si la empresa presenta sus cuentas en esa moneda | Rentabilidad libre de riesgo de esa moneda: bono a 10 años menos el riesgo de impago del país. El repositorio trae 28 | §4 |
 | `[market_risk_premium]` | Sí | Prima de riesgo de mercado (CAPM) | §4 |
 | `[default_cost_of_debt]` | No | Coste de la deuda para estimar los intereses cuando Yahoo no los publica | §1 |
 | `[country_risk_premium."PAÍS"]` | Sí, por país | Prima de riesgo país: se suma al CAPM y fija el suelo de Ke | §4 |
@@ -506,7 +506,8 @@ empresa al lado y ordenadas por capitalización.
   dejan anticuadas.
 - Faltan Filipinas, Pakistán, Sri Lanka, Egipto, Perú y Venezuela: el buscador no las cubre.
 - **Solo se puede valorar si `market_inputs.toml` tiene la rf de la moneda de las cuentas** y la
-  prima del país (§7.2). El repositorio trae la rf del euro y del dólar: con otra moneda, `dcf` da un
+  prima del país (§7.2). El repositorio trae la rf del euro y de otras 28 monedas. Faltan el real
+  brasileño, la lira turca, el leu rumano, la corona islandesa y las del Golfo: con ellas, `dcf` da un
   error que dice qué añadir.
 - Son listas muy largas: descárgalas por partes (§8.4).
 
@@ -753,6 +754,7 @@ dcf ITX.MC SAN.MC --no-extras
 | `invalid peer certificate: UnknownIssuer` en `uv sync` | El mismo problema, en la descarga de paquetes | Igual que el anterior; o ejecuta `uv sync` en una sesión sin esas variables |
 | `No existe … market_inputs.toml` o faltan claves | No has creado o completado el fichero de datos de mercado | §3.1 |
 | `Falta el crecimiento terminal` | No hay `terminal_growth` en `settings.toml` ni `--set g=` | §3.2 |
+| `Crecimiento terminal de … en lugar de …` (aviso) | La rf de la moneda de las cuentas es menor que la del euro y g se limita | Nada, o fija otro con `--g` |
 | `terminal_growth (…) debe ser menor que el WACC` (o Ke, o rf) | g ≥ tasa de descuento o g ≥ rf | Baja g o revisa rf y la tasa |
 | Beta negativa o ausente | Yahoo publica una beta negativa o ninguna | Una beta sectorial en `[sector_beta_europe]` o `[sector_beta]`, según el país, o una propia en `[beta."TICKER"]` (§7.2) |
 | `falta la prima de riesgo país de "…"` | No hay `[country_risk_premium]` para el país de la empresa | Añádela en `market_inputs.toml` (0 si no tiene prima) |
