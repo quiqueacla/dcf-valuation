@@ -229,7 +229,7 @@ También funciona como `python -m dcf ...`.
 | `--model MODELO` | Fuerza el modelo: `fcff`, `fcff_cfo`, `fcfe`, `fcfe_fin`, `ffo` (§6) | El de la tabla de tipos |
 | `--vt MÉTODO` | Fuerza el valor terminal: `gordon`, `gordon_value_driver`, `vt_mult` (§6) | El de la tabla de tipos |
 | `--thresholds FICHERO` | Umbrales de los avisos de consistencia | `config/thresholds.toml` |
-| `-o`, `--output-dir CARPETA` | Carpeta de los informes y del resumen | `output` |
+| `-o`, `--output-dir CARPETA` | Carpeta de los informes y del resumen. Con `-f`, dentro de ella se usa `<nombre del fichero>_<fecha UTC>` | `output` |
 | `--set CLAVE=VALOR` | Cambia un supuesto solo en esta ejecución (repetible, ver 5.2) | — |
 | `--g G` | Atajo de `--set g=`, en decimal (`--g 0.02`) | — |
 | `--no-extras` | Sin escenarios (más rápido); la sensibilidad se mantiene | Con escenarios |
@@ -477,8 +477,12 @@ Ficheros de texto para `-f`: un ticker (o varios separados por espacios o comas)
 la cabecera).
 
 ```powershell
-dcf -f config\tickers\ibex35.txt -o informes\ibex
+dcf -f config\tickers\ibex35.txt
 ```
+
+Los informes y el resumen se guardan en una carpeta con el nombre de la lista y la fecha UTC, p. ej.
+`output\ibex35_2027-01-02\`. Si repites la lista el mismo día van a la misma carpeta; no se pisan,
+porque cada fichero lleva la hora en el nombre. Con `-o informes`, `informes\ibex35_2027-01-02\`.
 
 **Listas por región y tamaño:** `config/tickers/<región>_<tamaño>.txt`, con el nombre de cada
 empresa al lado y ordenadas por capitalización.
@@ -676,10 +680,10 @@ resultados da en el IBEX 35 y qué limitaciones tiene: metodología §17.
 **Valorar el IBEX 35 y abrir el resumen en Excel**
 
 ```powershell
-dcf -f config\tickers\ibex35.txt -o informes\ibex
+dcf -f config\tickers\ibex35.txt
 ```
 
-Abre `informes\ibex\resumen_<fecha>.csv` con Excel.
+Abre `output\ibex35_<fecha>\resumen_<fecha y hora>.csv` con Excel.
 
 **Probar un supuesto sin tocar los ficheros**
 
@@ -795,6 +799,6 @@ dcf --help                                   # ayuda
 | `config/company_types.toml` | Tipo de empresa → modelo y valor terminal |
 | `config/thresholds.toml` | Umbrales de los avisos |
 | `config/tickers/*.txt`, `tickers.example.txt` | Listas de tickers |
-| `output/` | Informes y resúmenes |
+| `output/` | Informes y resúmenes; los de una lista (`-f`), en `output/<lista>_<fecha>/` |
 | `data/cache/` | Descargas de Yahoo |
 | [docs/metodologia.md](metodologia.md) | Método, fórmulas, ejemplo completo y limitaciones |

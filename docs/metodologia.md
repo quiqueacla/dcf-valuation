@@ -507,7 +507,8 @@ En fcfe, entre el FCFF y el capital invertido, se muestra el paso al FCFE histó
 La sección 4 incluye la subsección **Valor terminal** (método, fórmula, datos del año N, VT,
 g implícito y múltiplo implícito) y **Comprobaciones de consistencia** con los avisos de §12.
 
-**Resumen de un lote** (varios tickers): `output/resumen_<fecha UTC>.md` y `.csv`, una fila por
+**Resumen de un lote** (varios tickers): `output/resumen_<fecha UTC>.md` y `.csv` (con `-f`, junto a
+los informes en `output/<lista>_<fecha UTC>/`), una fila por
 ticker con empresa, modelo, método de VT, cotización, valor bajista / neutro / alcista y su margen potencial
 = valor / cotización − 1, tasa de descuento (WACC o Ke) y g con sus fuentes (rf, PRM, beta y,
 en FCFF, Kd y t), y todos los avisos (carga, modelo, tasa, proyección, escenarios no válidos

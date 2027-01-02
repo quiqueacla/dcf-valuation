@@ -133,7 +133,7 @@ indica los ficheros con `-c`, `-m` y `-t`.
 
 ```bash
 dcf ITX.MC SAN.MC AAPL                          # informes en ./output
-dcf -f tickers.example.txt -o informes          # lista desde fichero
+dcf -f tickers.example.txt -o informes          # lista: en informes/tickers.example_<fecha>
 dcf -c config/settings.toml -f tickers.example.txt
 dcf ITX.MC --set g=2% --set modes=ventas,coste  # ajustar supuestos sin tocar el fichero
 dcf ITX.MC --set wacc_shift=1.5% --set projection_years=7

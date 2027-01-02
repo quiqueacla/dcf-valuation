@@ -132,7 +132,8 @@ def _parser() -> argparse.ArgumentParser:
         "--output-dir",
         type=Path,
         default=DEFAULT_OUTPUT_DIR,
-        help=f"Carpeta de los informes (por defecto {DEFAULT_OUTPUT_DIR})",
+        help=f"Carpeta de los informes (por defecto {DEFAULT_OUTPUT_DIR}). Con -f se guardan "
+        "dentro, en una subcarpeta con el nombre del fichero y la fecha",
     )
     p.add_argument(
         "--set",
@@ -202,6 +203,13 @@ def read_tickers(path: Path) -> list[str]:
         content = line.split("#", 1)[0].replace(",", " ")
         tickers.extend(t for t in content.split() if t)
     return tickers
+
+
+# Carpeta de los informes: con un fichero de tickers, una subcarpeta con su nombre y la fecha UTC.
+def _reports_dir(output_dir: Path, tickers_file: Path | None, moment: datetime) -> Path:
+    if tickers_file is None:
+        return output_dir
+    return output_dir / f"{tickers_file.stem}_{moment:%Y-%m-%d}"
 
 
 # Une tickers de argumentos y fichero, sin duplicados y conservando el orden.
@@ -405,6 +413,7 @@ def main(argv: Sequence[str] | None = None, now: datetime | None = None) -> int:
         if args.download and args.from_cache is not None:
             raise ValueError("--download y --from-cache no se pueden usar juntos")
         moment = now or datetime.now(UTC)
+        args.output_dir = _reports_dir(args.output_dir, args.file, moment)
         if not math.isfinite(args.cache_hours):
             raise ValueError(f"--cache-hours no válido: {args.cache_hours}")
         downloader = Downloader(

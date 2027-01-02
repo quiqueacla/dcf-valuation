@@ -157,13 +157,14 @@ def test_varios_tickers_con_fichero_y_un_error(
     assert "Error en MALO" in err
     assert "AAA:" in out and "BBB:" in out and "2 de 3 tickers valorados" in out
     assert "## 1. Información" not in out  # con varios tickers solo resumen
-    assert sorted(p.name for p in (tmp_path / "out").iterdir()) == [
+    assert sorted(p.name for p in (tmp_path / "out" / "t_2026-11-18").iterdir()) == [
         "AAA_20261118T120000Z.md",
         "BBB_20261118T120000Z.md",
         "resumen_20261118T120000Z.csv",
         "resumen_20261118T120000Z.md",
     ]
     assert "Resumen guardado en" in out
+    assert [p.name for p in (tmp_path / "out").iterdir()] == ["t_2026-11-18"]  # nada fuera
 
 
 def _two_tickers(tmp_path: Path, *extra: str) -> list[str]:
