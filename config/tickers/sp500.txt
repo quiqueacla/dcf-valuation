@@ -1,6 +1,7 @@
 # S&P 500: componentes según las posiciones del ETF SPDR S&P 500 (SPY),
 # a 24-Nov-2026. Tickers de Yahoo (EE. UU., sin sufijo; clases con guion: BRK-B).
 # Fuente: ssga.com (holdings-daily-us-en-spy.xlsx). La composición cambia con el tiempo.
+# Sin TECH ni AES: Yahoo no devuelve datos de ellos (2027-01-02).
 AAPL
 NVDA
 MSFT
@@ -469,7 +470,6 @@ DPZ
 GNRC
 PNR
 HII
-TECH
 FDS
 DECK
 IT
@@ -478,7 +478,6 @@ ROL
 LULU
 ALGN
 LII
-AES
 UDR
 LVS
 BXP
